@@ -1,13 +1,23 @@
 {
-  "generated": "2026-11-29T02:21:41.819Z",
-  "count": 95,
+  "generated": "2026-11-29T06:24:02.413Z",
+  "count": 96,
   "pages": [
+    {
+      "slug": "airmail",
+      "url": "https://nickcarbone.github.io/airmail/",
+      "title": "Airmail",
+      "description": "",
+      "updated": "2026-11-29T06:18:19Z",
+      "created": "2026-11-29T06:15:25Z",
+      "category": "Unsorted",
+      "tags": []
+    },
     {
       "slug": "far-stands",
       "url": "https://nickcarbone.github.io/far-stands/",
       "title": "The Far Stands",
       "description": "",
-      "updated": "2026-11-28T17:27:53Z",
+      "updated": "2026-11-29T06:14:58Z",
       "created": "2026-11-27T21:41:55Z",
       "category": "Unsorted",
       "tags": [],
@@ -248,7 +258,7 @@
       "url": "https://nickcarbone.github.io/elsewhere-tv/",
       "title": "ELSEWHERE TV",
       "description": "A hotel-room window onto everyday television around the world.",
-      "updated": "2026-11-24T05:28:12Z",
+      "updated": "2026-11-29T06:14:18Z",
       "created": "2026-11-10T18:34:00Z",
       "category": "Live",
       "tags": [
@@ -733,7 +743,7 @@
       "url": "https://nickcarbone.github.io/scoop-tracker/",
       "title": "Scoop Tracker",
       "description": "",
-      "updated": "2026-11-29T00:58:04Z",
+      "updated": "2026-11-29T03:58:18Z",
       "created": "2026-07-10T01:19:16Z",
       "category": "Live",
       "tags": [
