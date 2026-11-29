@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Apps · Nick Carbone</title>
+<meta name="description" content="Every app-like page on nickcarbone.github.io, on one launcher.">
+<meta name="nc:hidden" content="true">
+<link rel="icon" type="image/svg+xml" href="/apps/icon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/apps/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Apps">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#09090e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,300&family=DM+Mono:wght@400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #09090e;
+    --surface: #0e0e16;
+    --surface2: #14141f;
+    --border: #1c1c2c;
+    --amber: #c8832a;
+    --amber-lt: #e09a40;
+    --cream: #e8e2d4;
+    --cream-dim: rgba(232,226,212,.55);
+    --text: #d8d4c8;
+    --text-dim: #8a8478;
+    --text-muted: #4a4640;
+    --mono: 'DM Mono', ui-monospace, monospace;
+    --sans: 'DM Sans', system-ui, sans-serif;
+    --serif: 'Cormorant Garamond', Georgia, serif;
+    --icon: 84px;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg) radial-gradient(ellipse 80% 50% at 50% -10%, rgba(200,131,42,.07), transparent 70%) no-repeat;
+    color: var(--text);
+    font-family: var(--sans);
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+
+  nav {
+    display: flex; align-items: center; justify-content: space-between;
+    max-width: 980px; margin: 0 auto; padding: 22px 28px 0;
+  }
+  .mark {
+    font-family: var(--mono); font-size: 10px; letter-spacing: .28em;
+    text-transform: uppercase; color: var(--text-muted); text-decoration: none;
+  }
+  .mark span { color: var(--amber); }
+  nav .back {
+    font-family: var(--mono); font-size: 10px; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--text-muted); text-decoration: none;
+  }
+  nav .back:hover, .mark:hover { color: var(--amber-lt); }
+
+  header { max-width: 980px; margin: 0 auto; padding: 56px 28px 36px; }
+  h1 {
+    font-family: var(--serif); font-weight: 600; font-size: clamp(48px, 9vw, 84px);
+    line-height: .95; color: var(--cream); letter-spacing: -.01em;
+  }
+  h1 em { font-style: italic; font-weight: 300; color: var(--cream-dim); }
+  .sub {
+    margin-top: 16px; font-family: var(--mono); font-size: 10px;
+    letter-spacing: .3em; text-transform: uppercase; color: var(--amber);
+  }
+
+  main { max-width: 980px; margin: 0 auto; padding: 0 28px 120px; }
+
+  .grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(calc(var(--icon) + 30px), 1fr));
+    gap: 34px 10px;
+  }
+  .app { display: flex; justify-content: center; }
+  .app a {
+    display: flex; flex-direction: column; align-items: center; gap: 10px;
+    width: calc(var(--icon) + 30px); text-decoration: none; color: var(--text);
+    -webkit-tap-highlight-color: transparent; outline: none;
+  }
+  .tile {
+    position: relative; width: var(--icon); height: var(--icon);
+    border-radius: 22.5%; overflow: hidden; background: var(--surface2);
+    box-shadow: 0 0 0 1px rgba(255,255,255,.06), 0 10px 24px -10px rgba(0,0,0,.9);
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+  .tile img { width: 100%; height: 100%; display: block; object-fit: cover; }
+  .tile .mono {
+    position: absolute; inset: 0; display: grid; place-items: center;
+    font-family: var(--serif); font-size: calc(var(--icon) * .5); font-weight: 600;
+    color: var(--amber-lt); background: linear-gradient(160deg, #1a1a28, #0e0e16);
+  }
+  .app a:hover .tile, .app a:focus-visible .tile {
+    transform: translateY(-3px);
+    box-shadow: 0 0 0 1px rgba(224,154,64,.55), 0 14px 30px -10px rgba(200,131,42,.35);
+  }
+  .app a:active .tile { transform: scale(.94); }
+  .name {
+    font-size: 12.5px; line-height: 1.25; text-align: center; color: var(--text);
+    max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .app.fresh .name::before {
+    content: ''; display: inline-block; width: 6px; height: 6px; border-radius: 50%;
+    background: var(--amber-lt); margin-right: 5px; vertical-align: 1px;
+  }
+
+  /* Desktop: the hovered app's description in a status line */
+  .status {
+    position: fixed; left: 0; right: 0; bottom: 0; padding: 14px 28px calc(14px + env(safe-area-inset-bottom));
+    background: rgba(9,9,14,.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid var(--border); font-size: 13px; color: var(--text-dim);
+    display: flex; gap: 14px; align-items: baseline; justify-content: center;
+    transform: translateY(100%); transition: transform .2s ease;
+  }
+  .status.on { transform: none; }
+  .status b { font-weight: 500; color: var(--cream); white-space: nowrap; }
+  .status span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  @media (hover: none) { .status { display: none; } }
+
+  .msg { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; color: var(--text-muted); padding: 40px 0; }
+  .skel { width: var(--icon); height: var(--icon); border-radius: 22.5%; background: var(--surface2); margin: 0 auto; animation: pulse 1.4s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: .45; } }
+
+  footer {
+    max-width: 980px; margin: 0 auto; padding: 0 28px 48px;
+    font-family: var(--mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--text-muted);
+  }
+  footer a { color: inherit; }
+
+  @media (max-width: 520px) {
+    :root { --icon: 64px; }
+    nav { padding: 18px 20px 0; }
+    header { padding: 40px 20px 28px; }
+    main { padding: 0 14px 80px; }
+    .grid { grid-template-columns: repeat(4, 1fr); gap: 26px 4px; }
+    .app a { width: 100%; gap: 8px; }
+    .name { font-size: 11px; padding: 0 2px; }
+    footer { padding: 0 20px 36px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .tile, .status { transition: none; } .skel { animation: none; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="mark" href="/"><span>Nick</span>Carbone</a>
+  <a class="back" href="/">All pages →</a>
+</nav>
+
+<header>
+  <h1><em>The</em> Apps</h1>
+  <p class="sub" id="sub">Loading</p>
+</header>
+
+<main>
+  <ul class="grid" id="grid" aria-label="Apps">
+    <li class="app"><div class="skel"></div></li><li class="app"><div class="skel"></div></li>
+    <li class="app"><div class="skel"></div></li><li class="app"><div class="skel"></div></li>
+    <li class="app"><div class="skel"></div></li><li class="app"><div class="skel"></div></li>
+    <li class="app"><div class="skel"></div></li><li class="app"><div class="skel"></div></li>
+  </ul>
+</main>
+
+<footer>Tap to open · Add this page to your home screen for one launcher · <a href="/">nickcarbone.github.io</a></footer>
+
+<div class="status" id="status" aria-hidden="true"><b></b><span></span></div>
+
+<script>
+'use strict';
+// Apps come from /pages.json: any page with "app": true (set in catalog.json
+// or by <meta name="nc:app" content="true">). The Rebuild Index action copies
+// each app's own home-screen icon into /apps/icons/.
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const FRESH_DAYS = 7;
+
+function tile(p) {
+  const mono = esc((p.title || p.slug).replace(/^the\s+/i, '').charAt(0).toUpperCase());
+  const img = p.icon
+    ? `<img src="${esc(p.icon)}" alt="" loading="lazy" decoding="async" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mono',textContent:'${mono}'}))">`
+    : `<span class="mono">${mono}</span>`;
+  const fresh = (Date.now() - new Date(p.created)) / 864e5 < FRESH_DAYS;
+  return `<li class="app${fresh ? ' fresh' : ''}">
+    <a href="${esc(p.appUrl || p.url)}" data-title="${esc(p.title)}" data-desc="${esc(p.description)}" title="${esc(p.description || p.title)}">
+      <span class="tile">${img}</span>
+      <span class="name">${esc(p.title)}</span>
+    </a></li>`;
+}
+
+async function load() {
+  const grid = document.getElementById('grid');
+  const sub = document.getElementById('sub');
+  try {
+    const res = await fetch('/pages.json?v=' + Date.now(), { cache: 'no-store' });
+    if (!res.ok) throw new Error(res.status);
+    const apps = (await res.json()).pages
+      .filter(p => p.app)
+      .sort((a, b) => new Date(b.created) - new Date(a.created));
+    if (!apps.length) { grid.outerHTML = '<p class="msg">No apps yet.</p>'; sub.textContent = '0 apps'; return; }
+    grid.innerHTML = apps.map(tile).join('');
+    sub.textContent = `${apps.length} apps · newest first`;
+  } catch (e) {
+    grid.outerHTML = '<p class="msg">Couldn’t load the app list. Refresh to try again.</p>';
+    sub.textContent = 'Offline';
+  }
+}
+
+// Desktop status line
+const status = document.getElementById('status');
+document.addEventListener('mouseover', e => {
+  const a = e.target.closest('.app a');
+  if (!a) { status.classList.remove('on'); return; }
+  status.querySelector('b').textContent = a.dataset.title;
+  status.querySelector('span').textContent = a.dataset.desc || '';
+  status.classList.add('on');
+});
+
+load();
+</script>
+</body>
+</html>

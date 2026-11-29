@@ -10,7 +10,10 @@
       "updated": "2026-11-28T17:27:53Z",
       "created": "2026-11-27T21:41:55Z",
       "category": "Unsorted",
-      "tags": []
+      "tags": [],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/far-stands/",
+      "icon": "/apps/icons/far-stands.png"
     },
     {
       "slug": "turndown",
@@ -20,7 +23,10 @@
       "updated": "2026-11-27T16:34:33Z",
       "created": "2026-11-27T14:55:51Z",
       "category": "Unsorted",
-      "tags": []
+      "tags": [],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/turndown/",
+      "icon": "/apps/icons/turndown.png"
     },
     {
       "slug": "night-window",
@@ -30,7 +36,10 @@
       "updated": "2026-11-25T04:37:17Z",
       "created": "2026-11-25T04:36:08Z",
       "category": "Unsorted",
-      "tags": []
+      "tags": [],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/night-window/",
+      "icon": "/apps/icons/night-window.png"
     },
     {
       "slug": "pourover",
@@ -40,7 +49,10 @@
       "updated": "2026-11-25T04:36:35Z",
       "created": "2026-11-25T04:35:48Z",
       "category": "Unsorted",
-      "tags": []
+      "tags": [],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/pourover/",
+      "icon": "/apps/icons/pourover.png"
     },
     {
       "slug": "lamplight",
@@ -56,7 +68,10 @@
         "literature",
         "world",
         "public domain"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/lamplight/",
+      "icon": "/apps/icons/lamplight.png"
     },
     {
       "slug": "frequency-atlas",
@@ -70,7 +85,10 @@
         "radio",
         "shortwave",
         "world"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/frequency-atlas/",
+      "icon": "/apps/icons/frequency-atlas.png"
     },
     {
       "slug": "late-check-out-radio",
@@ -84,7 +102,10 @@
         "radio",
         "hotels",
         "world"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/late-check-out-radio/",
+      "icon": "/apps/icons/late-check-out-radio.svg"
     },
     {
       "slug": "next-train",
@@ -98,7 +119,10 @@
         "trains",
         "metro",
         "cities"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/next-train/",
+      "icon": "/apps/icons/next-train.png"
     },
     {
       "slug": "open-channel",
@@ -112,7 +136,10 @@
         "radio",
         "aviation",
         "maritime"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/open-channel/",
+      "icon": "/apps/icons/open-channel.svg"
     },
     {
       "slug": "onward",
@@ -126,7 +153,10 @@
         "trains",
         "flights",
         "departures"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/onward/",
+      "icon": "/apps/icons/onward.svg"
     },
     {
       "slug": "encore",
@@ -140,7 +170,10 @@
         "radio",
         "music",
         "world"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/encore/",
+      "icon": "/apps/icons/encore.png"
     },
     {
       "slug": "three-countries-three-hours",
@@ -221,7 +254,10 @@
       "tags": [
         "tv",
         "world"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/elsewhere-tv/",
+      "icon": "/apps/icons/elsewhere-tv.png"
     },
     {
       "slug": "first-light",
@@ -235,7 +271,10 @@
         "webcams",
         "sound",
         "world"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/first-light/",
+      "icon": "/apps/icons/first-light.png"
     },
     {
       "slug": "world-in-motion",
@@ -249,7 +288,10 @@
         "webcams",
         "transport",
         "world"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/world-in-motion/",
+      "icon": "/apps/icons/world-in-motion.svg"
     },
     {
       "slug": "brewed-with",
@@ -290,7 +332,10 @@
         "tv",
         "news",
         "world"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/evening-edition/",
+      "icon": "/apps/icons/evening-edition.png"
     },
     {
       "slug": "new-networks",
@@ -532,7 +577,10 @@
       "category": "Live",
       "tags": [
         "radio"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/receiver/docs/",
+      "icon": "/apps/icons/receiver.png"
     },
     {
       "slug": "deadline-clock",
@@ -545,7 +593,10 @@
       "tags": [
         "news",
         "clock"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/deadline-clock/",
+      "icon": "/apps/icons/deadline-clock.png"
     },
     {
       "slug": "provenance",
@@ -558,7 +609,10 @@
       "tags": [
         "verification",
         "tool"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/provenance/",
+      "icon": "/apps/icons/provenance.png"
     },
     {
       "slug": "drivetime-tesla",
@@ -572,7 +626,10 @@
         "radio",
         "driving",
         "cities"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/drivetime-tesla.html",
+      "icon": "/apps/icons/drivetime-tesla.png"
     },
     {
       "slug": "extreme-bars",
@@ -651,7 +708,10 @@
       "tags": [
         "tv",
         "control"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/headend.html",
+      "icon": "/apps/icons/headend.png"
     },
     {
       "slug": "primetime",
@@ -663,7 +723,10 @@
       "category": "Live",
       "tags": [
         "tv"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/primetime.html",
+      "icon": "/apps/icons/primetime.png"
     },
     {
       "slug": "scoop-tracker",
@@ -676,7 +739,10 @@
       "tags": [
         "journalism",
         "tool"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/scoop-tracker/",
+      "icon": "/apps/icons/scoop-tracker.png"
     },
     {
       "slug": "sms-blaster",
@@ -715,7 +781,10 @@
       "tags": [
         "news",
         "dashboard"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/signal.html",
+      "icon": "/apps/icons/signal.png"
     },
     {
       "slug": "elsewhere-location-analysis",
@@ -1133,7 +1202,10 @@
       "tags": [
         "verification",
         "tool"
-      ]
+      ],
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/source-matcher/",
+      "icon": "/apps/icons/source-matcher.png"
     },
     {
       "slug": "third-eye-brewing",

@@ -149,9 +149,106 @@ async function readPageMeta(url) {
     category: category ? category.charAt(0).toUpperCase() + category.slice(1).toLowerCase() : '',
     tags: metaContent(html, 'nc:tags').split(',').map(t => t.trim().toLowerCase()).filter(Boolean),
     hidden: /^(true|yes|1)$/i.test(metaContent(html, 'nc:hidden')),
+    app: /^(true|yes|1)$/i.test(metaContent(html, 'nc:app')),
     title: decodeEntities(title.replace(/\s+/g, ' ').trim()).split(/\s+[—|·]\s+/)[0],
     description: metaContent(html, 'description') || metaContent(html, 'og:description'),
   };
+}
+
+// ── Apps: the /apps/ launcher ────────────────────────────────────────────────
+// A page is an app when catalog.json says "app": true or the page carries
+// <meta name="nc:app" content="true">. Its icon is the page's own
+// apple-touch-icon (else its largest <link rel="icon">), copied into
+// apps/icons/<slug>.<ext> so the launcher never depends on another repo.
+// If a page has no icon, or the fetch fails, an icon file already sitting in
+// apps/icons/ is used. catalog "icon" (a site path) overrides everything.
+const ICON_DIR = 'apps/icons';
+
+function withApp(page, entry, meta) {
+  if (!(entry.app || meta.app)) return page;
+  return { ...page, app: true, appUrl: entry.appUrl || page.url, ...(entry.icon ? { iconOverride: entry.icon } : {}) };
+}
+
+function fetchBuffer(url, redirects = 3) {
+  return new Promise(resolve => {
+    const req = https.get(url, { headers: { 'User-Agent': 'rebuild-index-action' }, timeout: 15000 }, res => {
+      if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location && redirects > 0) {
+        res.resume();
+        return resolve(fetchBuffer(new URL(res.headers.location, url).href, redirects - 1));
+      }
+      if (res.statusCode !== 200) { res.resume(); return resolve(null); }
+      const chunks = [];
+      res.on('data', c => chunks.push(c));
+      res.on('end', () => resolve({ buf: Buffer.concat(chunks), type: res.headers['content-type'] || '' }));
+    });
+    req.on('timeout', () => req.destroy());
+    req.on('error', () => resolve(null));
+  });
+}
+
+function iconLinks(html) {
+  const out = [];
+  for (const tag of html.match(/<link\b[^>]*>/gi) || []) {
+    const rel  = (tag.match(/\brel\s*=\s*["']([^"']+)["']/i) || [])[1];
+    const href = (tag.match(/\bhref\s*=\s*"([^"]*)"|\bhref\s*=\s*'([^']*)'/i) || []).slice(1).find(Boolean);
+    if (!rel || !href) continue;
+    const r = rel.toLowerCase();
+    const size = parseInt((tag.match(/\bsizes\s*=\s*["'](\d+)/i) || [])[1] || '0', 10);
+    if (r.includes('apple-touch-icon')) out.push({ rank: 0, size, href });
+    else if (/(^|\s)icon(\s|$)/.test(r) && !/\.ico(\?|$)/i.test(href)) out.push({ rank: 1, size, href });
+  }
+  return out.sort((a, b) => a.rank - b.rank || b.size - a.size);
+}
+
+function extFor(type, href) {
+  if (/svg/i.test(type) || /\.svg(\?|$)/i.test(href)) return 'svg';
+  if (/jpe?g/i.test(type) || /\.jpe?g(\?|$)/i.test(href)) return 'jpg';
+  if (/webp/i.test(type) || /\.webp(\?|$)/i.test(href)) return 'webp';
+  return 'png';
+}
+
+async function iconFromPage(url) {
+  const html = await fetchText(url);
+  for (const { href } of iconLinks(html)) {
+    if (href.startsWith('data:')) {
+      const m = href.match(/^data:([^;,]+)(;base64)?,([\s\S]*)$/);
+      if (!m) continue;
+      const buf = m[2] ? Buffer.from(m[3], 'base64') : Buffer.from(decodeURIComponent(m[3]), 'utf8');
+      return { buf, ext: extFor(m[1], '') };
+    }
+    const abs = new URL(decodeEntities(href), url).href;
+    // The site-wide hub icon isn't an app icon
+    if (/^https:\/\/[^/]+\/(apple-touch-icon\.png|favicon[^/]*)$/i.test(abs)) continue;
+    const got = await fetchBuffer(abs);
+    if (got && got.buf.length) return { buf: got.buf, ext: extFor(got.type, abs) };
+  }
+  return null;
+}
+
+function existingIcon(slug) {
+  try {
+    const f = fs.readdirSync(ICON_DIR).find(n => n.replace(/\.[^.]+$/, '') === slug);
+    return f ? `/${ICON_DIR}/${f}` : '';
+  } catch (e) { return ''; }
+}
+
+async function collectAppIcons(apps) {
+  fs.mkdirSync(ICON_DIR, { recursive: true });
+  for (const p of apps) {
+    if (p.iconOverride) { p.icon = p.iconOverride; delete p.iconOverride; continue; }
+    const got = await iconFromPage(p.appUrl || p.url).catch(() => null)
+             || (p.appUrl && p.appUrl !== p.url ? await iconFromPage(p.url).catch(() => null) : null);
+    if (got) {
+      for (const f of fs.readdirSync(ICON_DIR)) {
+        if (f.replace(/\.[^.]+$/, '') === p.slug && !f.endsWith('.' + got.ext)) fs.unlinkSync(`${ICON_DIR}/${f}`);
+      }
+      fs.writeFileSync(`${ICON_DIR}/${p.slug}.${got.ext}`, got.buf);
+      p.icon = `/${ICON_DIR}/${p.slug}.${got.ext}`;
+    } else {
+      p.icon = existingIcon(p.slug);
+    }
+    console.log(`  app ${p.slug}: ${p.icon || 'no icon'}`);
+  }
 }
 
 // ── Main ─────────────────────────────────────────────────────────────────────
@@ -210,29 +307,33 @@ async function main() {
   const classified = [];
   for (const p of results) {
     const entry = bySlug.get(p.slug);
-    if (entry) {
+    if (entry && entry.category) {
       if (entry.hidden) continue;
-      classified.push(applyEntry(p, entry, categories));
+      classified.push(withApp(applyEntry(p, entry, categories), entry, {}));
       continue;
     }
+    // Not catalogued (or catalogued only for app fields): use the page's own meta
     const meta = await readPageMeta(p.url);
-    if (meta.hidden) continue;
-    classified.push({
+    if (meta.hidden || (entry && entry.hidden)) continue;
+    classified.push(withApp({
       ...p,
-      title:       meta.title || p.title,
+      title:       (entry && entry.title) || meta.title || p.title,
       description: p.description || meta.description || '',
       category:    categories.includes(meta.category) ? meta.category : 'Unsorted',
       tags:        meta.tags,
-    });
+    }, entry || {}, meta));
   }
   // Pages that live as files in this repo, which repo discovery can't see
   for (const entry of rootPages) {
     if (entry.hidden) continue;
-    classified.push(applyEntry({
+    classified.push(withApp(applyEntry({
       slug: entry.slug, url: entry.url, title: entry.title, description: '',
       updated: entry.created, created: entry.created,
-    }, entry, categories));
+    }, entry, categories), entry, {}));
   }
+
+  // 4b. Apps: copy each app's own home-screen icon into apps/icons/
+  await collectAppIcons(classified.filter(p => p.app));
   results.length = 0;
   results.push(...classified);
 

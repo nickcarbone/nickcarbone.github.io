@@ -1,5 +1,5 @@
 {
-  "_readme": "Landing-page catalogue. One entry per page: category is one of the categories list; tags are free, short, lowercase; hidden keeps a page off the landing page (its URL still works). Pages not listed here are classified from <meta name=\"nc:category\"> and <meta name=\"nc:tags\"> in the page itself, or shown as Unsorted.",
+  "_readme": "Landing-page catalogue. One entry per page: category is one of the categories list; tags are free, short, lowercase; hidden keeps a page off the landing page (its URL still works). Pages not listed here are classified from <meta name=\"nc:category\"> and <meta name=\"nc:tags\"> in the page itself, or shown as Unsorted. app: true puts a page on the /apps/ launcher; its icon is taken from the page's apple-touch-icon (or an icon file in apps/icons/), and appUrl overrides where the launcher opens it. An entry with no category keeps the page's own meta classification.",
   "categories": [
     "Live",
     "Audio",
@@ -188,7 +188,8 @@
         "news",
         "clock"
       ],
-      "hidden": false
+      "hidden": false,
+      "app": true
     },
     {
       "slug": "devices",
@@ -234,7 +235,8 @@
       "hidden": false,
       "url": "https://nickcarbone.github.io/drivetime-tesla.html",
       "created": "2026-07-25",
-      "description": "Drive a city on video with its own live local radio playing."
+      "description": "Drive a city on video with its own live local radio playing.",
+      "app": true
     },
     {
       "slug": "elite",
@@ -277,7 +279,8 @@
         "world"
       ],
       "hidden": false,
-      "description": "A hotel-room window onto everyday television around the world."
+      "description": "A hotel-room window onto everyday television around the world.",
+      "app": true
     },
     {
       "slug": "encore",
@@ -289,7 +292,8 @@
         "world"
       ],
       "hidden": false,
-      "description": "Live concerts, jazz and news bulletins from public broadcasters around the world, timed to each city"
+      "description": "Live concerts, jazz and news bulletins from public broadcasters around the world, timed to each city",
+      "app": true
     },
     {
       "slug": "europe-dining-cars",
@@ -353,7 +357,8 @@
         "news",
         "world"
       ],
-      "hidden": false
+      "hidden": false,
+      "app": true
     },
     {
       "slug": "extreme-bars",
@@ -417,7 +422,8 @@
         "world"
       ],
       "hidden": false,
-      "description": "Follow the sunrise around the world: a webcam where the sun has just come up, with the sound of that place"
+      "description": "Follow the sunrise around the world: a webcam where the sun has just come up, with the sound of that place",
+      "app": true
     },
     {
       "slug": "five-ideas",
@@ -447,7 +453,8 @@
         "world"
       ],
       "hidden": false,
-      "description": "An observatory of the world's unusual radio: numbers stations, polar broadcasts, time signals, natural radio and transmission art."
+      "description": "An observatory of the world's unusual radio: numbers stations, polar broadcasts, time signals, natural radio and transmission art.",
+      "app": true
     },
     {
       "slug": "gonzo-decemberists",
@@ -479,7 +486,8 @@
       ],
       "hidden": false,
       "url": "https://nickcarbone.github.io/headend.html",
-      "created": "2026-07-12"
+      "created": "2026-07-12",
+      "app": true
     },
     {
       "slug": "hidden-carry",
@@ -553,7 +561,8 @@
         "world"
       ],
       "hidden": false,
-      "description": "Imagined hotel rooms around the world, each played by a real radio station."
+      "description": "Imagined hotel rooms around the world, each played by a real radio station.",
+      "app": true
     },
     {
       "slug": "local-beach",
@@ -658,7 +667,8 @@
         "metro",
         "cities"
       ],
-      "hidden": false
+      "hidden": false,
+      "app": true
     },
     {
       "slug": "no-service-mvp",
@@ -714,7 +724,8 @@
         "departures"
       ],
       "hidden": false,
-      "description": "Real departures from rail stations and airports around the world, each in its own country’s signage style."
+      "description": "Real departures from rail stations and airports around the world, each in its own country’s signage style.",
+      "app": true
     },
     {
       "slug": "open-channel",
@@ -726,7 +737,8 @@
         "maritime"
       ],
       "hidden": false,
-      "description": "A receive-only radio for the second monitor: live air traffic control, oceanic, marine, rail, fire and weather radio from around the world."
+      "description": "A receive-only radio for the second monitor: live air traffic control, oceanic, marine, rail, fire and weather radio from around the world.",
+      "app": true
     },
     {
       "slug": "open-loops",
@@ -806,7 +818,8 @@
       ],
       "hidden": false,
       "url": "https://nickcarbone.github.io/primetime.html",
-      "created": "2026-07-12"
+      "created": "2026-07-12",
+      "app": true
     },
     {
       "slug": "private-dining",
@@ -827,7 +840,8 @@
         "verification",
         "tool"
       ],
-      "hidden": false
+      "hidden": false,
+      "app": true
     },
     {
       "slug": "pub-guide",
@@ -867,7 +881,9 @@
       "tags": [
         "radio"
       ],
-      "hidden": false
+      "hidden": false,
+      "app": true,
+      "appUrl": "https://nickcarbone.github.io/receiver/docs/"
     },
     {
       "slug": "rotisserie",
@@ -909,7 +925,8 @@
         "journalism",
         "tool"
       ],
-      "hidden": false
+      "hidden": false,
+      "app": true
     },
     {
       "slug": "signal",
@@ -922,7 +939,8 @@
       "hidden": false,
       "url": "https://nickcarbone.github.io/signal.html",
       "created": "2026-07-06",
-      "description": "Global situational-awareness dashboard: consequence-ranked events from live feeds (USGS, GDACS, NASA FIRMS and more)."
+      "description": "Global situational-awareness dashboard: consequence-ranked events from live feeds (USGS, GDACS, NASA FIRMS and more).",
+      "app": true
     },
     {
       "slug": "signal-lost",
@@ -962,7 +980,8 @@
         "verification",
         "tool"
       ],
-      "hidden": false
+      "hidden": false,
+      "app": true
     },
     {
       "slug": "ten-global-lunches",
@@ -1088,7 +1107,8 @@
         "transport",
         "world"
       ],
-      "hidden": false
+      "hidden": false,
+      "app": true
     },
     {
       "slug": "world-table",
@@ -1112,7 +1132,24 @@
         "public domain"
       ],
       "hidden": false,
-      "description": "Public-domain short stories read aloud, from a different city each night."
+      "description": "Public-domain short stories read aloud, from a different city each night.",
+      "app": true
+    },
+    {
+      "slug": "far-stands",
+      "app": true
+    },
+    {
+      "slug": "turndown",
+      "app": true
+    },
+    {
+      "slug": "night-window",
+      "app": true
+    },
+    {
+      "slug": "pourover",
+      "app": true
     }
   ]
 }
