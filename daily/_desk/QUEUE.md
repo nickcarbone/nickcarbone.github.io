@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The World's Most Eccentric Supermarkets
-Investigate grocery retailers that have developed almost cult-like identities: Trader Joe's, Wegmans, Eataly, Mercadona, Aldi, H Mart, Erewhon, and unusual regional chains. Examine private-label empires, cult products, pricing strategies, store design, employee culture, and the strange things that make people fiercely loyal to particular supermarkets.
-
 Brands That Deliberately Broke the Rules
 An investigation into companies that built their identities by doing the opposite of conventional marketing. Explore Diesel, Liquid Death, Oatly, Ben & Jerry's, BrewDog, Supreme, and other irreverent brands. Examine their most provocative campaigns, unconventional slogans, corporate philosophies, controversies, and whether their rebellious identities translated into commercial success.
 Avoid: airlines, which get their own piece (The World's Most Outrageous Airlines).

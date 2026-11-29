@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 43,
+      "slug": "2026-11-29-the-cult-supermarkets",
+      "date": "2026-11-29",
+      "title": "The Cult Supermarkets",
+      "dek": "Fourteen grocers whose shoppers behave like fans, and the deliberate, often odd decisions that turned each one into an object of devotion.",
+      "kind": "Shelf-label field guide",
+      "readingMinutes": 14,
+      "design": "Anton, Libre Franklin, Courier Prime; kraft-bag paper, price-tag red, seven aisle-sign inks; hanging aisle-sign hero, shelf-edge-label dossiers, planogram matrix, till-receipt sources.",
+      "source": "queue",
+      "brief": "The World's Most Eccentric Supermarkets\nInvestigate grocery retailers that have developed almost cult-like identities: Trader Joe's, Wegmans, Eataly, Mercadona, Aldi, H Mart, Erewhon, and unusual regional chains. Examine private-label empires, cult products, pricing strategies, store design, employee culture, and the strange things that make people fiercely loyal to particular supermarkets.",
+      "factcheck": {
+        "claims": 125,
+        "fixed": 9
+      },
+      "corrections": []
+    },
+    {
       "no": 42,
       "slug": "2026-11-28-telecoms-most-unusual-experiments",
       "date": "2026-11-28",

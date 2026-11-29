@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Cult Supermarkets · Daily</title>
+<meta name="description" content="Fourteen grocers whose shoppers behave like fans, and the deliberate, often odd decisions that turned each one into an object of devotion.">
+<meta property="og:title" content="The Cult Supermarkets">
+<meta property="og:description" content="Fourteen grocers whose shoppers behave like fans, and the deliberate, often odd decisions that turned each one into an object of devotion.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-11-29-the-cult-supermarkets/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-11-29-the-cult-supermarkets/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:wght@400;700&family=Libre+Franklin:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --kraft:#efe4cf;--kraft2:#e2d2b3;--bag:#c9ad83;--label:#fffdf7;--ink:#1f1912;--mute:#54483a;--rule:#cdb995;
+  --red:#a5231b;--own:#a5231b;--refuse:#1f4e79;--owned:#2d5a36;--work:#7a4a10;--local:#5b3a78;--theatre:#9b4314;--spec:#0d5f5f;
+  color-scheme:light
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--kraft);color:var(--ink);font:400 17px/1.65 'Libre Franklin',system-ui,sans-serif}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--refuse);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.narrow{max-width:700px}
+.mono{font-family:'Courier Prime',ui-monospace,monospace}
+
+/* top strip */
+.strip{background:var(--red);color:#fff;font:700 15px/1 'Courier Prime',monospace;letter-spacing:.03em}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:6px 16px;flex-wrap:wrap;min-height:44px}
+.strip a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:#fff}
+.strip a:hover{text-decoration:underline}
+
+/* hero */
+.hero{padding:44px 0 0;border-bottom:10px solid var(--ink)}
+.kicker{font:700 14px/1.2 'Courier Prime',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 12px}
+h1{font:400 clamp(54px,11vw,140px)/.88 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em;margin:0 0 18px}
+h1 span{color:var(--red)}
+.dek{font-size:clamp(19px,2.3vw,23px);line-height:1.45;max-width:36em;margin:0 0 30px;color:var(--mute)}
+.aisles{display:block;width:100%;height:auto;margin-top:8px}
+.byline{font:400 14px/1.4 'Courier Prime',monospace;color:var(--mute);margin:0 0 24px}
+
+/* prose */
+.intro{padding:40px 0 12px}
+.intro p{margin:0 0 1.1em}
+.intro p:first-child::first-letter{font:400 4.1em/.8 Anton,sans-serif;float:left;margin:.08em .1em 0 0;color:var(--red)}
+sup.r{font:700 .66em/0 'Courier Prime',monospace;vertical-align:super;margin-left:1px}
+sup.r a{text-decoration:none;color:var(--red);padding:0 1px}
+sup.r a:hover{text-decoration:underline}
+h2{font:400 clamp(34px,5vw,54px)/1 Anton,sans-serif;text-transform:uppercase;margin:0 0 10px;letter-spacing:.01em}
+.sec-head{padding:40px 0 8px}
+.sec-head p{margin:0;color:var(--mute);max-width:42em}
+
+/* matrix */
+.matrix-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;background:var(--label);border:2px solid var(--ink);margin:18px 0 6px}
+table.matrix{border-collapse:collapse;width:100%;min-width:760px;font-size:15px}
+.matrix th,.matrix td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:center}
+.matrix thead th{font:700 12.5px/1.25 'Courier Prime',monospace;text-transform:uppercase;letter-spacing:.05em;vertical-align:bottom;border-bottom:2px solid var(--ink);color:var(--ink)}
+.matrix thead th i{display:block;width:14px;height:14px;border-radius:50%;margin:0 auto 6px}
+.matrix th[scope=row]{text-align:left;font-weight:600;white-space:nowrap;position:sticky;left:0;background:var(--label);z-index:1;border-right:1px solid var(--rule)}
+.matrix th[scope=row] a{display:inline-flex;align-items:center;min-height:40px;text-decoration:none}
+.matrix th[scope=row] a:hover{text-decoration:underline}
+.matrix td b{display:inline-block;width:18px;height:18px;border-radius:50%}
+.matrix td small{display:block;font:400 12px/1.2 'Courier Prime',monospace;color:var(--mute)}
+.note{font-size:14px;color:var(--mute);margin:6px 0 0}
+
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px;padding:0;list-style:none}
+.chips button{font:700 14px/1 'Courier Prime',monospace;min-height:42px;padding:0 14px;border:2px solid var(--ink);background:var(--label);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px;border-radius:2px}
+.chips button i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.chips button[aria-pressed=true]{background:var(--ink);color:#fff}
+.chips[hidden]{display:none}
+.count{font:400 14px/1.4 'Courier Prime',monospace;color:var(--mute);min-height:1.4em;margin:4px 0 0}
+
+/* dossiers — shelf-edge labels */
+.shelf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 28px;padding:24px 0 30px}
+.sku{background:var(--label);border:2px solid var(--ink);box-shadow:6px 6px 0 var(--bag);display:flex;flex-direction:column;min-width:0}
+.sku.hide{display:none}
+.sel{border-bottom:2px dashed var(--ink);padding:0}
+.sel-top{display:flex;justify-content:space-between;gap:10px;background:var(--ink);color:#fff;font:700 13px/1.3 'Courier Prime',monospace;letter-spacing:.06em;text-transform:uppercase;padding:8px 14px}
+.sel-main{display:grid;grid-template-columns:1fr auto;gap:8px 14px;padding:14px 14px 12px;align-items:start}
+.sku h3{font:400 clamp(30px,3.6vw,42px)/.95 Anton,sans-serif;text-transform:uppercase;margin:0;letter-spacing:.01em;overflow-wrap:anywhere}
+.price{border:2px solid var(--red);color:var(--red);text-align:center;padding:5px 8px 6px;min-width:84px}
+.price span{display:block;font:700 10.5px/1.2 'Courier Prime',monospace;letter-spacing:.08em;text-transform:uppercase}
+.price strong{display:block;font:400 30px/1 Anton,sans-serif}
+.facts{grid-column:1/-1;margin:2px 0 0;display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font:400 14.5px/1.4 'Courier Prime',monospace}
+.facts dt{text-transform:uppercase;color:var(--mute);font-weight:700;font-size:12.5px;letter-spacing:.05em;padding-top:1px}
+.facts dd{margin:0}
+.bar{grid-column:1/-1;height:28px;margin-top:6px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 8px,var(--ink) 8px 11px,transparent 11px 12px,var(--ink) 12px 13px,transparent 13px 16px);max-width:190px;opacity:.85}
+.sku-body{padding:16px 16px 6px;font-size:16.5px}
+.sku-body p{margin:0 0 .9em}
+.sku-body .rub{font:700 12.5px/1 'Courier Prime',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin-right:6px}
+.levers{display:flex;flex-wrap:wrap;gap:6px;padding:4px 16px 16px;margin:auto 0 0;list-style:none}
+.levers li{font:700 12px/1 'Courier Prime',monospace;color:#fff;padding:6px 8px;text-transform:uppercase;letter-spacing:.04em}
+.l-own{background:var(--own)}.l-refuse{background:var(--refuse)}.l-owned{background:var(--owned)}.l-work{background:var(--work)}.l-local{background:var(--local)}.l-theatre{background:var(--theatre)}.l-spec{background:var(--spec)}
+
+/* sources as receipt */
+.receipt-zone{background:var(--kraft2);padding:46px 0 50px;margin-top:20px;border-top:10px solid var(--ink)}
+.receipt{max-width:720px;margin:0 auto;background:var(--label);padding:28px 24px 34px;font:400 14.5px/1.5 'Courier Prime',monospace;position:relative;box-shadow:0 10px 24px -14px rgba(31,25,18,.6)}
+.receipt::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:12px;background:linear-gradient(-45deg,transparent 8px,var(--label) 0) 0 0/16px 12px,linear-gradient(45deg,transparent 8px,var(--label) 0) 0 0/16px 12px}
+.receipt h2{text-align:center;font-size:40px}
+.receipt .sub{text-align:center;margin:0 0 16px;color:var(--mute)}
+.receipt hr{border:0;border-top:2px dashed var(--ink);margin:14px 0}
+.receipt ol{margin:0;padding:0 0 0 3.1em}
+.receipt li{margin:0 0 9px;padding-left:2px;overflow-wrap:anywhere}
+.receipt li:target{background:#fbe7a6}
+.receipt li a{text-decoration:underline}
+.receipt .tot{display:flex;justify-content:space-between;font-weight:700;text-transform:uppercase}
+.receipt .thanks{text-align:center;font-weight:700;letter-spacing:.12em;margin:18px 0 0}
+
+/* footer */
+footer{background:var(--ink);color:#efe6d4;padding:30px 0 40px;font-size:15px}
+footer a{color:#fff}
+footer p{margin:0 0 10px}
+footer .links{display:flex;flex-wrap:wrap;gap:4px 22px}
+footer .links a{display:inline-flex;align-items:center;min-height:44px}
+
+@media (max-width:820px){
+  .shelf{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:17px}
+  .wrap{padding:0 16px}
+  .sel-main{grid-template-columns:1fr}
+  .price{justify-self:start}
+  .receipt{padding:22px 16px 30px}
+  .receipt ol{padding-left:2.6em}
+}
+</style>
+</head>
+<body>
+<div class="strip"><div class="wrap"><a href="/daily/">← Daily</a><span>No. 043 · Sunday 29 November 2026</span></div></div>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Field guide · 14 shelf-edge dossiers</p>
+    <h1>The Cult <span>Super&shy;markets</span></h1>
+    <p class="dek">Fourteen grocers whose shoppers behave like fans, and the deliberate, often odd decisions that turned each one into an object of devotion.</p>
+    <p class="byline">Figures carry the date they refer to: store counts, prices and sales change.</p>
+  </div>
+  <svg class="aisles" viewBox="0 0 1200 300" role="img" aria-label="Illustration: seven hanging aisle signs above stocked shelves, one for each lever the chains pull" preserveAspectRatio="xMidYMax meet">
+    <rect x="0" y="0" width="1200" height="300" fill="#e2d2b3"/>
+    <rect x="0" y="0" width="1200" height="14" fill="#1f1912"/>
+    <g font-family="Anton, Impact, sans-serif" font-size="22" fill="#fff" text-anchor="middle">
+      <g><line x1="70" y1="14" x2="70" y2="46" stroke="#1f1912" stroke-width="2"/><line x1="160" y1="14" x2="160" y2="46" stroke="#1f1912" stroke-width="2"/><rect x="40" y="46" width="150" height="62" fill="#a5231b"/><text x="115" y="74">AISLE 1</text><text x="115" y="98" font-family="'Courier Prime',monospace" font-size="14" font-weight="700">OWN LABEL</text></g>
+      <g><line x1="235" y1="14" x2="235" y2="56" stroke="#1f1912" stroke-width="2"/><line x1="325" y1="14" x2="325" y2="56" stroke="#1f1912" stroke-width="2"/><rect x="205" y="56" width="150" height="62" fill="#1f4e79"/><text x="280" y="84">AISLE 2</text><text x="280" y="108" font-family="'Courier Prime',monospace" font-size="14" font-weight="700">NO COUPONS</text></g>
+      <g><line x1="400" y1="14" x2="400" y2="40" stroke="#1f1912" stroke-width="2"/><line x1="490" y1="14" x2="490" y2="40" stroke="#1f1912" stroke-width="2"/><rect x="370" y="40" width="150" height="62" fill="#2d5a36"/><text x="445" y="68">AISLE 3</text><text x="445" y="92" font-family="'Courier Prime',monospace" font-size="14" font-weight="700">STAFF-OWNED</text></g>
+      <g><line x1="565" y1="14" x2="565" y2="52" stroke="#1f1912" stroke-width="2"/><line x1="655" y1="14" x2="655" y2="52" stroke="#1f1912" stroke-width="2"/><rect x="535" y="52" width="150" height="62" fill="#7a4a10"/><text x="610" y="80">AISLE 4</text><text x="610" y="104" font-family="'Courier Prime',monospace" font-size="14" font-weight="700">GOOD BOSS</text></g>
+      <g><line x1="730" y1="14" x2="730" y2="44" stroke="#1f1912" stroke-width="2"/><line x1="820" y1="14" x2="820" y2="44" stroke="#1f1912" stroke-width="2"/><rect x="700" y="44" width="150" height="62" fill="#5b3a78"/><text x="775" y="72">AISLE 5</text><text x="775" y="96" font-family="'Courier Prime',monospace" font-size="14" font-weight="700">HOME TURF</text></g>
+      <g><line x1="895" y1="14" x2="895" y2="58" stroke="#1f1912" stroke-width="2"/><line x1="985" y1="14" x2="985" y2="58" stroke="#1f1912" stroke-width="2"/><rect x="865" y="58" width="150" height="62" fill="#9b4314"/><text x="940" y="86">AISLE 6</text><text x="940" y="110" font-family="'Courier Prime',monospace" font-size="14" font-weight="700">THEATRE</text></g>
+      <g><line x1="1060" y1="14" x2="1060" y2="42" stroke="#1f1912" stroke-width="2"/><line x1="1150" y1="14" x2="1150" y2="42" stroke="#1f1912" stroke-width="2"/><rect x="1030" y="42" width="150" height="62" fill="#0d5f5f"/><text x="1105" y="70">AISLE 7</text><text x="1105" y="94" font-family="'Courier Prime',monospace" font-size="14" font-weight="700">SPECIALIST</text></g>
+    </g>
+    <!-- shelving -->
+    <g>
+      <rect x="0" y="150" width="1200" height="150" fill="#d6c19c"/>
+      <rect x="0" y="196" width="1200" height="8" fill="#1f1912"/>
+      <rect x="0" y="252" width="1200" height="8" fill="#1f1912"/>
+      <rect x="0" y="292" width="1200" height="8" fill="#1f1912"/>
+      <g id="row1">
+        <rect x="14" y="160" width="40" height="36" fill="#a5231b"/><rect x="58" y="168" width="28" height="28" fill="#fffdf7"/><rect x="90" y="156" width="22" height="40" fill="#2d5a36"/><rect x="116" y="164" width="44" height="32" fill="#1f4e79"/><rect x="164" y="170" width="30" height="26" fill="#9b4314"/><rect x="198" y="158" width="26" height="38" fill="#fffdf7"/><rect x="228" y="166" width="40" height="30" fill="#5b3a78"/><rect x="272" y="160" width="24" height="36" fill="#0d5f5f"/><rect x="300" y="170" width="46" height="26" fill="#7a4a10"/><rect x="350" y="158" width="30" height="38" fill="#a5231b"/>
+      </g>
+      <use href="#row1" x="380"/><use href="#row1" x="760"/><use href="#row1" x="1140"/>
+      <g id="row2">
+        <rect x="10" y="216" width="30" height="36" fill="#fffdf7"/><rect x="44" y="224" width="40" height="28" fill="#0d5f5f"/><rect x="88" y="212" width="28" height="40" fill="#9b4314"/><rect x="120" y="222" width="36" height="30" fill="#fffdf7"/><rect x="160" y="214" width="24" height="38" fill="#a5231b"/><rect x="188" y="226" width="46" height="26" fill="#2d5a36"/><rect x="238" y="216" width="32" height="36" fill="#1f4e79"/><rect x="274" y="222" width="28" height="30" fill="#fffdf7"/><rect x="306" y="212" width="40" height="40" fill="#5b3a78"/><rect x="350" y="220" width="26" height="32" fill="#7a4a10"/>
+      </g>
+      <use href="#row2" x="380"/><use href="#row2" x="760"/><use href="#row2" x="1140"/>
+      <g fill="#fffdf7" stroke="#1f1912" stroke-width="1.5">
+        <rect x="30" y="197" width="46" height="14"/><rect x="250" y="197" width="46" height="14"/><rect x="470" y="197" width="46" height="14"/><rect x="690" y="197" width="46" height="14"/><rect x="910" y="197" width="46" height="14"/><rect x="1130" y="197" width="46" height="14"/>
+        <rect x="140" y="253" width="46" height="14"/><rect x="360" y="253" width="46" height="14"/><rect x="580" y="253" width="46" height="14"/><rect x="800" y="253" width="46" height="14"/><rect x="1020" y="253" width="46" height="14"/>
+      </g>
+      <g fill="#c9ad83"><rect x="0" y="268" width="1200" height="24"/></g>
+      <g fill="#1f1912" opacity=".18"><rect x="0" y="268" width="1200" height="3"/></g>
+    </g>
+  </svg>
+</header>
+
+<main>
+<section class="intro">
+  <div class="wrap narrow">
+    <p>Most people choose a supermarket the way they choose a petrol station: it is close, it is open, there is somewhere to park. A small number of grocers inspire something stranger. Their shoppers queue for new branches, carry the tote bags as badges, mourn discontinued snacks in public and build holiday itineraries around a visit. This guide looks at fourteen of them, from a Swiss cooperative that has kept alcohol off its shelves since 1928<sup class="r">[<a href="#s1" aria-label="Source 1">1</a>]</sup> to a Connecticut dairy store with its customer-service policy carved into a three-ton boulder at the door.<sup class="r">[<a href="#s2" aria-label="Source 2">2</a>]</sup></p>
+    <p>What they share is a habit of making a decision most retailers would call commercially reckless, then sticking to it for decades. Trader Joe's runs no loyalty scheme.<sup class="r">[<a href="#s3" aria-label="Source 3">3</a>]</sup> Mercadona gave up promotional offers in 1993.<sup class="r">[<a href="#s4" aria-label="Source 4">4</a>]</sup> Migros wrote a fixed slice of its turnover for culture into its statutes in 1957.<sup class="r">[<a href="#s5" aria-label="Source 5">5</a>]</sup> Wegmans has been on Fortune's list of the best American employers every year since the list began.<sup class="r">[<a href="#s6" aria-label="Source 6">6</a>]</sup> Each refusal narrows what the shop can be, and the narrowness becomes the brand.</p>
+    <p>The table maps the levers each chain pulls hardest. Below it are the dossiers, laid out like shelf-edge labels, each with the founding facts, the product or ritual that fans fixate on, and the moments of friction that the reputations had to survive.</p>
+  </div>
+</section>
+
+<section aria-labelledby="map">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="map">The planogram</h2><p>Which levers each chain leans on. A mark means the dossier documents it; a blank means it isn't what the chain is known for, not that it never happens.</p></div>
+    <div class="matrix-wrap" tabindex="0" role="region" aria-label="Comparison table, scrolls sideways">
+      <table class="matrix">
+        <thead><tr>
+          <th scope="col" style="text-align:left">Chain</th>
+          <th scope="col"><i style="background:var(--own)"></i>Own-label empire</th>
+          <th scope="col"><i style="background:var(--refuse)"></i>Says no to the usual</th>
+          <th scope="col"><i style="background:var(--owned)"></i>Owned by staff or members</th>
+          <th scope="col"><i style="background:var(--work)"></i>Celebrated employer</th>
+          <th scope="col"><i style="background:var(--local)"></i>Stays on home turf</th>
+          <th scope="col"><i style="background:var(--theatre)"></i>Store as theatre</th>
+          <th scope="col"><i style="background:var(--spec)"></i>Specialist range</th>
+        </tr></thead>
+        <tbody id="matrix-body">
+          <tr><th scope="row"><a href="#trader-joes">Trader Joe's</a> <small class="mono" style="color:var(--mute);font-weight:400">1967</small></th><td><b role=img aria-label=Yes style=background:var(--own)></b></td><td><b role=img aria-label=Yes style=background:var(--refuse)></b></td><td></td><td></td><td></td><td><b role=img aria-label=Yes style=background:var(--theatre)></b></td><td></td></tr>
+          <tr><th scope="row"><a href="#aldi">Aldi</a> <small class="mono" style="color:var(--mute);font-weight:400">1961</small></th><td><b role=img aria-label=Yes style=background:var(--own)></b></td><td><b role=img aria-label=Yes style=background:var(--refuse)></b></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row"><a href="#wegmans">Wegmans</a> <small class="mono" style="color:var(--mute);font-weight:400">1916</small></th><td></td><td></td><td></td><td><b role=img aria-label=Yes style=background:var(--work)></b></td><td><b role=img aria-label=Yes style=background:var(--local)></b></td><td></td><td></td></tr>
+          <tr><th scope="row"><a href="#mercadona">Mercadona</a> <small class="mono" style="color:var(--mute);font-weight:400">1977</small></th><td><b role=img aria-label=Yes style=background:var(--own)></b></td><td><b role=img aria-label=Yes style=background:var(--refuse)></b></td><td></td><td></td><td><b role=img aria-label=Yes style=background:var(--local)></b></td><td></td><td></td></tr>
+          <tr><th scope="row"><a href="#erewhon">Erewhon</a> <small class="mono" style="color:var(--mute);font-weight:400">1966</small></th><td></td><td></td><td></td><td></td><td><b role=img aria-label=Yes style=background:var(--local)></b></td><td><b role=img aria-label=Yes style=background:var(--theatre)></b></td><td><b role=img aria-label=Yes style=background:var(--spec)></b></td></tr>
+          <tr><th scope="row"><a href="#eataly">Eataly</a> <small class="mono" style="color:var(--mute);font-weight:400">2007</small></th><td></td><td></td><td></td><td></td><td></td><td><b role=img aria-label=Yes style=background:var(--theatre)></b></td><td><b role=img aria-label=Yes style=background:var(--spec)></b></td></tr>
+          <tr><th scope="row"><a href="#h-mart">H Mart</a> <small class="mono" style="color:var(--mute);font-weight:400">1982</small></th><td></td><td></td><td></td><td></td><td></td><td></td><td><b role=img aria-label=Yes style=background:var(--spec)></b></td></tr>
+          <tr><th scope="row"><a href="#h-e-b">H-E-B</a> <small class="mono" style="color:var(--mute);font-weight:400">1905</small></th><td></td><td></td><td></td><td></td><td><b role=img aria-label=Yes style=background:var(--local)></b></td><td></td><td></td></tr>
+          <tr><th scope="row"><a href="#publix">Publix</a> <small class="mono" style="color:var(--mute);font-weight:400">1930</small></th><td></td><td></td><td><b role=img aria-label=Yes style=background:var(--owned)></b></td><td></td><td><b role=img aria-label=Yes style=background:var(--local)></b></td><td></td><td></td></tr>
+          <tr><th scope="row"><a href="#migros">Migros</a> <small class="mono" style="color:var(--mute);font-weight:400">1925</small></th><td></td><td><b role=img aria-label=Yes style=background:var(--refuse)></b></td><td><b role=img aria-label=Yes style=background:var(--owned)></b></td><td></td><td><b role=img aria-label=Yes style=background:var(--local)></b></td><td></td><td></td></tr>
+          <tr><th scope="row"><a href="#don-quijote">Don Quijote</a> <small class="mono" style="color:var(--mute);font-weight:400">1989</small></th><td></td><td></td><td></td><td></td><td></td><td><b role=img aria-label=Yes style=background:var(--theatre)></b></td><td></td></tr>
+          <tr><th scope="row"><a href="#stew-leonards">Stew Leonard's</a> <small class="mono" style="color:var(--mute);font-weight:400">1969</small></th><td></td><td></td><td></td><td></td><td><b role=img aria-label=Yes style=background:var(--local)></b></td><td><b role=img aria-label=Yes style=background:var(--theatre)></b></td><td></td></tr>
+          <tr><th scope="row"><a href="#jungle-jims">Jungle Jim's</a> <small class="mono" style="color:var(--mute);font-weight:400">1971</small></th><td></td><td></td><td></td><td></td><td><b role=img aria-label=Yes style=background:var(--local)></b></td><td><b role=img aria-label=Yes style=background:var(--theatre)></b></td><td><b role=img aria-label=Yes style=background:var(--spec)></b></td></tr>
+          <tr><th scope="row"><a href="#waitrose">Waitrose</a> <small class="mono" style="color:var(--mute);font-weight:400">1904</small></th><td><b role=img aria-label=Yes style=background:var(--own)></b></td><td></td><td><b role=img aria-label=Yes style=background:var(--owned)></b></td><td></td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Founding years as given by the dossiers below.</p>
+  </div>
+</section>
+
+<section aria-labelledby="dossiers">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="dossiers">The dossiers</h2><p>Filter by lever to see which chains share a strategy.</p></div>
+    <ul class="chips" id="chips" hidden aria-label="Filter dossiers by lever">
+      <li><button type="button" data-f="all" aria-pressed="true">All 14</button></li>
+      <li><button type="button" data-f="own" aria-pressed="false"><i style="background:var(--own)"></i>Own label</button></li>
+      <li><button type="button" data-f="refuse" aria-pressed="false"><i style="background:var(--refuse)"></i>Says no</button></li>
+      <li><button type="button" data-f="owned" aria-pressed="false"><i style="background:var(--owned)"></i>Staff/member-owned</button></li>
+      <li><button type="button" data-f="work" aria-pressed="false"><i style="background:var(--work)"></i>Employer</button></li>
+      <li><button type="button" data-f="local" aria-pressed="false"><i style="background:var(--local)"></i>Home turf</button></li>
+      <li><button type="button" data-f="theatre" aria-pressed="false"><i style="background:var(--theatre)"></i>Theatre</button></li>
+      <li><button type="button" data-f="spec" aria-pressed="false"><i style="background:var(--spec)"></i>Specialist</button></li>
+    </ul>
+    <p class="count" id="count" aria-live="polite"></p>
+
+    <div class="shelf" id="shelf">
+
+<article class="sku" id="trader-joes" data-levers="own refuse theatre">
+  <header class="sel"><div class="sel-top"><span>Aisle 01</span><span>Pasadena, California</span></div>
+  <div class="sel-main"><h3>Trader Joe's</h3><div class="price"><span>Est.</span><strong>1967</strong></div>
+  <dl class="facts"><dt>Founder</dt><dd>Joe Coulombe</dd><dt>Owner</dt><dd>Theo Albrecht's family (the Aldi Nord side), since 1979</dd><dt>Cult item</dt><dd>Charles Shaw wine, "Two-Buck Chuck"</dd></dl><div class="bar" aria-hidden="true"></div></div></header>
+  <div class="sku-body">
+    <p>Joe Coulombe opened the first Trader Joe's in Pasadena in 1967 and sold the chain to Germany's Albrecht family in 1979.<sup class="r">[<a href="#s7" aria-label="Source 7">7</a>,<a href="#s8" aria-label="Source 8">8</a>]</sup> The buyer was Theo Albrecht, who also owned Aldi Nord.<sup class="r">[<a href="#s8" aria-label="Source 8">8</a>]</sup></p>
+    <p>The model works by subtraction. More than 80 per cent of what it sells is its own label.<sup class="r">[<a href="#s3" aria-label="Source 3">3</a>,<a href="#s9" aria-label="Source 9">9</a>]</sup> It has no loyalty programme, no coupons and no weekly specials, and it has stayed out of delivery and kerbside pick-up.<sup class="r">[<a href="#s3" aria-label="Source 3">3</a>,<a href="#s9" aria-label="Source 9">9</a>]</sup> Products come and go, so the thing you loved in March may have vanished by June, and the hunt becomes part of the habit.<sup class="r">[<a href="#s9" aria-label="Source 9">9</a>]</sup></p>
+    <p>The theatre is low-tech: staff in Hawaiian-print shirts,<sup class="r">[<a href="#s7" aria-label="Source 7">7</a>]</sup> hand-lettered chalkboard signs, and a ship's bell at the tills — one ring to open another register, two for a question, three for a manager.<sup class="r">[<a href="#s9" aria-label="Source 9">9</a>]</sup> Its most famous product came from Fred Franzia's Bronco Wines: Charles Shaw, introduced in 2002 at $1.99 a bottle and soon nicknamed Two-Buck Chuck.<sup class="r">[<a href="#s10" aria-label="Source 10">10</a>]</sup></p>
+    <p><span class="rub">Friction</span>In 2022 the store in Hadley, Massachusetts became the first in the chain to unionise.<sup class="r">[<a href="#s11" aria-label="Source 11">11</a>]</sup> A National Labor Relations Board complaint later alleged that the company had closed its Union Square wine shop in New York because of union activity; that is an allegation in a complaint, not a ruling.<sup class="r">[<a href="#s12" aria-label="Source 12">12</a>]</sup></p>
+  </div>
+  <ul class="levers"><li class="l-own">Own label</li><li class="l-refuse">Says no</li><li class="l-theatre">Theatre</li></ul>
+</article>
+
+<article class="sku" id="aldi" data-levers="own refuse">
+  <header class="sel"><div class="sel-top"><span>Aisle 02</span><span>Essen, Germany</span></div>
+  <div class="sel-main"><h3>Aldi</h3><div class="price"><span>Split</span><strong>1961</strong></div>
+  <dl class="facts"><dt>Founders</dt><dd>Karl and Theo Albrecht</dd><dt>Owner</dt><dd>Two separate companies, Aldi Nord and Aldi Süd</dd><dt>Cult item</dt><dd>The middle aisle of one-off specials</dd></dl><div class="bar" aria-hidden="true"></div></div></header>
+  <div class="sku-body">
+    <p>The brothers Karl and Theo Albrecht took charge of their family's grocery in Essen after returning from the war in 1945.<sup class="r">[<a href="#s13" aria-label="Source 13">13</a>]</sup> The name is a contraction of Albrecht and Diskont. In 1961 (some accounts say 1960) they divided the business: Theo took the north as Aldi Nord, Karl the south as Aldi Süd.<sup class="r">[<a href="#s13" aria-label="Source 13">13</a>]</sup> The most widely repeated explanation is a disagreement over whether to sell cigarettes, though even the accounts that tell it treat it as lore.<sup class="r">[<a href="#s13" aria-label="Source 13">13</a>]</sup> Today Aldi Nord runs more than 5,500 stores in eight countries and Aldi Süd more than 6,500 in eleven.<sup class="r">[<a href="#s13" aria-label="Source 13">13</a>]</sup></p>
+    <p>In the US, more than 90 per cent of the range is own label.<sup class="r">[<a href="#s14" aria-label="Source 14">14</a>]</sup> The rituals all save labour. A coin (a quarter in America) unlocks a trolley, so the trolleys come back without anyone being paid to fetch them; shoppers pack their own bags; goods sit on the shelf in the cartons they were shipped in.<sup class="r">[<a href="#s15" aria-label="Source 15">15</a>]</sup> The middle aisle sells a changing stock of non-food goods — Aldi Finds in the US, Specialbuys in Britain — which the company itself describes as "here today, gone tomorrow".<sup class="r">[<a href="#s15" aria-label="Source 15">15</a>]</sup></p>
+    <p>Its fiercest rival, Lidl, owned by the Schwarz family, opened its first discount store in Ludwigshafen in 1973<sup class="r">[<a href="#s16" aria-label="Source 16">16</a>]</sup> and runs its own version of the aisle as the "Middle of Lidl".<sup class="r">[<a href="#s17" aria-label="Source 17">17</a>]</sup></p>
+    <p><span class="rub">Friction</span>In 2021 Marks &amp; Spencer took Aldi to court in the UK over Cuthbert the Caterpillar, a chocolate cake it said was too close to its own caterpillar cake. The case was settled out of court that November on confidential terms.<sup class="r">[<a href="#s18" aria-label="Source 18">18</a>]</sup></p>
+  </div>
+  <ul class="levers"><li class="l-own">Own label</li><li class="l-refuse">Says no</li></ul>
+</article>
+
+<article class="sku" id="wegmans" data-levers="work local">
+  <header class="sel"><div class="sel-top"><span>Aisle 03</span><span>Rochester, New York</span></div>
+  <div class="sel-main"><h3>Wegmans</h3><div class="price"><span>Est.</span><strong>1916</strong></div>
+  <dl class="facts"><dt>Founders</dt><dd>John and Walter Wegman</dd><dt>Owner</dt><dd>The Wegman family</dd><dt>Stores</dt><dd>About 114, East Coast (2026)</dd></dl><div class="bar" aria-hidden="true"></div></div></header>
+  <div class="sku-body">
+    <p>Wegmans traces itself to 1916, when John Wegman was selling fruit and vegetables from a pushcart in Rochester, New York, and was joined by his brother Walter.<sup class="r">[<a href="#s19" aria-label="Source 19">19</a>]</sup> It is still a family company, and still an eastern one: about 114 stores along the East Coast as of 2026.<sup class="r">[<a href="#s6" aria-label="Source 6">6</a>]</sup></p>
+    <p>Its devotion is built on staff. Fortune and Great Place to Work have put Wegmans on their 100 Best Companies to Work For list every year since the first list in 1998 — 29 years running by 2026, when it ranked fifth.<sup class="r">[<a href="#s6" aria-label="Source 6">6</a>]</sup></p>
+    <p><span class="rub">Friction</span>In January 2026 Wegmans confirmed that it was using facial recognition in "a small fraction" of its stores to identify people previously flagged for misconduct. It said the data was not shared with third parties.<sup class="r">[<a href="#s20" aria-label="Source 20">20</a>]</sup></p>
+  </div>
+  <ul class="levers"><li class="l-work">Employer</li><li class="l-local">Home turf</li></ul>
+</article>
+
+<article class="sku" id="mercadona" data-levers="own refuse local">
+  <header class="sel"><div class="sel-top"><span>Aisle 04</span><span>Valencia, Spain</span></div>
+  <div class="sel-main"><h3>Mercadona</h3><div class="price"><span>Est.</span><strong>1977</strong></div>
+  <dl class="facts"><dt>Founders</dt><dd>Francisco Roig Ballester and Trinidad Alfonso</dd><dt>Run by</dt><dd>Juan Roig, since 1981</dd><dt>Cult item</dt><dd>Hacendado own label; the upside-down pineapple</dd></dl><div class="bar" aria-hidden="true"></div></div></header>
+  <div class="sku-body">
+    <p>Mercadona grew out of the Roig family's butcher shops in Valencia. Francisco Roig Ballester and Trinidad Alfonso founded it in 1977,<sup class="r">[<a href="#s21" aria-label="Source 21">21</a>,<a href="#s22" aria-label="Source 22">22</a>]</sup> and their son Juan Roig took control in 1981.<sup class="r">[<a href="#s4" aria-label="Source 4">4</a>]</sup> In 1993 he adopted a policy of "always low prices", cut advertising and dropped promotional offers. Inside the company, the customer is called "the boss".<sup class="r">[<a href="#s4" aria-label="Source 4">4</a>,<a href="#s21" aria-label="Source 21">21</a>]</sup></p>
+    <p>Its best-known house brand is Hacendado, registered in 1987,<sup class="r">[<a href="#s22" aria-label="Source 22">22</a>]</sup> and much of its own-label range is made by long-term exclusive manufacturers that the company calls <i>totaler</i> suppliers.<sup class="r">[<a href="#s21" aria-label="Source 21">21</a>,<a href="#s22" aria-label="Source 22">22</a>]</sup> In 2025 it ran 1,672 supermarkets in Spain and Portugal, took €41.9 billion in sales and paid its staff about €780 million in bonuses.<sup class="r">[<a href="#s23" aria-label="Source 23">23</a>]</sup></p>
+    <p>Its oddest ritual belongs to its customers. In 2024 a TikTok trend, which took off after a skit by the actress and comedian Vivy Lin, had single shoppers visiting between 7pm and 8pm with a pineapple upside down in their trolley, a signal that they were open to being approached.<sup class="r">[<a href="#s24" aria-label="Source 24">24</a>,<a href="#s25" aria-label="Source 25">25</a>]</sup></p>
+  </div>
+  <ul class="levers"><li class="l-own">Own label</li><li class="l-refuse">Says no</li><li class="l-local">Home turf</li></ul>
+</article>
+
+<article class="sku" id="erewhon" data-levers="spec theatre local">
+  <header class="sel"><div class="sel-top"><span>Aisle 05</span><span>Boston → Los Angeles</span></div>
+  <div class="sel-main"><h3>Erewhon</h3><div class="price"><span>Est.</span><strong>1966</strong></div>
+  <dl class="facts"><dt>Founders</dt><dd>Michio and Aveline Kushi</dd><dt>Owners</dt><dd>Tony and Josephine Antoci, since 2011</dd><dt>Cult item</dt><dd>Celebrity collaboration smoothies</dd></dl><div class="bar" aria-hidden="true"></div></div></header>
+  <div class="sku-body">
+    <p>Erewhon started in 1966 in Boston as a shop for macrobiotic food, run by Michio and Aveline Kushi, who promoted the diet in the US.<sup class="r">[<a href="#s26" aria-label="Source 26">26</a>,<a href="#s27" aria-label="Source 27">27</a>]</sup> Its name comes from Samuel Butler's Victorian satirical novel <i>Erewhon</i>.<sup class="r">[<a href="#s27" aria-label="Source 27">27</a>,<a href="#s28" aria-label="Source 28">28</a>]</sup> The business moved to Los Angeles, and since 2011 it has belonged to Tony and Josephine Antoci.<sup class="r">[<a href="#s26" aria-label="Source 26">26</a>,<a href="#s27" aria-label="Source 27">27</a>]</sup> In August 2026 it opened its 14th store, in Thousand Oaks.<sup class="r">[<a href="#s29" aria-label="Source 29">29</a>]</sup></p>
+    <p>Its most visible products are smoothies made with celebrities. The Strawberry Glaze Skin Smoothie, created with Hailey Bieber in 2022, cost $17 at launch,<sup class="r">[<a href="#s30" aria-label="Source 30">30</a>]</sup> and the company has said it sold about 40,000 a month.<sup class="r">[<a href="#s31" aria-label="Source 31">31</a>]</sup></p>
+  </div>
+  <ul class="levers"><li class="l-spec">Specialist</li><li class="l-theatre">Theatre</li><li class="l-local">Home turf</li></ul>
+</article>
+
+<article class="sku" id="eataly" data-levers="spec theatre">
+  <header class="sel"><div class="sel-top"><span>Aisle 06</span><span>Turin, Italy</span></div>
+  <div class="sel-main"><h3>Eataly</h3><div class="price"><span>Est.</span><strong>2007</strong></div>
+  <dl class="facts"><dt>Founder</dt><dd>Oscar Farinetti</dd><dt>Owner</dt><dd>Investindustrial holds 52% (since 2022)</dd><dt>Cult item</dt><dd>Eating in the aisle where the food is sold</dd></dl><div class="bar" aria-hidden="true"></div></div></header>
+  <div class="sku-body">
+    <p>Oscar Farinetti, who had made his fortune with a chain of electrical-appliance shops, opened the first Eataly in Turin on 27 January 2007, in a converted Carpano vermouth factory in the Lingotto district. Slow Food acted as a consultant.<sup class="r">[<a href="#s32" aria-label="Source 32">32</a>,<a href="#s33" aria-label="Source 33">33</a>]</sup> The format puts counters and restaurants among the shelves, so the pasta you eat at lunch is sold a few metres away.<sup class="r">[<a href="#s32" aria-label="Source 32">32</a>]</sup></p>
+    <p>The New York store on Fifth Avenue at 23rd Street opened on 31 August 2010 with 50,000 sq ft and Mario Batali and Joe and Lidia Bastianich as partners.<sup class="r">[<a href="#s34" aria-label="Source 34">34</a>]</sup> Batali stayed until former staff accused him of sexual misconduct in 2017 and sold his shares in 2019.<sup class="r">[<a href="#s35" aria-label="Source 35">35</a>]</sup> In 2022 the private-equity firm Investindustrial took a 52 per cent stake through a capital increase of about €200 million; Eataly then had 44 outlets in 15 countries.<sup class="r">[<a href="#s35" aria-label="Source 35">35</a>,<a href="#s36" aria-label="Source 36">36</a>]</sup></p>
+  </div>
+  <ul class="levers"><li class="l-spec">Specialist</li><li class="l-theatre">Theatre</li></ul>
+</article>
+
+<article class="sku" id="h-mart" data-levers="spec">
+  <header class="sel"><div class="sel-top"><span>Aisle 07</span><span>Woodside, Queens</span></div>
+  <div class="sel-main"><h3>H Mart</h3><div class="price"><span>Est.</span><strong>1982</strong></div>
+  <dl class="facts"><dt>Founder</dt><dd>Il Yeon Kwon</dd><dt>Owner</dt><dd>Hanahreum Group, private</dd><dt>Stores</dt><dd>100+, US and Canada (2026)</dd></dl><div class="bar" aria-hidden="true"></div></div></header>
+  <div class="sku-body">
+    <p>Il Yeon Kwon, a Korean immigrant, opened a corner shop called Han Ah Reum — "an armful" — in Woodside, Queens, in September 1982.<sup class="r">[<a href="#s37" aria-label="Source 37">37</a>,<a href="#s38" aria-label="Source 38">38</a>]</sup> As H Mart it now has more than 100 stores across the US and Canada and about $2 billion in annual sales, as of mid-2026. Its president, Brian Kwon, told the New York Times in 2024 that nearly a third of its customers were not Asian American.<sup class="r">[<a href="#s37" aria-label="Source 37">37</a>]</sup></p>
+    <p>Few supermarkets have a place in literature. In August 2018 the musician Michelle Zauner published an essay in The New Yorker, "Crying in H Mart", about grieving for her Korean mother among the aisles that recalled her; the memoir of the same name followed in April 2021 and became a bestseller.<sup class="r">[<a href="#s39" aria-label="Source 39">39</a>,<a href="#s40" aria-label="Source 40">40</a>]</sup></p>
+  </div>
+  <ul class="levers"><li class="l-spec">Specialist</li></ul>
+</article>
+
+<article class="sku" id="h-e-b" data-levers="local">
+  <header class="sel"><div class="sel-top"><span>Aisle 08</span><span>Kerrville, Texas</span></div>
+  <div class="sel-main"><h3>H-E-B</h3><div class="price"><span>Est.</span><strong>1905</strong></div>
+  <dl class="facts"><dt>Founder</dt><dd>Florence Butt</dd><dt>Owner</dt><dd>The Butt family, private</dd><dt>Territory</dt><dd>Texas, and Mexico since 1997</dd></dl><div class="bar" aria-hidden="true"></div></div></header>
+  <div class="sku-body">
+    <p>Florence Butt opened a grocery in Kerrville, Texas, on 26 November 1905 with $60.<sup class="r">[<a href="#s41" aria-label="Source 41">41</a>,<a href="#s42" aria-label="Source 42">42</a>]</sup> Her son Howard E. Butt, whose initials the chain carries, took over in 1919.<sup class="r">[<a href="#s42" aria-label="Source 42">42</a>]</sup> Staff are called Partners, and the company describes itself as the largest privately held employer in Texas.<sup class="r">[<a href="#s41" aria-label="Source 41">41</a>]</sup> It trades only in Texas and in Mexico, where it has had stores since 1997, with more than 450 stores in all; its upmarket offshoot, Central Market, opened in Austin in 1994.<sup class="r">[<a href="#s43" aria-label="Source 43">43</a>,<a href="#s42" aria-label="Source 42">42</a>]</sup></p>
+    <p>Much of its reputation was earned in emergencies. After Hurricane Rita in 2005 it expanded a fleet of mobile generators; in 2009, during the H1N1 outbreak, it wrote a pandemic plan; during Hurricane Harvey in 2017 it hauled water tanks into Beaumont; and on 2 February 2020 it ran a simulation of a COVID-19 outbreak in Texas.<sup class="r">[<a href="#s44" aria-label="Source 44">44</a>]</sup></p>
+  </div>
+  <ul class="levers"><li class="l-local">Home turf</li></ul>
+</article>
+
+<article class="sku" id="publix" data-levers="owned local">
+  <header class="sel"><div class="sel-top"><span>Aisle 09</span><span>Winter Haven, Florida</span></div>
+  <div class="sel-main"><h3>Publix</h3><div class="price"><span>Est.</span><strong>1930</strong></div>
+  <dl class="facts"><dt>Founder</dt><dd>George W. Jenkins</dd><dt>Owner</dt><dd>Majority employee-owned</dd><dt>Cult item</dt><dd>The deli sub ("Pub Sub")</dd></dl><div class="bar" aria-hidden="true"></div></div></header>
+  <div class="sku-body">
+    <p>George W. Jenkins opened the first Publix in Winter Haven, Florida, on 6 September 1930, and a supermarket he called a "food palace" in 1940.<sup class="r">[<a href="#s45" aria-label="Source 45">45</a>,<a href="#s46" aria-label="Source 46">46</a>]</sup> Its slogan, "Where shopping is a pleasure", dates from 1954.<sup class="r">[<a href="#s47" aria-label="Source 47">47</a>]</sup> It has about 1,450 stores in eight states and more than 260,000 employees.<sup class="r">[<a href="#s45" aria-label="Source 45">45</a>]</sup></p>
+    <p>Publix calls itself the largest employee-owned company in the US;<sup class="r">[<a href="#s45" aria-label="Source 45">45</a>]</sup> the National Center for Employee Ownership describes it as the largest majority employee-owned company, with employee share plans dating back to 1945 and an employee stock ownership plan from 1980.<sup class="r">[<a href="#s48" aria-label="Source 48">48</a>]</sup> Fans' devotion settles on the deli counter. Its subs, known as Pub Subs, were named the best sandwich in the country by Thrillist in 2018.<sup class="r">[<a href="#s49" aria-label="Source 49">49</a>]</sup> Who invented the chicken tender sub is disputed: Publix has said its records of it go back to 1992–93, and a former customer says he came up with it later that decade.<sup class="r">[<a href="#s50" aria-label="Source 50">50</a>]</sup></p>
+  </div>
+  <ul class="levers"><li class="l-owned">Staff-owned</li><li class="l-local">Home turf</li></ul>
+</article>
+
+<article class="sku" id="migros" data-levers="owned refuse local">
+  <header class="sel"><div class="sel-top"><span>Aisle 10</span><span>Zurich, Switzerland</span></div>
+  <div class="sel-main"><h3>Migros</h3><div class="price"><span>Est.</span><strong>1925</strong></div>
+  <dl class="facts"><dt>Founder</dt><dd>Gottlieb Duttweiler</dd><dt>Owner</dt><dd>2.3 million cooperative members (2025)</dd><dt>Cult item</dt><dd>The Culture Percentage</dd></dl><div class="bar" aria-hidden="true"></div></div></header>
+  <div class="sku-body">
+    <p>Gottlieb Duttweiler started Migros in Zurich in August 1925 with five Ford Model T lorries selling a handful of staples at 178 stops around the city; the first fixed shop opened in 1926.<sup class="r">[<a href="#s51" aria-label="Source 51">51</a>,<a href="#s52" aria-label="Source 52">52</a>]</sup> In 1941 the regional companies were turned into cooperatives,<sup class="r">[<a href="#s52" aria-label="Source 52">52</a>]</sup> and Migros now belongs to more than 2.3 million members. Its sales in 2025 were CHF 31.9 billion.<sup class="r">[<a href="#s53" aria-label="Source 53">53</a>]</sup></p>
+    <p>Two rules define it. Its own shops do not sell tobacco or alcohol, and the alcohol ban goes back to 1928;<sup class="r">[<a href="#s52" aria-label="Source 52">52</a>,<a href="#s1" aria-label="Source 1">1</a>]</sup> it was written into the statutes in 1983, and in June 2022 all ten regional cooperatives voted to keep it, though subsidiaries such as Denner do sell drink.<sup class="r">[<a href="#s1" aria-label="Source 1">1</a>]</sup> And since 1957 its statutes have committed it to spend a fixed share of revenue on culture and society, the Migros Culture Percentage.<sup class="r">[<a href="#s5" aria-label="Source 5">5</a>,<a href="#s52" aria-label="Source 52">52</a>]</sup></p>
+  </div>
+  <ul class="levers"><li class="l-owned">Member-owned</li><li class="l-refuse">Says no</li><li class="l-local">Home turf</li></ul>
+</article>
+
+<article class="sku" id="don-quijote" data-levers="theatre">
+  <header class="sel"><div class="sel-top"><span>Aisle 11</span><span>Fuchu, Tokyo</span></div>
+  <div class="sel-main"><h3>Don Quijote</h3><div class="price"><span>Est.</span><strong>1989</strong></div>
+  <dl class="facts"><dt>Founder</dt><dd>Takao Yasuda</dd><dt>Parent</dt><dd>Pan Pacific International Holdings</dd><dt>Stores</dt><dd>779 in 10 countries and regions (June 2025)</dd></dl><div class="bar" aria-hidden="true"></div></div></header>
+  <div class="sku-body">
+    <p>Takao Yasuda's first shop, Dorobō Ichiba ("Thieves' Market"), opened in Tokyo's Suginami ward in 1978 and stayed open until midnight; the first Don Quijote followed in Fuchu in March 1989.<sup class="r">[<a href="#s54" aria-label="Source 54">54</a>,<a href="#s55" aria-label="Source 55">55</a>]</sup> The parent company, renamed Pan Pacific International Holdings in 2019, ran 779 stores in ten countries and regions as of June 2025, 655 of them in Japan.<sup class="r">[<a href="#s56" aria-label="Source 56">56</a>]</sup></p>
+    <p>"Donki" is known for compression display (<i>asshuku chinretsu</i>): goods stacked floor to ceiling in narrow aisles, so that shopping turns into a treasure hunt. The company lists it, with late-night opening, among its core strengths,<sup class="r">[<a href="#s57" aria-label="Source 57">57</a>,<a href="#s55" aria-label="Source 55">55</a>]</sup> and the late-night hunt has become a fixture of tourist trips to Japan.<sup class="r">[<a href="#s58" aria-label="Source 58">58</a>]</sup></p>
+    <p><span class="rub">Friction</span>In December 2004 a fire at one of its stores in Saitama killed three employees, and Yasuda said he would step down as president.<sup class="r">[<a href="#s59" aria-label="Source 59">59</a>]</sup></p>
+  </div>
+  <ul class="levers"><li class="l-theatre">Theatre</li></ul>
+</article>
+
+<article class="sku" id="stew-leonards" data-levers="theatre local">
+  <header class="sel"><div class="sel-top"><span>Aisle 12</span><span>Norwalk, Connecticut</span></div>
+  <div class="sel-main"><h3>Stew Leonard's</h3><div class="price"><span>Est.</span><strong>1969</strong></div>
+  <dl class="facts"><dt>Founder</dt><dd>Stew Leonard Sr (died 2023)</dd><dt>Owner</dt><dd>The Leonard family</dd><dt>Cult item</dt><dd>The rock, and the singing milk cartons</dd></dl><div class="bar" aria-hidden="true"></div></div></header>
+  <div class="sku-body">
+    <p>Stew Leonard Sr, who had worked in his family's Clover Farms Dairy, opened a dairy store in Norwalk, Connecticut, in December 1969.<sup class="r">[<a href="#s60" aria-label="Source 60">60</a>,<a href="#s61" aria-label="Source 61">61</a>]</sup> At each store's entrance sits a granite boulder of about three tons carved with the company's two rules: the customer is always right, and if the customer is ever wrong, reread rule one.<sup class="r">[<a href="#s2" aria-label="Source 2">2</a>,<a href="#s61" aria-label="Source 61">61</a>]</sup></p>
+    <p>Inside are robotic singing milk cartons and banjo-playing dog robots.<sup class="r">[<a href="#s2" aria-label="Source 2">2</a>]</sup> The range is short by supermarket standards: one company history put it at about 800 items when the store was younger, and a more recent guide at around 2,000.<sup class="r">[<a href="#s2" aria-label="Source 2">2</a>,<a href="#s62" aria-label="Source 62">62</a>]</sup> In 1992 Guinness listed it as having the greatest sales per square foot of any food store in the US.<sup class="r">[<a href="#s2" aria-label="Source 2">2</a>,<a href="#s62" aria-label="Source 62">62</a>]</sup></p>
+    <p><span class="rub">Friction</span>In 1993 Leonard pleaded guilty to income tax fraud over $17.1 million skimmed from the business between 1981 and 1991. He was sentenced to 52 months and released in 1997.<sup class="r">[<a href="#s63" aria-label="Source 63">63</a>,<a href="#s64" aria-label="Source 64">64</a>]</sup> He died in 2023, aged 93.<sup class="r">[<a href="#s60" aria-label="Source 60">60</a>]</sup></p>
+  </div>
+  <ul class="levers"><li class="l-theatre">Theatre</li><li class="l-local">Home turf</li></ul>
+</article>
+
+<article class="sku" id="jungle-jims" data-levers="spec theatre local">
+  <header class="sel"><div class="sel-top"><span>Aisle 13</span><span>Fairfield, Ohio</span></div>
+  <div class="sel-main"><h3>Jungle Jim's</h3><div class="price"><span>Since</span><strong>1971</strong></div>
+  <dl class="facts"><dt>Founder</dt><dd>"Jungle" Jim Bonaminio</dd><dt>Size</dt><dd>240,000 sq ft by 2001</dd><dt>Cult item</dt><dd>The portable-toilet restrooms</dd></dl><div class="bar" aria-hidden="true"></div></div></header>
+  <div class="sku-body">
+    <p>"Jungle" Jim Bonaminio began with a produce stand in the early 1970s; the usual founding date, 1971, comes from the business's 50th-anniversary coverage rather than its own history page.<sup class="r">[<a href="#s65" aria-label="Source 65">65</a>,<a href="#s66" aria-label="Source 66">66</a>]</sup> The store in Fairfield, near Cincinnati, grew from 3,000 sq ft to 240,000 by 2001 and stocks products from more than 70 countries.<sup class="r">[<a href="#s67" aria-label="Source 67">67</a>]</sup> A second store opened at Eastgate in 2012.<sup class="r">[<a href="#s66" aria-label="Source 66">66</a>]</sup></p>
+    <p>It is a grocer run as an attraction. Successive expansions brought animatronics and oversized hot-sauce bottles, and later a monorail retired by the Kings Island amusement park, bought for $1.<sup class="r">[<a href="#s65" aria-label="Source 65">65</a>]</sup> The restroom entrances are disguised as a row of portable toilets; in 2007 they won the "America's Best Restroom" contest run by the uniform company Cintas.<sup class="r">[<a href="#s68" aria-label="Source 68">68</a>]</sup></p>
+  </div>
+  <ul class="levers"><li class="l-spec">Specialist</li><li class="l-theatre">Theatre</li><li class="l-local">Home turf</li></ul>
+</article>
+
+<article class="sku" id="waitrose" data-levers="owned own">
+  <header class="sel"><div class="sel-top"><span>Aisle 14</span><span>Acton, London</span></div>
+  <div class="sel-main"><h3>Waitrose</h3><div class="price"><span>Est.</span><strong>1904</strong></div>
+  <dl class="facts"><dt>Founders</dt><dd>Wallace Waite, Arthur Rose, David Taylor</dd><dt>Owner</dt><dd>John Lewis Partnership, since 1937</dd><dt>Cult item</dt><dd>Duchy Organic; the free coffee</dd></dl><div class="bar" aria-hidden="true"></div></div></header>
+  <div class="sku-body">
+    <p>Wallace Waite, Arthur Rose and David Taylor opened their first shop in Acton, west London, in 1904; Taylor soon left, which is why only two names survive.<sup class="r">[<a href="#s69" aria-label="Source 69">69</a>]</sup> In October 1937 its ten shops and 160 staff joined the John Lewis Partnership.<sup class="r">[<a href="#s69" aria-label="Source 69">69</a>]</sup> The people who work there are Partners in an employee-owned business and share a bonus when profits allow; in 2026 it paid one for the first time since 2022.<sup class="r">[<a href="#s70" aria-label="Source 70">70</a>]</sup></p>
+    <p>Its own-label organic range, Duchy Organic, descends from Duchy Originals, set up in 1990 by the then Prince of Wales; Waitrose signed an exclusive deal in 2009 and renamed it Waitrose Duchy Organic in 2015.<sup class="r">[<a href="#s71" aria-label="Source 71">71</a>]</sup> myWaitrose members have had free hot drinks on and off since the mid-2010s: a purchase became a condition in 2017 and was dropped again in January 2025.<sup class="r">[<a href="#s72" aria-label="Source 72">72</a>,<a href="#s73" aria-label="Source 73">73</a>]</sup> Lloyds Bank even measured a "Waitrose effect": in its 2017 survey, homes near a Waitrose carried the highest price premium of any supermarket, £36,480.<sup class="r">[<a href="#s74" aria-label="Source 74">74</a>]</sup> That is a correlation, and the shop tends to follow money as much as it brings it.</p>
+  </div>
+  <ul class="levers"><li class="l-owned">Staff-owned</li><li class="l-own">Own label</li></ul>
+</article>
+
+    </div>
+  </div>
+</section>
+
+<section class="receipt-zone" aria-labelledby="sources">
+  <div class="wrap">
+    <div class="receipt">
+      <h2 id="sources">Sources</h2>
+      <p class="sub">Daily No. 043 · 29.11.2026 · Till 01</p>
+      <hr>
+      <ol>
+        <li id="s1">Swiss retail giant Migros votes to remain alcohol-free. <b>SWI swissinfo.ch</b>. <a href="https://www.swissinfo.ch/eng/business/swiss-retail-giant-migros-votes-to-remain-alcohol-free/47678548">www.swissinfo.ch</a></li>
+        <li id="s2">Stew Leonard&#x27;s (company history). <b>Encyclopedia.com / International Directory of Company Histories</b>. <a href="https://www.encyclopedia.com/books/politics-and-business-magazines/stew-leonards">www.encyclopedia.com</a></li>
+        <li id="s3">Trader Joe&#x27;s and loyalty programs. <b>Grocery Dive</b>. <a href="https://www.grocerydive.com/news/Trader-Joes-loyalty-programs/826453/">www.grocerydive.com</a></li>
+        <li id="s4">For Mercadona, Spain&#x27;s leading supermarket, TQM has been an excellent investment. <b>Knowledge at Wharton</b>. <a href="https://knowledge.wharton.upenn.edu/article/for-mercadona-spains-leading-supermarket-tqm-has-been-an-excellent-investment/">knowledge.wharton.upenn.edu</a></li>
+        <li id="s5">One per cent for culture. <b>Migros</b>. <a href="https://corporate.migros.ch/en/about-us/our-story/timeline/one-per-cent-for-culture">corporate.migros.ch</a></li>
+        <li id="s6">Fortune Media and Great Place to Work name Wegmans to 100 Best Companies to Work For in 2026. <b>Wegmans</b>. <a href="https://www.wegmans.com/news-media/press-releases/fortune-media-and-great-place-to-work-name-wegmans-to-100-best-companies-to-work-for-in-2026">www.wegmans.com</a></li>
+        <li id="s7">Meet the original Joe. <b>Fortune</b>. <a href="https://fortune.com/2010/08/23/meet-the-original-joe/">fortune.com</a></li>
+        <li id="s8">Trader Joe&#x27;s founder Joe Coulombe dies at 89. <b>Inc.</b>. <a href="https://www.inc.com/minda-zetlin/trader-joes-founder-joe-coulombe-dies-at-89.html">www.inc.com</a></li>
+        <li id="s9">18 things you should know before shopping at Trader Joe&#x27;s. <b>Kiplinger</b>. <a href="https://www.kiplinger.com/personal-finance/how-to-save-money/family-savings/601346/what-you-should-know-before-shopping-at-trader-joes">www.kiplinger.com</a></li>
+        <li id="s10">How Charles Shaw wine became &#x27;Two Buck Chuck&#x27;. <b>Marketplace (APM)</b>. <a href="https://www.marketplace.org/story/2017/04/18/how-charles-shaw-wine-became-two-buck-chuck">www.marketplace.org</a></li>
+        <li id="s11">Trader Joe&#x27;s in Western Mass. becomes first company store to unionize. <b>The Boston Globe</b>. <a href="https://www.bostonglobe.com/2022/07/28/business/trader-joes-western-mass-becomes-first-company-store-unionize/">www.bostonglobe.com</a></li>
+        <li id="s12">NLRB complaint against Trader Joe&#x27;s over unionization. <b>Grocery Dive</b>. <a href="https://www.grocerydive.com/news/trader-joes-ufcw-unionization-labor-grocery-retail/705153/">www.grocerydive.com</a></li>
+        <li id="s13">The brothers behind Aldi: the dispute that split the chain in two. <b>Ara (Catalonia)</b>. <a href="https://en.ara.cat/business/the-brothers-behind-aldi-the-dispute-that-split-the-chain-in-two_1_5871908.html">en.ara.cat</a></li>
+        <li id="s14">Aldi puts its name on private-label products. <b>Food Dive</b>. <a href="https://www.fooddive.com/news/aldi-private-label-rebrand-namesake-brand/761343/">www.fooddive.com</a></li>
+        <li id="s15">The Aldi in-store experience. <b>Aldi US</b>. <a href="https://www.aldi.us/about-aldi/in-store-experience">www.aldi.us</a></li>
+        <li id="s16">History. <b>Lidl Ireland</b>. <a href="https://corporate.lidl.ie/about-us/history">corporate.lidl.ie</a></li>
+        <li id="s17">Middle of Lidl offers. <b>Lidl UK</b>. <a href="https://www.lidl.co.uk/c/our-offers/s10024131">www.lidl.co.uk</a></li>
+        <li id="s18">M&amp;S agrees deal with Aldi over caterpillar cake. <b>City AM</b>. <a href="https://www.cityam.com/this-is-not-just-a-settlement-ms-agrees-deal-with-aldi-over-caterpillar-cake/">www.cityam.com</a></li>
+        <li id="s19">Wegmans celebrating its centennial. <b>The Produce News</b>. <a href="https://www.theproducenews.com/node/17675">www.theproducenews.com</a></li>
+        <li id="s20">Wegmans using facial recognition technology in a small fraction of stores. <b>WSHU Public Radio</b>. <a href="https://www.wshu.org/2026-01-05/wegmans-using-facial-recognition-technology-in-a-small-fraction-of-stores-across-multiple-states">www.wshu.org</a></li>
+        <li id="s21">Our history. <b>Mercadona</b>. <a href="https://info.mercadona.es/en/history">info.mercadona.es</a></li>
+        <li id="s22">Mercadona para frikis: de la primera tienda al bulo sobre el nombre. <b>El Independiente</b>. <a href="https://www.elindependiente.com/economia/2020/02/01/mercadona-para-frikis-de-la-primera-tienda-al-bulo-sobre-el-nombre/amp/">www.elindependiente.com</a></li>
+        <li id="s23">Mercadona: beneficio y ventas 2025. <b>El Independiente</b>. <a href="https://www.elindependiente.com/economia/2026/03/10/mercadona-beneficio-ventas-2025/">www.elindependiente.com</a></li>
+        <li id="s24">Spain&#x27;s supermarket pineapple dating trend. <b>Fortune Europe</b>. <a href="https://fortune.com/europe/2024/09/06/spain-supermarket-pineapples-mercadona/">fortune.com</a></li>
+        <li id="s25">It&#x27;s a match: Iberians ditch dating apps to find partners in supermarkets. <b>Euronews</b>. <a href="https://www.euronews.com/culture/2024/08/29/its-a-match-iberians-ditch-dating-apps-to-find-partners-in-supermarkets">www.euronews.com</a></li>
+        <li id="s26">Erewhon now has 10 stores across LA. How it developed such a cult-like following. <b>LAist</b>. <a href="https://laist.com/brief/erewhon-now-has-10-stores-across-la-how-it-developed-such-a-cult-like-following">laist.com</a></li>
+        <li id="s27">12 facts to know about Erewhon. <b>Tasting Table</b>. <a href="https://www.tastingtable.com/1237179/facts-to-know-about-erewhon-las-trendiest-gourmet-grocer/">www.tastingtable.com</a></li>
+        <li id="s28">Erewhon Market. <b>Wikipedia</b>. <a href="https://en.wikipedia.org/wiki/Erewhon_Market">en.wikipedia.org</a></li>
+        <li id="s29">Erewhon opens Thousand Oaks location. <b>Grocery Dive</b>. <a href="https://www.grocerydive.com/news/erewhon-thousand-oaks-location-open/829266/">www.grocerydive.com</a></li>
+        <li id="s30">Make Hailey Bieber&#x27;s $17 Strawberry Glaze Skin Smoothie. <b>Good Morning America (ABC)</b>. <a href="https://www.goodmorningamerica.com/food/story/make-hailey-biebers-17-strawberry-glaze-skin-smoothie-86813334">www.goodmorningamerica.com</a></li>
+        <li id="s31">Luxury grocer Erewhon sells 40,000 Hailey Bieber Strawberry Glaze smoothies a month. <b>Business Insider India</b>. <a href="https://www.businessinsider.in/retail/news/luxury-grocer-erewhon-sells-40000-hailey-biebers-strawberry-skin-glaze-smoothies-a-month/amp_articleshow/106002013.cms">www.businessinsider.in</a></li>
+        <li id="s32">Our history. <b>Eataly</b>. <a href="https://www.eataly.com/us_en/about-eataly/eataly-history">www.eataly.com</a></li>
+        <li id="s33">Life in Eataly. <b>Gourmet Traveller</b>. <a href="https://www.gourmettraveller.com.au/travel/travel-news/life-in-eataly-4764/">www.gourmettraveller.com.au</a></li>
+        <li id="s34">Mario Batali&#x27;s 50,000-square-foot Eataly food emporium opens in Flatiron. <b>DNAinfo New York</b>. <a href="https://www.dnainfo.com/new-york/20100831/midtown/mario-batalis-50000squarefoot-eataly-food-emporium-opens-flatiron">www.dnainfo.com</a></li>
+        <li id="s35">Private equity firm buys majority stake in Eataly. <b>Commercial Observer</b>. <a href="https://commercialobserver.com/2022/09/private-equity-firm-buys-majority-stake-in-eataly/">commercialobserver.com</a></li>
+        <li id="s36">Investindustrial to buy 52% stake in upmarket Italian food chain Eataly. <b>The Globe and Mail (Reuters)</b>. <a href="https://www.theglobeandmail.com/business/international-business/article-investindustrial-to-buy-52-stake-in-upmarket-italian-food-chain-eataly/">www.theglobeandmail.com</a></li>
+        <li id="s37">H Mart&#x27;s expansion into the Sun Belt. <b>Commercial Observer</b>. <a href="https://commercialobserver.com/2026/07/h-mart-expansion-sun-belt/">commercialobserver.com</a></li>
+        <li id="s38">H Mart. <b>Wikipedia</b>. <a href="https://en.wikipedia.org/wiki/H_Mart">en.wikipedia.org</a></li>
+        <li id="s39">A daughter grieves her mom and finds herself in &#x27;Crying in H Mart&#x27;. <b>NPR</b>. <a href="https://www.npr.org/2021/04/20/988665726/a-daughter-grieves-her-mom-and-finds-herself-in-crying-in-h-mart">www.npr.org</a></li>
+        <li id="s40">Crying in H Mart. <b>Wikipedia</b>. <a href="https://en.wikipedia.org/wiki/Crying_in_H_Mart">en.wikipedia.org</a></li>
+        <li id="s41">About H-E-B. <b>H-E-B</b>. <a href="https://careers.heb.com/about-heb">careers.heb.com</a></li>
+        <li id="s42">H-E-B. <b>Wikipedia</b>. <a href="https://en.wikipedia.org/wiki/H-E-B">en.wikipedia.org</a></li>
+        <li id="s43">H-E-B newsroom: company facts. <b>H-E-B</b>. <a href="https://newsroom.heb.com/?p=574">newsroom.heb.com</a></li>
+        <li id="s44">How H-E-B became an emergency preparedness model. <b>Texas Monthly</b>. <a href="https://www.texasmonthly.com/news-politics/how-heb-became-emergency-preparedness-model/">www.texasmonthly.com</a></li>
+        <li id="s45">Facts &amp; figures. <b>Publix</b>. <a href="https://corporate.publix.com/newsroom/facts-and-figures">corporate.publix.com</a></li>
+        <li id="s46">Our history. <b>Publix</b>. <a href="https://corporate.publix.com/about-publix/culture/history">corporate.publix.com</a></li>
+        <li id="s47">How the Publix slogan came to be. <b>Publix</b>. <a href="https://corporate.publix.com/newsroom/news-stories/how-the-publix-slogan-came-to-be">corporate.publix.com</a></li>
+        <li id="s48">Publix Super Markets tops Employee Ownership 100 list. <b>National Center for Employee Ownership</b>. <a href="https://www.nceo.org/blog/publix-supermarkets-tops-employee-ownership-100-list">www.nceo.org</a></li>
+        <li id="s49">Publix has the country&#x27;s best sandwich, according to Thrillist. <b>Food Dive</b>. <a href="https://www.fooddive.com/news/publix-has-the-countrys-best-sandwich-according-to-thrillist/514124/">www.fooddive.com</a></li>
+        <li id="s50">The origin of the Publix chicken tender sub. <b>Mental Floss</b>. <a href="https://www.mentalfloss.com/food/publix-chicken-tender-sub-origin">www.mentalfloss.com</a></li>
+        <li id="s51">First five sales vehicles. <b>Migros</b>. <a href="https://corporate.migros.ch/en/about-us/our-story/timeline/first-five-sales-vehicles">corporate.migros.ch</a></li>
+        <li id="s52">Migros. <b>Historical Dictionary of Switzerland (HLS/DHS)</b>. <a href="https://hls-dhs-dss.ch/fr/articles/041811">hls-dhs-dss.ch</a></li>
+        <li id="s53">Facts and figures, Migros Report 2025. <b>Migros</b>. <a href="https://report.migros.ch/2025/en/facts-and-figures">report.migros.ch</a></li>
+        <li id="s54">Founder. <b>Pan Pacific International Holdings</b>. <a href="https://ppih.co.jp/en/corp/founder/">ppih.co.jp</a></li>
+        <li id="s55">Pan Pacific International Holdings (7532): company history. <b>The Shashi</b>. <a href="https://the-shashi.com/en/tse/7532/">the-shashi.com</a></li>
+        <li id="s56">Corporate profile. <b>Pan Pacific International Holdings</b>. <a href="https://ppih.co.jp/en/common/pdf/PPIHCorporateProfile_en.pdf">ppih.co.jp</a></li>
+        <li id="s57">Integrated report 2023. <b>Pan Pacific International Holdings</b>. <a href="https://ppih.co.jp/en/ir/pdf/ar_2023_03.pdf">ppih.co.jp</a></li>
+        <li id="s58">Tourists&#x27; treasure hunt at Japan&#x27;s Don Quijote (AFP). <b>Taipei Times</b>. <a href="https://www.taipeitimes.com/News/world/archives/2025/05/12/2003836748">www.taipeitimes.com</a></li>
+        <li id="s59">Don Quijote president to quit over fatal fire. <b>The Japan Times</b>. <a href="https://www.japantimes.co.jp/news/2004/12/15/national/don-quijote-president-to-quit-over-fatal-fire/">www.japantimes.co.jp</a></li>
+        <li id="s60">Stew Leonard Sr., CT founder of iconic food retailer that bears his name, dies at 93. <b>Connecticut Public</b>. <a href="https://www.ctpublic.org/news/2023-04-27/stew-leonard-sr-ct-founder-of-iconic-food-retailer-that-bears-his-name-dies-at-93">www.ctpublic.org</a></li>
+        <li id="s61">Stew Leonard&#x27;s. <b>Wikipedia</b>. <a href="https://en.wikipedia.org/wiki/Stew_Leonard%27s">en.wikipedia.org</a></li>
+        <li id="s62">Stew Leonard&#x27;s. <b>CTMQ (Connecticut Museum Quest)</b>. <a href="https://www.ctmq.org/stew-leonards/">www.ctmq.org</a></li>
+        <li id="s63">Skimming the cream. <b>Time</b>. <a href="https://time.com/archive/6723627/skimming-the-cream/">time.com</a></li>
+        <li id="s64">Stew Leonard Sr. leaves prison. <b>Supermarket News</b>. <a href="https://www.supermarketnews.com/grocery-operations/stew-leonard-sr-leaves-prison">www.supermarketnews.com</a></li>
+        <li id="s65">The Jungle Jim story. <b>Jungle Jim&#x27;s International Market</b>. <a href="https://junglejims.com/about-us/the-jungle-jim-story/">junglejims.com</a></li>
+        <li id="s66">Jungle Jim&#x27;s International Market. <b>Wikipedia</b>. <a href="https://en.wikipedia.org/wiki/Jungle_Jim%27s_International_Market">en.wikipedia.org</a></li>
+        <li id="s67">About us. <b>Jungle Jim&#x27;s International Market</b>. <a href="https://junglejims.com/about-us/">junglejims.com</a></li>
+        <li id="s68">Ohio market wins nation&#x27;s best restroom award (AP). <b>Fox News</b>. <a href="https://www.foxnews.com/story/ohio-market-wins-nations-best-restroom-award">www.foxnews.com</a></li>
+        <li id="s69">Company history. <b>Waitrose &amp; Partners</b>. <a href="https://www.waitrose.com/ecom/content/about-us/company-history">www.waitrose.com</a></li>
+        <li id="s70">John Lewis Partnership restores staff bonus as profits rise. <b>Retail Gazette</b>. <a href="https://www.retailgazette.co.uk/blog/2026/03/john-lewis-partnership-restores-staff-bonus-as-profits-rise/">www.retailgazette.co.uk</a></li>
+        <li id="s71">Waitrose Duchy Organic. <b>Wikipedia</b>. <a href="https://en.wikipedia.org/wiki/Waitrose_Duchy_Organic">en.wikipedia.org</a></li>
+        <li id="s72">Waitrose ends free coffee and tea perk. <b>MoneySavingExpert</b>. <a href="https://www.moneysavingexpert.com/news/2017/03/waitrose-ends-free-coffee-and-tea-perk">www.moneysavingexpert.com</a></li>
+        <li id="s73">Waitrose brings back free coffee for members without them having to buy anything. <b>Nation.Cymru</b>. <a href="https://nation.cymru/news/waitrose-brings-back-free-coffee-for-members-without-them-having-to-buy-anything/">nation.cymru</a></li>
+        <li id="s74">New research suggests &#x27;Waitrose effect&#x27;. <b>Retail Gazette</b>. <a href="https://www.retailgazette.co.uk/blog/2017/05/new-research-suggests-waitrose-effect/">www.retailgazette.co.uk</a></li>
+      </ol>
+      <hr>
+      <div class="tot"><span>Items</span><span>74</span></div>
+      <p class="thanks">THANK YOU FOR READING</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Published 29 November 2026 in <a href="/daily/">Daily</a> by Nick Carbone · Researched and designed with Claude</p>
+    <div class="links"><a href="/daily/">← All Daily pieces</a><a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20The%20Cult%20Supermarkets&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-11-29-the-cult-supermarkets%2F">Spot an error? Suggest a correction</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var chips=document.getElementById('chips'),cards=[].slice.call(document.querySelectorAll('.sku')),count=document.getElementById('count');
+  if(!chips||!cards.length)return;
+  chips.hidden=false;
+  var btns=[].slice.call(chips.querySelectorAll('button'));
+  function apply(f){
+    var n=0;
+    cards.forEach(function(c){var on=f==='all'||(' '+c.dataset.levers+' ').indexOf(' '+f+' ')>-1;c.classList.toggle('hide',!on);if(on)n++;});
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.f===f?'true':'false');});
+    count.textContent=f==='all'?'':'Showing '+n+' of '+cards.length+' chains';
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('aria-pressed')==='true'&&b.dataset.f!=='all'?'all':b.dataset.f);});});
+  document.querySelectorAll('.matrix th[scope=row] a').forEach(function(a){a.addEventListener('click',function(){apply('all');});});
+})();
+</script>
+</body>
+</html>
