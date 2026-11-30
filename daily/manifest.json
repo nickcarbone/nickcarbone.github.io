@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 44,
+      "slug": "2026-11-30-brands-that-broke-the-rules",
+      "date": "2026-11-30",
+      "title": "Brands That Broke the Rules",
+      "dek": "Fourteen companies that built an identity by doing what the marketing textbook forbids: the campaigns, the regulator rulings, and what the rebellion was worth in the end.",
+      "kind": "Defaced-rulebook casebook",
+      "readingMinutes": 17,
+      "design": "Bowlby One, Crimson Pro, Space Mono, Permanent Marker; photocopy newsprint, black ink, red-marker strikethroughs, acid-green stamps; defaced rulebook hero, case files with verdict stamps, ownership ledger.",
+      "source": "queue",
+      "brief": "Brands That Deliberately Broke the Rules\nAn investigation into companies that built their identities by doing the opposite of conventional marketing. Explore Diesel, Liquid Death, Oatly, Ben & Jerry's, BrewDog, Supreme, and other irreverent brands. Examine their most provocative campaigns, unconventional slogans, corporate philosophies, controversies, and whether their rebellious identities translated into commercial success.\nAvoid: airlines, which get their own piece (The World's Most Outrageous Airlines).",
+      "factcheck": {
+        "claims": 150,
+        "fixed": 19
+      },
+      "corrections": []
+    },
+    {
       "no": 43,
       "slug": "2026-11-29-the-cult-supermarkets",
       "date": "2026-11-29",

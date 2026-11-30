@@ -24,10 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-Brands That Deliberately Broke the Rules
-An investigation into companies that built their identities by doing the opposite of conventional marketing. Explore Diesel, Liquid Death, Oatly, Ben & Jerry's, BrewDog, Supreme, and other irreverent brands. Examine their most provocative campaigns, unconventional slogans, corporate philosophies, controversies, and whether their rebellious identities translated into commercial success.
-Avoid: airlines, which get their own piece (The World's Most Outrageous Airlines).
-
 How Far Can You Get in 24 Hours?
 Choose a starting city and investigate the farthest destinations reachable within 24 hours using publicly available transport. Explore combinations of trains, buses, ferries, and flights, including unusual connections and overnight journeys. Build an interactive reachability map with realistic departure times, transfer windows, and indicative costs.
 
