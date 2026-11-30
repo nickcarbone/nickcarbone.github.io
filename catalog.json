@@ -392,6 +392,10 @@
       "hidden": false
     },
     {
+      "slug": "far-stands",
+      "app": true
+    },
+    {
       "slug": "fast-food-local-legends",
       "title": "Local Legends: 20 Fast-Food Chains the World Loves",
       "category": "Food",
@@ -552,6 +556,21 @@
       "hidden": false
     },
     {
+      "slug": "lamplight",
+      "title": "Lamplight",
+      "category": "Audio",
+      "tags": [
+        "stories",
+        "sleep",
+        "literature",
+        "world",
+        "public domain"
+      ],
+      "hidden": false,
+      "description": "Public-domain short stories read aloud, from a different city each night.",
+      "app": true
+    },
+    {
       "slug": "late-check-out-radio",
       "title": "Late Check-Out",
       "category": "Live",
@@ -668,6 +687,10 @@
         "cities"
       ],
       "hidden": false,
+      "app": true
+    },
+    {
+      "slug": "night-window",
       "app": true
     },
     {
@@ -810,6 +833,10 @@
       "hidden": false
     },
     {
+      "slug": "pourover",
+      "app": true
+    },
+    {
       "slug": "primetime",
       "title": "Primetime",
       "category": "Live",
@@ -862,6 +889,13 @@
         "recipe",
         "europe"
       ],
+      "hidden": false
+    },
+    {
+      "slug": "ramen",
+      "title": "Ramen Upgrade Lab",
+      "category": "Food",
+      "tags": [],
       "hidden": false
     },
     {
@@ -1059,6 +1093,10 @@
       "hidden": false
     },
     {
+      "slug": "turndown",
+      "app": true
+    },
+    {
       "slug": "white-wine",
       "title": "The White Wine Field Guide",
       "category": "Drink",
@@ -1119,37 +1157,6 @@
         "world"
       ],
       "hidden": false
-    },
-    {
-      "slug": "lamplight",
-      "title": "Lamplight",
-      "category": "Audio",
-      "tags": [
-        "stories",
-        "sleep",
-        "literature",
-        "world",
-        "public domain"
-      ],
-      "hidden": false,
-      "description": "Public-domain short stories read aloud, from a different city each night.",
-      "app": true
-    },
-    {
-      "slug": "far-stands",
-      "app": true
-    },
-    {
-      "slug": "turndown",
-      "app": true
-    },
-    {
-      "slug": "night-window",
-      "app": true
-    },
-    {
-      "slug": "pourover",
-      "app": true
     }
   ]
 }
