@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-01T12:02:14.611Z",
-  "count": 100,
+  "generated": "2026-12-01T16:39:05.121Z",
+  "count": 102,
   "pages": [
+    {
+      "slug": "sleeper",
+      "url": "https://nickcarbone.github.io/sleeper/",
+      "title": "Sleeper",
+      "description": "",
+      "updated": "2026-12-01T15:22:08Z",
+      "created": "2026-12-01T15:21:09Z",
+      "category": "Unsorted",
+      "tags": []
+    },
+    {
+      "slug": "kiosk",
+      "url": "https://nickcarbone.github.io/kiosk/",
+      "title": "Kiosk",
+      "description": "",
+      "updated": "2026-12-01T16:35:12Z",
+      "created": "2026-12-01T15:20:56Z",
+      "category": "Unsorted",
+      "tags": []
+    },
     {
       "slug": "deep-transit",
       "url": "https://nickcarbone.github.io/deep-transit/",
@@ -783,7 +803,7 @@
       "url": "https://nickcarbone.github.io/scoop-tracker/",
       "title": "Scoop Tracker",
       "description": "",
-      "updated": "2026-11-30T20:40:58Z",
+      "updated": "2026-12-01T13:13:03Z",
       "created": "2026-07-10T01:19:16Z",
       "category": "Live",
       "tags": [
