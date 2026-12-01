@@ -7,8 +7,13 @@
   </url>
   <url>
     <loc>https://nickcarbone.github.io/daily/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://nickcarbone.github.io/daily/2026-12-01-how-far-in-24-hours-from-london/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nickcarbone.github.io/daily/2026-11-30-brands-that-broke-the-rules/</loc>
@@ -229,6 +234,16 @@
     <loc>https://nickcarbone.github.io/daily/2026-10-19-the-hotel-bar-atlas/</loc>
     <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nickcarbone.github.io/deep-transit/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nickcarbone.github.io/undersea-backbone/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nickcarbone.github.io/keycard-fm/</loc>

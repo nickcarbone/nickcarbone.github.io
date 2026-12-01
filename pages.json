@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-01T02:43:34.895Z",
-  "count": 98,
+  "generated": "2026-12-01T12:02:14.611Z",
+  "count": 100,
   "pages": [
+    {
+      "slug": "deep-transit",
+      "url": "https://nickcarbone.github.io/deep-transit/",
+      "title": "Deep Transit",
+      "description": "",
+      "updated": "2026-12-01T06:26:00Z",
+      "created": "2026-12-01T06:25:47Z",
+      "category": "Travel",
+      "tags": []
+    },
+    {
+      "slug": "undersea-backbone",
+      "url": "https://nickcarbone.github.io/undersea-backbone/",
+      "title": "Undersea Backbone",
+      "description": "",
+      "updated": "2026-12-01T03:52:13Z",
+      "created": "2026-12-01T03:51:59Z",
+      "category": "Travel",
+      "tags": []
+    },
     {
       "slug": "keycard-fm",
       "url": "https://nickcarbone.github.io/keycard-fm/",
