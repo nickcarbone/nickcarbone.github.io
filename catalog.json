@@ -192,6 +192,13 @@
       "app": true
     },
     {
+      "slug": "deep-transit",
+      "title": "Deep Transit",
+      "category": "Travel",
+      "tags": [],
+      "hidden": false
+    },
+    {
       "slug": "devices",
       "title": "Signal Brief",
       "category": "Ideas",
