@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-How Far Can You Get in 24 Hours?
-Choose a starting city and investigate the farthest destinations reachable within 24 hours using publicly available transport. Explore combinations of trains, buses, ferries, and flights, including unusual connections and overnight journeys. Build an interactive reachability map with realistic departure times, transfer windows, and indicative costs.
-
 The Geography of the World's Most Remote Airports
 Investigate airports that occupy extraordinary geographical positions: island runways, mountain airstrips, border airports, airports with unusual approach procedures, and terminals serving tiny or isolated communities. Explain their operational challenges, airline connections, passenger volumes, and how they connect otherwise inaccessible places.
 

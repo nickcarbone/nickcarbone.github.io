@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 45,
+      "slug": "2026-12-01-how-far-in-24-hours-from-london",
+      "date": "2026-12-01",
+      "title": "How Far Can You Get in 24 Hours?",
+      "dek": "Leave London at any hour and the clock starts: a time map of where one day of trains, ferries and flights will take you, and the inhabited places it never will.",
+      "kind": "Isochrone atlas",
+      "readingMinutes": 14,
+      "design": "Fraunces, Alegreya, Azeret Mono; Galton-chart bands (sage, straw, rose, slate, umber) on cream; polar time-dial hero, elapsed-time ladder, leg-strip journey cards.",
+      "source": "queue",
+      "brief": "How Far Can You Get in 24 Hours?\nChoose a starting city and investigate the farthest destinations reachable within 24 hours using publicly available transport. Explore combinations of trains, buses, ferries, and flights, including unusual connections and overnight journeys. Build an interactive reachability map with realistic departure times, transfer windows, and indicative costs.",
+      "factcheck": {
+        "claims": 125,
+        "fixed": 16
+      },
+      "corrections": []
+    },
+    {
       "no": 44,
       "slug": "2026-11-30-brands-that-broke-the-rules",
       "date": "2026-11-30",

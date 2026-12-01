@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Far Can You Get in 24 Hours? · Daily</title>
+<meta name="description" content="Leave London at any hour and the clock starts: a time map of where one day of trains, ferries and flights will take you, and the inhabited places it never will.">
+<meta property="og:title" content="How Far Can You Get in 24 Hours?">
+<meta property="og:description" content="Leave London at any hour and the clock starts: a time map of where one day of trains, ferries and flights will take you, and the inhabited places it never will.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-01-how-far-in-24-hours-from-london/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-01-how-far-in-24-hours-from-london/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Alegreya:ital,wght@0,400;0,600;1,400&family=Azeret+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3ead3; --paper2:#ebe0c3; --ink:#2b2219; --ink2:#5a4b3a; --rule:#c9b88f;
+  --b1:#bcd19c; --b2:#efd98c; --b3:#ebb8b0; --b4:#b0c3d8; --b5:#b39673;
+  --line24:#a63a22;
+  --rail:#4a7535; --sea:#356390; --air:#a8405a; --wait:#d8c69c; --sleep:#2f3b57;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Alegreya",Georgia,serif;font-size:19px;line-height:1.55;
+  background-image:radial-gradient(rgba(120,90,40,.05) 1px,transparent 1px);background-size:5px 5px}
+a{color:var(--sea)}
+a:hover{color:var(--line24)}
+main p a:not(.ref),main li a,figcaption a{padding:11px 0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.prose{max-width:720px}
+.strip{background:var(--ink);color:var(--paper);font:500 13px/1 "Azeret Mono",monospace;letter-spacing:.04em}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;flex-wrap:wrap}
+.strip a{color:var(--b2);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.hero{border-bottom:3px double var(--ink);padding:40px 0 28px}
+.herogrid{display:grid;grid-template-columns:1fr 1.15fr;gap:32px;align-items:center}
+.kicker{font:600 12px/1.3 "Azeret Mono",monospace;text-transform:uppercase;letter-spacing:.14em;color:var(--line24);margin:0 0 12px}
+h1{font-family:"Fraunces",Georgia,serif;font-weight:800;font-variation-settings:"opsz" 144;font-size:clamp(42px,6.4vw,78px);line-height:.98;margin:0 0 18px;letter-spacing:-.01em}
+.dek{font-size:clamp(19px,2.1vw,23px);line-height:1.4;margin:0 0 16px;font-style:italic;color:var(--ink2)}
+.byline{font:400 13px/1.5 "Azeret Mono",monospace;color:var(--ink2);border-top:1px solid var(--rule);padding-top:12px;margin:0}
+.dialfig{margin:0}
+.dial{width:100%;height:auto;display:block;max-width:640px;margin:0 auto}
+.dial .b1f{fill:var(--b1)} .dial .b2f{fill:var(--b2)} .dial .b3f{fill:var(--b3)} .dial .b4f{fill:var(--b4)} .dial .b5f{fill:var(--b5)}
+.dial .hatch{stroke:rgba(43,34,25,.25);stroke-width:1.2}
+.dial .ring{fill:none;stroke:rgba(43,34,25,.45);stroke-width:.8;stroke-dasharray:2 3}
+.dial .ring24{stroke:var(--line24);stroke-width:2.2;stroke-dasharray:none}
+.dial .rl{font:600 11px "Azeret Mono",monospace;fill:var(--ink2);paint-order:stroke;stroke:rgba(243,234,211,.7);stroke-width:3px}
+.dial .tick{stroke:var(--ink);stroke-width:1.2}
+.dial .cmp{font:700 15px "Fraunces",serif;fill:var(--ink)}
+.dial .beyondlbl{font:600 10px "Azeret Mono",monospace;letter-spacing:.18em;fill:var(--paper)}
+.dial .pt{fill:var(--ink);stroke:var(--paper);stroke-width:1.2}
+.dial .pt.hollow{fill:var(--paper);stroke:var(--ink);stroke-width:1.6}
+.dial .dl{font:600 12.5px "Alegreya",serif;fill:var(--ink);paint-order:stroke;stroke:rgba(243,234,211,.85);stroke-width:3px;stroke-linejoin:round}
+.dial .dl.bl{font-size:11.5px;stroke:rgba(179,150,115,.9);fill:#1e1710}
+.dial .ctr{fill:var(--line24);stroke:var(--paper);stroke-width:2}
+.dial .ctrl{font:700 11px "Azeret Mono",monospace;letter-spacing:.12em;fill:var(--ink);paint-order:stroke;stroke:var(--b1);stroke-width:3px}
+.dial .dest{transition:opacity .2s}
+.dial.filtered .dest.dim{opacity:.15}
+figcaption{font-size:15px;line-height:1.45;color:var(--ink2);margin-top:10px}
+.key{display:inline-flex;align-items:center;gap:6px;margin-right:14px;font:600 12px "Azeret Mono",monospace;color:var(--ink)}
+.key i{display:inline-block;width:10px;height:10px;background:var(--ink)}
+.key .k-train{border-radius:50%}
+.key .k-sea{transform:rotate(45deg);width:9px;height:9px}
+.key .k-air{width:0;height:0;background:none;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:10px solid var(--ink)}
+.key .k-beyond{border-radius:50%;background:var(--paper);border:2px solid var(--ink)}
+main section{margin:48px auto}
+h2{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(28px,3.6vw,38px);line-height:1.1;margin:0 0 16px}
+h3{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:24px;margin:0;line-height:1.15}
+p{margin:0 0 1em}
+.lede{font-size:clamp(21px,2.3vw,24px);line-height:1.5}
+.lede::first-letter{font-family:"Fraunces",serif;font-weight:800;float:left;font-size:3.6em;line-height:.82;margin:.06em .08em 0 0;color:var(--line24)}
+.ref{display:inline;font:600 12px/1 "Azeret Mono",monospace;color:var(--sea);text-decoration:none;vertical-align:super;padding:14px 5px;margin:0 -2px 0 0;border-radius:2px}
+.ref:hover,.ref:focus{background:var(--b4);color:var(--ink)}
+.note{font-size:16px;color:var(--ink2)}
+.galton{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:36px 20px}
+.galtongrid{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:start}
+.galtonfig{margin:0;background:var(--paper2);padding:10px;border:1px solid var(--rule);box-shadow:4px 4px 0 var(--rule)}
+.galtonfig img{width:100%;height:auto;display:block;background:#e3d6b4;min-height:120px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}
+.f{font:600 13px "Azeret Mono",monospace;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;border-radius:0}
+.f.on{background:var(--ink);color:var(--paper)}
+.f:focus-visible{outline:3px solid var(--line24);outline-offset:2px}
+.tablewrap{overflow-x:auto;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);-webkit-overflow-scrolling:touch}
+.tablewrap:focus-visible{outline:3px solid var(--line24)}
+.ladder{width:100%;border-collapse:collapse;font-size:16px;min-width:760px}
+.ladder th,.ladder td{padding:7px 10px;text-align:left;vertical-align:middle;border-bottom:1px solid rgba(43,34,25,.14)}
+.ladder thead th{font:600 11px "Azeret Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--ink2);background:var(--paper2);position:relative}
+.ladder tbody th{font-family:"Fraunces",serif;font-weight:600;white-space:nowrap}
+.ladder .hrs{font:600 14px "Azeret Mono",monospace;white-space:nowrap}
+.ladder .mode{font-size:14px;white-space:nowrap;color:var(--ink2)}
+.ladder .how{font-size:16px;color:var(--ink2)}
+.barh{width:34%;min-width:220px}
+.barh .h24{position:absolute;left:calc(10px + (100% - 20px)/2);transform:translateX(-50%);color:var(--line24)}
+.barh .h48{position:absolute;right:10px}
+.barc{position:relative;width:34%;min-width:220px}
+.bar{display:block;height:14px;background:var(--ink)}
+tr.b1 .bar{background:var(--b1);box-shadow:inset 0 0 0 1px rgba(43,34,25,.35)}
+tr.b2 .bar{background:var(--b2);box-shadow:inset 0 0 0 1px rgba(43,34,25,.35)}
+tr.b3 .bar{background:var(--b3);box-shadow:inset 0 0 0 1px rgba(43,34,25,.35)}
+tr.b4 .bar{background:var(--b4);box-shadow:inset 0 0 0 1px rgba(43,34,25,.35)}
+tr.b5 .bar{background:repeating-linear-gradient(45deg,var(--b5) 0 5px,#c9b08e 5px 10px)}
+.m24{position:absolute;top:0;bottom:0;left:calc(10px + (100% - 20px)/2);border-left:2px solid var(--line24)}
+.mk{display:inline-block;width:9px;height:9px;background:var(--ink);margin-right:7px;vertical-align:1px}
+.mk-train{border-radius:50%} .mk-train-sea{transform:rotate(45deg)}
+.mk-air{width:0;height:0;background:none;border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:9px solid var(--ink)}
+.mk-beyond{border-radius:50%;background:transparent;border:2px solid var(--ink)}
+tr.hide,.card.hide{display:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+.card{background:#fbf6e8;border:1.5px solid var(--ink);padding:0 18px 16px;position:relative;font-size:17px}
+.card header{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;column-gap:10px;padding:14px 0 10px;border-bottom:1px dashed var(--rule);margin-bottom:12px}
+.card .cmode{grid-column:1;font:600 11px "Azeret Mono",monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--ink2);margin:0}
+.card h3{grid-column:1}
+.card .ctime{grid-column:2;grid-row:1/3;align-self:center;text-align:right;margin:0;font:400 12px "Azeret Mono",monospace;color:var(--ink2)}
+.card .ctime span{display:block;font:600 20px "Azeret Mono",monospace;color:var(--ink)}
+.card::before{content:"";position:absolute;left:-1.5px;right:-1.5px;top:-1.5px;height:7px}
+.card.b1::before{background:var(--b1)} .card.b2::before{background:var(--b2)} .card.b3::before{background:var(--b3)} .card.b4::before{background:var(--b4)}
+.legs{display:flex;height:16px;border:1px solid var(--ink);margin-bottom:8px}
+.leg{display:block;min-width:3px;border-right:1px solid var(--paper)}
+.leg:last-child{border-right:0}
+.leg-rail{background:var(--rail)} .leg-sea{background:var(--sea)} .leg-air{background:var(--air)} .leg-wait{background:var(--wait)}
+.leg-sleep{background:repeating-linear-gradient(135deg,var(--sleep) 0 3px,#56648a 3px 6px)}
+.leglist{list-style:none;padding:0;margin:0 0 12px;font:400 12.5px/1.5 "Azeret Mono",monospace;color:var(--ink2)}
+.leglist li{display:flex;align-items:center;gap:7px}
+.lk{display:inline-block;width:12px;height:8px;flex:none}
+.beyond{background:var(--b5);color:#1e1710;padding:36px 20px;border-top:3px double var(--ink);border-bottom:3px double var(--ink)}
+.beyond .note{color:#2e2316}
+.beyond a.ref{color:#1c2f4d}
+.beyondlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px 28px;margin:20px 0}
+.beyondlist div{border-top:1.5px solid #1e1710;padding-top:10px}
+.beyondlist dt{font:600 21px "Fraunces",serif;margin-bottom:4px}
+.beyondlist dd{margin:0;font-size:17px}
+.sources ol{font-size:16px;line-height:1.45;padding-left:2.2em;columns:2 340px;column-gap:36px}
+.sources li{margin-bottom:8px;break-inside:avoid}
+.sources li:target{background:var(--b2)}
+.sources .pub{color:var(--ink2);font-style:italic}
+.sources a{word-break:break-word}
+.foot{background:var(--ink);color:var(--paper);padding:26px 0;font-size:16px;margin-top:48px}
+.foot a{color:var(--b2);display:inline-block;padding:10px 0}
+.foot p{margin:.2em 0}
+@media (max-width:860px){
+  .herogrid,.galtongrid{grid-template-columns:1fr}
+  .hero{padding-top:26px}
+}
+@media (max-width:600px){
+  body{font-size:17.5px}
+  .wrap{padding:0 16px}
+  .galton,.beyond{padding:28px 16px}
+  .cards{grid-template-columns:1fr}
+  .card{font-size:16.5px}
+  .dial .dl{font-size:16px}
+  .ladder .mode,.ladder .hrs{font-size:16px}
+  .tablewrap{overflow:visible}
+  .ladder{min-width:0;display:block}
+  .ladder thead{display:none}
+  .ladder tbody{display:block}
+  .ladder tr{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:12px 0;border-bottom:1px solid rgba(43,34,25,.18)}
+  .ladder tr.hide{display:none}
+  .ladder th,.ladder td{padding:0;border:0}
+  .ladder tbody th{grid-column:1;font-size:19px}
+  .ladder .hrs{grid-column:2;grid-row:1;text-align:right}
+  .ladder .barc{grid-column:1/3;width:auto;min-width:0;height:14px;margin:4px 0}
+  .ladder .m24{left:50%}
+  .ladder .mode{grid-column:1/3}
+  .ladder .how{grid-column:1/3}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+</style>
+</head>
+<body>
+<div class="strip"><div class="wrap"><a href="/daily/">← Daily</a><span>No. 045 · Tuesday 1 December 2026</span></div></div>
+
+<header class="hero">
+  <div class="wrap herogrid">
+    <div class="herotext">
+      <p class="kicker">An isochronic passage chart for 2026</p>
+      <h1>How Far Can You Get in 24 Hours?</h1>
+      <p class="dek">Leave London at any hour and the clock starts: a time map of where one day of trains, ferries and flights will take you, and the inhabited places it never will.</p>
+      <p class="byline">Starting point: London. Clock: elapsed hours, with time zones taken out.</p>
+    </div>
+    <figure class="dialfig">
+      <svg class="dial" viewBox="0 0 704 704" role="img" aria-labelledby="dialT dialD">
+<title id="dialT">Time map from London</title>
+<desc id="dialD">Each destination sits on its compass bearing from London, at a distance set by the elapsed hours of the fastest documented journey. Rings mark 6, 12, 24, 36 and 48 hours. The full list is in the table below.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" class="hatch"/></pattern></defs>
+<circle cx="352" cy="352" r="312" class="b5f"/>
+<circle cx="352" cy="352" r="312" fill="url(#hatch)"/>
+<circle cx="352" cy="352" r="270.0" class="b4f"/>
+<circle cx="352" cy="352" r="233.8" class="b3f"/>
+<circle cx="352" cy="352" r="190.9" class="b2f"/>
+<circle cx="352" cy="352" r="135.0" class="b1f"/>
+<circle cx="352" cy="352" r="95.5" class="ring"/>
+<text x="258.0" y="332.4" text-anchor="middle" class="rl">6 h</text>
+<circle cx="352" cy="352" r="135.0" class="ring"/>
+<text x="219.1" y="325.6" text-anchor="middle" class="rl">12 h</text>
+<circle cx="352" cy="352" r="190.9" class="ring ring24"/>
+<text x="164.0" y="315.8" text-anchor="middle" class="rl">24 h</text>
+<circle cx="352" cy="352" r="233.8" class="ring"/>
+<text x="121.7" y="308.4" text-anchor="middle" class="rl">36 h</text>
+<circle cx="352" cy="352" r="270.0" class="ring"/>
+<text x="86.1" y="302.1" text-anchor="middle" class="rl">48 h</text>
+<line x1="352.0" y1="40.0" x2="352.0" y2="30.0" class="tick"/>
+<text x="352.0" y="25.0" class="cmp" text-anchor="middle">N</text>
+<line x1="664.0" y1="352.0" x2="674.0" y2="352.0" class="tick"/>
+<text x="684.0" y="357.0" class="cmp" text-anchor="middle">E</text>
+<line x1="352.0" y1="664.0" x2="352.0" y2="674.0" class="tick"/>
+<text x="352.0" y="689.0" class="cmp" text-anchor="middle">S</text>
+<line x1="40.0" y1="352.0" x2="30.0" y2="352.0" class="tick"/>
+<text x="20.0" y="357.0" class="cmp" text-anchor="middle">W</text>
+<line x1="508.0" y1="81.8" x2="511.0" y2="76.6" class="tick"/>
+<line x1="622.2" y1="196.0" x2="627.4" y2="193.0" class="tick"/>
+<line x1="622.2" y1="508.0" x2="627.4" y2="511.0" class="tick"/>
+<line x1="508.0" y1="622.2" x2="511.0" y2="627.4" class="tick"/>
+<line x1="196.0" y1="622.2" x2="193.0" y2="627.4" class="tick"/>
+<line x1="81.8" y1="508.0" x2="76.6" y2="511.0" class="tick"/>
+<line x1="81.8" y1="196.0" x2="76.6" y2="193.0" class="tick"/>
+<line x1="196.0" y1="81.8" x2="193.0" y2="76.6" class="tick"/>
+<text x="352" y="58" class="beyondlbl" text-anchor="middle">BEYOND TWO DAYS</text>
+<g class="dest" data-mode="Train"><circle cx="406.0" cy="362.9" r="4.2" class="pt"/><text x="412.0" y="354.9" text-anchor="start" class="dl">Brussels</text></g>
+<g class="dest" data-mode="Train"><circle cx="382.9" cy="401.6" r="4.2" class="pt"/><text x="388.9" y="413.6" text-anchor="start" class="dl">Paris</text></g>
+<g class="dest" data-mode="Train"><circle cx="425.1" cy="328.9" r="4.2" class="pt"/><text x="419.1" y="319.9" text-anchor="end" class="dl">Amsterdam</text></g>
+<g class="dest" data-mode="Train"><circle cx="247.9" cy="389.8" r="4.2" class="pt"/><text x="239.9" y="393.8" text-anchor="end" class="dl">Penzance</text></g>
+<g class="dest" data-mode="Train + sea"><rect x="248.8" y="293.8" width="8" height="8" class="pt" transform="rotate(45 252.8 297.8)"/><text x="244.8" y="295.8" text-anchor="end" class="dl">Dublin</text></g>
+<g class="dest" data-mode="Train"><circle cx="473.8" cy="325.6" r="4.2" class="pt"/><text x="481.8" y="321.6" text-anchor="start" class="dl">Berlin</text></g>
+<g class="dest" data-mode="Train"><circle cx="328.5" cy="227.4" r="4.2" class="pt"/><text x="332.5" y="218.4" text-anchor="start" class="dl">Aberdeen</text></g>
+<g class="dest" data-mode="Train"><circle cx="373.9" cy="479.8" r="4.2" class="pt"/><text x="381.9" y="485.8" text-anchor="start" class="dl">Barcelona</text></g>
+<g class="dest" data-mode="Train"><circle cx="306.7" cy="227.8" r="4.2" class="pt"/><text x="306.7" y="244.8" text-anchor="middle" class="dl">Inverness</text></g>
+<g class="dest" data-mode="Train + sea"><rect x="252.0" y="255.8" width="8" height="8" class="pt" transform="rotate(45 256.0 259.8)"/><text x="248.0" y="263.8" text-anchor="end" class="dl">Belfast</text></g>
+<g class="dest" data-mode="Train"><circle cx="289.3" cy="227.8" r="4.2" class="pt"/><text x="281.3" y="231.8" text-anchor="end" class="dl">Fort William</text></g>
+<g class="dest" data-mode="Train"><circle cx="492.8" cy="378.8" r="4.2" class="pt"/><text x="484.8" y="391.8" text-anchor="end" class="dl">Vienna</text></g>
+<g class="dest" data-mode="Train"><circle cx="462.4" cy="447.7" r="4.2" class="pt"/><text x="454.4" y="457.7" text-anchor="end" class="dl">Florence</text></g>
+<g class="dest" data-mode="Train"><circle cx="481.8" cy="431.6" r="4.2" class="pt"/><text x="489.8" y="433.6" text-anchor="start" class="dl">Venice</text></g>
+<g class="dest" data-mode="Air"><path d="M230.1 433.4 L235.1 442.4 L225.1 442.4Z" class="pt"/><text x="222.1" y="442.9" text-anchor="end" class="dl">Santiago</text></g>
+<g class="dest" data-mode="Train"><circle cx="465.5" cy="458.6" r="4.2" class="pt"/><text x="473.5" y="468.6" text-anchor="start" class="dl">Rome</text></g>
+<g class="dest" data-mode="Air"><path d="M514.8 354.7 L519.8 363.7 L509.8 363.7Z" class="pt"/><text x="508.8" y="352.2" text-anchor="end" class="dl">Perth</text></g>
+<g class="dest" data-mode="Train"><circle cx="529.6" cy="361.6" r="4.2" class="pt"/><text x="535.6" y="376.6" text-anchor="start" class="dl">Prague</text></g>
+<g class="dest" data-mode="Air"><path d="M510.2 257.8 L515.2 266.8 L505.2 266.8Z" class="pt"/><text x="518.2" y="275.3" text-anchor="start" class="dl">Sydney</text></g>
+<g class="dest" data-mode="Train"><circle cx="531.7" cy="384.9" r="4.2" class="pt"/><text x="539.7" y="392.9" text-anchor="start" class="dl">Budapest</text></g>
+<g class="dest" data-mode="Train"><circle cx="507.7" cy="247.0" r="4.2" class="pt"/><text x="515.7" y="244.0" text-anchor="start" class="dl">Copenhagen</text></g>
+<g class="dest" data-mode="Train + sea"><rect x="337.3" y="167.6" width="8" height="8" class="pt" transform="rotate(45 341.3 171.6)"/><text x="349.3" y="169.6" text-anchor="start" class="dl">Lerwick</text></g>
+<g class="dest" data-mode="Train + sea"><rect x="307.8" y="164.4" width="8" height="8" class="pt" transform="rotate(45 311.8 168.4)"/><text x="303.8" y="166.4" text-anchor="end" class="dl">Stromness</text></g>
+<g class="dest" data-mode="Air"><path d="M404.1 163.5 L409.1 172.5 L399.1 172.5Z" class="pt"/><text x="412.1" y="171.0" text-anchor="start" class="dl">Auckland</text></g>
+<g class="dest" data-mode="Train"><circle cx="543.0" cy="313.2" r="4.2" class="pt"/><text x="551.0" y="307.2" text-anchor="start" class="dl">Warsaw</text></g>
+<g class="dest" data-mode="Train"><circle cx="550.4" cy="347.3" r="4.2" class="pt"/><text x="558.4" y="351.3" text-anchor="start" class="dl">Kraków</text></g>
+<g class="dest" data-mode="Train"><circle cx="502.5" cy="204.6" r="4.2" class="pt"/><text x="510.5" y="202.6" text-anchor="start" class="dl">Stockholm</text></g>
+<g class="dest" data-mode="Train"><circle cx="234.5" cy="557.5" r="4.2" class="pt"/><text x="226.5" y="561.5" text-anchor="end" class="dl">Lisbon</text></g>
+<g class="dest" data-mode="Train"><circle cx="477.9" cy="148.2" r="4.2" class="pt"/><text x="471.9" y="140.2" text-anchor="end" class="dl">Oslo</text></g>
+<g class="dest" data-mode="Train + sea"><rect x="270.6" y="606.7" width="8" height="8" class="pt" transform="rotate(45 274.6 610.7)"/><text x="266.6" y="620.7" text-anchor="end" class="dl">Tangier</text></g>
+<g class="dest" data-mode="Beyond"><circle cx="452.9" cy="74.8" r="3.6" class="pt hollow"/><text x="444.9" y="78.8" text-anchor="end" class="dl bl">Narvik</text></g>
+<g class="dest" data-mode="Beyond"><circle cx="322.2" cy="645.5" r="3.6" class="pt hollow"/><text x="330.2" y="658.5" text-anchor="start" class="dl bl">St Helena</text></g>
+<g class="dest" data-mode="Beyond"><circle cx="67.6" cy="273.5" r="3.6" class="pt hollow"/><text x="67.6" y="264.5" text-anchor="middle" class="dl bl">Pitcairn</text></g>
+<g class="dest" data-mode="Beyond"><circle cx="302.3" cy="642.8" r="3.6" class="pt hollow"/><text x="294.3" y="655.8" text-anchor="end" class="dl bl">Tristan da Cunha</text></g>
+<g class="dest" data-mode="Beyond"><circle cx="459.5" cy="77.3" r="3.6" class="pt hollow"/><text x="467.5" y="81.3" text-anchor="start" class="dl bl">Antipodes Is.</text></g>
+<circle cx="352" cy="352" r="6" class="ctr"/><text x="352" y="372" text-anchor="middle" class="ctrl">LONDON</text>
+</svg>
+      <figcaption><span class="key"><i class="k-train"></i>Train</span><span class="key"><i class="k-sea"></i>Train and sea</span><span class="key"><i class="k-air"></i>Air</span><span class="key"><i class="k-beyond"></i>Beyond two days</span><br>Distance from the centre is time, not kilometres. Direction is the bearing a great-circle route sets off on from London, which is why Auckland, whose shortest route sets off north-north-east, sits near the top. The scale is compressed so the crowded first twelve hours stay legible.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+<section class="wrap prose">
+  <p class="lede">From London, Sydney is closer than Stockholm. On 2024 schedules, a passenger who boarded a one-stop flight at Gatwick could be in Sydney in about 21 h 40 <a class="ref" href="#s37" aria-label="Source 37">37</a>. A passenger who takes the fastest documented train to Stockholm, catching a night train in Berlin, arrives about 29 hours after leaving St Pancras; in the months that sleeper does not run, it takes about 35 <a class="ref" href="#s4" aria-label="Source 4">4</a><a class="ref" href="#s31" aria-label="Source 31">31</a><a class="ref" href="#s13" aria-label="Source 13">13</a>. Distance on a map and distance in time have very little to do with each other, and the gap between them is the subject of this chart.</p>
+
+  <p>The question is a simple one. Leave London now, using only scheduled public transport, and where can you be in 24 hours? The answer splits into two maps. By air, almost every city on Earth falls inside the line. On the ground and at sea, the line runs through Copenhagen, Budapest and the Northern Isles of Scotland, and the places just beyond it are more surprising than the places inside.</p>
+
+  <p>The times here are elapsed hours from departure to arrival, taken from published timetables, with the hour's difference between London and the continent removed: a train that leaves London at 09:00 and arrives in Berlin at 22:00 local time has taken 12 hours, not 13. Rail times come mostly from The Man in Seat 61, Mark Smith's long-running guide, whose pages had been updated for the timetable that runs from 13 December 2026 <a class="ref" href="#s5" aria-label="Source 5">5</a><a class="ref" href="#s6" aria-label="Source 6">6</a><a class="ref" href="#s13" aria-label="Source 13">13</a>. Fares are left out deliberately: they change by the day and by the hour, and an indicative fare published today would be wrong by spring.</p>
+</section>
+
+<section class="wrap galton" aria-labelledby="galtonH">
+  <div class="galtongrid">
+    <figure class="galtonfig">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Isochronic_Passage_Chart_Francis_Galton_1881.jpg/960px-Isochronic_Passage_Chart_Francis_Galton_1881.jpg" alt="Francis Galton's 1881 Isochronic Passage Chart: a world map coloured in bands showing how many days it took to travel from London." loading="lazy" width="960" height="590">
+      <figcaption>Francis Galton, <i>Isochronic Passage Chart for Travellers</i>, 1881. Public domain, via <a href="https://commons.wikimedia.org/wiki/File:Isochronic_Passage_Chart_Francis_Galton_1881.jpg">Wikimedia Commons</a> <a class="ref" href="#s51" aria-label="Source 51">51</a>.</figcaption>
+    </figure>
+    <div class="prose">
+      <h2 id="galtonH">The chart that started it</h2>
+      <p>In 1881 the polymath Francis Galton published a world map coloured not by country but by travel time. His <i>Isochronic Passage Chart</i>, described in a short paper in the Proceedings of the Royal Geographical Society, showed how many days it took to reach any point on the globe from London <a class="ref" href="#s50" aria-label="Source 50">50</a>. He built it from steamer timetables and Post Office information, assuming a traveller who chose a favourable season and arranged things in advance <a class="ref" href="#s48" aria-label="Source 48">48</a>.</p>
+      <p>The colours ran in ten-day bands, from under ten days, which covered most of Europe, to more than forty days for the remotest interiors <a class="ref" href="#s48" aria-label="Source 48">48</a><a class="ref" href="#s49" aria-label="Source 49">49</a>. Galton's unit was the day. On today's chart the unit is the hour, and the colours on this page borrow his idea: the same graded bands, twelve hours wide instead of ten days.</p>
+      <p>The idea has a modern descendant. Chronotrains, an interactive map made by the French software engineer Benjamin Tran Dinh and published in July 2022, shows everywhere in Europe that can be reached from a given station within five hours by train <a class="ref" href="#s32" aria-label="Source 32">32</a><a class="ref" href="#s33" aria-label="Source 33">33</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="tableH">
+  <div class="prose"><h2 id="tableH">The table: thirty-five destinations against the clock</h2>
+  <p>Every journey below is the fastest documented by the sources cited, from a London departure. The red line marks 24 hours. Filter by mode; tap a source number to see where a time comes from.</p></div>
+  <div class="filters" role="group" aria-label="Filter destinations by mode">
+    <button type="button" class="f on" data-f="all" aria-pressed="true">All</button>
+    <button type="button" class="f" data-f="Train" aria-pressed="false">Train</button>
+    <button type="button" class="f" data-f="Train + sea" aria-pressed="false">Train + sea</button>
+    <button type="button" class="f" data-f="Air" aria-pressed="false">Air</button>
+    <button type="button" class="f" data-f="Beyond" aria-pressed="false">Beyond</button>
+  </div>
+  <div class="tablewrap" tabindex="0" role="region" aria-label="Destinations by elapsed time">
+    <table class="ladder">
+      <thead><tr><th scope="col">Destination</th><th scope="col">Mode</th><th scope="col">Elapsed</th><th scope="col" class="barh">0 h <span class="h24">24 h</span><span class="h48">48 h</span></th><th scope="col">How</th></tr></thead>
+      <tbody>
+<tr data-mode="Train" class="b1"><th scope="row">Brussels</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">c. 2 h</td><td class="barc"><span class="bar" style="width:4.2%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Eurostar, about 2 h <a class="ref" href="#s1" aria-label="Source 1">1</a></td></tr>
+<tr data-mode="Train" class="b1"><th scope="row">Paris</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">2 h 15</td><td class="barc"><span class="bar" style="width:4.7%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Eurostar, about 2 h 15 <a class="ref" href="#s1" aria-label="Source 1">1</a></td></tr>
+<tr data-mode="Train" class="b1"><th scope="row">Amsterdam</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">3 h 52</td><td class="barc"><span class="bar" style="width:8.1%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Eurostar direct, about 3 h 50 <a class="ref" href="#s3" aria-label="Source 3">3</a></td></tr>
+<tr data-mode="Train" class="b1"><th scope="row">Penzance</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">8 h 05</td><td class="barc"><span class="bar" style="width:16.8%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Night Riviera sleeper <a class="ref" href="#s21" aria-label="Source 21">21</a></td></tr>
+<tr data-mode="Train + sea" class="b1"><th scope="row">Dublin</th><td class="mode"><span class="mk mk-train-sea" aria-hidden="true"></span>Train + sea</td><td class="hrs">8 h 25</td><td class="barc"><span class="bar" style="width:17.5%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Train to Holyhead, then ship <a class="ref" href="#s17" aria-label="Source 17">17</a><a class="ref" href="#s18" aria-label="Source 18">18</a></td></tr>
+<tr data-mode="Train" class="b1"><th scope="row">Berlin</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">10 h 14</td><td class="barc"><span class="bar" style="width:21.3%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Via Brussels and Cologne <a class="ref" href="#s4" aria-label="Source 4">4</a></td></tr>
+<tr data-mode="Train" class="b1"><th scope="row">Aberdeen</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">10 h 35</td><td class="barc"><span class="bar" style="width:22.0%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Caledonian Sleeper <a class="ref" href="#s20" aria-label="Source 20">20</a></td></tr>
+<tr data-mode="Train" class="b1"><th scope="row">Barcelona</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">11 h 04</td><td class="barc"><span class="bar" style="width:23.1%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Via Paris, direct TGV <a class="ref" href="#s5" aria-label="Source 5">5</a></td></tr>
+<tr data-mode="Train" class="b1"><th scope="row">Inverness</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">11 h 30</td><td class="barc"><span class="bar" style="width:24.0%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Caledonian Sleeper <a class="ref" href="#s20" aria-label="Source 20">20</a></td></tr>
+<tr data-mode="Train + sea" class="b1"><th scope="row">Belfast</th><td class="mode"><span class="mk mk-train-sea" aria-hidden="true"></span>Train + sea</td><td class="hrs">11 h 40</td><td class="barc"><span class="bar" style="width:24.3%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Saturday train and ship via Cairnryan; 12 h 14 on weekdays <a class="ref" href="#s19" aria-label="Source 19">19</a></td></tr>
+<tr data-mode="Train" class="b2"><th scope="row">Fort William</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">12 h 45</td><td class="barc"><span class="bar" style="width:26.6%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Caledonian Sleeper <a class="ref" href="#s20" aria-label="Source 20">20</a></td></tr>
+<tr data-mode="Train" class="b2"><th scope="row">Vienna</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">13 h 32</td><td class="barc"><span class="bar" style="width:28.2%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">By day via Germany, weekdays from 19 Dec 2026 <a class="ref" href="#s7" aria-label="Source 7">7</a></td></tr>
+<tr data-mode="Train" class="b2"><th scope="row">Florence</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">14 h 03</td><td class="barc"><span class="bar" style="width:29.3%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Via Paris and Turin <a class="ref" href="#s6" aria-label="Source 6">6</a></td></tr>
+<tr data-mode="Air" class="b2"><th scope="row">Santiago</th><td class="mode"><span class="mk mk-air" aria-hidden="true"></span>Air</td><td class="hrs">c. 14¾ h</td><td class="barc"><span class="bar" style="width:30.7%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">British Airways nonstop <a class="ref" href="#s36" aria-label="Source 36">36</a><a class="ref" href="#s34" aria-label="Source 34">34</a></td></tr>
+<tr data-mode="Train" class="b2"><th scope="row">Venice</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">15 h 16</td><td class="barc"><span class="bar" style="width:31.8%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Via Paris and Turin <a class="ref" href="#s6" aria-label="Source 6">6</a></td></tr>
+<tr data-mode="Train" class="b2"><th scope="row">Rome</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">15 h 58</td><td class="barc"><span class="bar" style="width:33.3%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Via Paris and Turin <a class="ref" href="#s6" aria-label="Source 6">6</a></td></tr>
+<tr data-mode="Air" class="b2"><th scope="row">Perth</th><td class="mode"><span class="mk mk-air" aria-hidden="true"></span>Air</td><td class="hrs">c. 17–18 h</td><td class="barc"><span class="bar" style="width:36.5%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Qantas nonstop <a class="ref" href="#s34" aria-label="Source 34">34</a><a class="ref" href="#s35" aria-label="Source 35">35</a></td></tr>
+<tr data-mode="Train" class="b2"><th scope="row">Prague</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">20 h 50</td><td class="barc"><span class="bar" style="width:43.4%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">European Sleeper from Brussels <a class="ref" href="#s8" aria-label="Source 8">8</a><a class="ref" href="#s9" aria-label="Source 9">9</a></td></tr>
+<tr data-mode="Train + sea" class="b2"><th scope="row">Lerwick</th><td class="mode"><span class="mk mk-train-sea" aria-hidden="true"></span>Train + sea</td><td class="hrs">c. 21½ h</td><td class="barc"><span class="bar" style="width:44.8%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Morning train to Aberdeen, overnight ship on direct-sailing days <a class="ref" href="#s55" aria-label="Source 55">55</a><a class="ref" href="#s23" aria-label="Source 23">23</a><a class="ref" href="#s24" aria-label="Source 24">24</a></td></tr>
+<tr data-mode="Air" class="b2"><th scope="row">Sydney</th><td class="mode"><span class="mk mk-air" aria-hidden="true"></span>Air</td><td class="hrs">21 h 40</td><td class="barc"><span class="bar" style="width:45.1%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">One stop via Singapore (2024 schedule) <a class="ref" href="#s37" aria-label="Source 37">37</a></td></tr>
+<tr data-mode="Train" class="b2"><th scope="row">Budapest</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">21 h 58</td><td class="barc"><span class="bar" style="width:45.8%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Paris, Stuttgart, then sleeper <a class="ref" href="#s10" aria-label="Source 10">10</a></td></tr>
+<tr data-mode="Train" class="b2"><th scope="row">Copenhagen</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">23 h 13</td><td class="barc"><span class="bar" style="width:48.4%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">With a night in Brussels <a class="ref" href="#s11" aria-label="Source 11">11</a></td></tr>
+<tr data-mode="Train + sea" class="b2"><th scope="row">Stromness</th><td class="mode"><span class="mk mk-train-sea" aria-hidden="true"></span>Train + sea</td><td class="hrs">23 h 15</td><td class="barc"><span class="bar" style="width:48.4%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Sleeper, train to Thurso, ship <a class="ref" href="#s22" aria-label="Source 22">22</a><a class="ref" href="#s23" aria-label="Source 23">23</a><a class="ref" href="#s20" aria-label="Source 20">20</a></td></tr>
+<tr data-mode="Air" class="b2"><th scope="row">Auckland</th><td class="mode"><span class="mk mk-air" aria-hidden="true"></span>Air</td><td class="hrs">c. 24 h</td><td class="barc"><span class="bar" style="width:49.6%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">One stop, tightest connection <a class="ref" href="#s38" aria-label="Source 38">38</a></td></tr>
+<tr data-mode="Train" class="b3"><th scope="row">Warsaw</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">25 h 01</td><td class="barc"><span class="bar" style="width:52.1%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Brussels–Berlin sleeper <a class="ref" href="#s12" aria-label="Source 12">12</a></td></tr>
+<tr data-mode="Train" class="b3"><th scope="row">Kraków</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">25 h 56</td><td class="barc"><span class="bar" style="width:54.0%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Brussels–Berlin sleeper <a class="ref" href="#s12" aria-label="Source 12">12</a></td></tr>
+<tr data-mode="Train" class="b3"><th scope="row">Stockholm</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">29 h 13</td><td class="barc"><span class="bar" style="width:60.9%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Berlin night train (pauses Jan to Easter); 35 h 16 by day with a night in Hamburg <a class="ref" href="#s4" aria-label="Source 4">4</a><a class="ref" href="#s31" aria-label="Source 31">31</a><a class="ref" href="#s13" aria-label="Source 13">13</a></td></tr>
+<tr data-mode="Train" class="b4"><th scope="row">Lisbon</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">36 h 54</td><td class="barc"><span class="bar" style="width:76.9%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">With a night in Barcelona <a class="ref" href="#s15" aria-label="Source 15">15</a></td></tr>
+<tr data-mode="Train" class="b4"><th scope="row">Oslo</th><td class="mode"><span class="mk mk-train" aria-hidden="true"></span>Train</td><td class="hrs">37 h 46</td><td class="barc"><span class="bar" style="width:78.7%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Night in Hamburg, via Gothenburg <a class="ref" href="#s14" aria-label="Source 14">14</a></td></tr>
+<tr data-mode="Train + sea" class="b4"><th scope="row">Tangier</th><td class="mode"><span class="mk mk-train-sea" aria-hidden="true"></span>Train + sea</td><td class="hrs">c. 2 days</td><td class="barc"><span class="bar" style="width:100.0%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">Two nights on the way <a class="ref" href="#s16" aria-label="Source 16">16</a></td></tr>
+<tr data-mode="Beyond" class="b5"><th scope="row">Narvik</th><td class="mode"><span class="mk mk-beyond" aria-hidden="true"></span>Beyond</td><td class="hrs">&gt; 48 h</td><td class="barc"><span class="bar" style="width:100%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">two to three days by train; see below</td></tr>
+<tr data-mode="Beyond" class="b5"><th scope="row">St Helena</th><td class="mode"><span class="mk mk-beyond" aria-hidden="true"></span>Beyond</td><td class="hrs">&gt; 48 h</td><td class="barc"><span class="bar" style="width:100%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">weekly flight; see below</td></tr>
+<tr data-mode="Beyond" class="b5"><th scope="row">Pitcairn</th><td class="mode"><span class="mk mk-beyond" aria-hidden="true"></span>Beyond</td><td class="hrs">&gt; 48 h</td><td class="barc"><span class="bar" style="width:100%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">flight, then 32 h by ship; see below</td></tr>
+<tr data-mode="Beyond" class="b5"><th scope="row">Tristan da Cunha</th><td class="mode"><span class="mk mk-beyond" aria-hidden="true"></span>Beyond</td><td class="hrs">&gt; 48 h</td><td class="barc"><span class="bar" style="width:100%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">a week at sea; see below</td></tr>
+<tr data-mode="Beyond" class="b5"><th scope="row">Antipodes Is.</th><td class="mode"><span class="mk mk-beyond" aria-hidden="true"></span>Beyond</td><td class="hrs">&gt; 48 h</td><td class="barc"><span class="bar" style="width:100%"></span><span class="m24" aria-hidden="true"></span></td><td class="how">permit and private boat; see below</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Elapsed times are worked out from the departure and arrival times the sources list, with the time difference removed. Times marked c. are approximate because the sources give a range or a rounded figure.</p>
+</section>
+
+<section class="wrap prose" aria-labelledby="trainH">
+  <h2 id="trainH">The ground map: where the line falls</h2>
+  <p>The first ring is the Eurostar ring. Brussels is about two hours from St Pancras, Paris about 2 h 15, and Amsterdam, on the direct service, about 3 h 50 <a class="ref" href="#s1" aria-label="Source 1">1</a><a class="ref" href="#s2" aria-label="Source 2">2</a><a class="ref" href="#s3" aria-label="Source 3">3</a>. The 50 km tunnel under the Channel, 38 km of it beneath the sea, has carried Eurostar trains since November 1994 <a class="ref" href="#s28" aria-label="Source 28">28</a>. Inside twelve hours the train reaches Berlin, Barcelona, Aberdeen and Inverness. That last pair needs a sleeper: the Caledonian Sleeper leaves Euston at 21:15 from Monday to Thursday and reaches Aberdeen at 07:50 and Inverness at 08:45 <a class="ref" href="#s20" aria-label="Source 20">20</a>.</p>
+  <p>Between twelve and twenty-four hours, the map fills with the cities of a long day or a single night: Vienna by day in about 13 h 30 (on weekdays, once trackwork at Passau ends on 18 December 2026), Florence, Venice and Rome by an unbroken chain of fast trains, then Prague and Budapest by sleeper <a class="ref" href="#s6" aria-label="Source 6">6</a><a class="ref" href="#s7" aria-label="Source 7">7</a><a class="ref" href="#s8" aria-label="Source 8">8</a><a class="ref" href="#s10" aria-label="Source 10">10</a>. The changes are where the time goes. Seat 61 advises allowing at least an hour to cross Paris from the Gare du Nord to the Gare de Lyon <a class="ref" href="#s26" aria-label="Source 26">26</a>, and Eurostar's own advice stops at telling passengers to leave enough time <a class="ref" href="#s27" aria-label="Source 27">27</a>.</p>
+  <p>The night-train network that would stretch this ring further has shrunk. ÖBB's Nightjet services from Paris to Vienna and Berlin ended at the December 2025 timetable change after the French government withdrew its subsidy <a class="ref" href="#s29" aria-label="Source 29">29</a>. What remains from the Channel ports is a handful of departures from Brussels and Amsterdam, several of them running only three nights a week <a class="ref" href="#s8" aria-label="Source 8">8</a><a class="ref" href="#s10" aria-label="Source 10">10</a><a class="ref" href="#s53" aria-label="Source 53">53</a>. Engineering work also bends the map: the line between Berlin and Hanover is closed from October 2026 until the end of 2027, adding about 80 minutes to journeys that use it <a class="ref" href="#s30" aria-label="Source 30">30</a>.</p>
+  <p>Shetland just makes it. LNER's direct trains take about 7 h 10 from King's Cross to Aberdeen and run between 10:00 and 16:00 on weekdays, and on days with a direct evening sailing the NorthLink ferry leaves Aberdeen at 19:00 and docks in Lerwick at 07:30, roughly 21 ½ hours after a 10:00 departure from London <a class="ref" href="#s55" aria-label="Source 55">55</a><a class="ref" href="#s23" aria-label="Source 23">23</a>. Just past 24 hours sit Warsaw and Kraków. Further out, the ground map gets slow quickly. Stockholm takes about 29 hours when the Berlin night train runs, Lisbon about 37 with a night in Barcelona, and Oslo nearly 38 <a class="ref" href="#s13" aria-label="Source 13">13</a><a class="ref" href="#s14" aria-label="Source 14">14</a><a class="ref" href="#s15" aria-label="Source 15">15</a><a class="ref" href="#s31" aria-label="Source 31">31</a>. Tangier, across the Strait of Gibraltar from Tarifa by a one-hour ferry, is a journey of two nights; Seat 61 calls a version with one night "just" possible <a class="ref" href="#s16" aria-label="Source 16">16</a>. Narvik, inside the Arctic Circle, is reached by a sleeper from Stockholm that leaves at 18:08 and arrives at 12:40 the next day <a class="ref" href="#s25" aria-label="Source 25">25</a>. Arriving in Stockholm on the Berlin night train leaves time to catch it, which puts Narvik a little over two days from London; without that train it is closer to three.</p>
+</section>
+
+<section class="wrap" aria-labelledby="cardsH">
+  <div class="prose"><h2 id="cardsH">Twelve journeys, leg by leg</h2>
+  <p>Each bar is drawn to scale from the timetable times quoted. Green is rail, blue is sea, rose is air, buff is waiting or changing, and the hatched sections are nights, in a berth or a hotel.</p></div>
+  <div class="cards">
+<article class="card b1" data-mode="Train + sea" id="dublin">
+  <header><p class="cmode">Train + sea</p><h3>Dublin</h3><p class="ctime"><span>8 h 25</span> elapsed</p></header>
+  <div class="legs" role="img" aria-label="Journey legs: Euston to Holyhead; Connect; Holyhead to Dublin"><span class="leg leg-rail" style="flex-grow:45.5" title="Euston to Holyhead"></span><span class="leg leg-wait" style="flex-grow:15.8" title="Connect"></span><span class="leg leg-sea" style="flex-grow:38.6" title="Holyhead to Dublin"></span></div><ol class="leglist"><li><span class="lk leg-rail" aria-hidden="true"></span>Euston to Holyhead</li><li><span class="lk leg-wait" aria-hidden="true"></span>Connect</li><li><span class="lk leg-sea" aria-hidden="true"></span>Holyhead to Dublin</li></ol>
+  <p>The oldest way out of Britain still works: Seat 61&#x27;s morning train from Euston reaches Holyhead in under four hours, and the conventional ship across the Irish Sea takes about 3 h 15. Seat 61 lists a 09:00 departure reaching Dublin at 17:25. From spring to autumn a faster Irish Ferries boat cuts the crossing to about 2 h 15. In 2026 Seat 61 warned that with only one deep-water berth working at Holyhead, the normal sailing times might not apply, so check before travelling. <a class="ref" href="#s17" aria-label="Source 17">17</a><a class="ref" href="#s18" aria-label="Source 18">18</a></p>
+</article>
+<article class="card b1" data-mode="Train" id="barcelona">
+  <header><p class="cmode">Train</p><h3>Barcelona</h3><p class="ctime"><span>11 h 04</span> elapsed</p></header>
+  <div class="legs" role="img" aria-label="Journey legs: London to Paris; Cross Paris; Direct TGV to Barcelona"><span class="leg leg-rail" style="flex-grow:20.8" title="London to Paris"></span><span class="leg leg-wait" style="flex-grow:16.9" title="Cross Paris"></span><span class="leg leg-rail" style="flex-grow:62.3" title="Direct TGV to Barcelona"></span></div><ol class="leglist"><li><span class="lk leg-rail" aria-hidden="true"></span>London to Paris</li><li><span class="lk leg-wait" aria-hidden="true"></span>Cross Paris</li><li><span class="lk leg-rail" aria-hidden="true"></span>Direct TGV to Barcelona</li></ol>
+  <p>The 09:31 Eurostar leaves enough slack to cross Paris for the 14:42 direct TGV, and reaches Barcelona at 21:35 local time: about 11 hours in all, once the hour&#x27;s time difference is taken off. There are only two direct trains a day each way. Seat 61 suggests allowing at least an hour to get from the Gare du Nord to the Gare de Lyon. <a class="ref" href="#s5" aria-label="Source 5">5</a><a class="ref" href="#s26" aria-label="Source 26">26</a></p>
+</article>
+<article class="card b2" data-mode="Train" id="rome">
+  <header><p class="cmode">Train</p><h3>Rome</h3><p class="ctime"><span>15 h 58</span> elapsed</p></header>
+  <div class="legs" role="img" aria-label="Journey legs: London to Paris; Cross Paris; TGV to Turin, then change; Frecciarossa to Rome"><span class="leg leg-rail" style="flex-grow:14.6" title="London to Paris"></span><span class="leg leg-wait" style="flex-grow:15.2" title="Cross Paris"></span><span class="leg leg-rail" style="flex-grow:40.1" title="TGV to Turin, then change"></span><span class="leg leg-rail" style="flex-grow:30.2" title="Frecciarossa to Rome"></span></div><ol class="leglist"><li><span class="lk leg-rail" aria-hidden="true"></span>London to Paris</li><li><span class="lk leg-wait" aria-hidden="true"></span>Cross Paris</li><li><span class="lk leg-rail" aria-hidden="true"></span>TGV to Turin, then change</li><li><span class="lk leg-rail" aria-hidden="true"></span>Frecciarossa to Rome</li></ol>
+  <p>On most weekdays Rome is a same-day journey, just. The 07:01 Eurostar connects with the 12:46 TGV from Paris to Turin, where a 19:10 Frecciarossa runs down the high-speed line to Roma Termini, arriving at 23:59. Florence comes up at 22:04 and Venice at 23:17 on the same chain. <a class="ref" href="#s6" aria-label="Source 6">6</a></p>
+</article>
+<article class="card b2" data-mode="Train" id="prague">
+  <header><p class="cmode">Train</p><h3>Prague</h3><p class="ctime"><span>20 h 50</span> elapsed</p></header>
+  <div class="legs" role="img" aria-label="Journey legs: London to Brussels; Wait in Brussels; European Sleeper to Prague"><span class="leg leg-rail" style="flex-grow:9.3" title="London to Brussels"></span><span class="leg leg-wait" style="flex-grow:16.4" title="Wait in Brussels"></span><span class="leg leg-sleep" style="flex-grow:74.3" title="European Sleeper to Prague"></span></div><ol class="leglist"><li><span class="lk leg-rail" aria-hidden="true"></span>London to Brussels</li><li><span class="lk leg-wait" aria-hidden="true"></span>Wait in Brussels</li><li><span class="lk leg-sleep" aria-hidden="true"></span>European Sleeper to Prague</li></ol>
+  <p>The private operator European Sleeper runs a night train from Brussels through Amsterdam and Berlin to Dresden and Prague three nights a week. Seat 61 pairs it with the 13:01 Eurostar. The train leaves Brussels at 19:22, reaches Berlin at 06:07 and pulls into Prague at 10:51: about 20 h 50 after leaving St Pancras, most of it asleep. <a class="ref" href="#s8" aria-label="Source 8">8</a><a class="ref" href="#s9" aria-label="Source 9">9</a></p>
+</article>
+<article class="card b2" data-mode="Train" id="budapest">
+  <header><p class="cmode">Train</p><h3>Budapest</h3><p class="ctime"><span>21 h 58</span> elapsed</p></header>
+  <div class="legs" role="img" aria-label="Journey legs: London to Paris; Paris to Stuttgart, then the Kálmán Imre sleeper"><span class="leg leg-rail" style="flex-grow:10.5" title="London to Paris"></span><span class="leg leg-sleep" style="flex-grow:89.5" title="Paris to Stuttgart, then the Kálmán Imre sleeper"></span></div><ol class="leglist"><li><span class="lk leg-rail" aria-hidden="true"></span>London to Paris</li><li><span class="lk leg-sleep" aria-hidden="true"></span>Paris to Stuttgart, then the Kálmán Imre sleeper</li></ol>
+  <p>Seat 61&#x27;s fastest Budapest route goes the long way round: the 10:31 Eurostar to Paris, a train to Stuttgart, then the Kálmán Imre sleeper overnight to Budapest, arriving at 09:29. That is about 22 hours. The alternative via the Brussels Nightjet takes about 24 h 34, which is why claims that Budapest is ‘under a day’ from London depend on which train you pick. <a class="ref" href="#s10" aria-label="Source 10">10</a></p>
+</article>
+<article class="card b2" data-mode="Train" id="copenhagen">
+  <header><p class="cmode">Train</p><h3>Copenhagen</h3><p class="ctime"><span>23 h 13</span> elapsed</p></header>
+  <div class="legs" role="img" aria-label="Journey legs: London to Brussels; Hotel night in Brussels; Brussels to Copenhagen"><span class="leg leg-rail" style="flex-grow:8.3" title="London to Brussels"></span><span class="leg leg-sleep" style="flex-grow:34.0" title="Hotel night in Brussels"></span><span class="leg leg-rail" style="flex-grow:57.7" title="Brussels to Copenhagen"></span></div><ol class="leglist"><li><span class="lk leg-rail" aria-hidden="true"></span>London to Brussels</li><li><span class="lk leg-sleep" aria-hidden="true"></span>Hotel night in Brussels</li><li><span class="lk leg-rail" aria-hidden="true"></span>Brussels to Copenhagen</li></ol>
+  <p>Copenhagen shows how the 24-hour limit can be met in an odd way. Take the last Eurostar of the evening, at 19:34, sleep in a Brussels hotel, and catch the 06:23 that arrives in Copenhagen at 19:47. The clock reads just over 23 hours, including a night in a bed that is not in a train. Seat 61 lists no same-day option. <a class="ref" href="#s11" aria-label="Source 11">11</a></p>
+</article>
+<article class="card b2" data-mode="Train + sea" id="orkney">
+  <header><p class="cmode">Train + sea</p><h3>Stromness, Orkney</h3><p class="ctime"><span>23 h 15</span> elapsed</p></header>
+  <div class="legs" role="img" aria-label="Journey legs: Caledonian Sleeper to Inverness; Wait in Inverness; Inverness to Thurso; Wait for the ferry; Scrabster to Stromness"><span class="leg leg-sleep" style="flex-grow:49.5" title="Caledonian Sleeper to Inverness"></span><span class="leg leg-wait" style="flex-grow:8.3" title="Wait in Inverness"></span><span class="leg leg-rail" style="flex-grow:16.0" title="Inverness to Thurso"></span><span class="leg leg-wait" style="flex-grow:19.8" title="Wait for the ferry"></span><span class="leg leg-sea" style="flex-grow:6.5" title="Scrabster to Stromness"></span></div><ol class="leglist"><li><span class="lk leg-sleep" aria-hidden="true"></span>Caledonian Sleeper to Inverness</li><li><span class="lk leg-wait" aria-hidden="true"></span>Wait in Inverness</li><li><span class="lk leg-rail" aria-hidden="true"></span>Inverness to Thurso</li><li><span class="lk leg-wait" aria-hidden="true"></span>Wait for the ferry</li><li><span class="lk leg-sea" aria-hidden="true"></span>Scrabster to Stromness</li></ol>
+  <p>Orkney is a day away by the slow, scenic route. The Caledonian Sleeper leaves Euston at 21:15 from Monday to Thursday (21:00 on Fridays) and reaches Inverness at 08:45. The 10:41 goes up the Far North Line to Thurso, arriving at 14:24, and the evening NorthLink ferry from nearby Scrabster crosses the Pentland Firth to Stromness in about an hour and a half, landing at 20:30, a little over 23 hours after leaving London. Scrabster is 2.6 miles from Thurso station, and taxis need to be booked ahead. The chain works only on days when that evening sailing runs, so check the timetable. <a class="ref" href="#s22" aria-label="Source 22">22</a><a class="ref" href="#s23" aria-label="Source 23">23</a><a class="ref" href="#s20" aria-label="Source 20">20</a></p>
+</article>
+<article class="card b3" data-mode="Train" id="warsaw">
+  <header><p class="cmode">Train</p><h3>Warsaw</h3><p class="ctime"><span>25 h 01</span> elapsed</p></header>
+  <div class="legs" role="img" aria-label="Journey legs: London to Brussels; Wait in Brussels; Sleeper to Berlin; Berlin, then EuroCity to Warsaw"><span class="leg leg-rail" style="flex-grow:7.7" title="London to Brussels"></span><span class="leg leg-wait" style="flex-grow:13.7" title="Wait in Brussels"></span><span class="leg leg-sleep" style="flex-grow:43.0" title="Sleeper to Berlin"></span><span class="leg leg-rail" style="flex-grow:35.7" title="Berlin, then EuroCity to Warsaw"></span></div><ol class="leglist"><li><span class="lk leg-rail" aria-hidden="true"></span>London to Brussels</li><li><span class="lk leg-wait" aria-hidden="true"></span>Wait in Brussels</li><li><span class="lk leg-sleep" aria-hidden="true"></span>Sleeper to Berlin</li><li><span class="lk leg-rail" aria-hidden="true"></span>Berlin, then EuroCity to Warsaw</li></ol>
+  <p>The European Sleeper to Berlin, then a EuroCity across Poland, gets the 13:01 Eurostar passenger to Warsaw at 15:02 the next day. Seat 61 describes this as under 24 hours; the times it lists add up to about 25 once the time difference is counted, so Warsaw sits just outside the line. Kraków, reached the same way, arrives at 15:57. <a class="ref" href="#s12" aria-label="Source 12">12</a></p>
+</article>
+<article class="card b3" data-mode="Train" id="stockholm">
+  <header><p class="cmode">Train</p><h3>Stockholm</h3><p class="ctime"><span>29 h 13</span> elapsed</p></header>
+  <div class="legs" role="img" aria-label="Journey legs: London to Berlin; Wait in Berlin; Snälltåget night train to Stockholm"><span class="leg leg-rail" style="flex-grow:35.0" title="London to Berlin"></span><span class="leg leg-wait" style="flex-grow:8.8" title="Wait in Berlin"></span><span class="leg leg-sleep" style="flex-grow:56.2" title="Snälltåget night train to Stockholm"></span></div><ol class="leglist"><li><span class="lk leg-rail" aria-hidden="true"></span>London to Berlin</li><li><span class="lk leg-wait" aria-hidden="true"></span>Wait in Berlin</li><li><span class="lk leg-sleep" aria-hidden="true"></span>Snälltåget night train to Stockholm</li></ol>
+  <p>Stockholm is the clearest case of a night train changing the map. The 07:04 Eurostar reaches Berlin at 18:18, in time for Snälltåget&#x27;s 20:52 night train, which arrives in Stockholm at 13:17: about 29 hours in all. That sleeper runs on certain days only until 7 January 2027, then pauses until after Easter. Without it, the fastest documented route spends a night in a Hamburg hotel and arrives at 21:17, about 35 hours after leaving St Pancras. <a class="ref" href="#s4" aria-label="Source 4">4</a><a class="ref" href="#s31" aria-label="Source 31">31</a><a class="ref" href="#s13" aria-label="Source 13">13</a></p>
+</article>
+<article class="card b2" data-mode="Air" id="perth">
+  <header><p class="cmode">Air</p><h3>Perth</h3><p class="ctime"><span>c. 17–18 h</span> elapsed</p></header>
+  <div class="legs" role="img" aria-label="Journey legs: Qantas nonstop, about 14,500 km"><span class="leg leg-air" style="flex-grow:100.0" title="Qantas nonstop, about 14,500 km"></span></div><ol class="leglist"><li><span class="lk leg-air" aria-hidden="true"></span>Qantas nonstop, about 14,500 km</li></ol>
+  <p>Since March 2018, Qantas has flown nonstop between Heathrow and Perth, about 14,500 km, in roughly 17 to 18 hours depending on direction and winds. It is the first regular nonstop link between Britain and Australia and, until Project Sunrise begins, London&#x27;s longest scheduled flight. It is still shorter than the train journey to Prague. <a class="ref" href="#s34" aria-label="Source 34">34</a><a class="ref" href="#s35" aria-label="Source 35">35</a><a class="ref" href="#s54" aria-label="Source 54">54</a></p>
+</article>
+<article class="card b2" data-mode="Air" id="sydney">
+  <header><p class="cmode">Air</p><h3>Sydney</h3><p class="ctime"><span>21 h 40</span> elapsed</p></header>
+  <div class="legs" role="img" aria-label="Journey legs: One-stop via Singapore, including the connection"><span class="leg leg-air" style="flex-grow:100.0" title="One-stop via Singapore, including the connection"></span></div><ol class="leglist"><li><span class="lk leg-air" aria-hidden="true"></span>One-stop via Singapore, including the connection</li></ol>
+  <p>In mid-2024 The Independent&#x27;s Simon Calder compared one-stop schedules: Singapore Airlines from Gatwick via Singapore took 21 h 40, with Emirates via Dubai and the other big carriers between about 22 and 23 and a half hours. Sydney, about 17,000 km away, is closer in time to London than Stockholm is by rail. Qantas says its Project Sunrise nonstop flights from Sydney, using Airbus A350-1000ULRs, are due to start in October 2027, subject to regulatory approval. <a class="ref" href="#s37" aria-label="Source 37">37</a><a class="ref" href="#s34" aria-label="Source 34">34</a><a class="ref" href="#s41" aria-label="Source 41">41</a></p>
+</article>
+<article class="card b2" data-mode="Air" id="auckland">
+  <header><p class="cmode">Air</p><h3>Auckland</h3><p class="ctime"><span>c. 24 h</span> elapsed</p></header>
+  <div class="legs" role="img" aria-label="Journey legs: One-stop via Doha, including the connection"><span class="leg leg-air" style="flex-grow:100.0" title="One-stop via Doha, including the connection"></span></div><ol class="leglist"><li><span class="lk leg-air" aria-hidden="true"></span>One-stop via Doha, including the connection</li></ol>
+  <p>Auckland is the real test of the 24-hour line. Air New Zealand&#x27;s London–Los Angeles–Auckland service, which had run for about 40 years, flew its last departure from Heathrow on 21 March 2020. Route aggregators list one-stop itineraries via Doha at about 23 h 50 and via Singapore at about 24 hours, with Hong Kong, Los Angeles and Dubai all longer. It is one of the few cities on Earth where the answer depends on minutes and a missed connection. <a class="ref" href="#s38" aria-label="Source 38">38</a><a class="ref" href="#s39" aria-label="Source 39">39</a><a class="ref" href="#s40" aria-label="Source 40">40</a></p>
+</article>
+  </div>
+</section>
+
+<section class="wrap prose" aria-labelledby="airH">
+  <h2 id="airH">The air map: almost everywhere, with one ragged edge</h2>
+  <p>By air, 24 hours covers most of the inhabited world. London's longest nonstop flights are Qantas to Perth, about 14,500 km, and British Airways to Santiago, about 11,650 km and roughly 14¾ hours, a route BA launched in January 2017 <a class="ref" href="#s34" aria-label="Source 34">34</a><a class="ref" href="#s36" aria-label="Source 36">36</a>. The ragged edge is in the south-west Pacific, because that is where London's antipode lies: the point on the opposite side of the planet falls in open ocean near New Zealand's Antipodes Islands, which were named for it in 1800 <a class="ref" href="#s42" aria-label="Source 42">42</a>.</p>
+  <p>Auckland, New Zealand's largest city, sits right on the 24-hour line <a class="ref" href="#s38" aria-label="Source 38">38</a>. Qantas's planned Sydney–London nonstop, using Airbus A350-1000ULRs with a range of more than 16,000 km, is due to start in October 2027, subject to regulatory approval <a class="ref" href="#s41" aria-label="Source 41">41</a>. A 2019 test flight from Heathrow to Sydney, with 52 people aboard, took 19 h 19 <a class="ref" href="#s34" aria-label="Source 34">34</a>.</p>
+  <p>Flying time alone does not decide the question. Easter Island, about 5 h 20 from Santiago on LATAM, the only airline flying it nonstop, adds up to about 20 hours of flying from London before any wait for the connection <a class="ref" href="#s36" aria-label="Source 36">36</a><a class="ref" href="#s46" aria-label="Source 46">46</a>. Whether that becomes one day or two depends on how the flights line up on the day.</p>
+</section>
+
+<section class="wrap beyond" aria-labelledby="beyondH">
+  <div class="prose"><h2 id="beyondH">Beyond the line: places no ticket reaches in a day</h2>
+  <p>A few inhabited places remain outside 24 hours however much money is spent, because the last leg is a weekly flight, a ship or a permit.</p></div>
+  <dl class="beyondlist">
+    <div><dt>Tristan da Cunha</dt><dd>About 1,750 miles from Cape Town, with no airstrip. Fishing vessels make around nine sailings a year with limited passenger space, and the South African research ship SA Agulhas II calls once a year <a class="ref" href="#s43" aria-label="Source 43">43</a>. National Geographic put the voyage at about seven days each way <a class="ref" href="#s57" aria-label="Source 57">57</a>.</dd></div>
+    <div><dt>Pitcairn</dt><dd>Air Tahiti's weekly Tuesday flight from Tahiti reaches Mangareva in French Polynesia, about 300 miles away. From there the supply ship MV Silver Supporter takes about 32 hours <a class="ref" href="#s44" aria-label="Source 44">44</a>.</dd></div>
+    <div><dt>St Helena</dt><dd>The island's airport opened to commercial flights in 2017. Airlink flies from Johannesburg on Saturdays, with a seasonal service from Cape Town in the southern summer <a class="ref" href="#s45" aria-label="Source 45">45</a>. Getting there depends on the day of the week rather than the hour.</dd></div>
+    <div><dt>Antipodes Islands</dt><dd>The islands named for London's antipode lie 860 km south-east of Stewart Island. They have no permanent population and no scheduled transport, and landing needs a permit from New Zealand's Department of Conservation <a class="ref" href="#s42" aria-label="Source 42">42</a>.</dd></div>
+    <div><dt>Rothera, Antarctica</dt><dd>The British Antarctic Survey's research station is supplied in summer by a Dash 7 aircraft flying from the Falkland Islands, twice a week in the 2021–22 season <a class="ref" href="#s47" aria-label="Source 47">47</a>. It is for staff, not passengers.</dd></div>
+  </dl>
+  <p class="prose note">Closer to home, the Isles of Scilly lose their sea link in winter: the Scillonian III, which crosses from Penzance in about 2 h 45, runs only from March to November, leaving the Skybus flights from Land's End <a class="ref" href="#s52" aria-label="Source 52">52</a><a class="ref" href="#s56" aria-label="Source 56">56</a>.</p>
+</section>
+
+<section class="wrap sources" aria-labelledby="srcH">
+  <h2 id="srcH">Sources</h2>
+  <p class="note">Timetable figures were checked on 1 December 2026 and refer to the timetables then published. Schedules change at least twice a year; check with the operator before travelling.</p>
+  <ol>
+<li id="s1"><a href="https://www.seat61.com/London-to-Paris-by-train.htm">London to Paris by train</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s2"><a href="https://www.seat61.com/trains-and-routes/direct-eurostar-london-to-amsterdam.htm">Direct Eurostar London to Amsterdam</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s3"><a href="https://www.eurostar.com/uk-en/train/netherlands">Trains to the Netherlands</a> <span class="pub">Eurostar</span></li>
+<li id="s4"><a href="https://www.seat61.com/Germany.htm">Germany by train</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s5"><a href="https://www.seat61.com/Spain.htm">Spain by train</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s6"><a href="https://www.seat61.com/Italy.htm">Italy by train</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s7"><a href="https://www.seat61.com/Austria.htm">Austria by train</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s8"><a href="https://seat61.com/trains-and-routes/european-sleeper.htm">European Sleeper</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s9"><a href="https://www.seat61.com/Czech.htm">Czech Republic by train</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s10"><a href="https://www.seat61.com/Hungary.htm">Hungary by train</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s11"><a href="https://www.seat61.com/Denmark.htm">Denmark by train</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s12"><a href="https://seat61.com/Poland.htm">Poland by train</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s13"><a href="https://www.seat61.com/Sweden.htm">Sweden by train</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s14"><a href="https://seat61.com/Norway.htm">Norway by train</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s15"><a href="https://www.seat61.com/Portugal.htm">Portugal by train</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s16"><a href="https://seat61.com/Morocco.htm">Morocco by train and ferry</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s17"><a href="https://www.seat61.com/train-and-ferry-to-dublin.htm">Train and ferry to Dublin</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s18"><a href="https://www.stenaline.co.uk/routes/dublin-holyhead">Ferry to Dublin and Holyhead</a> <span class="pub">Stena Line</span></li>
+<li id="s19"><a href="https://www.seat61.com/train-and-ferry-to-belfast.htm">Train and ferry to Belfast</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s20"><a href="https://www.seat61.com/sleeper-to-scotland.htm">Sleeper trains to Scotland</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s21"><a href="https://www.seat61.com/sleeper-to-cornwall.htm">Sleeper train to Cornwall</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s22"><a href="https://seat61.com/places-of-interest/train-and-ferry-to-orkney.htm">Train and ferry to Orkney</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s23"><a href="https://www.northlinkferries.co.uk/wp-content/uploads/2025/09/2026-timetables-and-visitor-fares.pdf">2026 timetables and visitor fares (PDF)</a> <span class="pub">NorthLink Ferries</span></li>
+<li id="s24"><a href="https://www.shetland.org/plan/how-to-get-here/ferry">Ferry to Shetland</a> <span class="pub">Promote Shetland</span></li>
+<li id="s25"><a href="https://www.visitnarvik.com/travel/train">Travel to Narvik by train</a> <span class="pub">Visit Narvik</span></li>
+<li id="s26"><a href="https://www.seat61.com/changing-stations-in-paris.htm">Changing stations in Paris</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s27"><a href="https://www.eurostar.com/uk-en/travel-info/connecting-train">Connecting trains</a> <span class="pub">Eurostar</span></li>
+<li id="s28"><a href="https://www.eurostar.com/uk-en/travel-info/the-channel-tunnel">The Channel Tunnel</a> <span class="pub">Eurostar</span></li>
+<li id="s29"><a href="https://www.railwaygazette.com/passenger/paris-to-wien-and-berlin-night-trains-to-end-after-french-government-withdraws-subsidy/69690.article">Paris to Wien and Berlin night trains to end after French government withdraws subsidy</a> <span class="pub">Railway Gazette International, 30 September 2025</span></li>
+<li id="s30"><a href="https://www.infranken.de/deutschland/berlin-hannover-80-minuten-mehr-fahrzeit-bis-ende-2027-art-6394443">Berlin–Hannover: 80 Minuten mehr Fahrzeit bis Ende 2027</a> <span class="pub">inFranken.de / dpa, 9 September 2026</span></li>
+<li id="s31"><a href="https://www.snalltaget.se/en/berlin">Night train Berlin–Stockholm</a> <span class="pub">Snälltåget</span></li>
+<li id="s32"><a href="https://www.tourmag.com/Chronotrains-quelles-destinations-a-portee-de-train_a115141.html">Chronotrains : quelles destinations à portée de train ?</a> <span class="pub">TourMaG</span></li>
+<li id="s33"><a href="https://flowingdata.com/2022/08/01/mapping-how-far-you-can-travel-by-train-in-five-hours-from-any-european-station/">Mapping how far you can travel by train in five hours from any European station</a> <span class="pub">FlowingData, 1 August 2022</span></li>
+<li id="s34"><a href="https://wikiwand.com/en/articles/Longest_flights">Longest flights</a> <span class="pub">Wikipedia (via Wikiwand)</span></li>
+<li id="s35"><a href="https://www.internationalairportreview.com/news/68014/london-perth-jet/">Longest UK non-stop route open for business</a> <span class="pub">International Airport Review, 2018</span></li>
+<li id="s36"><a href="https://www.businesstraveller.com/news/2016/05/18/british-airways-to-launch-santiago-chile-service/">British Airways to launch Santiago service</a> <span class="pub">Business Traveller, 18 May 2016</span></li>
+<li id="s37"><a href="https://ca.news.yahoo.com/london-sydney-flight-gets-passengers-104228912.html">New London–Sydney flight gets passengers to Australia even quicker</a> <span class="pub">The Independent (Simon Calder), via Yahoo News, 2024</span></li>
+<li id="s38"><a href="https://www.airportoverview.com/routes/LHR/AKL">London Heathrow to Auckland route</a> <span class="pub">AirportOverview</span></li>
+<li id="s39"><a href="https://www.businesstraveller.com/business-travel/2020/03/17/europe-loses-its-new-zealand-link-after-40-years/">Europe loses its New Zealand link after 40 years</a> <span class="pub">Business Traveller, 17 March 2020</span></li>
+<li id="s40"><a href="https://www.airnewzealandnewsroom.com/press-release-2020-airnz-to-close-london-cabin-crew-base">Air NZ to close London cabin crew base</a> <span class="pub">Air New Zealand newsroom, 2020</span></li>
+<li id="s41"><a href="https://agencyconnect.qantas.com/en/news/june-2026/australia-to-the-world">Australia to the world</a> <span class="pub">Qantas Agency Connect, June 2026</span></li>
+<li id="s42"><a href="https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/subantarctic-islands/antipodes-islands/">Antipodes Islands</a> <span class="pub">New Zealand Department of Conservation</span></li>
+<li id="s43"><a href="https://ukota.org/member-territories/tristan-da-cunha/">Tristan da Cunha</a> <span class="pub">United Kingdom Overseas Territories Association</span></li>
+<li id="s44"><a href="https://www.visitpitcairn.pn/go_there/">Getting to Pitcairn</a> <span class="pub">Visit Pitcairn (Pitcairn Islands Tourism)</span></li>
+<li id="s45"><a href="https://www.engineeringnews.co.za/article/st-helena-tourism-airlink-announce-18-month-flight-schedule-2025-11-06">St Helena Tourism, Airlink announce 18-month flight schedule</a> <span class="pub">Engineering News, 6 November 2025</span></li>
+<li id="s46"><a href="https://www.flightconnections.com/flights-from-scl-to-ipc">Flights from Santiago to Easter Island</a> <span class="pub">FlightConnections</span></li>
+<li id="s47"><a href="https://en.mercopress.com/2021/12/21/bas-2021-22-antarctic-summer-field-season-underway-rothera-falklands-air-link-twice-a-week">BAS 2021/22 Antarctic summer field season underway: Rothera–Falklands air link twice a week</a> <span class="pub">MercoPress, 21 December 2021</span></li>
+<li id="s48"><a href="https://atlasobscura.com/articles/isochrone-maps-color-time">The colourful maps that show how long it took to travel the world</a> <span class="pub">Atlas Obscura</span></li>
+<li id="s49"><a href="https://explorersweb.com/google-maps-also-existed-in-the-19th-century-sort-of/">Google Maps also existed in the 19th century (sort of)</a> <span class="pub">ExplorersWeb</span></li>
+<li id="s50"><a href="https://zenodo.org/records/2096271">On the construction of isochronic passage-charts (F. Galton, 1881)</a> <span class="pub">Proceedings of the Royal Geographical Society, via Zenodo</span></li>
+<li id="s51"><a href="https://commons.wikimedia.org/wiki/File:Isochronic_Passage_Chart_Francis_Galton_1881.jpg">File:Isochronic Passage Chart Francis Galton 1881.jpg</a> <span class="pub">Wikimedia Commons</span></li>
+<li id="s52"><a href="https://www.islesofscilly-travel.co.uk/scillonian-iii/">Scillonian III</a> <span class="pub">Isles of Scilly Steamship Group</span></li>
+<li id="s53"><a href="https://www.seat61.com/trains-and-routes/nightjet.htm">Nightjet</a> <span class="pub">The Man in Seat 61</span></li>
+<li id="s54"><a href="https://www.expressandstar.com/news/uk-news/2018/03/25/first-of-regular-non-stop-flights-between-uk-and-australia-lands-at-heathrow/">First of regular non-stop flights between UK and Australia lands at Heathrow</a> <span class="pub">Express &amp; Star (PA), 25 March 2018</span></li>
+<li id="s55"><a href="https://www.lner.co.uk/routes/london-kings-cross-to-aberdeen-trains/">London King&#x27;s Cross to Aberdeen trains</a> <span class="pub">LNER</span></li>
+<li id="s56"><a href="https://www.islesofscilly-travel.co.uk/skybus">Skybus</a> <span class="pub">Isles of Scilly Steamship Group</span></li>
+<li id="s57"><a href="https://www.nationalgeographic.com/travel/article/tristan-da-cunha">Tristan da Cunha: the world&#x27;s most remote inhabited island</a> <span class="pub">National Geographic, 2014</span></li>
+  </ol>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Published 1 December 2026 in <a href="/daily/">Daily</a> by Nick Carbone · Researched and designed with Claude</p>
+    <p><a href="/daily/">← Back to Daily</a> · <a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20How%20Far%20Can%20You%20Get%20in%2024%20Hours%3F&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-01-how-far-in-24-hours-from-london%2F">Spot an error? Suggest a correction</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btns = document.querySelectorAll('.f');
+  var rows = document.querySelectorAll('.ladder tbody tr');
+  var cards = document.querySelectorAll('.card');
+  var dial = document.querySelector('.dial');
+  var dests = dial ? dial.querySelectorAll('.dest') : [];
+  function apply(f){
+    btns.forEach(function(b){ var on = b.getAttribute('data-f') === f; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+    rows.forEach(function(r){ r.classList.toggle('hide', f !== 'all' && r.getAttribute('data-mode') !== f); });
+    cards.forEach(function(c){ c.classList.toggle('hide', f !== 'all' && c.getAttribute('data-mode') !== f); });
+    if (dial) {
+      dial.classList.toggle('filtered', f !== 'all');
+      dests.forEach(function(d){ d.classList.toggle('dim', f !== 'all' && d.getAttribute('data-mode') !== f); });
+    }
+  }
+  btns.forEach(function(b){ b.addEventListener('click', function(){ apply(b.getAttribute('data-f')); }); });
+})();
+
+</script>
+</body>
+</html>
