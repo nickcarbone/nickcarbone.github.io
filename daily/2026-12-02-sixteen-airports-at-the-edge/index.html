@@ -1,0 +1,974 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sixteen Airports at the Edge · Daily</title>
+<meta name="description" content="Mountain shelves, island strips, a beach the tide covers and terminals that straddle borders: how sixteen geographically extreme airports work, and who they connect.">
+<meta property="og:title" content="Sixteen Airports at the Edge">
+<meta property="og:description" content="Mountain shelves, island strips, a beach the tide covers and terminals that straddle borders: how sixteen geographically extreme airports work, and who they connect.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-02-sixteen-airports-at-the-edge/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-02-sixteen-airports-at-the-edge/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Gelasio:ital,wght@0,400;0,600;1,400&family=B612+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3efe3;
+  --paper-2:#ebe4d0;
+  --ink:#1b1d22;
+  --ink-2:#454852;
+  --mag:#9b1f68;       /* sectional-chart magenta */
+  --mag-soft:#f0dbe6;
+  --blue:#17486f;      /* aeronautical blue */
+  --blue-soft:#d9e4ee;
+  --terrain-1:#e6d9b8;
+  --terrain-2:#d4bd8e;
+  --terrain-3:#b9965e;
+  --rule:#bdb39a;
+  --mono:"B612 Mono", ui-monospace, Menlo, Consolas, monospace;
+  --serif:"Gelasio", Georgia, serif;
+  --display:"Instrument Serif", Georgia, serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.62;
+  background-image:
+   linear-gradient(rgba(23,72,111,.045) 1px,transparent 1px),
+   linear-gradient(90deg,rgba(23,72,111,.045) 1px,transparent 1px);
+  background-size:48px 48px;}
+a{color:var(--blue);text-underline-offset:2px}
+a:hover{color:var(--mag)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.measure{max-width:44rem}
+
+/* top strip */
+.strip{background:var(--blue);color:#fff;font-family:var(--mono);font-size:13px;letter-spacing:.04em}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;flex-wrap:wrap}
+.strip a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.strip a:hover{text-decoration:underline;color:#fff}
+
+/* hero */
+header.hero{border-bottom:2px solid var(--ink);padding:42px 0 30px;position:relative;overflow:hidden}
+.hero .kicker{font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mag);margin:0 0 10px}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(46px,9vw,104px);line-height:.92;margin:0 0 18px;letter-spacing:-.01em;max-width:11ch}
+.hero h1 em{color:var(--mag)}
+.hero .dek{font-size:clamp(19px,2.3vw,23px);line-height:1.45;max-width:38rem;margin:0 0 22px;color:var(--ink-2)}
+.hero .byline{font-family:var(--mono);font-size:13px;color:var(--ink-2)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:end}
+.compass{width:100%;max-width:380px;justify-self:end;height:auto}
+@media (max-width:820px){.hero-grid{grid-template-columns:1fr}.compass{justify-self:start;max-width:260px}}
+
+/* chart-style section heads */
+h2.sec{font-family:var(--display);font-weight:400;font-size:clamp(32px,5vw,48px);line-height:1;margin:56px 0 8px}
+.sec-tag{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin:0}
+p.lede::first-letter{font-family:var(--display);font-size:4.1em;float:left;line-height:.8;margin:6px 8px 0 0;color:var(--mag)}
+
+/* comparison charts */
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:22px}
+@media (max-width:820px){.charts{grid-template-columns:1fr}}
+.chart{background:#fbf9f2;border:1.5px solid var(--ink);padding:18px 18px 14px}
+.chart h3{font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 4px}
+.chart .note{font-size:14px;color:var(--ink-2);margin:0 0 14px;line-height:1.45}
+.bar-row{display:grid;grid-template-columns:7.6em 1fr;gap:10px;align-items:center;margin:5px 0;font-family:var(--mono);font-size:12.5px}
+.bar-row .lab{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track{position:relative;height:20px}
+.rwy{height:14px;margin-top:3px;background:#3b3e45;position:relative;min-width:6px}
+.rwy::before{content:"";position:absolute;left:3px;right:3px;top:50%;border-top:1.5px dashed rgba(255,255,255,.85)}
+.rwy span,.alt span{position:absolute;left:calc(100% + 6px);top:50%;transform:translateY(-50%);white-space:nowrap;color:var(--ink)}
+.alt{height:14px;margin-top:3px;position:relative;min-width:3px;
+  background:linear-gradient(90deg,var(--terrain-1),var(--terrain-2) 50%,var(--terrain-3));border-right:3px solid var(--mag)}
+.chart .axis{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--ink-2);margin:8px 0 0 calc(7.6em + 10px);border-top:1px solid var(--rule);padding-top:3px}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 6px}
+.filters button{font-family:var(--mono);font-size:13px;letter-spacing:.05em;text-transform:uppercase;min-height:44px;padding:0 16px;
+  border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;border-radius:0}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.filters button:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+.count{font-family:var(--mono);font-size:13px;color:var(--ink-2);margin:4px 0 0}
+
+/* index */
+ol.index{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0;border-top:1px solid var(--rule)}
+ol.index li{border-bottom:1px solid var(--rule)}
+ol.index a{display:flex;gap:10px;align-items:center;min-height:44px;text-decoration:none;color:var(--ink);font-size:16px;padding:4px 2px}
+ol.index a b{font-family:var(--mono);font-weight:400;font-size:12px;color:var(--mag);min-width:2.4em}
+ol.index a:hover{background:var(--mag-soft)}
+
+/* approach plates */
+.group-head{display:flex;align-items:baseline;gap:14px;margin:60px 0 0;border-bottom:2px solid var(--ink);padding-bottom:6px;flex-wrap:wrap}
+.group-head h2{font-family:var(--display);font-weight:400;font-size:clamp(30px,4.6vw,44px);margin:0;line-height:1}
+.group-head p{margin:0;font-family:var(--mono);font-size:12.5px;color:var(--ink-2);letter-spacing:.04em}
+.plate{background:#fdfcf7;border:1.5px solid var(--ink);margin:26px 0 0;position:relative;scroll-margin-top:12px}
+.plate[hidden]{display:none}
+.plate-head{display:grid;grid-template-columns:auto 1fr auto;border-bottom:1.5px solid var(--ink)}
+.plate-no{font-family:var(--mono);font-size:13px;background:var(--ink);color:var(--paper);padding:10px 12px;display:flex;align-items:center}
+.plate-title{padding:8px 14px}
+.plate-title h3{font-family:var(--display);font-weight:400;font-size:clamp(26px,3.6vw,34px);line-height:1.05;margin:0}
+.plate-title .where{font-family:var(--mono);font-size:12.5px;color:var(--ink-2);letter-spacing:.03em}
+.plate-codes{font-family:var(--mono);font-size:15px;padding:10px 14px;border-left:1.5px solid var(--ink);display:flex;flex-direction:column;justify-content:center;align-items:flex-end;color:var(--mag);font-weight:700;line-height:1.3}
+.plate-codes small{font-weight:400;color:var(--ink-2);font-size:11px}
+.data{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--ink)}
+.data div{padding:8px 12px;border-right:1px solid var(--rule);font-family:var(--mono);font-size:13.5px;line-height:1.35}
+.data div:last-child{border-right:0}
+.data dt,.data .k{display:block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:2px}
+.plate-body{display:grid;grid-template-columns:1fr 250px;gap:0}
+.plate-text{padding:14px 18px 6px}
+.plate-text p{margin:0 0 14px}
+.plate-side{border-left:1px solid var(--rule);padding:14px 14px 10px;background:linear-gradient(180deg,var(--blue-soft),transparent 70%)}
+.plate-side svg{width:100%;height:auto;display:block}
+.plate-side .cap{font-family:var(--mono);font-size:11.5px;color:var(--ink-2);margin:6px 0 0;line-height:1.4}
+.conn{border-top:1px dashed var(--rule);margin:0 18px;padding:10px 0 14px;font-size:16px}
+.conn b{font-family:var(--mono);font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mag);margin-right:6px}
+@media (max-width:760px){
+  .data{grid-template-columns:1fr 1fr}
+  .data div:nth-child(2){border-right:0}
+  .data div:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+  .plate-body{grid-template-columns:1fr}
+  .plate-side{border-left:0;border-top:1px solid var(--rule)}
+  .plate-side svg{max-width:320px}
+  .plate-head{grid-template-columns:auto 1fr}
+  .plate-codes{grid-column:1/-1;border-left:0;border-top:1px solid var(--ink);flex-direction:row;justify-content:flex-start;gap:12px;align-items:baseline;padding:6px 14px}
+}
+sup.ref a{font-family:var(--mono);font-size:11px;text-decoration:none;color:var(--mag);padding:0 1px}
+sup.ref{line-height:0}
+
+/* glossary */
+dl.gloss{display:grid;grid-template-columns:12em 1fr;gap:0;margin:18px 0 0;border-top:1px solid var(--rule)}
+dl.gloss dt,dl.gloss dd{border-bottom:1px solid var(--rule);padding:9px 0;margin:0}
+dl.gloss dt{font-family:var(--mono);font-size:14px;color:var(--blue);padding-right:12px}
+@media (max-width:600px){dl.gloss{grid-template-columns:1fr}dl.gloss dt{border-bottom:0;padding-bottom:0}}
+
+/* sources */
+ol.sources{font-size:16px;padding-left:2.4em;margin:18px 0 0}
+ol.sources li{margin:0 0 9px;padding-left:4px;overflow-wrap:anywhere}
+ol.sources li::marker{font-family:var(--mono);color:var(--mag);font-size:13px}
+ol.sources .pub{color:var(--ink-2)}
+ol.sources a{display:inline-block;min-height:24px}
+
+footer{margin-top:60px;border-top:2px solid var(--ink);background:var(--paper-2);padding:24px 0 36px;font-family:var(--mono);font-size:13.5px;line-height:1.7}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+.foot-links{display:flex;gap:4px 20px;flex-wrap:wrap}
+
+.callout{border-left:4px solid var(--mag);padding:4px 0 4px 16px;margin:20px 0;font-size:17px;color:var(--ink-2)}
+@media (max-width:600px){body{font-size:17px}.wrap{padding:0 16px}.plate-text{padding:12px 14px 4px}.conn{margin:0 14px}}
+@media (prefers-reduced-motion:no-preference){
+  .rwy,.alt{transition:width .6s ease}
+}
+@media print{.filters,.strip{display:none}body{background:#fff}}
+</style>
+</head>
+<body>
+
+<div class="strip"><div class="wrap">
+  <a href="/daily/">← Daily</a>
+  <span>No. 046 · Wednesday 2 December 2026</span>
+</div></div>
+
+<header class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <p class="kicker">Field guide · Aviation geography</p>
+   <h1>Sixteen Airports at the <em>Edge</em></h1>
+   <p class="dek">Mountain shelves, island strips, a beach the tide covers and terminals that straddle borders: how sixteen geographically extreme airports work, and who they connect.</p>
+   <p class="byline">Daily No. 046 · about 17 minutes · 59 sources</p>
+  </div>
+  <svg class="compass" viewBox="0 0 380 380" role="img" aria-label="A compass rose of the kind printed on aeronautical charts, with a short runway drawn across its centre">
+   <defs>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#b9965e" stroke-width="1.2" opacity=".55"/></pattern>
+   </defs>
+   <path d="M20 300 C 70 250, 110 280, 150 230 S 230 170, 270 190 S 340 140, 370 120 L370 380 L20 380Z" fill="url(#hatch)"/>
+   <path d="M20 300 C 70 250, 110 280, 150 230 S 230 170, 270 190 S 340 140, 370 120" fill="none" stroke="#b9965e" stroke-width="1.5"/>
+   <g transform="translate(190 175)">
+    <circle r="150" fill="none" stroke="#17486f" stroke-width="1.6"/>
+    <circle r="128" fill="none" stroke="#17486f" stroke-width=".8"/>
+    <g stroke="#17486f" stroke-width="1">
+     <!-- ticks every 10 degrees -->
+     <line y1="-150" y2="-136" transform="rotate(0)"/><line y1="-150" y2="-142" transform="rotate(10)"/><line y1="-150" y2="-142" transform="rotate(20)"/><line y1="-150" y2="-136" transform="rotate(30)"/><line y1="-150" y2="-142" transform="rotate(40)"/><line y1="-150" y2="-142" transform="rotate(50)"/><line y1="-150" y2="-136" transform="rotate(60)"/><line y1="-150" y2="-142" transform="rotate(70)"/><line y1="-150" y2="-142" transform="rotate(80)"/><line y1="-150" y2="-136" transform="rotate(90)"/><line y1="-150" y2="-142" transform="rotate(100)"/><line y1="-150" y2="-142" transform="rotate(110)"/><line y1="-150" y2="-136" transform="rotate(120)"/><line y1="-150" y2="-142" transform="rotate(130)"/><line y1="-150" y2="-142" transform="rotate(140)"/><line y1="-150" y2="-136" transform="rotate(150)"/><line y1="-150" y2="-142" transform="rotate(160)"/><line y1="-150" y2="-142" transform="rotate(170)"/><line y1="-150" y2="-136" transform="rotate(180)"/><line y1="-150" y2="-142" transform="rotate(190)"/><line y1="-150" y2="-142" transform="rotate(200)"/><line y1="-150" y2="-136" transform="rotate(210)"/><line y1="-150" y2="-142" transform="rotate(220)"/><line y1="-150" y2="-142" transform="rotate(230)"/><line y1="-150" y2="-136" transform="rotate(240)"/><line y1="-150" y2="-142" transform="rotate(250)"/><line y1="-150" y2="-142" transform="rotate(260)"/><line y1="-150" y2="-136" transform="rotate(270)"/><line y1="-150" y2="-142" transform="rotate(280)"/><line y1="-150" y2="-142" transform="rotate(290)"/><line y1="-150" y2="-136" transform="rotate(300)"/><line y1="-150" y2="-142" transform="rotate(310)"/><line y1="-150" y2="-142" transform="rotate(320)"/><line y1="-150" y2="-136" transform="rotate(330)"/><line y1="-150" y2="-142" transform="rotate(340)"/><line y1="-150" y2="-142" transform="rotate(350)"/>
+    </g>
+    <g font-family="B612 Mono, monospace" font-size="13" fill="#17486f" text-anchor="middle">
+     <text y="-112">N</text><text x="114" y="5">E</text><text y="122">S</text><text x="-114" y="5">W</text>
+    </g>
+    <path d="M0 -100 L8 0 L0 100 L-8 0Z" fill="#9b1f68" opacity=".9"/>
+    <path d="M-100 0 L0 -8 L100 0 L0 8Z" fill="#17486f" opacity=".75"/>
+    <g transform="rotate(62)">
+     <rect x="-70" y="-9" width="140" height="18" fill="#1b1d22"/>
+     <line x1="-58" y1="0" x2="58" y2="0" stroke="#fff" stroke-width="1.5" stroke-dasharray="8 6"/>
+     <g fill="#fff"><rect x="-68" y="-7" width="3" height="5"/><rect x="-68" y="2" width="3" height="5"/><rect x="65" y="-7" width="3" height="5"/><rect x="65" y="2" width="3" height="5"/></g>
+    </g>
+    <circle r="3" fill="#fdfcf7" stroke="#1b1d22"/>
+   </g>
+   <text x="20" y="370" font-family="B612 Mono, monospace" font-size="11" fill="#454852">CHART NOT FOR NAVIGATION</text>
+  </svg>
+ </div>
+</header>
+
+<main class="wrap">
+
+<section class="measure">
+<p class="lede">An airport is usually built where the land is flat, the weather is kind and the neighbours are far away. The sixteen below were built where people needed them instead: on a cliff-top island in the Caribbean, a shelf in the Khumbu valley, a stretch of Hebridean sand, permafrost at 78° north and a strip of land that two countries agreed to share. Each one solves a problem of geography, and each one creates a new set of problems for the pilots who fly in.</p>
+<p>The entries are grouped by the obstacle that defines them: <strong>mountains</strong>, <strong>islands</strong>, <strong>borders</strong> and <strong>polar</strong> cold. Each is laid out like a pilot’s approach plate, with the codes, elevation and runway at the top and the story underneath. Figures come from aeronautical information publications (AIPs) and airport operators wherever we could reach them; where sources disagree, the entry says so. Schedules change, so every connection carries the date of the source that describes it.</p>
+</section>
+
+<section aria-labelledby="scale">
+<p class="sec-tag" style="margin-top:46px">Same scale</p>
+<h2 class="sec" id="scale">Runways and altitudes, side by side</h2>
+<div class="charts">
+ <figure class="chart" style="margin:0">
+  <h3>Main runway length</h3>
+  <p class="note">Metres, from AIPs and operators. Barra, Orkney and Daocheng are left out: their published lengths rest on a single secondary source.</p>
+  <div id="rwy-chart">
+   <div class="bar-row"><span class="lab">Saba</span><div class="track"><div class="rwy" style="width:8.5%"><span>400</span></div></div></div>
+   <div class="bar-row"><span class="lab">Lukla</span><div class="track"><div class="rwy" style="width:11.2%"><span>527</span></div></div></div>
+   <div class="bar-row"><span class="lab">Funafuti</span><div class="track"><div class="rwy" style="width:32.4%"><span>1,524</span></div></div></div>
+   <div class="bar-row"><span class="lab">Gibraltar</span><div class="track"><div class="rwy" style="width:38.3%"><span>1,798</span></div></div></div>
+   <div class="bar-row"><span class="lab">St Helena</span><div class="track"><div class="rwy" style="width:41.5%"><span>1,950</span></div></div></div>
+   <div class="bar-row"><span class="lab">Tegucigalpa</span><div class="track"><div class="rwy" style="width:43.0%"><span>2,021</span></div></div></div>
+   <div class="bar-row"><span class="lab">Utqiaġvik</span><div class="track"><div class="rwy" style="width:46.0%"><span>2,164</span></div></div></div>
+   <div class="bar-row"><span class="lab">Paro</span><div class="track"><div class="rwy" style="width:48.2%"><span>2,265</span></div></div></div>
+   <div class="bar-row"><span class="lab">Svalbard</span><div class="track"><div class="rwy" style="width:52.7%"><span>2,477</span></div></div></div>
+   <div class="bar-row"><span class="lab">Madeira</span><div class="track"><div class="rwy" style="width:59.2%"><span>2,781</span></div></div></div>
+   <div class="bar-row"><span class="lab">Rapa Nui</span><div class="track"><div class="rwy" style="width:70.2%"><span>c.3,300</span></div></div></div>
+   <div class="bar-row"><span class="lab">Basel</span><div class="track"><div class="rwy" style="width:83.0%"><span>3,900</span></div></div></div>
+  </div>
+  
+ </figure>
+ <figure class="chart" style="margin:0">
+  <h3>Airport elevation</h3>
+  <p class="note">Metres above sea level, from AIPs, the FAA-derived AirNav listing and Guinness World Records.</p>
+  <div id="alt-chart">
+   <div class="bar-row"><span class="lab">Funafuti</span><div class="track"><div class="alt" style="width:0.6%"><span>3</span></div></div></div>
+   <div class="bar-row"><span class="lab">Gibraltar</span><div class="track"><div class="alt" style="width:0.6%"><span>4</span></div></div></div>
+   <div class="bar-row"><span class="lab">Utqiaġvik</span><div class="track"><div class="alt" style="width:0.6%"><span>15</span></div></div></div>
+   <div class="bar-row"><span class="lab">Svalbard</span><div class="track"><div class="alt" style="width:0.6%"><span>29</span></div></div></div>
+   <div class="bar-row"><span class="lab">Rapa Nui</span><div class="track"><div class="alt" style="width:1.3%"><span>69</span></div></div></div>
+   <div class="bar-row"><span class="lab">St Helena</span><div class="track"><div class="alt" style="width:5.8%"><span>310</span></div></div></div>
+   <div class="bar-row"><span class="lab">Tegucigalpa</span><div class="track"><div class="alt" style="width:19.0%"><span>c.1,005</span></div></div></div>
+   <div class="bar-row"><span class="lab">Paro</span><div class="track"><div class="alt" style="width:42.3%"><span>2,244</span></div></div></div>
+   <div class="bar-row"><span class="lab">Lukla</span><div class="track"><div class="alt" style="width:53.7%"><span>2,846</span></div></div></div>
+   <div class="bar-row"><span class="lab">Daocheng</span><div class="track"><div class="alt" style="width:83.2%"><span>4,411</span></div></div></div>
+  </div>
+  
+ </figure>
+</div>
+</section>
+
+<section aria-labelledby="idx">
+<p class="sec-tag" style="margin-top:46px">The sixteen</p>
+<h2 class="sec" id="idx">Index</h2>
+<div class="filters" role="group" aria-label="Filter airports by type">
+ <button type="button" data-f="all" aria-pressed="true">All 16</button>
+ <button type="button" data-f="mountain" aria-pressed="false">Mountain</button>
+ <button type="button" data-f="island" aria-pressed="false">Island</button>
+ <button type="button" data-f="border" aria-pressed="false">Border</button>
+ <button type="button" data-f="polar" aria-pressed="false">Polar</button>
+</div>
+<p class="count" id="count" aria-live="polite"></p>
+<ol class="index">
+ <li><a href="#lukla"><b>01</b>Lukla, Nepal</a></li>
+ <li><a href="#paro"><b>02</b>Paro, Bhutan</a></li>
+ <li><a href="#daocheng"><b>03</b>Daocheng Yading, China</a></li>
+ <li><a href="#toncontin"><b>04</b>Toncontín, Honduras</a></li>
+ <li><a href="#saba"><b>05</b>Saba, Caribbean Netherlands</a></li>
+ <li><a href="#barra"><b>06</b>Barra, Scotland</a></li>
+ <li><a href="#westray"><b>07</b>Westray–Papa Westray, Orkney</a></li>
+ <li><a href="#sthelena"><b>08</b>St Helena, South Atlantic</a></li>
+ <li><a href="#mataveri"><b>09</b>Mataveri, Easter Island</a></li>
+ <li><a href="#funafuti"><b>10</b>Funafuti, Tuvalu</a></li>
+ <li><a href="#madeira"><b>11</b>Madeira, Portugal</a></li>
+ <li><a href="#gibraltar"><b>12</b>Gibraltar</a></li>
+ <li><a href="#basel"><b>13</b>EuroAirport Basel-Mulhouse-Freiburg</a></li>
+ <li><a href="#cbx"><b>14</b>Cross Border Xpress, San Diego–Tijuana</a></li>
+ <li><a href="#svalbard"><b>15</b>Svalbard, Norway</a></li>
+ <li><a href="#utqiagvik"><b>16</b>Utqiaġvik, Alaska</a></li>
+</ol>
+</section>
+
+<!-- ============ MOUNTAIN ============ -->
+<div class="group-head" data-group="mountain"><h2>Mountains</h2><p>Thin air, short valleys, no second chances</p></div>
+
+<article class="plate" id="lukla" data-cat="mountain">
+ <div class="plate-head">
+  <div class="plate-no">01</div>
+  <div class="plate-title"><h3>Tenzing-Hillary Airport</h3><div class="where">Lukla · Solukhumbu · Nepal</div></div>
+  <div class="plate-codes">VNLK<small>ICAO</small>LUA<small>IATA</small></div>
+ </div>
+ <dl class="data">
+  <div><dt>Elevation</dt><dd style="margin:0">2,846 m · 9,337 ft</dd></div>
+  <div><dt>Runway</dt><dd style="margin:0">06/24 · 527 m · asphalt</dd></div>
+  <div><dt>Rules</dt><dd style="margin:0">Visual flight only</dd></div>
+  <div><dt>Since</dt><dd style="margin:0">1971</dd></div>
+ </dl>
+ <div class="plate-body">
+  <div class="plate-text">
+   <p>Lukla’s runway is 527 metres of asphalt laid on a mountainside in the Khumbu, inside the buffer zone of Sagarmatha National Park, the Everest region. Nepal’s Civil Aviation Authority lists it as open to visual flights only: no instrument approach, no refuelling, and operating hours that follow the daylight, 06:00 to 18:45 from mid-February to mid-November and 06:30 to 18:00 in winter.<sup class="ref"><a href="#s1">1</a></sup> When cloud fills the valley, the airport stops.</p>
+   <p>Only four aircraft types are approved to use it: the Dornier 228, the de Havilland Canada DHC-6 Twin Otter, the Let L-410 and the Harbin Y-12, all small twin turboprops built to land and stop in short distances.<sup class="ref"><a href="#s1">1</a></sup> The authority dates operations to September 1971, and the airport now carries the names of Tenzing Norgay and Edmund Hillary, the first climbers to reach Everest’s summit, in 1953.<sup class="ref"><a href="#s1">1</a></sup></p>
+   <p>Its traffic follows the trekking and climbing trade. The authority’s profile records 199,801 passengers in 2016, falling to 129,508 in 2019.<sup class="ref"><a href="#s1">1</a></sup> Secondary sources give conflicting figures for the strip’s width and its often-quoted gradient, so we have left both out.</p>
+  </div>
+  <div class="plate-side">
+   <svg viewBox="0 0 240 150" role="img" aria-label="Profile of Lukla's runway rising up a slope, ending at a mountain wall">
+    <path d="M0 150 L0 120 L40 118 L200 62 L210 10 L240 0 L240 150Z" fill="#d4bd8e"/>
+    <path d="M0 120 L40 118 L200 62 L210 10 L240 0" fill="none" stroke="#1b1d22" stroke-width="1.5"/>
+    <line x1="60" y1="111" x2="196" y2="64" stroke="#1b1d22" stroke-width="6"/>
+    <line x1="64" y1="110" x2="192" y2="65.5" stroke="#fff" stroke-width="1" stroke-dasharray="6 5"/>
+    <path d="M10 70 C 40 85, 50 100, 62 109" fill="none" stroke="#9b1f68" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="62,109 54,103 58,99" fill="#9b1f68"/>
+    <text x="8" y="62" font-family="B612 Mono" font-size="10" fill="#9b1f68">APPROACH</text>
+    <text x="120" y="120" font-family="B612 Mono" font-size="10" fill="#1b1d22">RWY 06 ↗ uphill</text>
+   </svg>
+   <p class="cap">Schematic. The runway climbs towards the terrain, so landings are made uphill and take-offs downhill.</p>
+  </div>
+ </div>
+ <p class="conn"><b>Connects</b>Short turboprop hops to the lowlands, run by small Nepali domestic airlines, weather permitting.</p>
+</article>
+
+<article class="plate" id="paro" data-cat="mountain">
+ <div class="plate-head">
+  <div class="plate-no">02</div>
+  <div class="plate-title"><h3>Paro International Airport</h3><div class="where">Paro valley · Bhutan</div></div>
+  <div class="plate-codes">VQPR<small>ICAO</small>PBH<small>IATA</small></div>
+ </div>
+ <dl class="data">
+  <div><dt>Elevation</dt><dd style="margin:0">2,244 m · 7,364 ft</dd></div>
+  <div><dt>Runway</dt><dd style="margin:0">15/33 · 2,265 m · asphalt</dd></div>
+  <div><dt>Rules</dt><dd style="margin:0">Day, visual conditions</dd></div>
+  <div><dt>Pilots</dt><dd style="margin:0">c.50, says one captain</dd></div>
+ </dl>
+ <div class="plate-body">
+  <div class="plate-text">
+   <p>Bhutan’s international gateway sits in a narrow valley among ridges, and its rules read like a list of things that cannot be taken for granted. The country’s aeronautical information publication says prior permission is required, flights operate between sunrise and sunset only, in visual conditions, and there are no night facilities. The final approach is curved and flown above the usual three-degree glide path, and there is no ILS, PAPI or VASI to guide aircraft down.<sup class="ref"><a href="#s2">2</a></sup> Bhutan’s Department of Air Transport repeats the daylight-only, visual-only limits on its own fact page.<sup class="ref"><a href="#s3">3</a></sup></p>
+   <p>The same publication warns of strong afternoon winds from February to May that cause turbulence, and recommends morning flights. It also tells crews not to fly over the yellow-roofed dzongs, monasteries and temples below.<sup class="ref"><a href="#s2">2</a></sup> A captain new to Paro must be briefed and visit as an observer, complete approved simulator training, or bring a guide pilot.<sup class="ref"><a href="#s2">2</a></sup></p>
+   <p>In 2024 a Druk Air captain, Chimi Dorji, told CNN that only about 50 pilots were licensed to land there, and that pilots see the runway only shortly before touching down.<sup class="ref"><a href="#s4">4</a></sup> The runway is 2,265 metres long according to the AIP; Bhutan’s own quick-facts page gives a shorter figure, 1,964 metres, which may reflect an older measurement or a declared distance.<sup class="ref"><a href="#s2">2</a></sup><sup class="ref"><a href="#s3">3</a></sup></p>
+  </div>
+  <div class="plate-side">
+   <svg viewBox="0 0 240 150" role="img" aria-label="Plan view of a curving approach path winding between valley ridges to Paro's runway">
+    <rect width="240" height="150" fill="#ebe4d0"/>
+    <path d="M0 0 L70 0 C 60 40, 90 70, 70 150 L0 150Z" fill="#d4bd8e"/>
+    <path d="M240 0 L150 0 C 165 40, 130 80, 160 150 L240 150Z" fill="#d4bd8e"/>
+    <path d="M0 0 L40 0 C 30 40, 55 70, 40 150 L0 150Z" fill="#b9965e" opacity=".6"/>
+    <path d="M240 0 L190 0 C 200 50, 175 80, 200 150 L240 150Z" fill="#b9965e" opacity=".6"/>
+    <rect x="104" y="86" width="10" height="58" fill="#1b1d22" transform="rotate(-10 109 115)"/>
+    <path d="M150 10 C 100 30, 140 55, 112 84" fill="none" stroke="#9b1f68" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="112,86 108,76 117,78" fill="#9b1f68"/>
+    <text x="146" y="24" font-family="B612 Mono" font-size="10" fill="#9b1f68">CURVED</text>
+    <text x="146" y="36" font-family="B612 Mono" font-size="10" fill="#9b1f68">FINAL</text>
+   </svg>
+   <p class="cap">Schematic. Paro’s final approach turns through the valley rather than lining up from a distance.</p>
+  </div>
+ </div>
+ <p class="conn"><b>Connects</b>Bhutan to the region. At the time of writing, Flightradar24 named Druk Air and Bhutan Airlines as the only operators there.<sup class="ref"><a href="#s5">5</a></sup></p>
+</article>
+
+<article class="plate" id="daocheng" data-cat="mountain">
+ <div class="plate-head">
+  <div class="plate-no">03</div>
+  <div class="plate-title"><h3>Daocheng Yading Airport</h3><div class="where">Daocheng County · Garzê, Sichuan · China</div></div>
+  <div class="plate-codes">ZUDC<small>ICAO</small>DCY<small>IATA</small></div>
+ </div>
+ <dl class="data">
+  <div><dt>Elevation</dt><dd style="margin:0">4,411 m · 14,472 ft</dd></div>
+  <div><dt>Record</dt><dd style="margin:0">Highest civil airport</dd></div>
+  <div><dt>Opened</dt><dd style="margin:0">16 Sep 2013</dd></div>
+  <div><dt>Built in</dt><dd style="margin:0">Two years</dd></div>
+ </dl>
+ <div class="plate-body">
+  <div class="plate-text">
+   <p>Guinness World Records lists Daocheng Yading, at 4,411 metres, as the highest civilian airport in the world.<sup class="ref"><a href="#s6">6</a></sup> It opened on 16 September 2013 on a plateau in the Tibetan part of western Sichuan, after two years of construction at a cost of 1.58 billion yuan, according to an Australian Associated Press report carried by SBS, which put it 77 metres higher than the previous record holder, Qamdo Bangda in Tibet.<sup class="ref"><a href="#s7">7</a></sup></p>
+   <p>Thin air at that height saps engine and wing performance and lengthens take-off runs. The airport exists for tourism: it serves visitors to the Yading Nature Reserve.<sup class="ref"><a href="#s7">7</a></sup> Guinness notes that the journey to the provincial capital, Chengdu, once took two days by bus and now takes about an hour by air.<sup class="ref"><a href="#s6">6</a></sup></p>
+   <p>Published lists of which Chinese airlines fly there disagree, so we name none.</p>
+  </div>
+  <div class="plate-side">
+   <svg viewBox="0 0 240 150" role="img" aria-label="Altimeter-style scale marking Daocheng at 4,411 metres against Lukla, Paro and sea level">
+    <line x1="60" y1="10" x2="60" y2="140" stroke="#1b1d22" stroke-width="1.5"/>
+    <g font-family="B612 Mono" font-size="10" fill="#454852" text-anchor="end">
+     <text x="54" y="143">0 m</text><text x="54" y="84">2,500</text><text x="54" y="25">5,000</text>
+    </g>
+    <g stroke="#1b1d22"><line x1="56" y1="140" x2="64" y2="140"/><line x1="56" y1="81" x2="64" y2="81"/><line x1="56" y1="22" x2="64" y2="22"/></g>
+    <rect x="60" y="36" width="110" height="104" fill="#d9e4ee"/>
+    <g font-family="B612 Mono" font-size="10.5">
+     <line x1="60" y1="36" x2="178" y2="36" stroke="#9b1f68" stroke-width="2.5"/><text x="120" y="31" fill="#9b1f68">Daocheng 4,411</text>
+     <line x1="60" y1="73" x2="150" y2="73" stroke="#17486f" stroke-width="1.5"/><text x="152" y="76" fill="#17486f">Lukla</text>
+     <line x1="60" y1="87" x2="150" y2="87" stroke="#17486f" stroke-width="1.5"/><text x="152" y="90" fill="#17486f">Paro</text>
+    </g>
+   </svg>
+   <p class="cap">Elevations to scale: Daocheng sits more than 1,500 m above Lukla.</p>
+  </div>
+ </div>
+ <p class="conn"><b>Connects</b>Flights to Chengdu, about an hour away; other routes and carriers vary.<sup class="ref"><a href="#s6">6</a></sup></p>
+</article>
+
+<article class="plate" id="toncontin" data-cat="mountain">
+ <div class="plate-head">
+  <div class="plate-no">04</div>
+  <div class="plate-title"><h3>Toncontín International Airport</h3><div class="where">Tegucigalpa · Honduras</div></div>
+  <div class="plate-codes">MHTG<small>ICAO</small>TGU<small>IATA</small></div>
+ </div>
+ <dl class="data">
+  <div><dt>Elevation</dt><dd style="margin:0">c.1,005 m · c.3,300 ft</dd></div>
+  <div><dt>Runway</dt><dd style="margin:0">02/20 · 2,021 m</dd></div>
+  <div><dt>Approach</dt><dd style="margin:0">Hill 1.4 nm out</dd></div>
+  <div><dt>Since 2021</dt><dd style="margin:0">Domestic only</dd></div>
+ </dl>
+ <div class="plate-body">
+  <div class="plate-text">
+   <p>Toncontín sits inside Honduras’s hilly capital. Its runway is 2,021 metres long, according to both Boeing’s airport data and the flight-planning firm ForeFlight, though other references give a longer figure.<sup class="ref"><a href="#s8">8</a></sup><sup class="ref"><a href="#s9">9</a></sup> The difficulty lies just beyond the threshold. ForeFlight describes a hilltop rising to 3,950 feet less than 1.4 nautical miles from the start of runway 02, which forces pilots into a steep, descending left turn onto final, often in gusty wind. Runway 02 also slopes downhill, and a displaced threshold shortens the distance available for landing.<sup class="ref"><a href="#s8">8</a></sup></p>
+   <p>The risks are not theoretical. ForeFlight recalls that in 2008 a TACA Airbus A320 overran the runway, killing five people.<sup class="ref"><a href="#s8">8</a></sup></p>
+   <p>Honduras moved international flights to the new Palmerola airport in Comayagua, about 70 km to the north. El Heraldo and The Tico Times both date Toncontín’s last international commercial flight to 15 December 2021, and in May 2026 the transport ministry confirmed it would not return to international service: the Palmerola concession bars a competing international airport within 100 km.<sup class="ref"><a href="#s10">10</a></sup><sup class="ref"><a href="#s11">11</a></sup></p>
+  </div>
+  <div class="plate-side">
+   <svg viewBox="0 0 240 150" role="img" aria-label="Plan sketch of a hill close to the runway threshold forcing a curved left-hand approach">
+    <rect width="240" height="150" fill="#ebe4d0"/>
+    <ellipse cx="78" cy="118" rx="44" ry="26" fill="#d4bd8e"/><ellipse cx="78" cy="118" rx="24" ry="13" fill="#b9965e"/>
+    <text x="54" y="122" font-family="B612 Mono" font-size="9" fill="#1b1d22">3,950 ft</text>
+    <rect x="140" y="20" width="10" height="110" fill="#1b1d22" transform="rotate(12 145 75)"/>
+    <path d="M232 140 C 180 150, 140 140, 150 128" fill="none" stroke="#9b1f68" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="151,124 145,133 155,132" fill="#9b1f68"/>
+    <text x="170" y="118" font-family="B612 Mono" font-size="10" fill="#9b1f68">LEFT TURN</text>
+    <text x="155" y="18" font-family="B612 Mono" font-size="10" fill="#1b1d22">RWY 02/20</text>
+   </svg>
+   <p class="cap">Schematic, not to scale. The hill near the runway 02 threshold leaves no room for a long straight final.</p>
+  </div>
+ </div>
+ <p class="conn"><b>Connects</b>As of May 2026: domestic routes to San Pedro Sula, La Ceiba, Roatán and Gracias a Dios, plus private and charter flights.<sup class="ref"><a href="#s10">10</a></sup><sup class="ref"><a href="#s11">11</a></sup></p>
+</article>
+
+<!-- ============ ISLAND ============ -->
+<div class="group-head" data-group="island"><h2>Islands</h2><p>Cliffs, tides, ocean wind and nowhere to divert</p></div>
+
+<article class="plate" id="saba" data-cat="island">
+ <div class="plate-head">
+  <div class="plate-no">05</div>
+  <div class="plate-title"><h3>Juancho E. Yrausquin Airport</h3><div class="where">Saba · Caribbean Netherlands</div></div>
+  <div class="plate-codes">TNCS<small>ICAO</small>SAB<small>IATA</small></div>
+ </div>
+ <dl class="data">
+  <div><dt>Runway</dt><dd style="margin:0">12/30 · 400 m</dd></div>
+  <div><dt>Aircraft</dt><dd style="margin:0">Twin Otter, Islander</dd></div>
+  <div><dt>Opened</dt><dd style="margin:0">1963</dd></div>
+  <div><dt>Island pop.</dt><dd style="margin:0">2,158 (2025)</dd></div>
+ </dl>
+ <div class="plate-body">
+  <div class="plate-text">
+   <p>Saba is a volcanic island with almost no flat ground, and its runway shows it: 400 metres of tarmac at the island’s edge, with the sea beyond both ends.<sup class="ref"><a href="#s12">12</a></sup><sup class="ref"><a href="#s13">13</a></sup> The island’s government describes it as the shortest commercial runway in the world, a claim repeated widely; it is a description rather than a formally measured record.<sup class="ref"><a href="#s12">12</a></sup></p>
+   <p>Jets cannot use it. The work is done by short-take-off aircraft such as the DHC-6 Twin Otter and the Britten-Norman Islander.<sup class="ref"><a href="#s13">13</a></sup> The airport opened in 1963; the Caribbean Journal records that George Greaux Sr, a co-founder of the airline Winair, made the first landing.<sup class="ref"><a href="#s14">14</a></sup> Sources differ on the exact month.</p>
+   <p>The airport takes its name from the Aruban politician Juancho Irausquin. Atlas Obscura points out that the “Y” spelling used on official documents and maps is a long-standing misspelling.<sup class="ref"><a href="#s13">13</a></sup> Statistics Netherlands put Saba’s population at 2,158 on 1 January 2025.<sup class="ref"><a href="#s15">15</a></sup></p>
+  </div>
+  <div class="plate-side">
+   <svg viewBox="0 0 240 150" role="img" aria-label="Side view of Saba's short runway on a cliff-top, with sea at both ends">
+    <rect y="100" width="240" height="50" fill="#d9e4ee"/>
+    <path d="M30 150 L38 70 L200 66 L212 150Z" fill="#d4bd8e" stroke="#1b1d22" stroke-width="1.2"/>
+    <path d="M200 66 L230 20 L240 30 L240 150 L212 150Z" fill="#b9965e"/>
+    <line x1="44" y1="70" x2="196" y2="67" stroke="#1b1d22" stroke-width="5"/>
+    <g font-family="B612 Mono" font-size="10" fill="#17486f"><text x="4" y="128">SEA</text><text x="214" y="142">SEA</text></g>
+    <text x="80" y="60" font-family="B612 Mono" font-size="10" fill="#9b1f68">400 m</text>
+    <line x1="44" y1="54" x2="196" y2="54" stroke="#9b1f68"/><line x1="44" y1="50" x2="44" y2="58" stroke="#9b1f68"/><line x1="196" y1="50" x2="196" y2="58" stroke="#9b1f68"/>
+   </svg>
+   <p class="cap">Schematic. The runway ends where the island does.</p>
+  </div>
+ </div>
+ <p class="conn"><b>Connects</b>Winair flies Twin Otters to Sint Maarten, a hop of about 12 to 15 minutes (sources undated). The alternative is the ferry.<sup class="ref"><a href="#s13">13</a></sup></p>
+</article>
+
+<article class="plate" id="barra" data-cat="island">
+ <div class="plate-head">
+  <div class="plate-no">06</div>
+  <div class="plate-title"><h3>Barra Airport</h3><div class="where">Traigh Mhòr · Barra · Outer Hebrides · Scotland</div></div>
+  <div class="plate-codes">EGPR<small>ICAO</small>BRR<small>IATA</small></div>
+ </div>
+ <dl class="data">
+  <div><dt>Surface</dt><dd style="margin:0">Sand beach</dd></div>
+  <div><dt>Runways</dt><dd style="margin:0">Three, in a triangle</dd></div>
+  <div><dt>Schedule</dt><dd style="margin:0">Set by the tide</dd></div>
+  <div><dt>Since</dt><dd style="margin:0">7 Aug 1936</dd></div>
+ </dl>
+ <div class="plate-body">
+  <div class="plate-text">
+   <p>At the northern tip of Barra, scheduled flights land on a beach. Highlands and Islands Airports, which runs it, says Barra is the only airport in the world where scheduled services use a tidal beach as a runway. Its three runways are laid out in a triangle on the sand, marked by posts at each end, and they vanish under the sea when the tide comes in. The timetable is governed by the ebb and flow of the tide.<sup class="ref"><a href="#s16">16</a></sup><sup class="ref"><a href="#s17">17</a></sup></p>
+   <p>The first aircraft, a de Havilland Dragon flown by Captain Jimmy Orrell, touched down on 14 June 1933; the first official scheduled service, to Renfrew, followed on 7 August 1936, and a single ticket cost £4.<sup class="ref"><a href="#s16">16</a></sup> On a 2019 trip, CNN’s reporter flew in a 19-seat Twin Otter with no cabin crew, where the pilots gave the safety briefing, and watched the take-off roll last six seconds. In bad weather, pilots may try several approaches before diverting to Glasgow.<sup class="ref"><a href="#s18">18</a></sup></p>
+     </div>
+  <div class="plate-side">
+   <svg viewBox="0 0 240 150" role="img" aria-label="Plan of three runways in a triangle on a beach, with the tide line shown">
+    <rect width="240" height="150" fill="#e6d9b8"/>
+    <path d="M0 110 C 60 96, 120 124, 240 100 L240 150 L0 150Z" fill="#d9e4ee"/>
+    <path d="M0 110 C 60 96, 120 124, 240 100" fill="none" stroke="#17486f" stroke-dasharray="3 3"/>
+    <g stroke="#1b1d22" stroke-width="2.5" stroke-dasharray="1 0"><line x1="40" y1="88" x2="200" y2="60"/><line x1="60" y1="30" x2="170" y2="96"/><line x1="120" y1="18" x2="110" y2="100"/></g>
+    <g fill="#9b1f68"><circle cx="40" cy="88" r="3"/><circle cx="200" cy="60" r="3"/><circle cx="60" cy="30" r="3"/><circle cx="170" cy="96" r="3"/><circle cx="120" cy="18" r="3"/><circle cx="110" cy="100" r="3"/></g>
+    <text x="8" y="140" font-family="B612 Mono" font-size="10" fill="#17486f">HIGH WATER COVERS RUNWAYS</text>
+   </svg>
+   <p class="cap">Schematic. End posts mark three sand runways; the incoming tide covers them.</p>
+  </div>
+ </div>
+ <p class="conn"><b>Connects</b>Loganair Twin Otter flights to Glasgow, timed around the tide.<sup class="ref"><a href="#s17">17</a></sup></p>
+</article>
+
+<article class="plate" id="westray" data-cat="island">
+ <div class="plate-head">
+  <div class="plate-no">07</div>
+  <div class="plate-title"><h3>Westray and Papa Westray</h3><div class="where">Orkney · Scotland</div></div>
+  <div class="plate-codes">EGEW · EGEP<small>ICAO</small>WRY · PPW<small>IATA</small></div>
+ </div>
+ <dl class="data">
+  <div><dt>Distance</dt><dd style="margin:0">2.74 km</dd></div>
+  <div><dt>Usual time</dt><dd style="margin:0">About 90 seconds</dd></div>
+  <div><dt>Record</dt><dd style="margin:0">53 seconds</dd></div>
+  <div><dt>Aircraft</dt><dd style="margin:0">BN-2 Islander</dd></div>
+ </dl>
+ <div class="plate-body">
+  <div class="plate-text">
+   <p>The shortest scheduled flight in Guinness World Records’ books links two Orkney islands across a sound. Guinness World Records measures it at 2.74 km and gives about two minutes as the scheduled time, taxiing included.<sup class="ref"><a href="#s19">19</a></sup> Loganair says the hop usually takes about 90 seconds in the air.<sup class="ref"><a href="#s20">20</a></sup> The fastest time, according to Loganair as reported by Guinness, is 53 seconds, flown by the pilot Stuart Linklater.<sup class="ref"><a href="#s19">19</a></sup><sup class="ref"><a href="#s21">21</a></sup></p>
+   <p>The aircraft is the eight-seat Britten-Norman Islander, which carries seven passengers and the pilot.<sup class="ref"><a href="#s20">20</a></sup> The service dates to 1967.<sup class="ref"><a href="#s21">21</a></sup> These are working airfields for small communities: The Scotsman counts just under 600 people on Westray and about 90 on Papa Westray.<sup class="ref"><a href="#s21">21</a></sup></p>
+  </div>
+  <div class="plate-side">
+   <svg viewBox="0 0 240 150" role="img" aria-label="Two islands with a short flight path between them, marked 2.74 kilometres">
+    <rect width="240" height="150" fill="#d9e4ee"/>
+    <path d="M10 60 C 20 20, 70 10, 90 40 C 110 70, 90 120, 60 135 C 30 140, 5 110, 10 60Z" fill="#e6d9b8" stroke="#b9965e"/>
+    <path d="M170 30 C 190 15, 215 25, 220 50 C 225 80, 210 110, 190 110 C 170 105, 160 60, 170 30Z" fill="#e6d9b8" stroke="#b9965e"/>
+    <text x="22" y="85" font-family="B612 Mono" font-size="10" fill="#1b1d22">WESTRAY</text>
+    <text x="168" y="74" font-family="B612 Mono" font-size="9" fill="#1b1d22">PAPA W.</text>
+    <path d="M78 52 Q 130 30 186 52" fill="none" stroke="#9b1f68" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="188,53 178,52 182,45" fill="#9b1f68"/>
+    <text x="100" y="28" font-family="B612 Mono" font-size="10" fill="#9b1f68">2.74 km</text>
+   </svg>
+   <p class="cap">Schematic. Shapes are illustrative, not survey outlines.</p>
+  </div>
+ </div>
+ <p class="conn"><b>Connects</b>Loganair’s inter-island network from Kirkwall, which links Westray, Papa Westray and North Ronaldsay. Check the current timetable for days and directions.<sup class="ref"><a href="#s20">20</a></sup></p>
+</article>
+
+<article class="plate" id="sthelena" data-cat="island">
+ <div class="plate-head">
+  <div class="plate-no">08</div>
+  <div class="plate-title"><h3>St Helena Airport</h3><div class="where">Prosperous Bay Plain · St Helena · South Atlantic</div></div>
+  <div class="plate-codes">FHSH<small>ICAO</small>HLE<small>IATA</small></div>
+ </div>
+ <dl class="data">
+  <div><dt>Elevation</dt><dd style="margin:0">310 m · 1,017 ft</dd></div>
+  <div><dt>Runway</dt><dd style="margin:0">01/19 · 1,950 m · concrete</dd></div>
+  <div><dt>Cost</dt><dd style="margin:0">c.£285m (NAO)</dd></div>
+  <div><dt>First airline</dt><dd style="margin:0">14 Oct 2017</dd></div>
+ </dl>
+ <div class="plate-body">
+  <div class="plate-text">
+   <p>St Helena’s airport is perched on a plain at the island’s edge, 310 metres above the Atlantic, and its problem is wind. The island’s aeronautical information publication warns that severe turbulence and wind shear can be met on approach to runway 19 when south-easterly winds blow at around 20 knots or more, because of terrain east of the threshold, and that on short final the shear can set in rapidly below 400 feet.<sup class="ref"><a href="#s22">22</a></sup></p>
+   <p>That discovery came late. Opening was planned for May 2016, but test flights by a Comair Boeing 737-800 in April 2016 ran into the turbulence and wind shear on approach, and the opening was postponed.<sup class="ref"><a href="#s23">23</a></sup> The UK’s National Audit Office reported in June 2016 that the project had cost the Department for International Development an estimated £285.5m.<sup class="ref"><a href="#s24">24</a></sup> Aviation Week noted that the airport had been dubbed “the world’s most useless” in the meantime.<sup class="ref"><a href="#s26">26</a></sup></p>
+   <p>The first scheduled commercial flight, an Airlink service from Johannesburg with a fuel stop in Windhoek, landed at 1.59pm on 14 October 2017, according to the island’s government.<sup class="ref"><a href="#s25">25</a></sup> Sources disagree on which Airlink aircraft flew that first service, so we do not name it.</p>
+  </div>
+  <div class="plate-side">
+   <svg viewBox="0 0 240 150" role="img" aria-label="Side view of an aircraft approach over a cliff with wind arrows swirling off the terrain">
+    <rect y="110" width="240" height="40" fill="#d9e4ee"/>
+    <path d="M0 150 L0 70 L150 66 L170 40 L200 30 L240 34 L240 150Z" fill="#d4bd8e" stroke="#1b1d22" stroke-width="1.2"/>
+    <line x1="20" y1="69" x2="140" y2="66" stroke="#1b1d22" stroke-width="5"/>
+    <g fill="none" stroke="#17486f" stroke-width="1.6">
+     <path d="M240 18 C 200 14, 180 18, 160 30 C 150 38, 140 30, 145 24"/>
+     <path d="M236 6 C 190 2, 150 8, 132 26 C 124 36, 112 30, 118 22"/>
+    </g>
+    <path d="M-10 30 C 20 40, 0 60, 22 66" fill="none" stroke="#9b1f68" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="60" y="22" font-family="B612 Mono" font-size="10" fill="#17486f">SE WIND →</text>
+    <text x="40" y="96" font-family="B612 Mono" font-size="10" fill="#1b1d22">1,017 ft</text>
+   </svg>
+   <p class="cap">Schematic. Wind spilling off high ground near the runway causes shear on short final.</p>
+  </div>
+ </div>
+ <p class="conn"><b>Connects</b>As of an 18-month schedule announced in November 2025: Airlink weekly to Johannesburg on Saturdays, plus a seasonal Tuesday Cape Town service from mid-December 2026 to mid-March 2027.<sup class="ref"><a href="#s27">27</a></sup></p>
+</article>
+
+<article class="plate" id="mataveri" data-cat="island">
+ <div class="plate-head">
+  <div class="plate-no">09</div>
+  <div class="plate-title"><h3>Mataveri International Airport</h3><div class="where">Hanga Roa · Rapa Nui (Easter Island) · Chile</div></div>
+  <div class="plate-codes">SCIP<small>ICAO</small>IPC<small>IATA</small></div>
+ </div>
+ <dl class="data">
+  <div><dt>Elevation</dt><dd style="margin:0">69 m · 227 ft</dd></div>
+  <div><dt>Runway</dt><dd style="margin:0">10/28 · c.3.3 km</dd></div>
+  <div><dt>Nearest airport</dt><dd style="margin:0">c.2,600 km</dd></div>
+  <div><dt>NASA paid</dt><dd style="margin:0">$7.5m (1987)</dd></div>
+ </dl>
+ <div class="plate-body">
+  <div class="plate-text">
+   <p>Mataveri is often described as the most isolated airport in the world: the nearest other airport, Totegegie in French Polynesia’s Gambier Islands, is about 2,600 km away.<sup class="ref"><a href="#s28">28</a></sup> Scheduled flights from mainland Chile began in 1967.<sup class="ref"><a href="#s28">28</a></sup></p>
+   <p>Its runway is much longer than a small island would normally need, and the reason is the Space Shuttle. Under a 1985 agreement, NASA paid $7.5 million to improve the airport and lengthen the runway by 1,387 feet so that it could serve as an emergency landing site for shuttles launched into polar orbit from California, UPI reported in 1987.<sup class="ref"><a href="#s29">29</a></sup> Those polar missions were cancelled, and no shuttle ever landed there.<sup class="ref"><a href="#s28">28</a></sup></p>
+   <p>Sources give its length as between 3,300 and 3,318 metres; we use “about 3.3 km”.<sup class="ref"><a href="#s28">28</a></sup><sup class="ref"><a href="#s30">30</a></sup></p>
+  </div>
+  <div class="plate-side">
+   <svg viewBox="0 0 240 150" role="img" aria-label="An isolated dot in an ocean with a large range ring showing the distance to the nearest other airport">
+    <rect width="240" height="150" fill="#d9e4ee"/>
+    <circle cx="120" cy="75" r="62" fill="none" stroke="#17486f" stroke-dasharray="5 4"/>
+    <circle cx="120" cy="75" r="4" fill="#9b1f68"/>
+    <circle cx="62" cy="54" r="3" fill="#1b1d22"/>
+    <text x="128" y="72" font-family="B612 Mono" font-size="10" fill="#9b1f68">IPC</text>
+    <text x="10" y="44" font-family="B612 Mono" font-size="9" fill="#1b1d22">Totegegie</text>
+    <text x="134" y="140" font-family="B612 Mono" font-size="9" fill="#17486f">c.2,600 km</text>
+   </svg>
+   <p class="cap">Schematic. The nearest other airport is a range ring away.</p>
+  </div>
+ </div>
+ <p class="conn"><b>Connects</b>LATAM to Santiago is the only regular scheduled passenger route; the Papeete service was suspended in 2020 and, as of 2026 reporting, had not returned as a regular route.<sup class="ref"><a href="#s28">28</a></sup></p>
+</article>
+
+<article class="plate" id="funafuti" data-cat="island">
+ <div class="plate-head">
+  <div class="plate-no">10</div>
+  <div class="plate-title"><h3>Funafuti International Airport</h3><div class="where">Fongafale · Funafuti atoll · Tuvalu</div></div>
+  <div class="plate-codes">NGFU<small>ICAO</small>FUN<small>IATA</small></div>
+ </div>
+ <dl class="data">
+  <div><dt>Elevation</dt><dd style="margin:0">3 m · 9 ft</dd></div>
+  <div><dt>Runway</dt><dd style="margin:0">03/21 · 1,524 m</dd></div>
+  <div><dt>Built</dt><dd style="margin:0">1943, US forces</dd></div>
+  <div><dt>Fence</dt><dd style="margin:0">None</dd></div>
+ </dl>
+ <div class="plate-body">
+  <div class="plate-text">
+   <p>Tuvalu’s only international airport occupies a large share of the narrow islet of Fongafale, three metres above the Pacific. The runway is 1,524 metres long and 30 metres wide.<sup class="ref"><a href="#s31">31</a></sup><sup class="ref"><a href="#s32">32</a></sup> It was built by US forces in 1943 during the Second World War and later turned over to civil use.<sup class="ref"><a href="#s33">33</a></sup></p>
+   <p>When no aircraft is due, the runway is the capital’s biggest open space. A World Bank blog in 2013 described residents using it for games, conversation, strolling and drying clothes; there is no perimeter fence, and officials had decided against one because the disruption to the community would be too great.<sup class="ref"><a href="#s31">31</a></sup> Atlas Obscura describes football, volleyball and motorbikes in the early evening, and a siren that sounds before a flight to clear the strip.<sup class="ref"><a href="#s33">33</a></sup></p>
+  </div>
+  <div class="plate-side">
+   <svg viewBox="0 0 240 150" role="img" aria-label="A narrow atoll islet with the runway running along it and small figures playing on the strip">
+    <rect width="240" height="150" fill="#d9e4ee"/>
+    <path d="M20 130 C 60 110, 120 60, 220 18 L230 30 C 130 76, 70 124, 30 142Z" fill="#e6d9b8" stroke="#b9965e"/>
+    <line x1="52" y1="122" x2="200" y2="40" stroke="#1b1d22" stroke-width="6"/>
+    <g fill="#9b1f68"><circle cx="100" cy="95" r="2.6"/><circle cx="108" cy="91" r="2.6"/><circle cx="150" cy="68" r="2.6"/></g>
+    <text x="10" y="20" font-family="B612 Mono" font-size="10" fill="#17486f">LAGOON</text>
+    <text x="150" y="130" font-family="B612 Mono" font-size="10" fill="#17486f">OCEAN</text>
+   </svg>
+   <p class="cap">Schematic. With no fence, the strip doubles as a public space between flights.</p>
+  </div>
+ </div>
+ <p class="conn"><b>Connects</b>As of August 2025, Fiji Airways’ regional arm runs five ATR 72 flights a week: twice from Nadi and three times from Suva.<sup class="ref"><a href="#s34">34</a></sup></p>
+</article>
+
+<article class="plate" id="madeira" data-cat="island">
+ <div class="plate-head">
+  <div class="plate-no">11</div>
+  <div class="plate-title"><h3>Madeira International Airport</h3><div class="where">Santa Cruz · Madeira · Portugal</div></div>
+  <div class="plate-codes">LPMA<small>ICAO</small>FNC<small>IATA</small></div>
+ </div>
+ <dl class="data">
+  <div><dt>Runway</dt><dd style="margin:0">05/23 · 2,781 m</dd></div>
+  <div><dt>On columns</dt><dd style="margin:0">c.1 km of it</dd></div>
+  <div><dt>Extension open</dt><dd style="margin:0">15 Sep 2000</dd></div>
+  <div><dt>Wind limits</dt><dd style="margin:0">Mandatory</dd></div>
+ </dl>
+ <div class="plate-body">
+  <div class="plate-text">
+   <p>Madeira’s airport opened in 1964 with a 1,600-metre runway squeezed between mountains and the sea, and was extended to about 1,800 metres in the 1980s.<sup class="ref"><a href="#s35">35</a></sup> With no more flat land available, Portugal built the next extension over the water. A platform about a kilometre long and around 180 metres wide, standing roughly 60 metres above the sea, carries part of the runway on frames of six large circular columns, according to a technical paper by Portugal’s national civil engineering laboratory, LNEC.<sup class="ref"><a href="#s35">35</a></sup><sup class="ref"><a href="#s36">36</a></sup> The lengthened 2,781-metre runway came into service on 15 September 2000, part-funded by the European Regional Development Fund, and allowed Boeing 747s to land.<sup class="ref"><a href="#s35">35</a></sup><sup class="ref"><a href="#s37">37</a></sup><sup class="ref"><a href="#s38">38</a></sup> Popular accounts often give a total of 180 columns; no engineering source we checked states a total, though Structurae’s listing of 31 by 6 piers would imply 186.</p>
+   <p>The mountains still make the wind unpredictable, and Madeira has mandatory wind limits for landing and take-off that vary by direction. The Portugal News reported in 2024 that the 15-knot limit dates from studies in 1964 and that Portugal’s civil aviation authority was reviewing the limits.<sup class="ref"><a href="#s39">39</a></sup><sup class="ref"><a href="#s40">40</a></sup> The flight-operations group OPSGROUP says pilots must study the approach in detail and airlines need special approval from the Portuguese authority to operate there.<sup class="ref"><a href="#s39">39</a></sup></p>
+  </div>
+  <div class="plate-side">
+   <svg viewBox="0 0 240 150" role="img" aria-label="Side view of a runway extension carried on tall columns over the sea next to a cliff">
+    <rect y="120" width="240" height="30" fill="#d9e4ee"/>
+    <path d="M0 150 L0 40 L60 36 L70 150Z" fill="#d4bd8e" stroke="#1b1d22" stroke-width="1.2"/>
+    <rect x="0" y="36" width="240" height="6" fill="#1b1d22"/>
+    <g fill="#454852">
+     <rect x="84" y="42" width="5" height="80"/><rect x="108" y="42" width="5" height="80"/><rect x="132" y="42" width="5" height="80"/><rect x="156" y="42" width="5" height="80"/><rect x="180" y="42" width="5" height="80"/><rect x="204" y="42" width="5" height="80"/><rect x="228" y="42" width="5" height="80"/>
+    </g>
+    <text x="80" y="28" font-family="B612 Mono" font-size="10" fill="#9b1f68">PLATFORM c.60 m ABOVE SEA</text>
+   </svg>
+   <p class="cap">Schematic. Columns are shown at illustrative spacing.</p>
+  </div>
+ </div>
+ <p class="conn"><b>Connects</b>Mainland Portugal and much of Europe; routes change by season.</p>
+</article>
+
+<!-- ============ BORDER ============ -->
+<div class="group-head" data-group="border"><h2>Borders</h2><p>Runways that cross roads, terminals that cross frontiers</p></div>
+
+<article class="plate" id="gibraltar" data-cat="border">
+ <div class="plate-head">
+  <div class="plate-no">12</div>
+  <div class="plate-title"><h3>Gibraltar International Airport</h3><div class="where">North Front · Gibraltar</div></div>
+  <div class="plate-codes">LXGB<small>ICAO</small>GIB<small>IATA</small></div>
+ </div>
+ <dl class="data">
+  <div><dt>Elevation</dt><dd style="margin:0">4 m · 12 ft</dd></div>
+  <div><dt>Runway</dt><dd style="margin:0">09/27 · 1,798 m</dd></div>
+  <div><dt>Road tunnel</dt><dd style="margin:0">31 Mar 2023</dd></div>
+  <div><dt>Operator</dt><dd style="margin:0">RAF airfield, civil terminal</dd></div>
+ </dl>
+ <div class="plate-body">
+  <div class="plate-text">
+   <p>Gibraltar’s runway runs almost the full width of the isthmus that joins the Rock to Spain, which is why the main road out of the territory crossed it for more than 80 years. The runway was built across the road in 1941, and until 2023 the road was closed more than 15 times a day for aircraft, according to Gibraltar’s government.<sup class="ref"><a href="#s41">41</a></sup> The airfield belongs to the UK Ministry of Defence; its military AIP lists a 1,798-metre runway.<sup class="ref"><a href="#s42">42</a></sup></p>
+   <p>A road tunnel under the eastern end of the runway opened to all vehicles at one minute past midnight on 31 March 2023: about 1.2 km of new road including roughly 350 metres of covered tunnel. Pedestrians, cyclists and scooter riders can still cross the runway itself, and controllers close the crossing when an aircraft approaches.<sup class="ref"><a href="#s41">41</a></sup><sup class="ref"><a href="#s42">42</a></sup></p>
+   <p>The frontier changed in 2026. Al Jazeera reported that a UK–EU treaty on Gibraltar was signed on 14 July 2026 and that routine checks at the land frontier ended the following day, with British and Spanish officials both carrying out entry and exit checks at the airport and port.<sup class="ref"><a href="#s43">43</a></sup> How the airport’s role develops under the treaty is still being worked out.</p>
+  </div>
+  <div class="plate-side">
+   <svg viewBox="0 0 240 150" role="img" aria-label="Plan view of a runway crossing an isthmus with a road crossing it and a tunnel beneath one end">
+    <rect width="240" height="150" fill="#d9e4ee"/>
+    <rect x="0" y="40" width="240" height="70" fill="#e6d9b8"/>
+    <rect x="0" y="66" width="240" height="16" fill="#1b1d22"/>
+    <line x1="10" y1="74" x2="230" y2="74" stroke="#fff" stroke-dasharray="8 6"/>
+    <rect x="96" y="20" width="10" height="110" fill="#b9965e" opacity=".85"/>
+    <text x="108" y="30" font-family="B612 Mono" font-size="9" fill="#1b1d22">ROAD</text>
+    <path d="M180 20 L180 130" stroke="#9b1f68" stroke-width="3" stroke-dasharray="6 4"/>
+    <text x="184" y="30" font-family="B612 Mono" font-size="9" fill="#9b1f68">TUNNEL</text>
+    <text x="4" y="58" font-family="B612 Mono" font-size="9" fill="#1b1d22">RWY 09/27</text>
+    <text x="4" y="140" font-family="B612 Mono" font-size="9" fill="#17486f">↓ THE ROCK · SPAIN ↑</text>
+   </svg>
+   <p class="cap">Schematic. Walkers and cyclists still cross the runway; vehicles use the tunnel.</p>
+  </div>
+ </div>
+ <p class="conn"><b>Connects</b>Gibraltar with the UK, on scheduled services from London and other British cities; check current routes with the airport.</p>
+</article>
+
+<article class="plate" id="basel" data-cat="border">
+ <div class="plate-head">
+  <div class="plate-no">13</div>
+  <div class="plate-title"><h3>EuroAirport Basel-Mulhouse-Freiburg</h3><div class="where">Saint-Louis · Haut-Rhin · France</div></div>
+  <div class="plate-codes">LFSB<small>ICAO</small>BSL · MLH<small>IATA</small></div>
+ </div>
+ <dl class="data">
+  <div><dt>Main runway</dt><dd style="margin:0">3,900 m (since 1978)</dd></div>
+  <div><dt>Treaty</dt><dd style="margin:0">Berne, 4 Jul 1949</dd></div>
+  <div><dt>Exits</dt><dd style="margin:0">French or Swiss</dd></div>
+  <div><dt>Passengers</dt><dd style="margin:0">c.8.9m (2024)</dd></div>
+ </dl>
+ <div class="plate-body">
+  <div class="plate-text">
+   <p>EuroAirport stands entirely on French soil, but half of it behaves as if it were in Switzerland. The first civil aircraft landed on 2 May 1946, and a treaty signed in Berne on 4 July 1949 set the terms: France provided the land, Switzerland built the runways and buildings.<sup class="ref"><a href="#s44">44</a></sup><sup class="ref"><a href="#s45">45</a></sup> The operator calls it the world’s only binational airport.<sup class="ref"><a href="#s45">45</a></sup></p>
+   <p>Inside, the terminal is split into a French sector and a Swiss sector. Arriving passengers choose a French or a Swiss exit at baggage reclaim, and departing passengers can cross between the two on the departure level.<sup class="ref"><a href="#s46">46</a></sup> Swiss customs and border officers work the Swiss side and the French border police the French side.<sup class="ref"><a href="#s47">47</a></sup> A customs-free road, finished in the early 1950s, links the Swiss sector to Basel without passing through a French checkpoint.<sup class="ref"><a href="#s44">44</a></sup></p>
+   <p>The main runway was 2,370 metres when it opened and was extended to 3,900 metres in 1978.<sup class="ref"><a href="#s44">44</a></sup> The operator reports about 8.9 million passengers in 2024, 98 per cent of its 2019 traffic.<sup class="ref"><a href="#s48">48</a></sup></p>
+  </div>
+  <div class="plate-side">
+   <svg viewBox="0 0 240 150" role="img" aria-label="Terminal plan split into French and Swiss halves with a road leading to the Swiss side">
+    <rect width="240" height="150" fill="#ebe4d0"/>
+    <rect x="30" y="40" width="90" height="60" fill="#d9e4ee" stroke="#1b1d22"/>
+    <rect x="120" y="40" width="90" height="60" fill="#f0dbe6" stroke="#1b1d22"/>
+    <line x1="120" y1="36" x2="120" y2="104" stroke="#1b1d22" stroke-width="2.5" stroke-dasharray="5 3"/>
+    <g font-family="B612 Mono" font-size="11" text-anchor="middle"><text x="75" y="74" fill="#17486f">FRANCE</text><text x="165" y="74" fill="#9b1f68">SWITZ.</text></g>
+    <path d="M165 100 L165 120 C 165 135, 200 140, 236 140" fill="none" stroke="#9b1f68" stroke-width="3"/>
+    <text x="176" y="128" font-family="B612 Mono" font-size="9" fill="#9b1f68">to Basel</text>
+    <path d="M75 100 L75 140" stroke="#17486f" stroke-width="3"/>
+    <text x="80" y="140" font-family="B612 Mono" font-size="9" fill="#17486f">to Mulhouse</text>
+   </svg>
+   <p class="cap">Schematic. One building, two customs regimes, two exits.</p>
+  </div>
+ </div>
+ <p class="conn"><b>Connects</b>About 30 airlines and some 100 destinations, mostly in Europe and the Mediterranean, according to the operator’s 2024 review.<sup class="ref"><a href="#s48">48</a></sup></p>
+</article>
+
+<article class="plate" id="cbx" data-cat="border">
+ <div class="plate-head">
+  <div class="plate-no">14</div>
+  <div class="plate-title"><h3>Cross Border Xpress</h3><div class="where">Otay Mesa, San Diego · Tijuana International Airport</div></div>
+  <div class="plate-codes">CBX<small>Terminal</small>TIJ<small>IATA</small></div>
+ </div>
+ <dl class="data">
+  <div><dt>Bridge</dt><dd style="margin:0">390 ft · c.120 m</dd></div>
+  <div><dt>Opened</dt><dd style="margin:0">9 Dec 2015</dd></div>
+  <div><dt>Users</dt><dd style="margin:0">Ticketed passengers</dd></div>
+  <div><dt>US inspection</dt><dd style="margin:0">In the US terminal</dd></div>
+ </dl>
+ <div class="plate-body">
+  <div class="plate-text">
+   <p>Tijuana’s airport sits right against the US–Mexico border, and since 9 December 2015 it has had a front door in California. Cross Border Xpress is a terminal in the Otay Mesa district of San Diego joined to the Tijuana airport by an enclosed pedestrian bridge about 390 feet long that crosses the border.<sup class="ref"><a href="#s49">49</a></sup></p>
+   <p>Only passengers holding tickets for flights from or to Tijuana may use it. US Customs and Border Protection runs its inspection inside the US terminal, which is a designated port of entry.<sup class="ref"><a href="#s49">49</a></sup><sup class="ref"><a href="#s50">50</a></sup> The crossing is privately built and run, and users pay a fee; prices change, so check before travelling. The bridge gives Southern Californians access to Mexico’s domestic air network without driving through a land crossing.</p>
+  </div>
+  <div class="plate-side">
+   <svg viewBox="0 0 240 150" role="img" aria-label="A bridge spanning a border line between a US terminal and a Mexican airport">
+    <rect width="240" height="75" fill="#d9e4ee"/><rect y="75" width="240" height="75" fill="#f0dbe6"/>
+    <line x1="0" y1="75" x2="240" y2="75" stroke="#1b1d22" stroke-width="2" stroke-dasharray="7 4"/>
+    <rect x="80" y="14" width="80" height="34" fill="#fdfcf7" stroke="#1b1d22"/>
+    <text x="120" y="35" text-anchor="middle" font-family="B612 Mono" font-size="10" fill="#17486f">CBX (US)</text>
+    <rect x="114" y="48" width="12" height="54" fill="#9b1f68"/>
+    <rect x="30" y="102" width="180" height="16" fill="#1b1d22"/>
+    <text x="120" y="135" text-anchor="middle" font-family="B612 Mono" font-size="10" fill="#9b1f68">TIJUANA AIRPORT (MX)</text>
+    <text x="134" y="80" font-family="B612 Mono" font-size="9" fill="#9b1f68">390 ft bridge</text>
+   </svg>
+   <p class="cap">Schematic. The bridge crosses the border fence between the terminal and the airport.</p>
+  </div>
+ </div>
+ <p class="conn"><b>Connects</b>Tijuana’s airlines, mostly flying to cities across Mexico, with San Diego.</p>
+</article>
+
+<!-- ============ POLAR ============ -->
+<div class="group-head" data-group="polar"><h2>Polar</h2><p>Permafrost, months of dark, towns with no road out</p></div>
+
+<article class="plate" id="svalbard" data-cat="polar">
+ <div class="plate-head">
+  <div class="plate-no">15</div>
+  <div class="plate-title"><h3>Svalbard Airport, Longyear</h3><div class="where">Longyearbyen · Svalbard · Norway</div></div>
+  <div class="plate-codes">ENSB<small>ICAO</small>LYR<small>IATA</small></div>
+ </div>
+ <dl class="data">
+  <div><dt>Position</dt><dd style="margin:0">78°14′N</dd></div>
+  <div><dt>Runway</dt><dd style="margin:0">09/27 · 2,477 m</dd></div>
+  <div><dt>Ground</dt><dd style="margin:0">Permafrost</dd></div>
+  <div><dt>Official opening</dt><dd style="margin:0">1975</dd></div>
+ </dl>
+ <div class="plate-body">
+  <div class="plate-text">
+   <p>Svalbard Airport, about 1.6 nautical miles from Longyearbyen, is widely described as the northernmost airport in the world with scheduled public flights.<sup class="ref"><a href="#s51">51</a></sup><sup class="ref"><a href="#s52">52</a></sup> Construction started in 1973, the first aircraft landed about a year later and the official opening was in autumn 1975.<sup class="ref"><a href="#s52">52</a></sup></p>
+   <p>The runway was laid on insulated gravel over permafrost that was expected to stay frozen.<sup class="ref"><a href="#s52">52</a></sup> CNN reported in 2025 that the permafrost is now thawing and that staff check the runway every day in summer; the airport’s manager called it “a challenge that we only expect to get worse with time”.<sup class="ref"><a href="#s51">51</a></sup> Norway’s AIP notes that parts of the runway are uneven because of the arctic climate, and warns of wind shear on short final when strong winds blow from the south and west.<sup class="ref"><a href="#s53">53</a></sup> All traffic to, from and within Svalbard needs prior permission.<sup class="ref"><a href="#s53">53</a></sup></p>
+   <p>Longyearbyen and the research settlement of Ny-Ålesund had 2,504 residents in July 2026, according to Statistics Norway.<sup class="ref"><a href="#s54">54</a></sup> If the runway closes, CNN notes, supplies come by ship, a voyage of up to two days each way.<sup class="ref"><a href="#s51">51</a></sup></p>
+  </div>
+  <div class="plate-side">
+   <svg viewBox="0 0 240 150" role="img" aria-label="Cross-section of a runway on an insulating gravel layer above permafrost">
+    <rect width="240" height="150" fill="#eef2f5"/>
+    <rect x="0" y="54" width="240" height="8" fill="#1b1d22"/>
+    <rect x="0" y="62" width="240" height="22" fill="#d4bd8e"/>
+    <rect x="0" y="84" width="240" height="66" fill="#d9e4ee"/>
+    <g fill="#17486f" opacity=".35"><circle cx="30" cy="104" r="2"/><circle cx="80" cy="118" r="2"/><circle cx="140" cy="100" r="2"/><circle cx="200" cy="124" r="2"/><circle cx="110" cy="138" r="2"/><circle cx="170" cy="112" r="2"/></g>
+    <g font-family="B612 Mono" font-size="10"><text x="6" y="48" fill="#1b1d22">RUNWAY</text><text x="6" y="77" fill="#1b1d22">INSULATED GRAVEL</text><text x="6" y="100" fill="#17486f">PERMAFROST</text></g>
+    <path d="M150 84 C 160 92, 175 92, 185 84" fill="none" stroke="#9b1f68" stroke-width="2"/>
+    <text x="146" y="140" font-family="B612 Mono" font-size="9" fill="#9b1f68">THAW</text>
+   </svg>
+   <p class="cap">Schematic. As the ground beneath thaws, the surface can settle unevenly.</p>
+  </div>
+ </div>
+ <p class="conn"><b>Connects</b>As of April 2025: SAS and Norwegian flights to Tromsø and Oslo, more than 800 km south on the mainland.<sup class="ref"><a href="#s51">51</a></sup><sup class="ref"><a href="#s52">52</a></sup></p>
+</article>
+
+<article class="plate" id="utqiagvik" data-cat="polar">
+ <div class="plate-head">
+  <div class="plate-no">16</div>
+  <div class="plate-title"><h3>Wiley Post–Will Rogers Memorial Airport</h3><div class="where">Utqiaġvik (formerly Barrow) · Alaska · USA</div></div>
+  <div class="plate-codes">PABR<small>ICAO</small>BRW<small>IATA</small></div>
+ </div>
+ <dl class="data">
+  <div><dt>Elevation</dt><dd style="margin:0">15 m · 49 ft</dd></div>
+  <div><dt>Runway</dt><dd style="margin:0">08/26 · 2,164 m</dd></div>
+  <div><dt>Roads out</dt><dd style="margin:0">None</dd></div>
+  <div><dt>Mail</dt><dd style="margin:0">Bypass hub</dd></div>
+ </dl>
+ <div class="plate-body">
+  <div class="plate-text">
+   <p>Utqiaġvik, on Alaska’s Arctic coast, is the northernmost community in the United States, and it cannot be reached by road. The state’s tourism agency puts it plainly: the only way to get there is by plane.<sup class="ref"><a href="#s55">55</a></sup> Its single asphalt runway is 7,100 feet long, enough for the Boeing 737s that link it with Anchorage.<sup class="ref"><a href="#s56">56</a></sup><sup class="ref"><a href="#s57">57</a></sup> The airport is named after the humorist Will Rogers and the aviator Wiley Post, who died in a crash near Point Barrow in 1935.</p>
+   <p>Most of what the town eats and uses arrives through this runway. Utqiaġvik is one of the hubs of Alaska’s bypass mail system, set up by the US Postal Service in 1972, under which approved carriers move bulk freight at parcel-post rates and hand it on to small bush carriers for the villages beyond.<sup class="ref"><a href="#s58">58</a></sup> The town’s population was a little under 5,000 at the 2020 census.<sup class="ref"><a href="#s59">59</a></sup></p>
+  </div>
+  <div class="plate-side">
+   <svg viewBox="0 0 240 150" role="img" aria-label="A hub airport with spokes to surrounding villages and one long line south to Anchorage">
+    <rect width="240" height="150" fill="#eef2f5"/>
+    <path d="M0 0 L240 0 L240 26 C 180 34, 120 20, 60 34 C 30 40, 10 36, 0 40Z" fill="#d9e4ee"/>
+    <circle cx="120" cy="50" r="6" fill="#9b1f68"/>
+    <g stroke="#17486f" stroke-width="1.5" stroke-dasharray="3 3"><line x1="120" y1="50" x2="40" y2="80"/><line x1="120" y1="50" x2="70" y2="110"/><line x1="120" y1="50" x2="190" y2="90"/><line x1="120" y1="50" x2="210" y2="60"/></g>
+    <g fill="#17486f"><circle cx="40" cy="80" r="3"/><circle cx="70" cy="110" r="3"/><circle cx="190" cy="90" r="3"/><circle cx="210" cy="60" r="3"/></g>
+    <line x1="120" y1="50" x2="140" y2="150" stroke="#9b1f68" stroke-width="2.5"/>
+    <text x="146" y="142" font-family="B612 Mono" font-size="9" fill="#9b1f68">to Anchorage</text>
+    <text x="130" y="46" font-family="B612 Mono" font-size="10" fill="#1b1d22">BRW</text>
+    <text x="8" y="20" font-family="B612 Mono" font-size="9" fill="#17486f">ARCTIC OCEAN</text>
+   </svg>
+   <p class="cap">Schematic. Jets from the south, bush aircraft out to the North Slope villages.</p>
+  </div>
+ </div>
+ <p class="conn"><b>Connects</b>As of August 2023: Alaska Airlines to Anchorage, and Wright Air Service to North Slope villages including Wainwright, Atqasuk, Nuiqsut and Point Lay.<sup class="ref"><a href="#s57">57</a></sup></p>
+</article>
+
+<section aria-labelledby="gl" class="measure">
+<p class="sec-tag" style="margin-top:56px">Reading the plates</p>
+<h2 class="sec" id="gl">Glossary</h2>
+<dl class="gloss">
+ <dt>ICAO / IATA</dt><dd>Four-letter codes (ICAO) are used by pilots and air traffic control; three-letter codes (IATA) appear on tickets and bag tags.</dd>
+ <dt>AIP</dt><dd>Aeronautical information publication: each country’s official reference on its airports, runways and procedures.</dd>
+ <dt>Runway 06/24</dt><dd>Runways are numbered by magnetic heading divided by ten, so runway 06 points roughly 060° and its other end, 24, roughly 240°.</dd>
+ <dt>Visual flight (VFR, VMC)</dt><dd>Flying by looking outside, which requires minimum cloud base and visibility. An airport limited to visual conditions closes when the weather drops below them.</dd>
+ <dt>STOL</dt><dd>Short take-off and landing: aircraft such as the Twin Otter and Islander designed to use very short strips.</dd>
+ <dt>Displaced threshold</dt><dd>A runway start point moved down the strip, often to give aircraft more height over obstacles, which shortens the length available for landing.</dd>
+ <dt>Wind shear</dt><dd>A sudden change in wind speed or direction over a short distance, most dangerous close to the ground.</dd>
+ <dt>Bypass mail</dt><dd>An Alaska-only US Postal Service arrangement for shipping bulk freight by air to communities with no road access.</dd>
+</dl>
+</section>
+
+<section aria-labelledby="src" class="measure">
+<p class="sec-tag" style="margin-top:56px">Sources</p>
+<h2 class="sec" id="src">Sources</h2>
+<p style="font-size:16px;color:var(--ink-2)">Consulted in December 2026. Schedules, fees and passenger figures change; dates are given where they matter.</p>
+<ol class="sources">
+ <li id="s1"><a href="https://caanepal.gov.np/storage/app/media/airport%20profile%202020%20updated/airport%20profile%202023/TENZING%20HILLARY%20AIRPORT.pdf">Tenzing Hillary Airport: airport profile</a> <span class="pub">· Civil Aviation Authority of Nepal</span></li>
+ <li id="s2"><a href="https://www.doat.gov.bt/wp-content/uploads/2023/01/AD2_1-Aerodromes-VQPR.pdf">AIP Bhutan AD 2: Paro (VQPR)</a> <span class="pub">· Department of Air Transport, Bhutan</span></li>
+ <li id="s3"><a href="https://www.doat.gov.bt/?p=504">Quick facts</a> <span class="pub">· Department of Air Transport, Bhutan</span></li>
+ <li id="s4"><a href="https://www.rnz.co.nz/news/world/531406/the-airport-landing-so-challenging-only-50-pilots-are-qualified-to-do-it">The airport landing so challenging only 50 pilots are qualified to do it</a> <span class="pub">· CNN, via RNZ, October 2024</span></li>
+ <li id="s5"><a href="https://www.flightradar24.com/blog/aviation-news/airline-news/airline-routes/expert-mode-flying-the-precision-approach-into-paro/">Expert mode: flying the precision approach into Paro</a> <span class="pub">· Flightradar24</span></li>
+ <li id="s6"><a href="https://guinnessworldrecords.com/world-records/63153-highest-airport">Highest airport</a> <span class="pub">· Guinness World Records</span></li>
+ <li id="s7"><a href="https://www.sbs.com.au/news/article/china-opens-worlds-highest-airport/rdgm6lkw6">China opens world’s highest airport</a> <span class="pub">· SBS News / AAP, September 2013</span></li>
+ <li id="s8"><a href="https://ba.foreflight.com/blog/beyond-the-numbers-mastering-toncontin-airport-tegucigalpa-mhtg">Beyond the numbers: mastering Toncontín Airport</a> <span class="pub">· ForeFlight</span></li>
+ <li id="s9"><a href="https://www.boeing.com/resources/boeingdotcom/commercial/noise/toncontin.html">Toncontín International Airport</a> <span class="pub">· Boeing airport noise and emissions regulations</span></li>
+ <li id="s10"><a href="https://www.elheraldo.hn/tegucigalpa/la-sit-confirma-toncontin-no-volvera-ser-aeropuerto-internacional-KD30448121">La SIT confirma: Toncontín no volverá a ser aeropuerto internacional</a> <span class="pub">· El Heraldo, May 2026</span></li>
+ <li id="s11"><a href="https://ticotimes.net/2026/05/19/honduras-confirms-airport-will-not-reopen-to-international-flights">Honduras confirms airport will not reopen to international flights</a> <span class="pub">· The Tico Times, May 2026</span></li>
+ <li id="s12"><a href="https://sabagov.nl/units-directorates/juancho-e-irausquin-airport">Juancho E. Irausquin Airport</a> <span class="pub">· Public Entity Saba</span></li>
+ <li id="s13"><a href="https://www.atlasobscura.com/places/juancho-e-yrausquin-airport">Juancho E. Yrausquin Airport</a> <span class="pub">· Atlas Obscura</span></li>
+ <li id="s14"><a href="https://caribjournal.com/2023/08/27/caribbean-tiniest-airport-in-saba">The Caribbean’s tiniest airport</a> <span class="pub">· Caribbean Journal, August 2023</span></li>
+ <li id="s15"><a href="https://www.cbs.nl/en-gb/news/2025/21/population-of-the-caribbean-netherlands-up-by-nearly-1-6-thousand-in-2024">Population of the Caribbean Netherlands up by nearly 1.6 thousand in 2024</a> <span class="pub">· Statistics Netherlands (CBS)</span></li>
+ <li id="s16"><a href="https://www.hial.co.uk/hial-group/airport-history-pages/3">Airport history: Barra</a> <span class="pub">· Highlands and Islands Airports Ltd</span></li>
+ <li id="s17"><a href="https://hial.co.uk/barra-airport">Barra Airport</a> <span class="pub">· Highlands and Islands Airports Ltd</span></li>
+ <li id="s18"><a href="https://amp.cnn.com/cnn/travel/article/barra-airport-scotland-beach-landing">Barra Airport: the beach landing</a> <span class="pub">· CNN Travel, 2019</span></li>
+ <li id="s19"><a href="https://www.guinnessworldrecords.com/world-records/63191-shortest-domestic-scheduled-flight">Shortest domestic scheduled flight</a> <span class="pub">· Guinness World Records</span></li>
+ <li id="s20"><a href="https://www.loganair.co.uk/interisles/">Inter-isles flights</a> <span class="pub">· Loganair</span></li>
+ <li id="s21"><a href="https://www.scotsman.com/news/transport/worlds-shortest-flight-westray-papa-westray-4352061">World’s shortest flight: Westray to Papa Westray</a> <span class="pub">· The Scotsman</span></li>
+ <li id="s22"><a href="https://atns.co.za/Aeronautical%20Information%20Management/St%20Helena%20Airport/Aeronautical%20Information%20Publication%20(AIP)/AERODROME-5.pdf">St Helena AIP: aerodrome</a> <span class="pub">· ATNS, for St Helena Airport</span></li>
+ <li id="s23"><a href="https://aviationweek.com/air-transport/airports-networks/windshear-concerns-delay-opening-st-helenas-new-airport">Windshear concerns delay opening of St Helena’s new airport</a> <span class="pub">· Aviation Week, May 2016</span></li>
+ <li id="s24"><a href="https://www.nao.org.uk/reports/realising-the-benefits-of-the-st-helena-airport-project/">Realising the benefits of the St Helena airport project</a> <span class="pub">· National Audit Office, June 2016</span></li>
+ <li id="s25"><a href="https://www.sainthelena.gov.sh/?p=18444">First scheduled commercial flight lands on St Helena</a> <span class="pub">· St Helena Government, October 2017</span></li>
+ <li id="s26"><a href="https://aviationweek.com/air-transport/airports-networks/history-made-st-helena-welcomes-airlink-flight">History made: St Helena welcomes Airlink flight</a> <span class="pub">· Aviation Week, October 2017</span></li>
+ <li id="s27"><a href="https://www.engineeringnews.co.za/article/st-helena-tourism-airlink-announce-18-month-flight-schedule-2025-11-06">St Helena Tourism, Airlink announce 18-month flight schedule</a> <span class="pub">· Engineering News, November 2025</span></li>
+ <li id="s28"><a href="https://boltflight.com/mataveri-international-airport-the-worlds-most-remote-airport-1600-miles-from-its-nearest-neighbor/">Mataveri International Airport: the world’s most remote airport</a> <span class="pub">· Bolt Flight</span></li>
+ <li id="s29"><a href="https://www.upi.com/Archives/1987/08/17/Emergency-space-shuttle-landing-strip-opened/9293556171200/">Emergency space shuttle landing strip opened</a> <span class="pub">· UPI, August 1987</span></li>
+ <li id="s30"><a href="https://skybrary.aero/airports/scip">Mataveri International Airport (SCIP)</a> <span class="pub">· SKYbrary</span></li>
+ <li id="s31"><a href="https://blogs.worldbank.org/en/transport/runways-and-playgrounds">Runways and playgrounds</a> <span class="pub">· World Bank Transport blog, September 2013</span></li>
+ <li id="s32"><a href="https://dlca.logcluster.org/node/5302">Tuvalu: Funafuti International Airport</a> <span class="pub">· Logistics Cluster, Digital Logistics Capacity Assessment</span></li>
+ <li id="s33"><a href="https://www.atlasobscura.com/places/funafuti-airport-unfenced-airstrip-park">Funafuti Airport</a> <span class="pub">· Atlas Obscura</span></li>
+ <li id="s34"><a href="https://fijisun.com.fj/news/business/nadi-funafuti-weekly-service-expands">Nadi–Funafuti weekly service expands</a> <span class="pub">· Fiji Sun, August 2025</span></li>
+ <li id="s35"><a href="https://repositorio.lnec.pt/bitstream/123456789/1012692/2/EPMESC.pdf">Madeira airport runway extension: structural paper</a> <span class="pub">· LNEC, Laboratório Nacional de Engenharia Civil</span></li>
+ <li id="s36"><a href="https://structurae.net/en/structures/madeira-airport-runway-bridge">Madeira Airport runway bridge</a> <span class="pub">· Structurae</span></li>
+ <li id="s37"><a href="https://ec.europa.eu/regional_policy/projects/projects-database/funchal-a-window-on-the-waves_da">Funchal: a window on the waves</a> <span class="pub">· European Commission, Regional Policy</span></li>
+ <li id="s38"><a href="https://www.flightglobal.com/elevated-runway-extension-enables-funchal-to-handle-boeing-747s-/34269.article">Elevated runway extension enables Funchal to handle Boeing 747s</a> <span class="pub">· FlightGlobal, September 2000</span></li>
+ <li id="s39"><a href="https://ops.group/blog/funchal-airport-winds/">Funchal airport winds</a> <span class="pub">· OPSGROUP</span></li>
+ <li id="s40"><a href="https://cloud.theportugalnews.com/news/2024-07-28/madeira-airport-wind-monitoring/90933">Madeira airport wind monitoring</a> <span class="pub">· The Portugal News, July 2024</span></li>
+ <li id="s41"><a href="https://www.gibraltar.gov.gi/press-releases/airport-tunnel-to-open-on-31st-march-2023-1772023-8730">Airport tunnel to open on 31st March 2023</a> <span class="pub">· HM Government of Gibraltar</span></li>
+ <li id="s42"><a href="https://www.aidu.mod.uk/aip/pdf/ad/LXGB-Gibraltar-Combined.pdf">UK Military AIP: Gibraltar (LXGB)</a> <span class="pub">· UK Ministry of Defence, AIDU</span></li>
+ <li id="s43"><a href="https://www.aljazeera.com/news/2026/7/15/gibraltar-border-controls-lifted-is-it-part-of-schengen-the-uk-or-both">Gibraltar border controls lifted: is it part of Schengen, the UK or both?</a> <span class="pub">· Al Jazeera, July 2026</span></li>
+ <li id="s44"><a href="https://euroairport.com/en/euroairport/company/about-us/presentation.html">About us: history</a> <span class="pub">· EuroAirport Basel-Mulhouse-Freiburg</span></li>
+ <li id="s45"><a href="https://www.euroairport.com/en/event/new-tower-banner-euroairport-75-years-franco-swiss-treaty.html">75 years of the Franco-Swiss treaty</a> <span class="pub">· EuroAirport</span></li>
+ <li id="s46"><a href="https://www.euroairport.com/en/faq/about-euroairport">FAQ: about EuroAirport</a> <span class="pub">· EuroAirport</span></li>
+ <li id="s47"><a href="https://euroairport.com/en/passengers-visitors/information/official-information/schengen.html">Schengen and border control</a> <span class="pub">· EuroAirport</span></li>
+ <li id="s48"><a href="https://www.euroairport.com/en/event/look-back-2024-passenger-numbers-are-almost-back-pre-crisis-levels.html">Look back at 2024: passenger numbers almost back to pre-crisis levels</a> <span class="pub">· EuroAirport</span></li>
+ <li id="s49"><a href="https://www.kpbs.org/news/2015/dec/09/skybridge-san-diego-tijuanas-international-airport">Skybridge from San Diego to Tijuana’s international airport opens</a> <span class="pub">· KPBS, December 2015</span></li>
+ <li id="s50"><a href="https://www.cbp.gov/newsroom/national-media-release/cbp-partners-new-cross-border-terminal-cross-border-xpress-cbx">CBP partners on new cross-border terminal, Cross Border Xpress</a> <span class="pub">· US Customs and Border Protection, July 2015</span></li>
+ <li id="s51"><a href="https://www.yahoo.com/news/world-northernmost-airport-runway-melting-134942227.html">The world’s northernmost airport has a melting runway</a> <span class="pub">· CNN, via Yahoo News, April 2025</span></li>
+ <li id="s52"><a href="https://www.flightradar24.com/blog/aviation-news/airport-news/svalbard-longyearbyen-airport/">Svalbard Longyearbyen airport</a> <span class="pub">· Flightradar24</span></li>
+ <li id="s53"><a href="https://aim-prod.avinor.no/no/AIP/View/Index/147/2025-11-27-AIRAC/html/eAIP/EN-AD-2.ENSB-en-GB.html">eAIP Norway AD 2: ENSB Svalbard/Longyear</a> <span class="pub">· Avinor, AIRAC November 2025</span></li>
+ <li id="s54"><a href="https://ssb.no/en/befolkning/folketall/statistikk/befolkningen-pa-svalbard">Population of Svalbard</a> <span class="pub">· Statistics Norway</span></li>
+ <li id="s55"><a href="https://www.travelalaska.com/Destinations/Cities-Towns/Barrow-Utqiagvik">Utqiaġvik (Barrow)</a> <span class="pub">· Travel Alaska, State of Alaska</span></li>
+ <li id="s56"><a href="https://www.airnav.com/airport/brw">BRW: Wiley Post–Will Rogers Memorial Airport</a> <span class="pub">· AirNav (FAA data)</span></li>
+ <li id="s57"><a href="https://adn.com/arctic-sounder/news/2023/08/03/alaska-airlines-will-add-a-new-flight-between-utqiagvik-and-anchorage">Alaska Airlines will add a new flight between Utqiaġvik and Anchorage</a> <span class="pub">· The Arctic Sounder / Anchorage Daily News, August 2023</span></li>
+ <li id="s58"><a href="https://www.freightwaves.com/news/commentary-alaska-bypass-makes-every-day-feel-like-a-holiday">Alaska bypass makes every day feel like a holiday</a> <span class="pub">· FreightWaves, December 2019</span></li>
+ <li id="s59"><a href="https://www.citypopulation.de/en/usa/alaska/north_slope/0281920__utqiagvik/">Utqiaġvik: population</a> <span class="pub">· City Population, from US Census Bureau data</span></li>
+</ol>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <p style="margin:0 0 6px">Published 2 December 2026 in Daily by Nick Carbone · Researched and designed with Claude</p>
+  <div class="foot-links">
+   <a href="/daily/">← All Daily pieces</a>
+   <a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20Sixteen%20Airports%20at%20the%20Edge&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-02-sixteen-airports-at-the-edge%2F">Spot an error? Suggest a correction</a>
+  </div>
+ </div>
+</footer>
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.filters button');
+  var plates=document.querySelectorAll('.plate');
+  var heads=document.querySelectorAll('.group-head');
+  var count=document.getElementById('count');
+  var idx=document.querySelectorAll('ol.index li');
+  function apply(f){
+    var n=0;
+    plates.forEach(function(p){var show=(f==='all'||p.dataset.cat===f);p.hidden=!show;if(show)n++;});
+    heads.forEach(function(h){h.hidden=!(f==='all'||h.dataset.group===f);h.style.display=h.hidden?'none':'';});
+    idx.forEach(function(li){var id=li.querySelector('a').getAttribute('href').slice(1);var p=document.getElementById(id);li.style.display=(p&&p.hidden)?'none':'';});
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.f===f?'true':'false');});
+    count.textContent=f==='all'?'Showing all 16 airports':'Showing '+n+' of 16 airports';
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.f);});});
+  apply('all');
+})();
+</script>
+</body>
+</html>

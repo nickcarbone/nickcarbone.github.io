@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The Geography of the World's Most Remote Airports
-Investigate airports that occupy extraordinary geographical positions: island runways, mountain airstrips, border airports, airports with unusual approach procedures, and terminals serving tiny or isolated communities. Explain their operational challenges, airline connections, passenger volumes, and how they connect otherwise inaccessible places.
-
 The World's Most Unusual Border Journeys
 Investigate journeys that cross multiple borders in surprisingly short distances, involve unusual immigration arrangements, or require unexpected transport connections. Explore divided cities, international railway stations, enclaves, ferry crossings, and border towns. Explain the practical experience of crossing each border.
 

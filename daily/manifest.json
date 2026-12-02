@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 46,
+      "slug": "2026-12-02-sixteen-airports-at-the-edge",
+      "date": "2026-12-02",
+      "title": "Sixteen Airports at the Edge",
+      "dek": "Mountain shelves, island strips, a beach the tide covers and terminals that straddle borders: how sixteen geographically extreme airports work, and who they connect.",
+      "kind": "Approach-plate field guide",
+      "readingMinutes": 17,
+      "design": "Instrument Serif, Gelasio, B612 Mono; sectional-chart magenta and aeronautical blue on gridded chart paper, terrain tints; compass-rose hero, same-scale runway bars, approach-plate entries.",
+      "source": "queue",
+      "brief": "The Geography of the World's Most Remote Airports\nInvestigate airports that occupy extraordinary geographical positions: island runways, mountain airstrips, border airports, airports with unusual approach procedures, and terminals serving tiny or isolated communities. Explain their operational challenges, airline connections, passenger volumes, and how they connect otherwise inaccessible places.",
+      "factcheck": {
+        "claims": 97,
+        "fixed": 19
+      },
+      "corrections": []
+    },
+    {
       "no": 45,
       "slug": "2026-12-01-how-far-in-24-hours-from-london",
       "date": "2026-12-01",
