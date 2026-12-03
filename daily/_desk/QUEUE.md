@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The World's Most Unusual Border Journeys
-Investigate journeys that cross multiple borders in surprisingly short distances, involve unusual immigration arrangements, or require unexpected transport connections. Explore divided cities, international railway stations, enclaves, ferry crossings, and border towns. Explain the practical experience of crossing each border.
-
 The World's Most Interesting Day Trips by Public Transport
 Find destinations that can be reached from major cities in approximately one to three hours but feel like entirely different worlds. Include coastal villages, industrial towns, mountain communities, border settlements, islands, and regional food destinations. Show the actual transport connections, departure points, return options, and what makes each destination worth the journey.
 
