@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 48,
+      "slug": "2026-12-04-twenty-day-returns",
+      "date": "2026-12-04",
+      "title": "Twenty Day Returns",
+      "dek": "Twenty places one to two hours from a big city by train, bus or boat that feel like another world, with the connection, the way back and the reason to go.",
+      "kind": "Ticket-rack field guide",
+      "readingMinutes": 22,
+      "design": "Zilla Slab, Petrona, Spline Sans Mono; Edmondson card-ticket greens, buffs, pinks and blues, dater-stamp violet; wooden ticket-rack hero, perforated day-return ticket entries, sortable departure board.",
+      "source": "queue",
+      "brief": "The World's Most Interesting Day Trips by Public Transport\nFind destinations that can be reached from major cities in approximately one to three hours but feel like entirely different worlds. Include coastal villages, industrial towns, mountain communities, border settlements, islands, and regional food destinations. Show the actual transport connections, departure points, return options, and what makes each destination worth the journey.",
+      "factcheck": {
+        "claims": 125,
+        "fixed": 16
+      },
+      "corrections": []
+    },
+    {
       "no": 47,
       "slug": "2026-12-03-twenty-unusual-border-journeys",
       "date": "2026-12-03",

@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The World's Most Interesting Day Trips by Public Transport
-Find destinations that can be reached from major cities in approximately one to three hours but feel like entirely different worlds. Include coastal villages, industrial towns, mountain communities, border settlements, islands, and regional food destinations. Show the actual transport connections, departure points, return options, and what makes each destination worth the journey.
-
 The World's Most Complicated Travel Connections
 Investigate unusual journeys requiring multiple modes of transport, obscure transfers, awkward border crossings, or complicated ticketing arrangements. Explain why the connections exist, how locals navigate them, what can go wrong, and how to complete the journey reliably. Think of places where reaching a seemingly nearby destination requires an unexpectedly elaborate itinerary.
 
