@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The World's Most Complicated Travel Connections
-Investigate unusual journeys requiring multiple modes of transport, obscure transfers, awkward border crossings, or complicated ticketing arrangements. Explain why the connections exist, how locals navigate them, what can go wrong, and how to complete the journey reliably. Think of places where reaching a seemingly nearby destination requires an unexpectedly elaborate itinerary.
-
 The World's Great Urban Transport Experiments
 Explore cities that have experimented with unusual ways of moving people: autonomous buses, elevated railways, underground pedestrian networks, gondolas, extensive tram systems, water taxis, and innovative integrated ticketing. Investigate what was promised, what actually happened, how much it cost, and whether residents adopted it.
 

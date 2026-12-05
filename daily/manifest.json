@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 49,
+      "slug": "2026-12-05-the-long-way-round",
+      "date": "2026-12-05",
+      "title": "The Long Way Round",
+      "dek": "Sixteen places that look close on the map but take an elaborate itinerary to reach: why the detour exists, how locals manage it, what goes wrong and how to get there reliably.",
+      "kind": "Itinerary field guide",
+      "readingMinutes": 23,
+      "design": "Big Shoulders Display, Vollkorn, IBM Plex Mono; route-map vermilion, ferry ultramarine, border violet on gridded warm-grey paper; detour-arc route diagrams, complication matrix with filters.",
+      "source": "queue",
+      "brief": "The World's Most Complicated Travel Connections\nInvestigate unusual journeys requiring multiple modes of transport, obscure transfers, awkward border crossings, or complicated ticketing arrangements. Explain why the connections exist, how locals navigate them, what can go wrong, and how to complete the journey reliably. Think of places where reaching a seemingly nearby destination requires an unexpectedly elaborate itinerary.",
+      "factcheck": {
+        "claims": 89,
+        "fixed": 13
+      },
+      "corrections": []
+    },
+    {
       "no": 48,
       "slug": "2026-12-04-twenty-day-returns",
       "date": "2026-12-04",
