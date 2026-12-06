@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 50,
+      "slug": "2026-12-06-the-promised-ride",
+      "date": "2026-12-06",
+      "title": "The Promised Ride",
+      "dek": "Twenty-one cities that tried a new way of moving people, from Sydney's monorail to Tallinn's free trams: what each experiment promised, what it cost, and whether anyone rode it.",
+      "kind": "Promise-and-audit casebook",
+      "readingMinutes": 29,
+      "design": "Syncopate, Hanken Grotesk, Martian Mono; world's-fair tangerine, turquoise and sun-yellow brochure panels against ruled grey-green audit ledger; retro-futurist skyline hero, brochure/audit split cases, ratio bars.",
+      "source": "queue",
+      "brief": "The World's Great Urban Transport Experiments\nExplore cities that have experimented with unusual ways of moving people: autonomous buses, elevated railways, underground pedestrian networks, gondolas, extensive tram systems, water taxis, and innovative integrated ticketing. Investigate what was promised, what actually happened, how much it cost, and whether residents adopted it.",
+      "factcheck": {
+        "claims": 235,
+        "fixed": 27
+      },
+      "corrections": []
+    },
+    {
       "no": 49,
       "slug": "2026-12-05-the-long-way-round",
       "date": "2026-12-05",

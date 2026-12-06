@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The World's Great Urban Transport Experiments
-Explore cities that have experimented with unusual ways of moving people: autonomous buses, elevated railways, underground pedestrian networks, gondolas, extensive tram systems, water taxis, and innovative integrated ticketing. Investigate what was promised, what actually happened, how much it cost, and whether residents adopted it.
-
 The World's Hidden Standards
 New territory: standards engineering, industrial history, interoperability
 The question: How do invisible technical standards, protocols and administrative systems determine what connects, fits, charges, communicates, or works across borders?
