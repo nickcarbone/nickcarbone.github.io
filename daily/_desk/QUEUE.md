@@ -24,16 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The World's Hidden Standards
-New territory: standards engineering, industrial history, interoperability
-The question: How do invisible technical standards, protocols and administrative systems determine what connects, fits, charges, communicates, or works across borders?
-Explore shipping containers, financial messaging, aviation procedures, radio frequencies, barcode formats, postal systems, paper sizes, digital encoding and measurement standards.
-Include: the problem each standard solves, competing historical alternatives, the compromises that shaped it, who governs it, compatibility failures and edge cases, and what happens when a country or industry adopts a different one.
-Interactive element: a dependency explorer showing how an ordinary activity relies on several of these systems at once, a compatibility checker for selected systems, and a timeline of standardization milestones.
-Finish line: 20 standards, grouped into five sectors, with six working compatibility demonstrations.
-Avoid: electrical plugs, house numbers, price tags and the 160-character text, which No. 17 and No. 19 already cover; timekeeping, which No. 3 The Clock Gap covers; country codes, which the country-code field guide covers.
-Use original HTML, CSS, JavaScript, and SVG; no external images or copyrighted visual assets.
-
 The World's Everyday Payment Systems
 New territory: financial infrastructure, consumer technology, social behavior
 The question: Why do some countries rely on cards, others on instant bank transfers, and others on mobile wallets or cash?

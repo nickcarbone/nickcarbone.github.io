@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 51,
+      "slug": "2026-12-07-go-no-go",
+      "date": "2026-12-07",
+      "title": "Go, No-Go",
+      "dek": "Twenty hidden standards that decide whether a bolt turns, a letter arrives and a payment lands, with six working benches for testing what fits what.",
+      "kind": "Interactive field guide",
+      "readingMinutes": 30,
+      "design": "Alumni Sans, STIX Two Text; antistatic-foam pink, gauge-pocket maroon, aluminium; foam tool-tray hero with twenty silhouettes, go/no-go verdict benches, removable-standard errand explorer.",
+      "source": "queue",
+      "brief": "The World's Hidden Standards\nNew territory: standards engineering, industrial history, interoperability\nThe question: How do invisible technical standards, protocols and administrative systems determine what connects, fits, charges, communicates, or works across borders?\nExplore shipping containers, financial messaging, aviation procedures, radio frequencies, barcode formats, postal systems, paper sizes, digital encoding and measurement standards.\nInclude: the problem each standard solves, competing historical alternatives, the compromises that shaped it, who governs it, compatibility failures and edge cases, and what happens when a country or industry adopts a different one.\nInteractive element: a dependency explorer showing how an ordinary activity relies on several of these systems at once, a compatibility checker for selected systems, and a timeline of standardization milestones.\nFinish line: 20 standards, grouped into five sectors, with six working compatibility demonstrations.\nAvoid: electrical plugs, house numbers, price tags and the 160-character text, which No. 17 and No. 19 already cover; timekeeping, which No. 3 The Clock Gap covers; country codes, which the country-code field guide covers.\nUse original HTML, CSS, JavaScript, and SVG; no external images or copyrighted visual assets.",
+      "factcheck": {
+        "claims": 260,
+        "fixed": 15
+      },
+      "corrections": []
+    },
+    {
       "no": 50,
       "slug": "2026-12-06-the-promised-ride",
       "date": "2026-12-06",
