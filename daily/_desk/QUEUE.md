@@ -24,13 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The Sin Tax Ledger
-How governments put a price on vice — tobacco, alcohol, gambling, sugar, cannabis, sex — and what happens to the revenue when the rate goes too high. The escalator, the Laffer argument, the smuggling elasticity, minimum unit pricing in Scotland and its court fight, and the difference between a tax meant to raise money and one meant to change behaviour.
-Must include: duty per unit in a dozen jurisdictions, the black-market response in each, and the political economy of hypothecation ("the proceeds fund treatment").
-Look: a duty stamp sheet and a tax-per-unit table
-Avoid: Where the Rules Run Out (customs and duty-free zones) — link it
-Review: yes
-
 Superfakes
 The counterfeit luxury trade: Canal Street's back rooms, Shenzhen's Luohu, Istanbul's Grand Bazaar, and the 2020s "superfake" that defeats the boutique. Authentication as an industry, the seizure statistics, and the odd economics of a fake that costs more than the real thing's resale.
 Must include: what authenticators actually check and where they fail, the "dupe" trend versus the counterfeit, and the customs and trademark regimes.

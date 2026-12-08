@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 52,
+      "slug": "2026-12-08-the-sin-tax-ledger",
+      "date": "2026-12-08",
+      "title": "The Sin Tax Ledger",
+      "dek": "Twenty-one duties in 18 jurisdictions, from A$31 on a pack of cigarettes to €6 on a day’s sex work: what each raises, what escapes it and where the money goes.",
+      "kind": "Duty ledger",
+      "readingMinutes": 35,
+      "design": "Diplomata, Faustina, Asap Condensed; bottle-green excise counter, gum-white paper, six stamp inks; perforated duty-stamp sheet hero, revenue-peak bench, stamped ledger entries.",
+      "source": "queue",
+      "brief": "The Sin Tax Ledger\nHow governments put a price on vice — tobacco, alcohol, gambling, sugar, cannabis, sex — and what happens to the revenue when the rate goes too high. The escalator, the Laffer argument, the smuggling elasticity, minimum unit pricing in Scotland and its court fight, and the difference between a tax meant to raise money and one meant to change behaviour.\nMust include: duty per unit in a dozen jurisdictions, the black-market response in each, and the political economy of hypothecation (\"the proceeds fund treatment\").\nLook: a duty stamp sheet and a tax-per-unit table\nAvoid: Where the Rules Run Out (customs and duty-free zones) — link it\nReview: yes",
+      "factcheck": {
+        "claims": 375,
+        "fixed": 44
+      },
+      "corrections": []
+    },
+    {
       "no": 51,
       "slug": "2026-12-07-go-no-go",
       "date": "2026-12-07",
