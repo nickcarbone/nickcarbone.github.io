@@ -24,6 +24,42 @@ Look: something like a licensing ledger
 
 # Ideas
 
+The Sin Tax Ledger
+How governments put a price on vice — tobacco, alcohol, gambling, sugar, cannabis, sex — and what happens to the revenue when the rate goes too high. The escalator, the Laffer argument, the smuggling elasticity, minimum unit pricing in Scotland and its court fight, and the difference between a tax meant to raise money and one meant to change behaviour.
+Must include: duty per unit in a dozen jurisdictions, the black-market response in each, and the political economy of hypothecation ("the proceeds fund treatment").
+Look: a duty stamp sheet and a tax-per-unit table
+Avoid: Where the Rules Run Out (customs and duty-free zones) — link it
+Review: yes
+
+Superfakes
+The counterfeit luxury trade: Canal Street's back rooms, Shenzhen's Luohu, Istanbul's Grand Bazaar, and the 2020s "superfake" that defeats the boutique. Authentication as an industry, the seizure statistics, and the odd economics of a fake that costs more than the real thing's resale.
+Must include: what authenticators actually check and where they fail, the "dupe" trend versus the counterfeit, and the customs and trademark regimes.
+Look: an authentication checklist and a genuine-vs-fake comparison plate
+Avoid: The Forgery Casebook, which is fine art — link it and say so
+
+The Textile Line
+Legal and tolerated nudity in the open air: Cap d'Agde, Vera Playa, the Maspalomas dunes, Studland, Brighton, and the Greek and Croatian rules that make "official" and "customary" different things. The etiquette of the boundary, the decline of the family naturist model, and what a beach wears to say "optional".
+Must include: the National Trust and local-authority positions, the phone camera problem, and the difference between a naturist beach and a nudist resort.
+Look: a beach sign, and a boundary map with the textile side marked
+
+The Strip Mall
+The tenancy anatomy of the low-rise retail parade: unit sizes, the anchor, the nail bar, the vape shop, the cheque casher, the massage parlour, the payday lender, the psychic. How a landlord's rent roll and minimum lease terms produce a strip that is half services and half vice, and why it looks the same in Coventry and in Cleveland.
+Must include: typical unit dimensions and rents, the permitted-development and use-class rules, and the turnover of short-lease tenants.
+Look: a site plan with unit sizes and lease terms
+Avoid: Cult Supermarkets (the operators) — this is about the buildings and the tenancy mix
+
+The Hourly Room
+Field guide to the short-stay hotel as a building type: the Japanese love hotel, the Brazilian motel with a garage per room, the Korean love motel, the Italian *albergo a ore*, and the modern "day use" booking app. The angle is architecture and anonymity — no lobby, no front desk, a vending machine instead of room service, mirrors placed for the bed rather than the window.
+Must include: how you book and pay without speaking to anyone, what the room tariff actually buys by the hour, the themed-room economy, and how the type survives now that every hotel sells day rates.
+Look: a room-plan plate and a tariff board, like a car-park rate sign
+Avoid: The Invisible Life of a Hotel (back-of-house operations) and Sleeping at Sea (overnight sailings) — link both
+
+Red Windows
+The world's red-light districts as urban form. How the trade gets zoned, signposted, priced, and policed — and how the same trade looks completely different as a window, a street, a bar, a brothel, and an app. Take Amsterdam's De Wallen, Antwerp's Schipperskwartier, Hamburg's Herbertstraße, Bangkok's Nana and Soi Cowboy, Tijuana's Zona Norte, Kolkata's Sonagachi and Mumbai's Kamathipura.
+Must include: the legal models side by side (Netherlands and Germany's window systems against the UK's near-absence of statute), the going rate dated and sourced, who owns the buildings, and the current fight over De Wallen's redevelopment.
+Look: a street plan with window counts, plus a price board
+Avoid: general "oldest profession" history; keep it to how the place works now
+
 The World's Everyday Payment Systems
 New territory: financial infrastructure, consumer technology, social behavior
 The question: Why do some countries rely on cards, others on instant bank transfers, and others on mobile wallets or cash?
@@ -99,6 +135,12 @@ The Architecture of Getting Lost
 How do some cities make wandering feel effortless while others leave pedestrians stranded between roads, private developments, dead ends, and disconnected districts? Compare the street patterns, passageways, arcades, courtyards, public staircases, mixed-use blocks, and informal shortcuts that determine whether a place rewards exploration. Include 15 cities, practical examples of routes that reveal hidden layers of each city, and original diagrams explaining how urban form creates or suppresses spontaneous discovery.
 Interactive element: A city-wandering scorecard comparing permeability, pedestrian continuity, interesting detours, and access to everyday local life.
 Finish line: 15 city profiles and a practical framework for identifying cities and neighborhoods that reward aimless exploration.
+
+The Fig Leaf
+Censorship as an object and a supply chain. The Vatican's plaster leaves and the collection of them, the fig leaf cast and given to visiting dignitaries, the postcard with the breast stamped out, the "obscured" museum label, the customs seizure of a nude photograph, and the pixel.
+Must include: who made the leaves, which works were "restored" to leaf and which to flesh, and the 2016 argument over the casts.
+Look: a specimen plate of fig leaves, with a size scale
+Avoid: any theory of the gaze; keep it to plaster, ink and pixels
 
 The Criminal’s Digital Footprint
 Create an interactive HTML guide exploring how digital traces help investigators reconstruct crimes, identify suspects, and test alibis.
