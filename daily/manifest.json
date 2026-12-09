@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 53,
+      "slug": "2026-12-09-superfakes",
+      "date": "2026-12-09",
+      "title": "Superfakes",
+      "dek": "How the counterfeit luxury trade works now: where it is sold, how much of it is seized, what authenticators check and where they fail, and the law that separates a fake from a dupe.",
+      "kind": "Authentication field guide",
+      "readingMinutes": 19,
+      "design": "Cinzel, Literata, JetBrains Mono; saddle-leather browns on dust-bag linen, UV-lamp violet fail marks; specimen-plate hero with loupe, numbered inspection checklist, stamped court files.",
+      "source": "queue",
+      "brief": "Superfakes\nThe counterfeit luxury trade: Canal Street's back rooms, Shenzhen's Luohu, Istanbul's Grand Bazaar, and the 2020s \"superfake\" that defeats the boutique. Authentication as an industry, the seizure statistics, and the odd economics of a fake that costs more than the real thing's resale.\nMust include: what authenticators actually check and where they fail, the \"dupe\" trend versus the counterfeit, and the customs and trademark regimes.\nLook: an authentication checklist and a genuine-vs-fake comparison plate\nAvoid: The Forgery Casebook, which is fine art — link it and say so",
+      "factcheck": {
+        "claims": 110,
+        "fixed": 31
+      },
+      "corrections": []
+    },
+    {
       "no": 52,
       "slug": "2026-12-08-the-sin-tax-ledger",
       "date": "2026-12-08",

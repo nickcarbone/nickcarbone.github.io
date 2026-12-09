@@ -24,12 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-Superfakes
-The counterfeit luxury trade: Canal Street's back rooms, Shenzhen's Luohu, Istanbul's Grand Bazaar, and the 2020s "superfake" that defeats the boutique. Authentication as an industry, the seizure statistics, and the odd economics of a fake that costs more than the real thing's resale.
-Must include: what authenticators actually check and where they fail, the "dupe" trend versus the counterfeit, and the customs and trademark regimes.
-Look: an authentication checklist and a genuine-vs-fake comparison plate
-Avoid: The Forgery Casebook, which is fine art — link it and say so
-
 The Textile Line
 Legal and tolerated nudity in the open air: Cap d'Agde, Vera Playa, the Maspalomas dunes, Studland, Brighton, and the Greek and Croatian rules that make "official" and "customary" different things. The etiquette of the boundary, the decline of the family naturist model, and what a beach wears to say "optional".
 Must include: the National Trust and local-authority positions, the phone camera problem, and the difference between a naturist beach and a nudist resort.
