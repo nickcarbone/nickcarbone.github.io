@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-08T13:31:58.289Z",
-  "count": 103,
+  "generated": "2026-12-09T00:52:10.857Z",
+  "count": 105,
   "pages": [
+    {
+      "slug": "night-desk-game",
+      "url": "https://nickcarbone.github.io/night-desk-game/",
+      "title": "Night Desk",
+      "description": "Fit everyone into a seaside grand hotel, one wave of guests at a time.",
+      "updated": "2026-12-08T22:13:29Z",
+      "created": "2026-12-08T22:13:13Z",
+      "category": "Unsorted",
+      "tags": []
+    },
+    {
+      "slug": "night-owl",
+      "url": "https://nickcarbone.github.io/night-owl/",
+      "title": "Night Owl: Amtrak, live",
+      "description": "A bedtime map of every Amtrak train that is out right now: where it is going, how late it is, and where it will be when you wake up.",
+      "updated": "2026-12-08T17:43:55Z",
+      "created": "2026-12-08T17:43:22Z",
+      "category": "Unsorted",
+      "tags": []
+    },
     {
       "slug": "cloister",
       "url": "https://nickcarbone.github.io/cloister/",
@@ -361,7 +381,7 @@
       "url": "https://nickcarbone.github.io/world-in-motion/",
       "title": "The World in Motion",
       "description": "",
-      "updated": "2026-12-07T19:39:07Z",
+      "updated": "2026-12-08T18:31:29Z",
       "created": "2026-10-21T18:36:40Z",
       "category": "Live",
       "tags": [
@@ -405,7 +425,7 @@
       "url": "https://nickcarbone.github.io/evening-edition/",
       "title": "Evening Edition",
       "description": "",
-      "updated": "2026-12-08T08:35:19Z",
+      "updated": "2026-12-08T20:52:00Z",
       "created": "2026-10-20T14:56:45Z",
       "category": "Live",
       "tags": [
@@ -813,7 +833,7 @@
       "url": "https://nickcarbone.github.io/scoop-tracker/",
       "title": "Scoop Tracker",
       "description": "",
-      "updated": "2026-12-08T09:07:27Z",
+      "updated": "2026-12-08T22:52:21Z",
       "created": "2026-07-10T01:19:16Z",
       "category": "Live",
       "tags": [
