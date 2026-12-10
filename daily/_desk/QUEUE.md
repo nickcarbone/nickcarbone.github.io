@@ -24,11 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The Textile Line
-Legal and tolerated nudity in the open air: Cap d'Agde, Vera Playa, the Maspalomas dunes, Studland, Brighton, and the Greek and Croatian rules that make "official" and "customary" different things. The etiquette of the boundary, the decline of the family naturist model, and what a beach wears to say "optional".
-Must include: the National Trust and local-authority positions, the phone camera problem, and the difference between a naturist beach and a nudist resort.
-Look: a beach sign, and a boundary map with the textile side marked
-
 The Strip Mall
 The tenancy anatomy of the low-rise retail parade: unit sizes, the anchor, the nail bar, the vape shop, the cheque casher, the massage parlour, the payday lender, the psychic. How a landlord's rent roll and minimum lease terms produce a strip that is half services and half vice, and why it looks the same in Coventry and in Cleveland.
 Must include: typical unit dimensions and rents, the permitted-development and use-class rules, and the turnover of short-lease tenants.
