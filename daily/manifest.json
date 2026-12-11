@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 55,
+      "slug": "2026-12-11-the-rent-roll",
+      "date": "2026-12-11",
+      "title": "The Rent Roll",
+      "dek": "A unit-by-unit guide to the American strip mall and the British shopping parade: the bay sizes, leases, rents and planning rules that decide who ends up next to the nail bar.",
+      "kind": "Leasing-plan field guide",
+      "readingMinutes": 19,
+      "design": "Archivo (wide and narrow), Source Serif 4, Red Hat Mono; tarmac grey, line-paint yellow, broker leasing-plan pastels; composite site-plan hero, rent-roll table, unit-by-unit lease entries.",
+      "source": "queue",
+      "brief": "The Strip Mall\nThe tenancy anatomy of the low-rise retail parade: unit sizes, the anchor, the nail bar, the vape shop, the cheque casher, the massage parlour, the payday lender, the psychic. How a landlord's rent roll and minimum lease terms produce a strip that is half services and half vice, and why it looks the same in Coventry and in Cleveland.\nMust include: typical unit dimensions and rents, the permitted-development and use-class rules, and the turnover of short-lease tenants.\nLook: a site plan with unit sizes and lease terms\nAvoid: Cult Supermarkets (the operators) — this is about the buildings and the tenancy mix",
+      "factcheck": {
+        "claims": 172,
+        "fixed": 33
+      },
+      "corrections": []
+    },
+    {
       "no": 54,
       "slug": "2026-12-10-the-textile-line",
       "date": "2026-12-10",

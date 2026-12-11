@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Rent Roll · Daily</title>
+<meta name="description" content="A unit-by-unit guide to the American strip mall and the British shopping parade: the bay sizes, leases, rents and planning rules that decide who ends up next to the nail bar.">
+<meta property="og:title" content="The Rent Roll">
+<meta property="og:description" content="A unit-by-unit guide to the American strip mall and the British shopping parade: the bay sizes, leases, rents and planning rules that decide who ends up next to the nail bar.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-11-the-rent-roll/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-11-the-rent-roll/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Red+Hat+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#eceee8; --card:#f8f8f4; --ink:#1d2327; --muted:#4b555b; --rule:#b9bfb7;
+  --tarmac:#3a3f42; --paint:#f0cf4a; --hatch:#b8322a;
+  --goods:#e6d394; --serv:#b2dcc6; --money:#cbbbe8; --food:#f3b8a3; --other:#b3d1ea;
+  --display:"Archivo","Arial Narrow",sans-serif; --serif:"Source Serif 4",Georgia,serif; --mono:"Red Hat Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.6}
+a{color:#1b4f72}
+a:focus-visible,button:focus-visible{outline:3px solid #1b4f72;outline-offset:2px}
+.topstrip{background:var(--tarmac);color:#f4f4ef;font-family:var(--display);font-stretch:85%;font-size:15px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:0 16px;flex-wrap:wrap}
+.topstrip a{color:var(--paint);text-decoration:none;font-weight:700;display:inline-flex;align-items:center;min-height:44px;min-width:56px}
+.topstrip span{padding:10px 0}
+header.hero{max-width:1120px;margin:0 auto;padding:36px 20px 8px}
+.hero h1{font-family:var(--display);font-stretch:125%;font-weight:800;font-size:clamp(44px,9vw,104px);line-height:.92;letter-spacing:-.01em;margin:0 0 14px}
+.hero .dek{font-size:clamp(19px,2.3vw,23px);max-width:44ch;margin:0 0 22px;color:var(--muted)}
+.planwrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.plan{background:var(--card);border:1px solid var(--rule);padding:14px 14px 10px}
+.plan-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.plan svg{display:block;width:100%;min-width:760px;height:auto}
+.plan svg text{font-family:var(--display)}
+.plan svg .u{cursor:pointer}
+.plan svg .u:hover rect.fill,.plan svg .u:focus rect.fill{stroke:#1d2327;stroke-width:3}
+.plan-key{display:flex;flex-wrap:wrap;gap:6px 16px;font-family:var(--display);font-stretch:90%;font-size:15px;margin:10px 0 2px}
+.plan-key i{display:inline-block;width:14px;height:14px;border:1px solid #6b736f;vertical-align:-2px;margin-right:6px}
+.cap{font-size:16px;color:var(--muted);line-height:1.45;margin:8px 0 0}
+main{max-width:1120px;margin:0 auto;padding:0 20px 40px}
+.col{max-width:68ch}
+section{margin-top:56px}
+h2{font-family:var(--display);font-stretch:110%;font-weight:800;font-size:clamp(28px,4.2vw,42px);line-height:1.05;margin:0 0 16px}
+h3{font-family:var(--display);font-stretch:95%;font-weight:700;font-size:22px;margin:28px 0 6px}
+p{margin:0 0 1em}
+sup.r{font-family:var(--mono);font-size:12px;line-height:0}
+sup.r a{text-decoration:none;color:#1b4f72;padding:0 1px}
+.tbl{overflow-x:auto;border:1px solid var(--rule);background:var(--card);margin:18px 0}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid #d6dad3}
+th{font-family:var(--display);font-stretch:90%;font-weight:700;background:#dfe3dc}
+td.n,th.n{text-align:right;font-family:var(--mono);font-size:15px;white-space:nowrap}
+tfoot td{font-weight:600;background:#e8ebe4}
+.unitlist{display:grid;grid-template-columns:1fr;gap:0;margin-top:10px;border-top:3px solid var(--ink)}
+.unit{display:grid;grid-template-columns:92px 1fr;gap:0 22px;padding:22px 0;border-bottom:1px solid var(--rule);scroll-margin-top:20px}
+.unit .tag{font-family:var(--display);font-weight:800;font-stretch:125%;font-size:40px;line-height:1;padding:10px 0 0 10px;height:92px;border:1px solid #6b736f}
+.unit .tag small{display:block;font-family:var(--mono);font-weight:400;font-size:13px;margin-top:8px;letter-spacing:0}
+.unit h3{margin-top:0;font-size:26px}
+.unit .meta{font-family:var(--mono);font-size:16px;color:var(--muted);margin:-2px 0 10px}
+.unit dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:10px 0 0;font-size:16.5px}
+.unit dt{font-family:var(--display);font-weight:700;font-stretch:90%}
+.unit dd{margin:0}
+.t-goods{background:var(--goods)}.t-serv{background:var(--serv)}.t-money{background:var(--money)}.t-food{background:var(--food)}.t-other{background:var(--other)}
+.t-vac{background:repeating-linear-gradient(135deg,#f8f8f4 0 6px,#e9b9b3 6px 9px)}
+.clauses{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:18px}
+.clause{background:var(--card);border-left:6px solid var(--tarmac);padding:14px 16px}
+.clause h3{margin:0 0 6px;font-size:20px}
+.clause p{font-size:16.5px;margin:0}
+.strike{font-family:var(--mono);font-size:16px;background:var(--card);border:1px dashed #8a918c;padding:14px 16px;margin:16px 0;line-height:1.7}
+.elev{background:var(--card);border:1px solid var(--rule);padding:12px;margin:18px 0}
+.elev svg{display:block;width:100%;height:auto}
+.twin{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.twin > div{background:var(--card);padding:16px 18px;border-top:6px solid var(--tarmac)}
+.twin h3{margin-top:0}
+.verdict{background:var(--tarmac);color:#f4f4ef;padding:26px 24px;margin-top:20px}
+.verdict h2{color:var(--paint)}
+.verdict a{color:#cfe3f2}
+.verdict sup.r a{color:#cfe3f2}
+.sources ol{font-size:16px;line-height:1.5;padding-left:2.4em}
+.sources li{margin-bottom:6px;scroll-margin-top:20px}
+.sources li a{word-break:break-word}
+.sources li:target{background:#f6e7a6}
+footer.foot{border-top:3px solid var(--ink);max-width:1120px;margin:0 auto;padding:18px 20px 40px;font-family:var(--display);font-stretch:95%;font-size:16px}
+footer.foot a{display:inline-flex;align-items:center;min-height:44px}
+@media (min-width:701px){.mhint{display:none}}
+@media (max-width:700px){
+  body{font-size:17px}
+  .twin{grid-template-columns:1fr}
+  .unit{grid-template-columns:1fr}
+  .unit .tag{height:auto;width:auto;display:flex;align-items:baseline;gap:12px;padding:8px 10px;font-size:30px;margin-bottom:12px}
+  .unit .tag small{margin:0}
+  .unit dl{grid-template-columns:1fr}
+  .unit dt{margin-top:6px}
+  th,td{padding:8px 9px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+html{scroll-behavior:smooth}
+</style>
+</head>
+<body>
+<nav class="topstrip" aria-label="Daily"><a href="/daily/">← Daily</a><span>No. 055 · Friday 11 December 2026</span></nav>
+
+<header class="hero">
+<h1>The Rent Roll</h1>
+<p class="dek">A unit-by-unit guide to the American strip mall and the British shopping parade: the bay sizes, leases, rents and planning rules that decide who ends up next to the nail bar.</p>
+</header>
+
+<div class="planwrap">
+<figure class="plan" style="margin:0">
+<div class="plan-scroll" tabindex="0" aria-label="Site plan, scrolls sideways on small screens">
+<svg viewBox="0 0 1000 560" role="img" aria-labelledby="plan-t plan-d">
+<title id="plan-t">Composite leasing plan of a ten-unit strip centre</title>
+<desc id="plan-d">A single-storey row of ten shop units, 70 feet deep, behind a pavement and a car park, with a pylon sign at the road. Units from left: convenience store 3,500 sq ft; nail salon 1,400; vape shop 1,400; cheque casher 1,540; massage 1,400; vacant 1,680; psychic 1,400; launderette 2,100; takeaway 1,680; barber 1,400. Total 17,500 sq ft.</desc>
+<defs>
+<pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#f8f8f4"/><line x1="0" y1="0" x2="0" y2="9" stroke="#b8322a" stroke-width="3"/></pattern>
+</defs>
+<rect x="0" y="0" width="1000" height="560" fill="#f8f8f4"/>
+<!-- service lane -->
+<rect x="80" y="8" width="840" height="26" fill="#d9dcd6"/>
+<text x="500" y="26" text-anchor="middle" font-size="13" fill="#4b555b" font-stretch="90%">Service lane and bins</text>
+<!-- units -->
+<g id="units" font-stretch="85%">
+<g class="u" tabindex="0" role="link" aria-label="Unit 1, convenience store" data-go="u1"><rect class="fill" x="100" y="40" width="160" height="224" fill="#e6d394" stroke="#5d6660" stroke-width="1.5"/><text x="112" y="72" font-size="30" font-weight="800" font-stretch="125%">1</text><text x="112" y="100" font-size="17" font-weight="700">Convenience store</text><text x="112" y="120" font-size="14">end-cap, 50 × 70 ft</text><text x="112" y="248" font-size="15" font-family="Red Hat Mono">3,500 sq ft</text></g>
+<g class="u" tabindex="0" role="link" aria-label="Unit 2, nail salon" data-go="u2"><rect class="fill" x="260" y="40" width="64" height="224" fill="#b2dcc6" stroke="#5d6660" stroke-width="1.5"/><text x="270" y="72" font-size="26" font-weight="800" font-stretch="125%">2</text><text transform="translate(300 230) rotate(-90)" font-size="17" font-weight="700">Nail salon</text><text transform="translate(316 230) rotate(-90)" font-size="12.5" font-family="Red Hat Mono">1,400 sq ft</text></g>
+<g class="u" tabindex="0" role="link" aria-label="Unit 3, vape shop" data-go="u3"><rect class="fill" x="324" y="40" width="64" height="224" fill="#e6d394" stroke="#5d6660" stroke-width="1.5"/><text x="334" y="72" font-size="26" font-weight="800" font-stretch="125%">3</text><text transform="translate(364 230) rotate(-90)" font-size="17" font-weight="700">Vape shop</text><text transform="translate(380 230) rotate(-90)" font-size="12.5" font-family="Red Hat Mono">1,400 sq ft</text></g>
+<g class="u" tabindex="0" role="link" aria-label="Unit 4, cheque casher and short-term lender" data-go="u4"><rect class="fill" x="388" y="40" width="70.4" height="224" fill="#cbbbe8" stroke="#5d6660" stroke-width="1.5"/><text x="398" y="72" font-size="26" font-weight="800" font-stretch="125%">4</text><text transform="translate(428 230) rotate(-90)" font-size="17" font-weight="700">Cheque casher</text><text transform="translate(446 230) rotate(-90)" font-size="12.5" font-family="Red Hat Mono">1,540 sq ft</text></g>
+<g class="u" tabindex="0" role="link" aria-label="Unit 5, massage" data-go="u5"><rect class="fill" x="458.4" y="40" width="64" height="224" fill="#b2dcc6" stroke="#5d6660" stroke-width="1.5"/><text x="468" y="72" font-size="26" font-weight="800" font-stretch="125%">5</text><text transform="translate(498 230) rotate(-90)" font-size="17" font-weight="700">Massage</text><text transform="translate(514 230) rotate(-90)" font-size="12.5" font-family="Red Hat Mono">1,400 sq ft</text></g>
+<g class="u" tabindex="0" role="link" aria-label="Unit 6, vacant" data-go="u6"><rect class="fill" x="522.4" y="40" width="76.8" height="224" fill="url(#hatch)" stroke="#5d6660" stroke-width="1.5"/><rect x="530" y="52" width="38" height="30" fill="#f8f8f4"/><text x="533" y="76" font-size="26" font-weight="800" font-stretch="125%" fill="#b8322a">6</text><rect x="538" y="108" width="40" height="140" fill="#f8f8f4"/><text transform="translate(560 240) rotate(-90)" font-size="17" font-weight="800" fill="#b8322a">Available</text><text transform="translate(575 240) rotate(-90)" font-size="12.5" font-family="Red Hat Mono" fill="#1d2327">1,680 sq ft</text></g>
+<g class="u" tabindex="0" role="link" aria-label="Unit 7, psychic" data-go="u7"><rect class="fill" x="599.2" y="40" width="64" height="224" fill="#b3d1ea" stroke="#5d6660" stroke-width="1.5"/><text x="609" y="72" font-size="26" font-weight="800" font-stretch="125%">7</text><text transform="translate(639 230) rotate(-90)" font-size="17" font-weight="700">Psychic</text><text transform="translate(655 230) rotate(-90)" font-size="12.5" font-family="Red Hat Mono">1,400 sq ft</text></g>
+<g class="u" tabindex="0" role="link" aria-label="Unit 8, launderette" data-go="u8"><rect class="fill" x="663.2" y="40" width="96" height="224" fill="#b2dcc6" stroke="#5d6660" stroke-width="1.5"/><text x="673" y="72" font-size="26" font-weight="800" font-stretch="125%">8</text><text transform="translate(712 230) rotate(-90)" font-size="17" font-weight="700">Launderette</text><text transform="translate(732 230) rotate(-90)" font-size="12.5" font-family="Red Hat Mono">2,100 sq ft</text></g>
+<g class="u" tabindex="0" role="link" aria-label="Unit 9, takeaway" data-go="u9"><rect class="fill" x="759.2" y="40" width="76.8" height="224" fill="#f3b8a3" stroke="#5d6660" stroke-width="1.5"/><text x="769" y="72" font-size="26" font-weight="800" font-stretch="125%">9</text><text transform="translate(799 230) rotate(-90)" font-size="17" font-weight="700">Takeaway</text><text transform="translate(817 230) rotate(-90)" font-size="12.5" font-family="Red Hat Mono">1,680 sq ft</text></g>
+<g class="u" tabindex="0" role="link" aria-label="Unit 10, barber" data-go="u10"><rect class="fill" x="836" y="40" width="64" height="224" fill="#b2dcc6" stroke="#5d6660" stroke-width="1.5"/><text x="842" y="72" font-size="26" font-weight="800" font-stretch="125%">10</text><text transform="translate(876 230) rotate(-90)" font-size="17" font-weight="700">Barber</text><text transform="translate(892 230) rotate(-90)" font-size="12.5" font-family="Red Hat Mono">1,400 sq ft</text></g>
+</g>
+<!-- dimension line -->
+<g stroke="#1d2327" stroke-width="1"><line x1="920" y1="40" x2="920" y2="264"/><line x1="914" y1="40" x2="926" y2="40"/><line x1="914" y1="264" x2="926" y2="264"/></g>
+<text transform="translate(938 152) rotate(90)" text-anchor="middle" font-size="14" font-family="Red Hat Mono">70 ft deep</text>
+<!-- pavement -->
+<rect x="80" y="264" width="840" height="26" fill="#cfd3cc"/>
+<text x="500" y="282" text-anchor="middle" font-size="13" fill="#4b555b">Covered walkway</text>
+<!-- car park -->
+<rect x="40" y="290" width="920" height="210" fill="#3a3f42"/>
+<g stroke="#f0cf4a" stroke-width="2.5">
+<line x1="100" y1="300" x2="900" y2="300"/>
+<line x1="100" y1="490" x2="900" y2="490"/>
+</g>
+<g id="bays" stroke="#f0cf4a" stroke-width="2"></g>
+<text x="500" y="400" text-anchor="middle" font-size="15" fill="#f4f4ef" font-stretch="90%">Front car park: the reason the building sits back from the road</text>
+<!-- road -->
+<rect x="0" y="500" width="1000" height="60" fill="#585e61"/>
+<g stroke="#f4f4ef" stroke-width="3" stroke-dasharray="26 18"><line x1="0" y1="531" x2="1000" y2="531"/></g>
+<!-- pylon -->
+<g><rect x="40" y="440" width="10" height="60" fill="#1d2327"/><rect x="10" y="372" width="70" height="72" fill="#f0cf4a" stroke="#1d2327" stroke-width="2"/><g fill="#1d2327"><rect x="17" y="380" width="56" height="9"/><rect x="17" y="394" width="56" height="9"/><rect x="17" y="408" width="56" height="9"/><rect x="17" y="422" width="40" height="9"/></g></g>
+<!-- scale bar -->
+<g transform="translate(700 548)"><rect x="0" y="-8" width="64" height="6" fill="#f4f4ef"/><rect x="64" y="-8" width="64" height="6" fill="#1d2327" stroke="#f4f4ef"/><text x="0" y="8" font-size="11" fill="#f4f4ef" font-family="Red Hat Mono">0</text><text x="56" y="8" font-size="11" fill="#f4f4ef" font-family="Red Hat Mono">20</text><text x="118" y="8" font-size="11" fill="#f4f4ef" font-family="Red Hat Mono">40 ft</text></g>
+</svg>
+</div>
+<div class="plan-key" aria-hidden="true"><span><i class="t-goods"></i>Goods</span><span><i class="t-serv"></i>Personal services</span><span><i class="t-money"></i>Money</span><span><i class="t-food"></i>Food</span><span><i class="t-other"></i>Other</span><span><i class="t-vac"></i>Vacant</span></div>
+<figcaption class="cap">A composite drawn for this guide, not a real centre. The in-line bays sit inside the 20–30 ft frontage and 60–80 ft depth an architecture firm gives as the optimum for small retail units<sup class="r"><a href="#s2">2</a></sup>; at 17,500 sq ft the row falls under the 30,000 sq ft ceiling of the industry's "strip/convenience" class<sup class="r"><a href="#s1">1</a></sup>. Select a unit to jump to its entry<span class="mhint">; on a phone, swipe the plan sideways to see all ten</span>.</figcaption>
+</figure>
+</div>
+
+<main>
+<section class="col" id="intro">
+<p>Every strip of small shops is a spreadsheet before it is a building. A landlord, or a fund, owns a single-storey row of boxes, each one a set width and depth, and each box carries a rent, a lease length and a list of things the tenant may and may not do. Read enough of those spreadsheets and the line-up on the plan above stops looking like coincidence. Small, cheap, short-lease bays suit businesses that need little fit-out, little stock and a door on to a car park or a pavement. The ones that turn up again and again, in Ohio and in the West Midlands, are mostly services.</p>
+<p>The American type is younger than it looks. Park and Shop, on Connecticut Avenue in Washington, DC, was built in 1930 to designs by Arthur B. Heaton as an L-shaped row set back behind its own car park; the National Register nomination for the Cleveland Park Historic District calls it the first shopping centre in Washington and possibly the earliest of its configuration on the East Coast<sup class="r"><a href="#s14">14</a></sup>, and the Society of Architectural Historians describes it as the earliest suburban shopping centre in the city with its own off-street parking<sup class="r"><a href="#s15">15</a></sup>. Low, cheap commercial blocks of that sort had long had a nickname in American English: a "taxpayer", a building just large enough to cover its own costs, with an Oxford English Dictionary citation from 1921<sup class="r"><a href="#s16">16</a></sup>.</p>
+<p>What turned the type into a national landscape was tax law. The historian Thomas Hanchett traced the post-war explosion of suburban shopping centres to "accelerated depreciation", a change in the 1954 tax code that let investors write off new commercial buildings quickly against other income<sup class="r"><a href="#s12">12</a></sup><sup class="r"><a href="#s13">13</a></sup>. The Tax Reform Act of 1986 stretched the depreciation life of commercial property to 31.5 years and limited passive-loss deductions, though the Tax Foundation cautions that depreciation alone does not explain the property bust that followed<sup class="r"><a href="#s17">17</a></sup>.</p>
+<p>Britain's equivalent is the shopping parade. Historic England dates its heyday to the interwar years: a run of shops, usually with flats or offices above, typically between five and 40 units long, built in a red-brick Neo-Georgian manner that "dominated"<sup class="r"><a href="#s42">42</a></sup>. One London developer, Herman Lotery, is estimated to have put up 80 parades with 1,005 shop units, usually three storeys high, between 1930 and 1938<sup class="r"><a href="#s42">42</a></sup><sup class="r"><a href="#s43">43</a></sup>. The difference that matters for tenants is upstairs: the parade houses people above the shops, and the strip usually houses nobody.</p>
+
+<figure class="elev" aria-labelledby="elev-cap">
+<svg viewBox="0 0 900 300" role="img" aria-label="Elevation of a composite three-storey interwar parade: six shopfronts at street level with two floors of flats above, under a brick parapet.">
+<rect width="900" height="300" fill="#f8f8f4"/>
+<rect x="30" y="40" width="840" height="230" fill="#b7684c"/>
+<g fill="#8f4b36"><rect x="30" y="40" width="840" height="14"/><rect x="30" y="160" width="840" height="10"/></g>
+<g id="win" fill="#e9eee9" stroke="#f8f8f4" stroke-width="3"></g>
+<g id="shops"></g>
+<rect x="0" y="270" width="900" height="30" fill="#cfd3cc"/>
+<text x="450" y="290" text-anchor="middle" font-family="Archivo,sans-serif" font-size="13" fill="#4b555b">Pavement and kerbside parking</text>
+<text x="40" y="32" font-family="Archivo,sans-serif" font-size="14" fill="#1d2327">Flats above, let separately and reached from the back or a balcony</text>
+</svg>
+<figcaption class="cap" id="elev-cap">Composite elevation of an interwar parade. Historic England notes that upper floors were sometimes let separately, with balcony access<sup class="r"><a href="#s43">43</a></sup>.</figcaption>
+</figure>
+</section>
+
+<section id="anatomy">
+<h2>The anatomy of a lease</h2>
+<div class="col">
+<p>The industry's own taxonomy starts with size. The International Council of Shopping Centers (ICSC) and CoStar define a <em>strip/convenience centre</em> as an "attached row of stores or service outlets managed as a coherent retail entity" of under 30,000 sq ft, on under three acres, with no anchor or only a small convenience store such as a mini-mart, serving a trade area of under a mile. One size up, the <em>neighbourhood centre</em> runs from 30,000 to 125,000 sq ft and is anchored, typically by a supermarket, taking 30–50% of the space<sup class="r"><a href="#s1">1</a></sup>. The council itself says the definitions are guidelines<sup class="r"><a href="#s1">1</a></sup>.</p>
+<p>The bays are standard because they are built speculatively, before anyone knows who will take them. A Denver architecture firm puts the optimum unit at "20 to 30 feet in width and 60 to 80 feet in depth"<sup class="r"><a href="#s2">2</a></sup>, which works out at roughly 1,200 to 2,400 sq ft; a brokerage says independent small shops typically need "approximately 800 to 1,500 square feet"<sup class="r"><a href="#s3">3</a></sup>. Neither number comes from an official standard, and we found no government or Urban Land Institute figure for it. In Britain we found no authoritative figure for a typical parade unit at all; the closest thing in law is the 280 square metre ceiling on the protected "local shop" class (below).</p>
+</div>
+
+<h3>What the composite would earn</h3>
+<p class="col">Matthews, a US brokerage, put the average asking rent at unanchored strip centres at $20.85 in the second quarter of 2025, up from $17.10 in the first quarter of 2019. The report states no unit or data source; we have read the figure as dollars per sq ft a year, the usual American convention<sup class="r"><a href="#s4">4</a></sup>. Applied to the plan, that gives the rent roll below. It is base rent only: on a net lease the tenants also pay their share of the centre's running costs.</p>
+<div class="tbl" role="region" aria-label="Illustrative rent roll" tabindex="0">
+<table>
+<thead><tr><th>Unit</th><th>Tenant type</th><th class="n">Frontage × depth</th><th class="n">Sq ft</th><th class="n">Base rent a year at $20.85</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Convenience store (end-cap)</td><td class="n">50 × 70 ft</td><td class="n">3,500</td><td class="n">$72,975</td></tr>
+<tr><td>2</td><td>Nail salon</td><td class="n">20 × 70 ft</td><td class="n">1,400</td><td class="n">$29,190</td></tr>
+<tr><td>3</td><td>Vape shop</td><td class="n">20 × 70 ft</td><td class="n">1,400</td><td class="n">$29,190</td></tr>
+<tr><td>4</td><td>Cheque casher / short-term lender</td><td class="n">22 × 70 ft</td><td class="n">1,540</td><td class="n">$32,109</td></tr>
+<tr><td>5</td><td>Massage</td><td class="n">20 × 70 ft</td><td class="n">1,400</td><td class="n">$29,190</td></tr>
+<tr><td>6</td><td>Vacant</td><td class="n">24 × 70 ft</td><td class="n">1,680</td><td class="n">($35,028 lost)</td></tr>
+<tr><td>7</td><td>Psychic</td><td class="n">20 × 70 ft</td><td class="n">1,400</td><td class="n">$29,190</td></tr>
+<tr><td>8</td><td>Launderette</td><td class="n">30 × 70 ft</td><td class="n">2,100</td><td class="n">$43,785</td></tr>
+<tr><td>9</td><td>Takeaway</td><td class="n">24 × 70 ft</td><td class="n">1,680</td><td class="n">$35,028</td></tr>
+<tr><td>10</td><td>Barber</td><td class="n">20 × 70 ft</td><td class="n">1,400</td><td class="n">$29,190</td></tr>
+</tbody>
+<tfoot><tr><td colspan="3">Total let: 9 of 10 units, 90.4% of floor space</td><td class="n">17,500</td><td class="n">$329,847</td></tr></tfoot>
+</table>
+</div>
+<p class="col cap">Illustration only. The 9.6% vacancy in the composite is higher than the 4.5% Matthews reports for unanchored strips<sup class="r"><a href="#s4">4</a></sup> and the "near 4.9 percent" Marcus &amp; Millichap gives for strip and lifestyle centres in mid-2026<sup class="r"><a href="#s5">5</a></sup>. Across US shopping centres, Cushman &amp; Wakefield put the preliminary average asking rent at $25.82 per sq ft in the third quarter of 2026, with vacancy at 5.9%<sup class="r"><a href="#s6">6</a></sup>.</p>
+
+<div class="col">
+<h3>Net, guaranteed, short</h3>
+<p>American centre leases are commonly net leases. Under a modified triple-net lease, in the words of a 2025 ICSC legal session, "many of the costs of operating the shopping center are passed through to the tenant", in proportion to its floor area. Those common-area maintenance (CAM) charges cover keeping the centre "in good, clean, and operational condition". A large tenant may pay a fixed CAM amount instead<sup class="r"><a href="#s7">7</a></sup>. Some leases add percentage rent, a cut of sales above a breakpoint<sup class="r"><a href="#s7">7</a></sup>.</p>
+<p>The independent tenant also signs personally. Matthews says landlords "prefer a personal guarantee from mom-and-pop owners", ideally for the whole term<sup class="r"><a href="#s3">3</a></sup>. Terms have shortened across retail: ICSC reported in 2017 that the typical retail lease ran about five years, against the 20-year terms anchors used to sign<sup class="r"><a href="#s8">8</a></sup>. That five-year figure came from research by a pop-up letting platform and covers retail in general; we found no authoritative published figure for small-shop terms in strip centres specifically.</p>
+<p>In England and Wales the comparable data is older. MSCI's 2019 Lease Events Review found that leases to small and medium-sized companies averaged 6.8 years, ignoring breaks, across all property types; large companies' retail leases averaged 7.5 years, 17 months longer than those of smaller firms<sup class="r"><a href="#s40">40</a></sup>. Business tenants in England and Wales have a statutory right to renew under Part II of the Landlord and Tenant Act 1954 unless landlord and tenant contract out of it before the lease is signed. The Law Commission has been reviewing that Act since 2023: its interim view in June 2025 was to keep contracting out, and a second consultation closed on 16 September 2026<sup class="r"><a href="#s39">39</a></sup>.</p>
+<p>Business rates shape the British parade as much as rent does. A shop with a rateable value of £12,000 or less pays nothing under Small Business Rate Relief, tapering to full rates at £15,000<sup class="r"><a href="#s37">37</a></sup>; rateable value is the Valuation Office Agency's estimate of the property's annual open-market rent at a fixed date<sup class="r"><a href="#s93">93</a></sup>. Since April 2026 retail, hospitality and leisure property in England has paid lower permanent multipliers: 38.2p in the pound below £51,000 of rateable value, against 43.2p for other small properties<sup class="r"><a href="#s38">38</a></sup>.</p>
+</div>
+</section>
+
+<section id="clauses">
+<h2>The clauses that pick the neighbours</h2>
+<p class="col">Planning law decides what may open in a unit. Private contracts decide a great deal more. Three kinds of clause, widely negotiated in American centre leases, shape the mix before any tenant signs.</p>
+<div class="clauses">
+<div class="clause"><h3>Exclusive use</h3><p>Grants a tenant "the sole right to conduct a certain type of business within a designated area", so the centre gets one nail bar, not three<sup class="r"><a href="#s10">10</a></sup>.</p></div>
+<div class="clause"><h3>Prohibited use</h3><p>Lists "undesirable uses that detract from the character of the shopping center". One law firm calls such lists "frequently extensive and often overly broad"<sup class="r"><a href="#s10">10</a></sup>.</p></div>
+<div class="clause"><h3>Co-tenancy</h3><p>Gives a tenant remedies, such as reduced rent, when a stated share of the centre, or a named anchor, is not open<sup class="r"><a href="#s10">10</a></sup>.</p></div>
+</div>
+<div class="col">
+<p>Sample prohibited-use lists circulated at ICSC's 2021 law conference read like the plan above in negative<sup class="r"><a href="#s9">9</a></sup>:</p>
+<p class="strike">"Any massage parlor or similar 'red light' establishment" · "adult book shop or adult movie house" · pawn shops · flea markets · dance halls · gambling, including bingo halls · bars and alcohol sales · nightclubs · arcades · churches · thrift stores · car washes · "Any mobile home park, trailer court, labor camp, junkyard, or stockyard"</p>
+<p>That is the key to the strip's reputation. These restrictions are written by anchors, chiefly supermarkets and big chains, into their leases and the reciprocal easement agreements that bind a centre. A grocery-anchored neighbourhood centre carries those prohibitions; an unanchored strip has no anchor to impose them. The uses barred from the better centre therefore collect in the centre with nobody to bar them. Even anchored centres are loosening: ICSC reported in 2024 that landlords increasingly negotiate waivers for uses such as healthcare, gyms and massage businesses, and quoted one leasing executive: "Nine times out 10, they'll work with us on a waiver."<sup class="r"><a href="#s11">11</a></sup></p>
+</div>
+</section>
+
+<section id="units">
+<h2>Unit by unit</h2>
+<p class="col">Each entry gives the planning class in England, the rules in Cleveland, Ohio, as a worked American example, and what the numbers say about the type.</p>
+<div class="unitlist">
+
+<article class="unit" id="u1">
+<div class="tag t-goods">1<small>3,500 sq ft</small></div>
+<div>
+<h3>The convenience store</h3>
+<p class="meta">End-cap · the nearest thing a strip has to an anchor</p>
+<p>The strip's ICSC definition allows no anchor or, at most, a small convenience store such as a mini-mart<sup class="r"><a href="#s1">1</a></sup>. It takes the end unit, which has a side wall for signage and the most parking in view. In Britain, convenience stores were the fastest-growing category among chains in 2024, with a net 171 more outlets, according to PwC and Green Street, while chemists lost a net 604<sup class="r"><a href="#s44">44</a></sup><sup class="r"><a href="#s94">94</a></sup>.</p>
+<dl>
+<dt>England</dt><dd>Class E(a), retail. If it mostly sells essential goods including food, covers no more than 280 square metres and there is no similar shop within 1,000 metres, it falls into Class F.2(a), the "local shop", and cannot switch to another use without permission<sup class="r"><a href="#s23">23</a></sup>.</dd>
+<dt>Cleveland</dt><dd>Small-box discount stores of 3,000–15,000 sq ft may not open within two miles (10,560 ft) of another, unless at least 15% of shelf space goes to fresh or frozen food (Ord. 816-2020, in force January 2022)<sup class="r"><a href="#s87">87</a></sup>. The council said about 70 such stores were then trading in the city<sup class="r"><a href="#s88">88</a></sup>. Tulsa, Birmingham, Alabama and Atlanta passed similar spacing rules in 2018 and 2019<sup class="r"><a href="#s89">89</a></sup>. Dollar General alone had 20,893 stores at 30 January 2026<sup class="r"><a href="#s90">90</a></sup>.</dd>
+</dl>
+</div>
+</article>
+
+<article class="unit" id="u2">
+<div class="tag t-serv">2<small>1,400 sq ft</small></div>
+<div>
+<h3>The nail salon</h3>
+<p class="meta">Personal service · low fit-out, high footfall</p>
+<p>A row of chairs, a ventilation unit and a sink fit in the smallest bay. NAILS Magazine's industry survey counted 53,815 salons and 379,948 technicians in the US in 2014<sup class="r"><a href="#s85">85</a></sup>. More than half of US nail salon workers identify as Vietnamese, up from about 10% in 1987, according to a 2019 occupational-health study<sup class="r"><a href="#s85">85</a></sup>; UCLA's Labor Center found US nail salon workers 79% foreign-born<sup class="r"><a href="#s86">86</a></sup>.</p>
+<dl>
+<dt>England</dt><dd>Class E. The 2020 regulations do not name hair, nail or beauty services; they fall under Class E(c)(iii), "any other services which it is appropriate to provide in a commercial, business or service locality"<sup class="r"><a href="#s23">23</a></sup>, so a dress shop can become a nail bar without planning permission. In London, manicure needs a special treatment licence under the London Local Authorities Act 1991<sup class="r"><a href="#s31">31</a></sup>; England has no national licensing scheme for nails. A scheme for non-surgical cosmetic procedures such as fillers is being developed under the Health and Care Act 2022, with no start date<sup class="r"><a href="#s32">32</a></sup>.</dd>
+</dl>
+</div>
+</article>
+
+<article class="unit" id="u3">
+<div class="tag t-goods">3<small>1,400 sq ft</small></div>
+<div>
+<h3>The vape shop</h3>
+<p class="meta">Retail · the fastest-arriving tenant of the 2010s and 2020s</p>
+<p>The Local Data Company counted 3,573 specialist vape shops in the UK at the end of 2023, after 233 independent vape shops opened that year<sup class="r"><a href="#s45">45</a></sup>. Official business counts analysed by the Centre for Social Justice show a smaller number, almost 2,200 tobacco and vape businesses, up 245 since 2016, against nearly 1,800 pubs and bars lost over the same period<sup class="r"><a href="#s46">46</a></sup>. The two series count different things. The Geographic Data Service, an academic research service, found 46% of British high streets had no vape shop at all in July 2026<sup class="r"><a href="#s47">47</a></sup>.</p>
+<dl>
+<dt>England</dt><dd>Class E(a), so any shop can become one without permission. The Tobacco and Vapes Act 2026 (Royal Assent 29 April 2026) allows a retail licensing scheme; the government intends to consult on it in 2027<sup class="r"><a href="#s29">29</a></sup><sup class="r"><a href="#s30">30</a></sup>. In August 2026 the government said it would require planning permission for vape shops, to stop them opening near schools<sup class="r"><a href="#s64">64</a></sup>.</dd>
+<dt>Cleveland</dt><dd>A package passed unanimously on 14 April 2025 requires a tobacco retail licence ($500 a store a year since 27 October 2025), bars new smoke shops within two miles of another and within 500 ft of schools, churches, parks, playgrounds and libraries, and limits window signs to 25% of the glass<sup class="r"><a href="#s75">75</a></sup><sup class="r"><a href="#s77">77</a></sup>. The rules cover shops giving at least 20% of floor space to vapes, CBD, kratom and similar goods; the city's public health director put their number at about 600<sup class="r"><a href="#s76">76</a></sup>.</dd>
+</dl>
+</div>
+</article>
+
+<article class="unit" id="u4">
+<div class="tag t-money">4<small>1,540 sq ft</small></div>
+<div>
+<h3>The cheque casher and short-term lender</h3>
+<p class="meta">Financial · the tenant law changed most</p>
+<p>In both countries this unit shrank after regulators capped prices. In Britain the FCA's cap from 2 January 2015 limited interest and fees to 0.8% a day of the amount borrowed, default fees to £15, and total cost to 100% of the loan<sup class="r"><a href="#s34">34</a></sup>. Wonga, the online lender, went into administration on 31 August 2018<sup class="r"><a href="#s53">53</a></sup>; the high-street chain The Money Shop, which once had more than 500 branches and had 233 in June 2018, was being wound up by its owner in July 2019<sup class="r"><a href="#s54">54</a></sup>.</p>
+<p>Ohio's 2018 Short-Term Loan Act (HB 123) capped loans at $1,000, interest at 28% a year plus a monthly fee of 10% of the loan or $30, whichever is less, and total fees and charges at 60% of the amount borrowed, for loans made from 27 April 2019<sup class="r"><a href="#s65">65</a></sup><sup class="r"><a href="#s66">66</a></sup>. An attorney at the state's Division of Financial Institutions said in October 2019 that short-term and small-loan licensees had fallen from 161 to 30 and that there were roughly 700 fewer credit-service-organisation locations<sup class="r"><a href="#s67">67</a></sup>. Pew found nearly 120 licensed locations by early 2022, each serving far more customers than the national average, with prices about four times lower than before<sup class="r"><a href="#s68">68</a></sup>. Federal regulation did less: the CFPB revoked the underwriting parts of its 2017 payday rule in July 2020<sup class="r"><a href="#s69">69</a></sup> and said in March 2025 it would not enforce the remaining parts<sup class="r"><a href="#s70">70</a></sup>.</p>
+<dl>
+<dt>England</dt><dd>A "pay day loan shop", one providing high-cost short-term credit principally to visiting members of the public, has been sui generis since 15 April 2015, so opening one always needs planning permission; the government's stated reason was community concern about "proliferation and clustering"<sup class="r"><a href="#s25">25</a></sup><sup class="r"><a href="#s26">26</a></sup>. Businesses that cash cheques generally must register with HMRC as money service businesses<sup class="r"><a href="#s36">36</a></sup>; pawnbrokers need FCA consumer-credit permission<sup class="r"><a href="#s35">35</a></sup>.</dd>
+<dt>Cleveland</dt><dd>Since October 2012 no new cheque casher or short-term, small-loan or mortgage lender may open within 1,000 ft of another, or where there is already more than one per 20,000 residents<sup class="r"><a href="#s71">71</a></sup>. Other Ohio cities, including Lakewood, Parma, Cuyahoga Falls and Xenia, have adopted their own spacing rules<sup class="r"><a href="#s72">72</a></sup>; Austin, Texas, also keeps new lenders 200 ft from homes and confines them to freestanding buildings<sup class="r"><a href="#s73">73</a></sup>.</dd>
+<dt>Where they cluster</dt><dd>A Federal Reserve study found more payday lenders per head in US counties with larger Black and younger populations and in places where many residents have low or no credit scores, though they tended to avoid the very poorest counties<sup class="r"><a href="#s74">74</a></sup>.</dd>
+</dl>
+</div>
+</article>
+
+<article class="unit" id="u5">
+<div class="tag t-serv">5<small>1,400 sq ft</small></div>
+<div>
+<h3>The massage business</h3>
+<p class="meta">Personal service · the licence that regulates the shopfront</p>
+<p>Most massage businesses are what they say they are, and the rules that govern them are written for the minority that are not. American cities license massage <em>establishments</em> on top of the state licensing of therapists, and their conditions concern the shopfront itself: visibility, hours and locks. Missouri City, Texas, requires transparent windows, a lobby visible from outside and unlocked doors during business hours, rules requested by the county district attorney's human-trafficking team<sup class="r"><a href="#s80">80</a></sup>. Reno banned 24-hour operation and tinted windows in 2020; the director of Nevada's massage board estimated that 26 of 280 local establishments hosted illicit activity<sup class="r"><a href="#s81">81</a></sup>.</p>
+<dl>
+<dt>England</dt><dd>Class E(c)(iii). In London a special treatment licence covers massage<sup class="r"><a href="#s31">31</a></sup>.</dd>
+<dt>Ohio</dt><dd>Therapists are licensed by the State Medical Board: at least 600 clock hours of training and an exam<sup class="r"><a href="#s78">78</a></sup>. Westerville required state-licensed therapists and voted 7–0 for a 90-day moratorium on new massage businesses in 2018, after residents raised concerns that some could be fronts for prostitution or trafficking<sup class="r"><a href="#s79">79</a></sup>.</dd>
+<dt>Leases</dt><dd>"Any massage parlor or similar 'red light' establishment" is one line of an ICSC sample prohibited-use list, which exempts bona fide therapeutic massage<sup class="r"><a href="#s9">9</a></sup>, and massage businesses are among the uses landlords now commonly seek waivers for<sup class="r"><a href="#s11">11</a></sup>.</dd>
+</dl>
+</div>
+</article>
+
+<article class="unit" id="u6">
+<div class="tag t-vac">6<small>1,680 sq ft</small></div>
+<div>
+<h3>The vacant unit</h3>
+<p class="meta">Every row has one · the unit the rules now target</p>
+<p>British high streets had a vacancy rate of 13.2% in the third quarter of 2026, and shopping centres 16.5%, on Green Street data reported by Savills<sup class="r"><a href="#s55">55</a></sup>. Nobody publishes a national vacancy figure for parades: a preliminary study for the communities department in 2012 found "limited national data relating to vacancy and churn rates in neighbourhood parades"<sup class="r"><a href="#s56">56</a></sup>.</p>
+<dl>
+<dt>England</dt><dd>Since 2 December 2024 councils can force a high-street rental auction on a unit in a designated high street or town centre that has been empty for the whole previous year or for 366 days in the previous two, granting a one-to-five-year lease without security of tenure<sup class="r"><a href="#s41">41</a></sup>. A Class E unit that has been in commercial use for two years can also be turned into homes under permitted development (Class MA), subject only to prior approval; the 2024 changes removed the 1,500 square metre cap and the three-month vacancy requirement<sup class="r"><a href="#s27">27</a></sup><sup class="r"><a href="#s28">28</a></sup>. The prior-approval tests protect nurseries and health centres from loss, not shops<sup class="r"><a href="#s27">27</a></sup>.</dd>
+<dt>US</dt><dd>A dark unit can trigger co-tenancy clauses that let other tenants pay reduced rent or none, with what one law firm calls "serious ramifications for a landlord's revenue stream"<sup class="r"><a href="#s10">10</a></sup>.</dd>
+</dl>
+</div>
+</article>
+
+<article class="unit" id="u7">
+<div class="tag t-other">7<small>1,400 sq ft</small></div>
+<div>
+<h3>The psychic</h3>
+<p class="meta">Service · protected speech in America, consumer law in Britain</p>
+<p>The fortune teller needs a table, two chairs and a neon hand. American courts have repeatedly refused to let cities ban the trade outright. California's Supreme Court struck down Azusa's ban in 1985, holding that fortune telling "is not a 'mere commercial activity'"<sup class="r"><a href="#s82">82</a></sup>; Maryland's top court struck down Montgomery County's ban in 2010, observing that it "may be pure entertainment, it may give individuals some insight into the future, or it may be hokum"<sup class="r"><a href="#s83">83</a></sup>.</p>
+<dl>
+<dt>England</dt><dd>Class E(c)(iii). The Fraudulent Mediums Act 1951 was repealed in 2008; paid psychic services now fall under the Consumer Protection from Unfair Trading Regulations 2008<sup class="r"><a href="#s33">33</a></sup>.</dd>
+<dt>Ohio</dt><dd>Ohio once banned unlicensed fortune telling; there is no ban in the current Revised Code, but East Cleveland charges an annual $200 fee and Wickliffe bans unlicensed fortune telling<sup class="r"><a href="#s84">84</a></sup>.</dd>
+</dl>
+</div>
+</article>
+
+<article class="unit" id="u8">
+<div class="tag t-serv">8<small>2,100 sq ft</small></div>
+<div>
+<h3>The launderette</h3>
+<p class="meta">Service · needs the wider bay and the water main</p>
+<p>Rows of washers and dryers need depth, drainage and heavy electrical supply, so the launderette takes a wider bay and stays for years once fitted. The US trade association puts the number of coin laundries at about 29,500 with nearly $5bn in annual revenue, an undated estimate it does not guarantee<sup class="r"><a href="#s91">91</a></sup>.</p>
+<dl>
+<dt>England</dt><dd>Launderettes have been outside the use classes since the 1987 Order, so a change to or from one needs planning permission<sup class="r"><a href="#s96">96</a></sup>.</dd>
+</dl>
+</div>
+</article>
+
+<article class="unit" id="u9">
+<div class="tag t-food">9<small>1,680 sq ft</small></div>
+<div>
+<h3>The takeaway</h3>
+<p class="meta">Food · the unit with the extractor flue</p>
+<p>A kitchen extract is the most expensive single piece of fit-out on the row, and once a unit has one it tends to stay a food unit.</p>
+<dl>
+<dt>England</dt><dd>A hot food takeaway, where food is mostly eaten off the premises, has been sui generis since 1 September 2020, so a new one always needs permission<sup class="r"><a href="#s24">24</a></sup>. Coventry's Local Plan supports takeaways only within defined centres<sup class="r"><a href="#s58">58</a></sup>, and its 2019 guidance refuses them within a five-minute walk of a school gate outside those centres and treats a neighbourhood as over-concentrated above the England average of 1.09 takeaways per 1,000 people; Coventry had 1.04 at the end of 2017<sup class="r"><a href="#s59">59</a></sup>.</dd>
+<dt>US</dt><dd>Placer.ai's visit data for American neighbourhood centres in 2025 put limited-service restaurants second only to grocery, with 16.4% of visits<sup class="r"><a href="#s20">20</a></sup>.</dd>
+</dl>
+</div>
+</article>
+
+<article class="unit" id="u10">
+<div class="tag t-serv">10<small>1,400 sq ft</small></div>
+<div>
+<h3>The barber</h3>
+<p class="meta">Personal service · the British parade's growth tenant</p>
+<p>Barbers, nail and beauty businesses in the UK grew 22% between 2016 and 2026 and 91% since 2010, nearly 25,000 more outlets, on official business counts analysed by the Centre for Social Justice<sup class="r"><a href="#s46">46</a></sup>. The Local Data Company recorded a net increase of 624 barbers in research reported in 2018<sup class="r"><a href="#s49b">95</a></sup>.</p>
+<dl>
+<dt>England</dt><dd>Class E(c)(iii), with no national licensing of barbers.</dd>
+</dl>
+</div>
+</article>
+
+</div>
+<div class="col" style="margin-top:28px">
+<h3>Not on this plan: the betting shop</h3>
+<p>The British parade's classic vice tenant is shrinking. Great Britain had 8,975 betting shops in March 2015<sup class="r"><a href="#s50">50</a></sup>, 5,825 in March 2025<sup class="r"><a href="#s48">48</a></sup> and 5,617 at 31 March 2026, the twelfth consecutive fall<sup class="r"><a href="#s49">49</a></sup>, about 37% fewer. The maximum stake on fixed-odds betting terminals, as announced in 2018, was cut from £100 to £2 from 1 April 2019<sup class="r"><a href="#s51">51</a></sup><sup class="r"><a href="#s52">52</a></sup>. Like payday lenders, betting offices have needed planning permission since April 2015<sup class="r"><a href="#s25">25</a></sup>. In August 2026 the government said it would let councils refuse new betting shops by scrapping the Gambling Act's "aim to permit" duty<sup class="r"><a href="#s64">64</a></sup>. American strips have no equivalent: sample prohibited-use lists bar gambling, including bingo halls<sup class="r"><a href="#s9">9</a></sup>.</p>
+</div>
+</section>
+
+<section id="turnover">
+<h2>Turnover</h2>
+<div class="col">
+<p>Short leases and personal guarantees are a landlord's answer to a simple statistic: most small businesses do not last. Of American private-sector establishments born in March 2013, 79.6% were still operating a year later, 50.6% after five years and 34.7% after ten, according to the Bureau of Labor Statistics<sup class="r"><a href="#s21">21</a></sup>. Only 15.7% of those born in 2000 survived to 2026<sup class="r"><a href="#s22">22</a></sup>. In the UK, 37.6% of businesses born in 2020 were still active in 2025, with the West Midlands, Coventry's region, lowest of all at 34.6%<sup class="r"><a href="#s57">57</a></sup>. Both figures cover every kind of business, not shop tenants alone; we found no published turnover rate for strip-centre or parade tenants.</p>
+<p>The logic for a landlord follows. A fitted unit is easiest to re-let to a business in the same trade, which can reuse the sinks, chairs or extraction left behind; a bare box is easiest to let to a business that needs little fitting out at all. Both favour small service tenants over shops that must carry stock.</p>
+</div>
+</section>
+
+<section id="two-cities">
+<h2>Coventry and Cleveland</h2>
+<div class="twin">
+<div>
+<h3>Coventry</h3>
+<p>Coventry's review of its Local Plan, submitted in September 2025 and still awaiting adoption after a main-modifications consultation that closed on 1 October 2026<sup class="r"><a href="#s62">62</a></sup>, keeps a hierarchy of four major district centres, eight district centres and, currently, 25 local centres<sup class="r"><a href="#s60">60</a></sup>. Its consultants recommended a new policy for "local parades"; the council decided a new policy "would not be appropriate" and relies on case-by-case planning judgement<sup class="r"><a href="#s60">60</a></sup><sup class="r"><a href="#s61">61</a></sup>. Betting shops across its centres fell from 19 to 18 between 2014 and 2022, and Ball Hill District Centre had a vacancy rate less than half the UK average<sup class="r"><a href="#s61">61</a></sup>. The council itself is a parade landlord, with 300 shops across the suburbs and city centre<sup class="r"><a href="#s63">63</a></sup>.</p>
+</div>
+<div>
+<h3>Cleveland</h3>
+<p>Cleveland regulates the strip's tenants mainly by spacing. Lenders and cheque cashers must be 1,000 ft apart and no more than one per 20,000 residents (2012)<sup class="r"><a href="#s71">71</a></sup>; small-box discount stores two miles apart (2022)<sup class="r"><a href="#s87">87</a></sup>; smoke and vape shops two miles apart and 500 ft from schools, churches and parks (2025)<sup class="r"><a href="#s75">75</a></sup>. Liquor stores have been confined to certain retail and industrial districts since 1995<sup class="r"><a href="#s92">92</a></sup>. None of these rules addresses the landlord; each caps the number of a type of tenant in a given radius.</p>
+</div>
+</div>
+</section>
+
+<section id="verdict">
+<div class="verdict">
+<h2>Half services, half vice?</h2>
+<div class="col">
+<p>The first half is now true of American retail as a whole. CoStar reported that in 2025, "for the first year on record, service-based retailers leased more space than traditional goods-based tenants"<sup class="r"><a href="#s18">18</a></sup>; the <em>Wall Street Journal</em>, citing CoStar, put services at just over 50% of retail space leased, up from 40% fifteen years earlier<sup class="r"><a href="#s19">19</a></sup>. Those figures cover all retail property, not strips alone.</p>
+<p>The second half does not stand up. The uses usually called vice are among the most tightly controlled on the row. Betting offices and payday loan shops have needed planning permission in England since 2015; lenders have been spaced apart by ordinance in Cleveland since 2012; gambling, adult businesses and "red light" uses are written out of anchored centres by lease. In Britain, betting shops have fallen by over a third in a decade, Wonga collapsed and the owner of The Money Shop was wound up. The British growth tenants have been convenience stores, barbers, nail and beauty businesses and, until the 2025–26 crackdowns, vape shops; in American retail it is services as a whole. The strip looks the same in Coventry and in Cleveland because the same small, cheap, short-lease box suits the same low-fit-out businesses, and because both cities' rules now single out a handful of tenant types for control.</p>
+</div>
+</div>
+</section>
+
+<section class="sources" id="sources">
+<h2>Sources</h2>
+<ol>
+<li id="s1">"U.S. Shopping-Center Classification and Characteristics", ICSC Research with CoStar, January 2017. <a href="https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf">icsc.com</a>; see also "Getting ahead of the nomenclature", ICSC, 31 March 2017. <a href="https://www.icsc.com/news-and-views/sct-magazine/getting-ahead-of-the-nomenclature">icsc.com</a></li>
+<li id="s2">Dean Dalvit, "Trends in Retail Core and Shell Design", EVstudio, 22 August 2024. <a href="https://evstudio.com/trends-in-retail-core-and-shell-design/">evstudio.com</a></li>
+<li id="s3">Catherine Lueckel, "Mom-and-Pop Top Leasing Trends to Watch", Matthews Real Estate Investment Services, 3 July 2023. <a href="https://www.matthews.com/insights/thought-leaderhsip-mom-and-pop-top-leasing-trends-to-watch">matthews.com</a></li>
+<li id="s4">"No Anchor, No Problem: Unanchored Strip Center Report", Matthews, 24 September 2025. <a href="https://www.matthews.com/insights/no-anchor-no-problem-unanchored-strip-center-report">matthews.com</a></li>
+<li id="s5">"Midyear Retail Outlook", Marcus &amp; Millichap research brief, August 2026. <a href="https://www.marcusmillichap.com/research/research-brief/2026/08/research-brief-midyear-retail-outlook">marcusmillichap.com</a></li>
+<li id="s6">"U.S. Retail MarketBeat Q3 2026", Cushman &amp; Wakefield. <a href="https://assets.cushmanwakefield.com/-/media/cw/marketbeat-pdfs/2026/q3/us-reports/national/q32026usretailmarketbeat.pdf">cushmanwakefield.com</a></li>
+<li id="s7">Madok and Spencer, "Economic Terms in Leases: Show Me the Money!", ICSC+U.S. LAW 2025, 9 October 2025. <a href="https://www.icsc.com/uploads/event_documents/2025LC_Core_Concepts_3.pdf">icsc.com</a></li>
+<li id="s8">Steve McLinden, "Leases are ending sooner as landlords innovate", ICSC, 30 November 2017. <a href="https://www.icsc.com/news-and-views/sct-magazine/leases-are-ending-sooner-as-landlords-innovate">icsc.com</a></li>
+<li id="s9">Nicholas Dierman and Margaret Petersen, "The Evolution of Exclusive and Prohibited Uses", ICSC U.S. Law Conference materials, 4 November 2021. <a href="https://www.icsc.com/uploads/education/Peer_to_Peer_5_The_Evolution_of_Exclusive_and_Prohibited_Uses_Materials.pdf">icsc.com</a></li>
+<li id="s10">Rick Thomas and Zach Siegel, "Co-Tenancy, Exclusive Use and Prohibited Use: Negotiation Tips", Brownstein Hyatt Farber Schreck, 2017. <a href="https://www.bhfs.com/Templates/media/files/Co-Tenancy%2C%20Exclusive%20Use%20and%20Prohibited%20Use_SCLS%20Article.pdf">bhfs.com</a></li>
+<li id="s11">Joe Gose, "What co-tenancy complications, e-commerce, tight space and fresh ideas are changing lease restrictions", ICSC, 15 April 2024. <a href="https://www.icsc.com/news-and-views/icsc-exchange/what-co-tenancy-complications-e-commerce-tight-space-and-fresh-ideas-are-changing-lease-restrictions">icsc.com</a></li>
+<li id="s12">Thomas W. Hanchett, "U.S. Tax Policy and the Shopping-Center Boom of the 1950s and 1960s", <em>American Historical Review</em> 101(4), October 1996; summary on the author's site. <a href="https://www.historysouth.org/shopping-centers/">historysouth.org</a></li>
+<li id="s13">"Why America Got Malled", <em>Wilson Quarterly</em>. <a href="https://www.wilsonquarterly.com/quarterly/undefined/why-america-got-malled">wilsonquarterly.com</a></li>
+<li id="s14">Cleveland Park Historic District, National Register of Historic Places nomination, National Park Service. <a href="https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000628.pdf">npgallery.nps.gov</a></li>
+<li id="s15">"Park and Shop", SAH Archipedia, Society of Architectural Historians. <a href="https://sah-archipedia.org/node/10061">sah-archipedia.org</a></li>
+<li id="s16">American Dialect Society mailing list, quoting the <em>OED</em> entry for "taxpayer", August 2005. <a href="https://listserv.linguistlist.org/pipermail/ads-l/2005-August/053170.html">linguistlist.org</a></li>
+<li id="s17">Alex Muresianu, "1980s Tax Reform, Cost Recovery, and the Real Estate Industry: Lessons for Today", Tax Foundation, 23 July 2020. <a href="https://taxfoundation.org/research/all/federal/1980s-tax-reform-cost-recovery-and-the-real-estate-industry-lessons-for-today/">taxfoundation.org</a></li>
+<li id="s18">Brandon Svec, "It's official: Fitness centers, pickleball courts, other services now dominate retail real estate", CoStar, 9 March 2026. <a href="https://www.costar.com/article/186152268/its-official-fitness-centers-pickleball-courts-other-services-now-dominate-retail-real-estate">costar.com</a></li>
+<li id="s19">Kate King, "America now has more spas and gyms than stores selling actual stuff", <em>Wall Street Journal</em>, 18 March 2026 (republished copy). <a href="https://www.tovima.com/wsj/america-now-has-more-spas-and-gyms-than-stores-selling-actual-stuff/">tovima.com</a></li>
+<li id="s20">R.J. Hottovy, "The New Tenant Mix Playbook", Placer.ai, 31 August 2026. <a href="https://www.placer.ai/anchor/reports/the-new-tenant-mix-playbook">placer.ai</a></li>
+<li id="s21">"34.7 percent of business establishments born in 2013 were still operating in 2023", <em>The Economics Daily</em>, US Bureau of Labor Statistics, 2024. <a href="https://www.bls.gov/opub/ted/2024/34-7-percent-of-business-establishments-born-in-2013-were-still-operating-in-2023.htm">bls.gov</a></li>
+<li id="s22">"Outlast: state establishment survival rates from 2000 to 2026", <em>The Economics Daily</em>, US Bureau of Labor Statistics, 30 October 2026. <a href="https://www.bls.gov/opub/ted/2026/outlast-state-establishment-survival-rates-from-2000-to-2026.htm">bls.gov</a></li>
+<li id="s23">Town and Country Planning (Use Classes) (Amendment) (England) Regulations 2020, SI 2020/757, regulation 13 (Classes E and F.2). <a href="https://www.legislation.gov.uk/uksi/2020/757/regulation/13/made">legislation.gov.uk</a></li>
+<li id="s24">SI 2020/757, regulation 10 (sui generis uses) and the Use Classes Order 1987, article 3(6). <a href="https://www.legislation.gov.uk/uksi/2020/757/made">legislation.gov.uk</a></li>
+<li id="s25">Town and Country Planning (Use Classes) (Amendment) (England) Order 2015, SI 2015/597. <a href="https://www.legislation.gov.uk/uksi/2015/597/pdfs/uksi_20150597_en.pdf">legislation.gov.uk</a></li>
+<li id="s26">"Reducing planning regulations to support housing, high streets and growth", impact assessment, DCLG, March 2015. <a href="https://www.legislation.gov.uk/ukia/2015/211/pdfs/ukia_20150211_en.pdf">legislation.gov.uk</a></li>
+<li id="s27">Town and Country Planning (General Permitted Development) (England) Order 2015, Schedule 2, Part 3, Class MA. <a href="https://www.legislation.gov.uk/uksi/2015/596/schedule/2/part/3/crossheading/class-ma-commercial-business-and-service-uses-to-dwellinghouses">legislation.gov.uk</a></li>
+<li id="s28">Explanatory Memorandum to SI 2024/141. <a href="https://www.legislation.gov.uk/uksi/2024/141/pdfs/uksiem_20240141_en_001.pdf">legislation.gov.uk</a></li>
+<li id="s29">"Tobacco and Vapes Act 2026", Peterborough City Council trading standards. <a href="https://www.peterborough.gov.uk/regulatory-services/trading-standards/trading-standards-for-business/tobacco-and-vapes-act-2026">peterborough.gov.uk</a></li>
+<li id="s30">"Tobacco and Vapes Act 2026: licensing consultation delayed", Irwin Mitchell. <a href="https://www.irwinmitchell.com/news-and-insights/expert-comment/post/102nfij/tobacco-and-vapes-act-2026-licensing-consultation-delayed-but-businesses-should">irwinmitchell.com</a></li>
+<li id="s31">London Local Authorities Act 1991, Part II. <a href="https://www.legislation.gov.uk/ukla/1991/13/part/II">legislation.gov.uk</a></li>
+<li id="s32">"The licensing of non-surgical cosmetic procedures in England: consultation response", Department of Health and Social Care, 7 August 2025. <a href="https://www.gov.uk/government/consultations/licensing-of-non-surgical-cosmetic-procedures/outcome/the-licensing-of-non-surgical-cosmetic-procedures-in-england-consultation-response">gov.uk</a></li>
+<li id="s33">Consumer Protection from Unfair Trading Regulations 2008, Schedule 4, Part 1. <a href="https://www.legislation.gov.uk/uksi/2008/1277/schedule/4/part/1/2008-05-26">legislation.gov.uk</a></li>
+<li id="s34">"FCA confirms price cap rules for payday lenders", Financial Conduct Authority, 11 November 2014. <a href="https://www.fca.org.uk/news/press-releases/fca-confirms-price-cap-rules-payday-lenders">fca.org.uk</a></li>
+<li id="s35">"Consumer credit: being regulated", Financial Conduct Authority. <a href="https://fca.org.uk/your-fca/documents/consumer-credit-being-regulated">fca.org.uk</a></li>
+<li id="s36">"Money Laundering Regulations: money service business registration", HM Revenue &amp; Customs. <a href="https://www.gov.uk/guidance/money-laundering-regulations-money-service-business-registration">gov.uk</a></li>
+<li id="s37">"Small business rate relief", GOV.UK. <a href="https://www.gov.uk/business-rates-relief/small-business-rate-relief">gov.uk</a></li>
+<li id="s38">"Effects of the business rates retail, hospitality and leisure multipliers and high-value multiplier", HM Treasury, GOV.UK. <a href="https://www.gov.uk/government/publications/effects-of-the-business-rates-retail-hospitality-and-leisure-multipliers-and-high-value-multiplier/effects-of-the-business-rates-retail-hospitality-and-leisure-multipliers-and-high-value-multiplier">gov.uk</a></li>
+<li id="s39">"Business tenancies", Law Commission. <a href="https://lawcom.gov.uk/project/business-tenancies/">lawcom.gov.uk</a></li>
+<li id="s40">"UK Lease Events Review", MSCI, November 2019. <a href="https://www.msci.com/downloads/web/msci-com/research-and-insights/paper/uk-lease-events-review-november-2019/Lease-Events-Report-2019-FINAL.pdf">msci.com</a></li>
+<li id="s41">"High street rental auctions: what you need to know", DLA Piper, November 2024. <a href="https://www.dlapiper.com/insights/publications/2024/11/high-street-rental-auctions---what-you-need-to-know">dlapiper.com</a></li>
+<li id="s42">"A brief introduction to shopping parades", Heritage Calling, Historic England, 5 December 2019. <a href="https://heritagecalling.com/2019/12/05/a-brief-introduction-to-shopping-parades/">heritagecalling.com</a></li>
+<li id="s43">"Shopping Parades", Historic England research and Introductions to Heritage Assets, 2016. <a href="https://historicengland.org.uk/whats-new/research/back-issues/shopping-parades">historicengland.org.uk</a></li>
+<li id="s44">"A long-term view of openings and closures", PwC with Green Street, March 2025. <a href="https://pwc.co.uk/industries/retail-consumer/insights/store-openings-and-closures.html">pwc.co.uk</a></li>
+<li id="s45">City AM, 2 January 2024, reporting Local Data Company figures on vape shops. <a href="https://www.cityam.com/?p=2096427">cityam.com</a></li>
+<li id="s46">"Seven pubs lost for every new vape shop", Centre for Social Justice, 15 March 2026. <a href="https://www.centreforsocialjustice.org.uk/newsroom/seven-pubs-lost-for-every-new-vape-shop">centreforsocialjustice.org.uk</a></li>
+<li id="s47">"High streets in Britain where vape shops and gambling outlets are most concentrated", Geographic Data Service, 18 August 2026. <a href="https://geods.ac.uk/2026/08/18/high-streets-in-britain-where-vape-shops-and-gambling-outlets-are-most-concentrated/">geods.ac.uk</a></li>
+<li id="s48">"Industry statistics: April 2024 to March 2025", Gambling Commission, 25 November 2025. <a href="https://www.gamblingcommission.gov.uk/statistics-and-research/publication/industry-statistics-annual-report-financial-year-april-2024-to-march-2025">gamblingcommission.gov.uk</a></li>
+<li id="s49">European Gaming, 18 September 2026, reporting the Gambling Commission's industry statistics to March 2026. <a href="https://europeangaming.eu/portal/latest-news/2026/09/18/214420/uk-gambling-ggy-17-5bn-industry-statistics-2026/">europeangaming.eu</a></li>
+<li id="s50">Gambling Insider, 1 July 2016, reporting Gambling Commission betting shop numbers. <a href="https://www.gamblinginsider.com/news/2213/">gamblinginsider.com</a></li>
+<li id="s51">"Government to cut Fixed Odds Betting Terminals maximum stake from £100 to £2", GOV.UK, 17 May 2018. <a href="https://www.gov.uk/government/news/government-to-cut-fixed-odds-betting-terminals-maximum-stake-from-100-to-2">gov.uk</a></li>
+<li id="s52">"LA bulletin March 2019: impact of B2 stake change", Gambling Commission. <a href="https://www.gamblingcommission.gov.uk/authorities/guide/page/la-bulletin-march-2019-feature-article-impact-of-b2-stake-change">gamblingcommission.gov.uk</a></li>
+<li id="s53">"Wonga enters administration", Financial Conduct Authority, 2018. <a href="https://www.fca.org.uk/news/press-releases/wonga-enters-administration">fca.org.uk</a></li>
+<li id="s54">"Payday lending group Instant Cash Loans prepares for closure", Credit Strategy, 17 July 2019. <a href="https://www.creditstrategy.co.uk/news/payday-lending-group-instant-cash-loans-prepares-for-closure-6069">creditstrategy.co.uk</a></li>
+<li id="s55">"Spotlight: Shopping centre and high street, Q3 2026", Savills, 26 October 2026. <a href="https://www.savills.co.uk/research_articles/229130/395784-0/spotlight--shopping-centre-and-high-street---q3-2026">savills.co.uk</a></li>
+<li id="s56">"Parades of shops: towards an understanding of performance and prospects", GENECON for DCLG, June 2012. <a href="https://assets.publishing.service.gov.uk/media/5a79640a40f0b642860d7b8c/2156925.pdf">gov.uk</a></li>
+<li id="s57">"Business demography, UK: 2025", Office for National Statistics, 19 November 2026. <a href="https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025">ons.gov.uk</a></li>
+<li id="s58">Coventry Local Plan 2017, Policy R6: Restaurants, bars and hot food takeaways, Coventry City Council. <a href="https://www.coventry.gov.uk/downloads/file/33753/policy-r6-restaurants-bars-and-hot-food-takeaways">coventry.gov.uk</a></li>
+<li id="s59">Hot Food Takeaway Supplementary Planning Document, Coventry City Council, 2019. <a href="https://coventry.gov.uk/downloads/file/30880/hot-food-takeaway-spd">coventry.gov.uk</a></li>
+<li id="s60">"Background paper: retail centres", Coventry Local Plan Review, Coventry City Council, October 2024. <a href="https://www.coventry.gov.uk/downloads/file/44142/background-paper-retail-centres">coventry.gov.uk</a></li>
+<li id="s61">"Retail and Centres Study Stage 2", final report for Coventry City Council, February 2024. <a href="https://coventry.gov.uk/downloads/file/44029/retail-and-centres-study-stage-2-february-2024-final-report">coventry.gov.uk</a></li>
+<li id="s62">"Local Plan Review", Coventry City Council. <a href="https://www.coventry.gov.uk/planning-policy/local-plan-review/print">coventry.gov.uk</a></li>
+<li id="s63">"Commercial property management", Coventry City Council. <a href="https://coventry.gov.uk/cpm">coventry.gov.uk</a></li>
+<li id="s64">"PM vows to save 'hollowed out' high streets with crackdown on vape and betting shops", GOV.UK, 11 August 2026. <a href="https://www.gov.uk/government/news/pm-vows-to-save-hollowed-out-high-streets-with-crackdown-on-vape-and-betting-shops">gov.uk</a></li>
+<li id="s65">"Digest of 2018 Enactments: Financial Institutions and Consumer Finance", Ohio Legislative Service Commission. <a href="https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/digest-of-2018-enactments-financial-institutions-and-consumer-finance.pdf">lsc.ohio.gov</a></li>
+<li id="s66">Ohio Revised Code 1321.40. <a href="https://codes.ohio.gov/ohio-revised-code/section-1321.40">codes.ohio.gov</a></li>
+<li id="s67">Debbie Holmes, "Changes in Ohio short-term lending law creates new loan landscape", WOSU/Ideastream, 21 October 2019. <a href="https://www.ideastream.org/news/changes-in-ohio-short-term-lending-law-creates-new-loan-landscape">ideastream.org</a></li>
+<li id="s68">"Payday Loans Cost 4 Times More in States With Few Consumer Protections", Pew Charitable Trusts, April 2022. <a href="https://www.pew.org/en/research-and-analysis/issue-briefs/2022/04/payday-loans-cost-4-times-more-in-states-with-few-consumer-protections">pew.org</a></li>
+<li id="s69">"Payday, vehicle title, and certain high-cost installment loans: revocation rule", Consumer Financial Protection Bureau, July 2020. <a href="https://consumerfinance.gov/rules-policy/final-rules/payday-vehicle-title-and-certain-high-cost-installment-loans-revocation-rule">consumerfinance.gov</a></li>
+<li id="s70">"CFPB will not enforce payday lending rule", <em>American Banker</em>, 28 March 2025. <a href="https://www.americanbanker.com/news/cfpb-will-not-enforce-payday-lending-rule">americanbanker.com</a></li>
+<li id="s71">Cleveland Codified Ordinances § 347.17, American Legal Publishing. <a href="https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-14763">amlegal.com</a></li>
+<li id="s72">"Toledo mulls limiting payday loan firms", <em>Toledo Blade</em>, 1 December 2016. <a href="https://www.toledoblade.com/local/2016/12/01/Toledo-mulls-limiting-payday-loan-firms-Proposal-to-toughen-zoning-restrictions.print">toledoblade.com</a>; and Consumer Federation of America local-ordinance guide appendix, 2014. <a href="https://consumerfed.org/pdfs/PDL-Local-Ordinance-2012-appendix-2014.pdf">consumerfed.org</a></li>
+<li id="s73">"Council OKs restricting where payday lenders can do business", <em>Austin Monitor</em>, 30 April 2012. <a href="https://www.austinmonitor.com/stories/2012/04/council-oks-restricting-where-payday-lenders-can-do-business">austinmonitor.com</a></li>
+<li id="s74">Robin A. Prager, "Determinants of the Locations of Payday Lenders, Pawnshops and Check-Cashing Outlets", Federal Reserve Board FEDS 2009-33, June 2009. <a href="https://www.federalreserve.gov/pubs/feds/2009/200933/index.html">federalreserve.gov</a></li>
+<li id="s75">"New rules on tobacco sales and smoke shops in Cleveland", Cleveland City Council, 15 April 2025. <a href="https://www.clevelandcitycouncil.gov/new-rules-tobacco-sales-and-smoke-shops-cleveland">clevelandcitycouncil.gov</a></li>
+<li id="s76">"Cleveland enacts vape shop regulations", Ideastream Public Media, 14 April 2025. <a href="https://www.ideastream.org/health/2025-04-14/cleveland-enacts-vape-shop-regulations-limiting-volume-age-and-marijuana-sales">ideastream.org</a></li>
+<li id="s77">"Cleveland now requires licenses for tobacco retailers", Ideastream Public Media, 28 October 2025. <a href="https://www.ideastream.org/health/2025-10-28/cleveland-now-requires-licenses-for-tobacco-use-through-retailer-license-program">ideastream.org</a></li>
+<li id="s78">Ohio Revised Code 4731.19 (massage therapy). <a href="https://codes.ohio.gov/assets/laws/revised-code/authenticated/47/4731/4731.19/12-29-2023/4731.19-12-29-2023.pdf">codes.ohio.gov</a></li>
+<li id="s79">"Following police raid, Westerville cracks down on massage businesses", WOSU, 19 February 2018. <a href="https://wosu.org/news/2018-02-19/following-police-raid-westerville-cracks-down-on-massage-businesses">wosu.org</a></li>
+<li id="s80">"Missouri City City Council approves new regulations for massage establishments", Community Impact, 2022. <a href="https://communityimpact.com/sugar-land-missouri-city/government/missouri-city-city-council-approves-new-regulations-for-massage-establishments/">communityimpact.com</a></li>
+<li id="s81">"Reno City Council targets illegal prostitution with new city ordinance on massage businesses", <em>Nevada Independent</em>, 14 February 2020. <a href="https://thenevadaindependent.com/article/reno-city-council-targets-illegal-prostitution-with-new-city-ordinance-on-massage-businesses">thenevadaindependent.com</a></li>
+<li id="s82"><em>Spiritual Psychic Science Church v. City of Azusa</em>, 39 Cal.3d 501 (1985), Justia. <a href="https://law.justia.com/cases/california/supreme-court/3d/39/501.html">justia.com</a></li>
+<li id="s83">"Maryland's high court strikes down Montgomery County fortunetelling ban", ACLU, 10 June 2010. <a href="https://www.aclu.org/press-releases/marylands-high-court-strikes-down-montgomery-county-fortunetelling-ban-under-first">aclu.org</a></li>
+<li id="s84">"Ohio's history with fortune telling", Axios Columbus, 11 July 2024. <a href="https://www.axios.com/local/columbus/2024/07/11/ohio-history-fortune-telling-teller-psychic-illegal">axios.com</a></li>
+<li id="s85">Huynh et al., <em>American Journal of Industrial Medicine</em> 62(3), 2019, via CDC Stacks. <a href="https://stacks.cdc.gov/view/cdc/90996/cdc_90996_DS1.pdf">stacks.cdc.gov</a>; and NAILS Magazine "Big Book" 2014–15 industry statistics (retailer-hosted copy). <a href="https://cdn.shoplightspeed.com/shops/613505/files/13051484/nails-big-book.pdf">shoplightspeed.com</a></li>
+<li id="s86">"Nail Files", UCLA Labor Center, November 2018. <a href="https://labor.ucla.edu/publication/nail-files/">labor.ucla.edu</a></li>
+<li id="s87">Cleveland Codified Ordinances § 347.20, American Legal Publishing. <a href="https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-51805">amlegal.com</a></li>
+<li id="s88">"New limitations on building new dollar stores near existing ones", Cleveland City Council, 2022. <a href="https://www.clevelandcitycouncil.gov/resources/news-media/new-limitations-building-new-dollar-stores-near-existing-ones">clevelandcitycouncil.gov</a></li>
+<li id="s89">"Dollar store restrictions", Institute for Local Self-Reliance, updated March 2025. <a href="https://ilsr.org/dollar-store-restrictions/">ilsr.org</a></li>
+<li id="s90">Dollar General fourth-quarter and fiscal 2025 results, Business Wire, 12 March 2026. <a href="https://www.businesswire.com/news/home/20260312957701/en/">businesswire.com</a></li>
+<li id="s91">"Industry overview", Coin Laundry Association. <a href="https://laundryassociation.org/for-investors/industry-overview/">laundryassociation.org</a></li>
+<li id="s92">Cleveland Codified Ordinances § 347.14, American Legal Publishing. <a href="https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-14689">amlegal.com</a></li>
+<li id="s93">"Introduction to business rates: how your rates are calculated", GOV.UK. <a href="https://www.gov.uk/introduction-to-business-rates/how-your-rates-are-calculated">gov.uk</a></li>
+<li id="s94">"Store openings and closures 2024", Retail Gazette, March 2025. <a href="https://www.retailgazette.co.uk/blog/2025/03/2024-store-closures/">retailgazette.co.uk</a></li>
+<li id="s49b">"Hair is in, pubs are out as the leisure property sector slows", Bisnow, 4 June 2018, reporting Local Data Company figures. <a href="https://www.bisnow.com/news/birmingham/retail/hair-is-in-pubs-are-out-as-the-leisure-property-sector-slows-89124">bisnow.com</a></li>
+<li id="s96">Town and Country Planning (Use Classes) Order 1987, article 3. <a href="https://www.legislation.gov.uk/uksi/1987/764/article/3">legislation.gov.uk</a></li>
+</ol>
+</section>
+</main>
+
+<footer class="foot">
+<p>Published 11 December 2026 in <a href="/daily/">Daily</a> by Nick Carbone · Researched and designed with Claude</p>
+<p><a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20The%20Rent%20Roll&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-11-the-rent-roll%2F">Spot an error? Suggest a correction</a></p>
+</footer>
+
+<script>
+(function(){
+  var ns="http://www.w3.org/2000/svg";
+  function el(t,a){var e=document.createElementNS(ns,t);for(var k in a)e.setAttribute(k,a[k]);return e;}
+  var bays=document.getElementById("bays");
+  if(bays){for(var x=100;x<=900;x+=32){bays.appendChild(el("line",{x1:x,y1:300,x2:x,y2:356}));bays.appendChild(el("line",{x1:x,y1:434,x2:x,y2:490}));}}
+  var win=document.getElementById("win"),shops=document.getElementById("shops");
+  if(win&&shops){
+    for(var i=0;i<6;i++){
+      var x0=30+i*140;
+      for(var j=0;j<2;j++){win.appendChild(el("rect",{x:x0+22+j*52,y:68,width:40,height:76}));}
+      shops.appendChild(el("rect",{x:x0+6,y:176,width:128,height:22,fill:["#1f4e5f","#6b2d3a","#2f5d3a","#5a4a7a","#7a5b1f","#3a3f42"][i]}));
+      shops.appendChild(el("rect",{x:x0+10,y:202,width:84,height:66,fill:"#dfe9ea",stroke:"#1d2327","stroke-width":2}));
+      shops.appendChild(el("rect",{x:x0+100,y:202,width:30,height:68,fill:"#4b555b"}));
+    }
+  }
+  document.querySelectorAll(".plan .u").forEach(function(g){
+    function go(){var t=document.getElementById(g.getAttribute("data-go"));if(t)t.scrollIntoView();}
+    g.addEventListener("click",go);
+    g.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();go();}});
+  });
+})();
+</script>
+</body>
+</html>

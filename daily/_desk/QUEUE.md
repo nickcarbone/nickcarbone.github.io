@@ -24,12 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The Strip Mall
-The tenancy anatomy of the low-rise retail parade: unit sizes, the anchor, the nail bar, the vape shop, the cheque casher, the massage parlour, the payday lender, the psychic. How a landlord's rent roll and minimum lease terms produce a strip that is half services and half vice, and why it looks the same in Coventry and in Cleveland.
-Must include: typical unit dimensions and rents, the permitted-development and use-class rules, and the turnover of short-lease tenants.
-Look: a site plan with unit sizes and lease terms
-Avoid: Cult Supermarkets (the operators) — this is about the buildings and the tenancy mix
-
 The Hourly Room
 Field guide to the short-stay hotel as a building type: the Japanese love hotel, the Brazilian motel with a garage per room, the Korean love motel, the Italian *albergo a ore*, and the modern "day use" booking app. The angle is architecture and anonymity — no lobby, no front desk, a vending machine instead of room service, mirrors placed for the bed rather than the window.
 Must include: how you book and pay without speaking to anyone, what the room tariff actually buys by the hour, the themed-room economy, and how the type survives now that every hotel sells day rates.
