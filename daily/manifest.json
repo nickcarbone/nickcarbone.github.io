@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 56,
+      "slug": "2026-12-12-the-hourly-room",
+      "date": "2026-12-12",
+      "title": "The Hourly Room",
+      "dek": "A field guide to the short-stay hotel as a building type, from the Japanese love hotel and the Brazilian motel to the day-use app: how the rooms are planned, priced, paid for and policed.",
+      "kind": "Building-type field guide",
+      "readingMinutes": 20,
+      "design": "Sofia Sans Condensed, Spectral; car-park sign blue on white enamel, neon rose, plan-paper blue-grey; tariff-sign hero under a strip curtain, composite arrival plan, rate-chip entries.",
+      "source": "queue",
+      "brief": "The Hourly Room\nField guide to the short-stay hotel as a building type: the Japanese love hotel, the Brazilian motel with a garage per room, the Korean love motel, the Italian *albergo a ore*, and the modern \"day use\" booking app. The angle is architecture and anonymity — no lobby, no front desk, a vending machine instead of room service, mirrors placed for the bed rather than the window.\nMust include: how you book and pay without speaking to anyone, what the room tariff actually buys by the hour, the themed-room economy, and how the type survives now that every hotel sells day rates.\nLook: a room-plan plate and a tariff board, like a car-park rate sign\nAvoid: The Invisible Life of a Hotel (back-of-house operations) and Sleeping at Sea (overnight sailings) — link both",
+      "factcheck": {
+        "claims": 125,
+        "fixed": 38
+      },
+      "corrections": []
+    },
+    {
       "no": 55,
       "slug": "2026-12-11-the-rent-roll",
       "date": "2026-12-11",

@@ -24,12 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The Hourly Room
-Field guide to the short-stay hotel as a building type: the Japanese love hotel, the Brazilian motel with a garage per room, the Korean love motel, the Italian *albergo a ore*, and the modern "day use" booking app. The angle is architecture and anonymity — no lobby, no front desk, a vending machine instead of room service, mirrors placed for the bed rather than the window.
-Must include: how you book and pay without speaking to anyone, what the room tariff actually buys by the hour, the themed-room economy, and how the type survives now that every hotel sells day rates.
-Look: a room-plan plate and a tariff board, like a car-park rate sign
-Avoid: The Invisible Life of a Hotel (back-of-house operations) and Sleeping at Sea (overnight sailings) — link both
-
 Red Windows
 The world's red-light districts as urban form. How the trade gets zoned, signposted, priced, and policed — and how the same trade looks completely different as a window, a street, a bar, a brothel, and an app. Take Amsterdam's De Wallen, Antwerp's Schipperskwartier, Hamburg's Herbertstraße, Bangkok's Nana and Soi Cowboy, Tijuana's Zona Norte, Kolkata's Sonagachi and Mumbai's Kamathipura.
 Must include: the legal models side by side (Netherlands and Germany's window systems against the UK's near-absence of statute), the going rate dated and sourced, who owns the buildings, and the current fight over De Wallen's redevelopment.

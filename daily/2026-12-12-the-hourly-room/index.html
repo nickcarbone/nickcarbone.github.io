@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Hourly Room · Daily</title>
+<meta name="description" content="A field guide to the short-stay hotel as a building type, from the Japanese love hotel and the Brazilian motel to the day-use app: how the rooms are planned, priced, paid for and policed.">
+<meta property="og:title" content="The Hourly Room">
+<meta property="og:description" content="A field guide to the short-stay hotel as a building type, from the Japanese love hotel and the Brazilian motel to the day-use app: how the rooms are planned, priced, paid for and policed.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-12-the-hourly-room/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-12-the-hourly-room/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:ital,wght@0,400;0,600;0,800;1,400&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plan:#e3e9eb; --enamel:#fbfcfa; --ink:#18212b; --muted:#46525e; --rule:#a9b6bd;
+  --sign:#1d4f91; --sign-dk:#163d71; --neon:#c2255c; --curtain:#8fa9a3; --line:#2f6f9f;
+  --display:"Sofia Sans Condensed","Arial Narrow",sans-serif; --serif:"Spectral",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--plan);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.65}
+a{color:var(--sign)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--neon);outline-offset:2px}
+.topstrip{background:var(--sign-dk);color:#fff;font-family:var(--display);font-size:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:0 16px;flex-wrap:wrap}
+.topstrip a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.topstrip a:hover{text-decoration:underline}
+/* hero */
+.hero{position:relative;padding:0 16px 48px;background:
+  linear-gradient(var(--plan),var(--plan)) bottom/100% 40% no-repeat,
+  #c9d3d6}
+.curtain{height:92px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.55) 0 30px,rgba(143,169,163,.55) 30px 32px,rgba(255,255,255,.35) 32px 62px,rgba(120,150,146,.5) 62px 64px);border-bottom:6px solid #7f8f94;margin:0 -16px;position:relative}
+.curtain::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,33,43,.25),transparent 70%)}
+.sign{max-width:880px;margin:-40px auto 0;position:relative;background:var(--enamel);border:6px solid var(--sign);border-radius:14px;box-shadow:0 2px 0 #7f8f94,0 18px 30px -18px rgba(24,33,43,.6);overflow:hidden}
+.sign-head{background:var(--sign);color:#fff;display:flex;align-items:center;gap:18px;padding:14px 20px 16px}
+.hbox{flex:0 0 auto;width:74px;height:74px;border:5px solid #fff;border-radius:10px;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:60px;line-height:1}
+.sign-head h1{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(44px,9vw,84px);line-height:.92;letter-spacing:-.01em}
+.dek{margin:0;padding:16px 20px 6px;font-size:19px;line-height:1.5;color:var(--ink)}
+.byline{margin:0;padding:0 20px 14px;font-family:var(--display);font-size:16px;color:var(--muted)}
+.tariff{width:100%;border-collapse:collapse;font-family:var(--display)}
+.tariff th,.tariff td{padding:9px 20px;border-top:2px solid #d5dde0;text-align:left;vertical-align:baseline}
+.tariff th{font-weight:600;font-size:19px}
+.tariff th small{display:block;font-weight:400;font-size:15px;color:var(--muted)}
+.tariff td.dur{font-size:19px;white-space:nowrap}
+.tariff td.price{font-weight:800;font-size:26px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--sign-dk)}
+.tariff td.price small{display:block;font-weight:400;font-size:14px;color:var(--muted)}
+.tariff tr.rest td.price{color:var(--neon)}
+.sign-foot{background:#eef2f3;padding:10px 20px;font-family:var(--display);font-size:15px;color:var(--muted);border-top:2px solid #d5dde0}
+@media (max-width:620px){
+  .tariff,.tariff tbody,.tariff tr,.tariff th,.tariff td{display:block}
+  .tariff tr{border-top:2px solid #d5dde0;padding:10px 16px;display:grid;grid-template-columns:1fr auto;gap:2px 12px}
+  .tariff th,.tariff td{border:0;padding:0}
+  .tariff th{grid-column:1/3}
+  .tariff td.price{font-size:22px}
+  .hbox{width:56px;height:56px;font-size:44px;border-width:4px}
+  .sign-head{padding:12px 14px;gap:12px}
+  .dek,.byline{padding-left:16px;padding-right:16px}
+}
+/* body */
+main{max-width:1120px;margin:0 auto;padding:0 16px}
+.col{max-width:700px;margin:0 auto}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(32px,5vw,46px);line-height:1.02;margin:64px 0 16px;color:var(--sign-dk)}
+h3{font-family:var(--display);font-weight:800;font-size:28px;line-height:1.1;margin:36px 0 10px}
+h4{font-family:var(--display);font-weight:600;font-size:21px;margin:22px 0 6px}
+p{margin:0 0 1.05em}
+sup a,a.ref{font-family:var(--display);font-size:.72em;text-decoration:none;padding:0 1px;font-weight:600}
+sup{line-height:0}
+.note{font-family:var(--display);font-size:17px;color:var(--muted);border-left:4px solid var(--curtain);padding:4px 0 4px 14px;margin:18px 0}
+/* plate */
+.plate{background:var(--enamel);border:2px solid var(--line);margin:40px 0;padding:18px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px;align-items:start}
+.plate-title{grid-column:1/-1;font-family:var(--display);font-size:17px;color:var(--muted);margin:0;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.plate-title strong{color:var(--ink);font-size:21px;font-weight:800;margin-right:6px}
+.plate svg{width:100%;height:auto;display:block;background:
+  linear-gradient(rgba(47,111,159,.09) 1px,transparent 1px) 0 0/20px 20px,
+  linear-gradient(90deg,rgba(47,111,159,.09) 1px,transparent 1px) 0 0/20px 20px,#f4f8f9}
+.plate svg .z{transition:fill .25s,stroke .25s}
+.plate svg .z.on{fill:rgba(194,37,92,.16);stroke:var(--neon);stroke-width:3}
+.plate svg text{font-family:"Sofia Sans Condensed",sans-serif}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{margin:0 0 6px}
+.steps button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:38px 1fr;gap:10px;width:100%;min-height:44px;padding:8px 10px;border:1px solid transparent;border-radius:6px;cursor:pointer;font-family:var(--serif);font-size:17px;line-height:1.45}
+.steps button:hover{background:#eef3f5}
+.steps button[aria-pressed="true"]{background:#fbe9ef;border-color:var(--neon)}
+.steps .n{font-family:var(--display);font-weight:800;font-size:22px;color:#fff;background:var(--sign);border-radius:6px;width:34px;height:34px;display:grid;place-items:center}
+.steps button[aria-pressed="true"] .n{background:var(--neon)}
+.steps b{font-family:var(--display);font-weight:600;font-size:19px;display:block}
+.plate .cap{grid-column:1/-1;font-family:var(--display);font-size:16px;color:var(--muted);margin:0}
+@media (max-width:820px){.plate{grid-template-columns:1fr;padding:12px}}
+/* entries */
+.entry{background:var(--enamel);border-top:8px solid var(--sign);margin:56px 0 0;padding:6px 22px 20px}
+.entry-head{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;justify-content:space-between;border-bottom:2px solid #d5dde0;padding-bottom:10px;margin-bottom:16px}
+.entry-head h3{margin:14px 0 0;font-size:clamp(30px,4.6vw,40px)}
+.entry-head .native{font-family:var(--display);font-size:18px;color:var(--muted)}
+.rate{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.rate li{font-family:var(--display);font-size:16px;border:2px solid var(--sign);border-radius:6px;padding:4px 10px;line-height:1.3}
+.rate li b{font-weight:800;color:var(--sign-dk)}
+.rate li.r{border-color:var(--neon)}
+.rate li.r b{color:var(--neon)}
+.entry .body{columns:2 330px;column-gap:36px}
+.entry .body p{break-inside:avoid-column}
+.entry .body h4{break-after:avoid;margin-top:0}
+.entry.small .body{columns:1}
+@media (max-width:620px){.entry{padding:4px 14px 14px}}
+/* law list */
+.lawlist{background:var(--enamel);border:2px dashed var(--line);padding:16px 20px;margin:24px 0;font-family:var(--display);font-size:18px}
+.lawlist h4{margin-top:0}
+.lawlist ul{margin:0;padding-left:20px;columns:2 240px;column-gap:28px}
+.lawlist li{margin-bottom:4px;break-inside:avoid}
+.sizes{border-collapse:collapse;font-family:var(--display);font-size:18px;margin:10px 0 0}
+.sizes th,.sizes td{border-bottom:1px solid var(--rule);padding:6px 14px 6px 0;text-align:left}
+/* comparison */
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:22px 0;border:2px solid var(--sign);background:var(--enamel)}
+table.cmp{border-collapse:collapse;min-width:860px;font-family:var(--display);font-size:16px;line-height:1.35}
+table.cmp th,table.cmp td{padding:10px 12px;border-bottom:1px solid #d5dde0;text-align:left;vertical-align:top}
+table.cmp thead th{background:var(--sign);color:#fff;font-weight:600;position:sticky;top:0}
+table.cmp tbody th{font-weight:800;font-size:18px;white-space:nowrap}
+.scrollhint{font-family:var(--display);font-size:16px;color:var(--muted);margin:-12px 0 0}
+/* sources */
+.sources{background:var(--enamel);padding:8px 22px 24px;margin:64px 0 0;border-top:8px solid var(--ink)}
+.sources ol{font-family:var(--display);font-size:16px;line-height:1.45;padding-left:34px;columns:2 400px;column-gap:36px}
+.sources li{margin-bottom:8px;break-inside:avoid;overflow-wrap:anywhere}
+.sources li:target{background:#fbe9ef}
+footer.foot{max-width:1120px;margin:0 auto;padding:22px 16px 48px;font-family:var(--display);font-size:17px;color:var(--muted)}
+footer.foot a{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:620px){body{font-size:17px}.sources{padding:6px 14px 18px}.sources ol{padding-left:28px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="topstrip"><a href="/daily/">← Daily</a><span>No. 056 · Saturday 12 December 2026</span></div>
+
+<header class="hero">
+  <div class="curtain" aria-hidden="true"></div>
+  <div class="sign">
+    <div class="sign-head"><div class="hbox" aria-hidden="true">H</div><h1>The Hourly Room</h1></div>
+    <p class="dek">A field guide to the short-stay hotel as a building type, from the Japanese love hotel and the Brazilian motel to the day-use app: how the rooms are planned, priced, paid for and policed.</p>
+    <p class="byline">Field guide · about 20 minutes</p>
+    <table class="tariff">
+      <caption class="sr-only" style="position:absolute;left:-9999px">Sample short-stay tariffs, with the date each price was reported</caption>
+      <tbody>
+        <tr class="rest"><th scope="row">Japan, love hotel <small>休憩 “rest”</small></th><td class="dur">1–3 hours</td><td class="price">¥4,000–8,000<small>guide price, May 2025</small></td></tr>
+        <tr><th scope="row">Japan, love hotel <small>宿泊 “stay”, usually from 22:00</small></th><td class="dur">overnight</td><td class="price">¥8,000–14,000<small>guide price, May 2025</small></td></tr>
+        <tr class="rest"><th scope="row">Brazil, motel <small>período, simple suite, Belo Horizonte</small></th><td class="dur">first 2 hours</td><td class="price">R$40–235<small>survey, June 2026</small></td></tr>
+        <tr class="rest"><th scope="row">South Korea, motel <small>대실 daesil, one Seoul motel</small></th><td class="dur">3 hours</td><td class="price">₩30,000<small>reported 2015</small></td></tr>
+        <tr class="rest"><th scope="row">Italy, Florence motel <small>camera a ore</small></th><td class="dur">3 hours</td><td class="price">€59<small>reported July 2026</small></td></tr>
+      </tbody>
+    </table>
+    <div class="sign-foot">Prices change; each figure is the one reported on the date shown. Sources in the entries below.</div>
+  </div>
+</header>
+
+<main>
+<div class="col">
+<p style="margin-top:40px">The most exact description of the love hotel as a building was written by Japan’s National Police Agency. Its guidance on the law that governs adult businesses, reissued in March 2022, tells officers how to tell a love hotel from an ordinary hotel, and it reads like a site survey: a sign outside advertising <em>rest</em> rates, an entrance screened from the street, a panel of room photographs that releases a key, automatic payment machines, a pneumatic tube for sending money to the desk, a garage partitioned off for each room, mirrors placed to reflect someone lying on the bed, and a bathroom walled in glass.<sup><a href="#s1">1</a></sup> A hotel with a real lobby and dining room of a set size, and a front desk that works like a first-class hotel’s, is an ordinary hotel. A hotel built around those other features is a different kind of building, and in Japan it needs a different licence.</p>
+<p>That list is a good way into the type wherever it turns up. The short-stay hotel is defined less by what happens in the room than by what is missing from the route to it: the lobby, the face at the desk, the queue, the car park where a neighbour might recognise a number plate. Brazil’s motels solved the same problem with a private garage and a revolving hatch; South Korea’s with a curtained car park and an app; Argentina’s by writing the rules into a city ordinance. Ordinary hotels, meanwhile, have started selling their rooms by the hour too.</p>
+<p>This guide follows the room from the kerb to the bill in seven places, then looks at what the hourly tariff buys, the themed-room economy and how the type is surviving.</p>
+</div>
+
+<section class="plate" aria-labelledby="plate-t">
+  <p class="plate-title" id="plate-t"><strong>Plate I</strong> Arriving without being seen: a composite plan</p>
+  <svg viewBox="0 0 560 420" role="img" aria-labelledby="plan-desc">
+    <title id="plan-desc">Composite plan of a short-stay hotel: an entry gate from the road, a lobby with a photo panel and a half-hidden desk window on the left, and on the right a row of garages each with a curtain and a stair to a suite above, with a revolving hatch in the suite wall.</title>
+    <!-- road -->
+    <rect x="0" y="372" width="560" height="48" fill="#cfd6d9"/>
+    <line x1="0" y1="396" x2="560" y2="396" stroke="#fff" stroke-width="3" stroke-dasharray="18 14"/>
+    <text x="12" y="391" font-size="14" fill="#46525e">ROAD</text>
+    <!-- gate -->
+    <g>
+      <rect class="z" data-z="1" x="300" y="344" width="210" height="26" fill="#fff" stroke="#2f6f9f" stroke-width="2"/>
+      <text x="405" y="362" font-size="14" text-anchor="middle" fill="#18212b">entry gate · exit opens on payment</text>
+    </g>
+    <!-- lobby -->
+    <rect x="20" y="40" width="230" height="300" fill="#fff" stroke="#18212b" stroke-width="3"/>
+    <text x="34" y="64" font-size="15" font-weight="700" fill="#18212b">LOBBY (Japan)</text>
+    <rect x="96" y="336" width="60" height="8" fill="#fff"/>
+    <text x="126" y="360" font-size="13" text-anchor="middle" fill="#46525e">screened entrance</text>
+    <g>
+      <rect class="z" data-z="3" x="40" y="84" width="120" height="70" fill="#fff" stroke="#2f6f9f" stroke-width="2"/>
+      <g fill="#dbe6ec" stroke="#2f6f9f" stroke-width="1">
+        <rect x="48" y="92" width="24" height="16"/><rect x="76" y="92" width="24" height="16"/><rect x="104" y="92" width="24" height="16"/><rect x="132" y="92" width="22" height="16"/>
+        <rect x="48" y="112" width="24" height="16" fill="#f3c6d5"/><rect x="76" y="112" width="24" height="16"/><rect x="104" y="112" width="24" height="16" fill="#f3c6d5"/><rect x="132" y="112" width="22" height="16"/>
+      </g>
+      <text x="100" y="146" font-size="13" text-anchor="middle" fill="#18212b">room-photo panel</text>
+    </g>
+    <g>
+      <rect class="z" data-z="4" x="170" y="170" width="62" height="110" fill="#fff" stroke="#2f6f9f" stroke-width="2"/>
+      <rect x="170" y="212" width="8" height="30" fill="#c2255c"/>
+      <text x="204" y="192" font-size="13" text-anchor="middle" fill="#18212b">desk</text>
+      <text x="204" y="208" font-size="12" text-anchor="middle" fill="#46525e">hands-only</text>
+      <text x="204" y="222" font-size="12" text-anchor="middle" fill="#46525e">window</text>
+    </g>
+    <path d="M70 330 L70 230 L140 230" fill="none" stroke="#46525e" stroke-width="2" stroke-dasharray="5 5"/>
+    <text x="40" y="250" font-size="12" fill="#46525e" transform="rotate(-90 40 250)">route</text>
+    <!-- garages -->
+    <g>
+      <rect class="z" data-z="2" x="280" y="200" width="250" height="140" fill="#fff" stroke="#18212b" stroke-width="3"/>
+      <line x1="363" y1="200" x2="363" y2="340" stroke="#18212b" stroke-width="3"/>
+      <line x1="446" y1="200" x2="446" y2="340" stroke="#18212b" stroke-width="3"/>
+      <g stroke="#8fa9a3" stroke-width="5">
+        <line x1="286" y1="336" x2="357" y2="336" stroke-dasharray="6 3"/>
+        <line x1="369" y1="336" x2="440" y2="336" stroke-dasharray="6 3"/>
+        <line x1="452" y1="336" x2="524" y2="336" stroke-dasharray="6 3"/>
+      </g>
+      <g fill="none" stroke="#46525e" stroke-width="2">
+        <rect x="300" y="250" width="44" height="72" rx="8"/><rect x="383" y="250" width="44" height="72" rx="8"/>
+      </g>
+      <rect x="300" y="207" width="210" height="20" fill="#fff"/><text x="405" y="222" font-size="14" font-weight="700" text-anchor="middle" fill="#18212b">GARAGE PER ROOM (Brazil, Mexico)</text>
+      <text x="485" y="290" font-size="12" text-anchor="middle" fill="#46525e">curtain</text>
+      <text x="485" y="304" font-size="12" text-anchor="middle" fill="#46525e">or door</text>
+    </g>
+    <!-- stairs to suite -->
+    <g>
+      <rect class="z" data-z="5" x="280" y="40" width="250" height="150" fill="#fff" stroke="#18212b" stroke-width="3"/>
+      <text x="300" y="64" font-size="15" font-weight="700" fill="#18212b">SUITE above garage</text>
+      <g stroke="#46525e" stroke-width="2"><line x1="300" y1="176" x2="340" y2="176"/><line x1="300" y1="166" x2="340" y2="166"/><line x1="300" y1="156" x2="340" y2="156"/><line x1="300" y1="146" x2="340" y2="146"/><line x1="300" y1="136" x2="340" y2="136"/></g>
+      <text x="320" y="126" font-size="12" text-anchor="middle" fill="#46525e">stair</text>
+      <rect x="380" y="80" width="90" height="60" fill="#eef3f5" stroke="#46525e"/>
+      <text x="425" y="115" font-size="13" text-anchor="middle" fill="#46525e">bed</text>
+      <circle cx="510" cy="150" r="14" fill="#fbe9ef" stroke="#c2255c" stroke-width="2"/>
+      <path d="M510 136 A14 14 0 0 1 524 150" fill="none" stroke="#c2255c" stroke-width="3"/>
+      <text x="508" y="182" font-size="12" text-anchor="middle" fill="#c2255c">hatch</text>
+    </g>
+    <g>
+      <rect class="z" data-z="6" x="470" y="20" width="76" height="20" fill="none" stroke="transparent"/>
+      <text x="508" y="34" font-size="12" text-anchor="middle" fill="#46525e">service corridor</text>
+    </g>
+  </svg>
+  <ol class="steps" aria-label="Steps through the building">
+    <li><button type="button" data-step="1" aria-pressed="false"><span class="n">1</span><span><b>Turn in at the gate</b>A screened entrance or gate; in Buenos Aires the old rules required garages to be hidden from the street.<sup><a href="#s57">57</a></sup></span></button></li>
+    <li><button type="button" data-step="2" aria-pressed="false"><span class="n">2</span><span><b>Close the garage behind you</b>In Brazil and Mexico each suite has its own garage, closed by a door or a curtain once the car is in.<sup><a href="#s21">20</a>,<a href="#s61">61</a></sup></span></button></li>
+    <li><button type="button" data-step="3" aria-pressed="false"><span class="n">3</span><span><b>Choose a room on the panel</b>In Japan, a board of lit photographs: press a button, take the key.<sup><a href="#s1">1</a>,<a href="#s15">15</a></sup></span></button></li>
+    <li><button type="button" data-step="4" aria-pressed="false"><span class="n">4</span><span><b>Deal through a small window</b>A desk where the receptionist can’t be seen, or a frosted booth with a wicket.<sup><a href="#s15">15</a>,<a href="#s44">43</a></sup></span></button></li>
+    <li><button type="button" data-step="5" aria-pressed="false"><span class="n">5</span><span><b>Order and pay through the wall</b>A revolving hatch for towels, food and the bill; in Japan, a machine in the room or a pneumatic tube.<sup><a href="#s20">19</a>,<a href="#s26">25</a>,<a href="#s1">1</a></sup></span></button></li>
+    <li><button type="button" data-step="6" aria-pressed="false"><span class="n">6</span><span><b>Leave when the gate opens</b>At some Brazilian motels the exit is released automatically once payment goes through.<sup><a href="#s27">26</a></sup></span></button></li>
+  </ol>
+  <p class="cap">Drawn for this guide. It combines features from several countries in one diagram and is not the plan of any real building; few hotels have all of them.</p>
+</section>
+
+<div class="col">
+<h2 id="japan-h">How the type is put together</h2>
+<p>Seven versions follow. The first three are the classic forms, each the product of a particular housing shortage, highway programme or law. The rest show how the same room looks under different rules, and how ordinary hotels have taken up the hourly tariff.</p>
+</div>
+
+<!-- JAPAN -->
+<article class="entry" id="japan">
+  <div class="entry-head"><h3>Japan: the love hotel</h3><span class="native">ラブホテル · officially a “type 4” business</span></div>
+  <ul class="rate">
+    <li class="r"><b>休憩 rest</b> about 1–3 h, ¥4,000–8,000</li>
+    <li><b>宿泊 stay</b> from about 22:00, ¥8,000–14,000</li>
+    <li>guide prices as of May 2025<sup><a href="#s15">15</a></sup></li>
+  </ul>
+  <div class="body">
+    <h4>Where it came from</h4>
+    <p>Cheap inns that let rooms for a few hours, the <em>enshuku</em> or “one-yen inns”, appeared in the early Shōwa era, and Japanese writers treat them as the love hotel’s prototype.<sup><a href="#s6">6</a>,<a href="#s13">13</a></sup> After the war came the <em>tsurekomi-yado</em>, or “bring-along inns”. Kim Ikkyon, a sociologist at Kobe Gakuin University, dates their boom to the late 1950s and early 1960s and puts their number at about 2,700 in central Tokyo by 1961; the press writer Asamin links them to cramped postwar housing.<sup><a href="#s6">6</a>,<a href="#s13">13</a></sup> The name “love hotel” spread in the late 1960s and early 1970s as the inns went upmarket.<sup><a href="#s6">6</a></sup> It is often said to come from an Osaka establishment called Hotel Love, whose sign was read the other way round; that story rests on one writer’s account in a 2004 magazine piece, and no founding date for the hotel is reliably recorded.<sup><a href="#s14">14</a></sup></p>
+    <p>The castle exteriors date from 1973, when the Meguro Emperor opened in Tokyo. Nippon.com presents it as the first castle-shaped love hotel, and Kim says the look spread across the country over the following decade.<sup><a href="#s6">6</a>,<a href="#s8">8</a></sup></p>
+    <h4>What the law says the building is</h4>
+    <p>Since a revision of the amusement business law passed in 1984 and in force from 1985, love hotels have been regulated by the police as well as licensed under the Hotel Business Act. The Japan Times, reviewing Sarah Chaplin’s history of the type, notes that the revision ended rotating beds and large mirrors.<sup><a href="#s7">7</a>,<a href="#s8">8</a></sup> The law defines the business as one providing facilities used mainly for stays, “including rests”, by guests accompanied by someone of the opposite sex; officially it is a “type 4” store-based sex-related business, and the trade calls such places <em>yongō</em> (No. 4) hotels.<sup><a href="#s3">3</a>,<a href="#s11">11</a></sup></p>
+    <p>A cabinet order promulgated on 9 July 2010 and in force from 1 January 2011 closed a gap.<sup><a href="#s4">4</a></sup> Hotels licensed only as ordinary inns, some with rest rates and staff-free self-checkout, had stayed outside the police law; J-CAST reported that the change brought many of them under it, with guests required to pass a front desk, and that the law bars new type-4 premises within 200 metres of schools and similar facilities.<sup><a href="#s5">5</a></sup> Operators that want to stay outside the category build to the ordinary-hotel test instead, with a staffed front desk and restaurant; the trade calls these “new-law” hotels.<sup><a href="#s11">11</a></sup></p>
+  </div>
+  <div class="lawlist">
+    <h4>The police checklist, 2022</h4>
+    <p style="margin:0 0 8px">Features the National Police Agency’s guidance treats as marks of a love hotel:<sup><a href="#s1">1</a></sup></p>
+    <ul>
+      <li>an outside sign showing rest rates</li>
+      <li>an entrance screened from view</li>
+      <li>room-selection panels that release keys</li>
+      <li>door locks triggered by car sensors</li>
+      <li>automatic payment machines</li>
+      <li>pneumatic tubes for payment</li>
+      <li>garages partitioned and attached to rooms</li>
+      <li>mirrors placed to reflect a guest lying down</li>
+      <li>glass-walled bathrooms</li>
+    </ul>
+    <p style="margin:12px 0 0">To count as an ordinary hotel, it needs a dining room and a lobby each of at least:</p>
+    <table class="sizes"><thead><tr><th scope="col">Capacity</th><th scope="col">Each room at least</th></tr></thead>
+      <tbody><tr><td>30 guests or fewer</td><td>30 m²</td></tr><tr><td>31 to 50 guests</td><td>40 m²</td></tr><tr><td>51 or more</td><td>50 m²</td></tr></tbody></table>
+  </div>
+  <div class="body">
+    <h4>How many there are</h4>
+    <p>The police count is precise and small. At the end of 2025, 4,425 type-4 hotels were notified, down from 5,670 at the end of 2016, a fall of about 22 per cent.<sup><a href="#s2">2</a></sup> Estimates of every hotel that works like a love hotel, whatever its licence, are far larger and do not agree: about 35,000 (Diamond, 2010), about 30,000 (Japan Times, 2007), “over 10,000” (Japan Times, 2016) and just under 7,000 (a figure cited by the hotel critic Takizawa Nobuaki in 2019).<sup><a href="#s5">5</a>,<a href="#s8">8</a>,<a href="#s9">9</a>,<a href="#s12">12</a></sup> None is official.</p>
+    <h4>Booking without speaking</h4>
+    <p>The guest picks a room by pressing a button on the panel and pays at a small window where the receptionist cannot be seen, or at a machine.<sup><a href="#s15">15</a>,<a href="#s11">11</a></sup> Online booking came late: in 2017 Almex, whose HappyHotel site lists love hotels, partnered with Rakuten Travel, and Booking.com said in 2018 that love-hotel bookings on its site were up 48 per cent.<sup><a href="#s18">17</a>,<a href="#s19">18</a></sup></p>
+  </div>
+</article>
+
+<!-- BRAZIL -->
+<article class="entry" id="brazil">
+  <div class="entry-head"><h3>Brazil: the motel with a garage per suite</h3><span class="native">motel · not a registered lodging category</span></div>
+  <ul class="rate">
+    <li class="r"><b>período</b> first 2 h, simple suite R$40–235, Greater Belo Horizonte, June 2026<sup><a href="#s29">28</a></sup></li>
+    <li class="r"><b>3 h</b> simple suite average R$89.40, Campo Grande, June 2025<sup><a href="#s28">27</a></sup></li>
+    <li><b>pernoite</b> overnight; one 2025 industry offer ran 8pm to 1pm with breakfast<sup><a href="#s30">29</a></sup></li>
+  </ul>
+  <div class="body">
+    <h4>Where it came from</h4>
+    <p>In Brazil “motel” means a short-stay hotel and nothing else. A study by Inês Machado Przybylski at the University of Caxias do Sul says motels appeared in the 1960s because established hotels would not allow short stays and couples could be fined by police for offences “against morals”; it cites Motel Playboy, built in 1968 beside a road in Itaquaquecetuba in São Paulo state, as reportedly the first, while warning that reliable history is scarce; a 2014 news report credited to G1 says it first presented itself as a club.<sup><a href="#s20">19</a>,<a href="#s22">21</a></sup> The claim is contested: the business site Brazil Journal names the Holiday in central Rio as the first.<sup><a href="#s23">22</a></sup></p>
+    <p>The state helped. In a 2021 book, the journalists Ciça Guedes and Murilo Fiuza de Melo show that the military government’s tourism board, Embratur, created in 1966, made the American “motorist’s hotel” eligible for financing and tax incentives, an advantage removed only in 1983. Embratur’s yearbook counted 352 motels in 165 municipalities in 1979.<sup><a href="#s24">23</a></sup> Correio Braziliense, reviewing the same book, described motels spreading along Brazil’s highways.<sup><a href="#s25">24</a></sup></p>
+    <h4>The plan</h4>
+    <p>A guest never enters a main building. An architecture thesis from Feevale University describes the type plainly: each suite’s garage is individual “with direct access to the suite”.<sup><a href="#s21">20</a></sup> Przybylski describes the second device, a revolving hatch in the suite wall: staff leave towels or food in it and withdraw before the guest turns it round.<sup><a href="#s20">19</a></sup> Operators’ own guides describe the full sequence: check in by intercom, receive the key in a drawer, shut the gate behind the car, have orders delivered “with no physical or visual contact” and pay through the same hatch.<sup><a href="#s26">25</a></sup> Another lists Pix instant transfers among the ways to pay and says the system then releases the exit gate.<sup><a href="#s27">26</a></sup> A card statement may show a business’s registered company name rather than the name on its sign.<sup><a href="#s35">34</a></sup></p>
+    <h4>Size and business</h4>
+    <p>The industry association ABMotéis has put the sector at about 5,000 motels and about R$4 billion a year in revenue since at least 2019, a figure that has barely moved and should be read as an estimate, not audited data.<sup><a href="#s31">30</a>,<a href="#s32">31</a></sup> Its surveys say most customers are couples in stable relationships: 71 per cent in 2019, 85 per cent in 2023.<sup><a href="#s31">30</a>,<a href="#s32">31</a></sup> The Guia de Motéis Go app began selling suites for a chosen length of stay, paid by card in the app, in 2018; even so, in 2020 more than 90 per cent of customers still simply turned up at the gate.<sup><a href="#s34">33</a></sup><sup><a href="#s23">22</a></sup> The booking platform Motz says about 800 motels are on it and that bookings reached R$154 million between January and November 2026; it now markets motel suites to people “not in search of sex”.<sup><a href="#s33">32</a></sup></p>
+    <h4>The law</h4>
+    <p>The Statute of the Child and Adolescent forbids lodging children or adolescents “in a hotel, motel, pension or similar establishment” unless a parent or guardian is with them or has authorised it; a 2009 amendment added temporary and then permanent closure for repeat offences.<sup><a href="#s36">35</a>,<a href="#s37">36</a></sup> Motels are not a lodging category in the tourism ministry’s Cadastur register. A bill to add them, PL 1383/2024, passed the Chamber of Deputies and was approved by the Senate’s constitution committee on 25 November 2026; as of mid-December 2026 it was still before the Senate and not yet law.<sup><a href="#s38">37</a>,<a href="#s39">38</a></sup></p>
+  </div>
+</article>
+
+<!-- KOREA -->
+<article class="entry" id="korea">
+  <div class="entry-head"><h3>South Korea: the motel</h3><span class="native">모텔 · licensed as a lodging business</span></div>
+  <ul class="rate">
+    <li class="r"><b>대실 daesil</b> daytime block, usually about 3–4 h; “unlimited” about 8 h (2013)<sup><a href="#s42">41</a></sup></li>
+    <li class="r"><b>3 h</b> ₩30,000 at one Seoul motel, 2015<sup><a href="#s43">42</a></sup></li>
+    <li><b>숙박 sukbak</b> overnight</li>
+  </ul>
+  <div class="body">
+    <h4>Where it came from</h4>
+    <p>Korea’s motels descend from the <em>yeogwan</em>, the traditional inn. The weekly magazine Weekly Kyunghyang traces the change to the mid-1980s, when policy ahead of the 1988 Seoul Olympics pushed inns to upgrade and many took names ending in “Parktel”. These were soon called love hotels; in the 1990s the word became “motel”, and when motels spread into residential streets they set off a nationwide protest movement in the late 1990s.<sup><a href="#s41">40</a></sup> Reuters reported that the business boomed in the late 1990s and early 2000s after the government issued thousands of permits following the Olympics.<sup><a href="#s43">42</a></sup> A 1999 change in the law scrapped the old size classes for inns, after which most lodgings started calling themselves hotels.<sup><a href="#s42">41</a></sup></p>
+    <h4>The plan</h4>
+    <p>The Korean version of the garage is a car park with a long curtain over its entrance, “so you can’t see whose cars are in the parking lot”, as a Seoul resident explained to a writer for the Los Angeles Review of Books.<sup><a href="#s45">44</a></sup> Inside, Paul Salopek, walking across Korea for National Geographic in 2024, found a clerk in a frosted-glass booth working through a small wicket, and lobbies where machines issue the keys.<sup><a href="#s44">43</a></sup> Unstaffed motels with kiosks are now common enough to have been studied in a hospitality journal, which found anonymity and price drew guests to them.<sup><a href="#s46">45</a></sup> They still have to keep minors out: in 2020 the Supreme Court found lawful a fine on an unstaffed motel that had no electronic ID check, and sent the case back to the High Court; and the youth-protection rules allow an ID card plus fingerprint or face recognition in place of a clerk.<sup><a href="#s47">46</a></sup></p>
+    <h4>Booking without speaking</h4>
+    <p>The apps turned motels into bookable stock. Yanolja entered the market in 2005; Yeogi Eottae followed in April 2014.<sup><a href="#s49">48</a></sup> By August 2016 Yanolja listed 10,000 motels, hotels, pensions and guesthouses, and its founder, Lee Su-jin, who had once worked as a motel cleaner, said it was setting “new standards for today’s motel business, which has been long plagued by negative images”.<sup><a href="#s48">47</a>,<a href="#s52b">49</a></sup> SoftBank’s Vision Fund 2 invested $1.7 billion in Yanolja in July 2021; in 2019 the private-equity firm CVC took control of Yeogi Eottae’s operator.<sup><a href="#s51">50</a>,<a href="#s87">51</a></sup> Bookings come either as a short stay of a few hours or as a night.<sup><a href="#s48">47</a></sup></p>
+    <h4>The law and the numbers</h4>
+    <p>“Motel” has no legal standing: motels are licensed as lodging businesses under the Public Health Control Act.<sup><a href="#s53">52</a></sup> The same act forbids operators to install cameras used for sexual offences, with suspension or closure as the penalty, a rule given urgency in 2019 when police said about 1,600 guests had been secretly filmed and livestreamed from 42 rooms in 30 lodgings.<sup><a href="#s55">55</a>,<a href="#s56">56</a></sup> Minors may not stay in mixed-sex rooms, and the government says the ban covers daytime <em>daesil</em> too.<sup><a href="#s54">54</a></sup> The type is shrinking. Yonhap, using tax statistics, counted 20,939 inn and motel operators in December 2019 and 17,621 in November 2025, a fall of 15.8 per cent; in Seoul the fall was 29.2 per cent. Old motels are being converted into officetels, shops and shared housing.<sup><a href="#s53">52</a>,<a href="#s88">53</a></sup></p>
+  </div>
+</article>
+
+<!-- ARGENTINA -->
+<article class="entry small" id="argentina">
+  <div class="entry-head"><h3>Argentina: the albergue transitorio</h3><span class="native">“telo”, hotel spelt backwards</span></div>
+  <ul class="rate"><li class="r"><b>turno</b> stays under 24 hours, as the 1980 ordinance defined it</li></ul>
+  <div class="body">
+    <p>Buenos Aires wrote the type into law. A city ordinance of February 1980 defined lodging “for periods of less than 24 hours” for couples as a “tolerated activity” and set out the building: at least 15 rooms, each with its own bathroom; linen changed after every use; garages screened from the street; no premises within 100 metres of a school or place of worship, or 300 metres of another such establishment; and a single plaque, 30 by 50 centimetres, reading “Albergue Transitorio”. Staff could check ID only to confirm age and could record no personal details.<sup><a href="#s57">57</a></sup> That ordinance has since been superseded.<sup><a href="#s57">57</a></sup> A 2018 reform let the places sell food and advertise, kept the age-only ID check and required an exclusive garage or parking.<sup><a href="#s58">58</a></sup> The slang name is <em>vesre</em>, Buenos Aires back-slang: “telo” is “hotel” reversed, minus the silent h.<sup><a href="#s59">59</a></sup> When about 120 of the city’s telos were cleared to reopen in October 2020 after seven months shut by the pandemic, it was on condition of prior reservation.<sup><a href="#s60">60</a></sup></p>
+  </div>
+</article>
+
+<!-- MEXICO -->
+<article class="entry small" id="mexico">
+  <div class="entry-head"><h3>Mexico: the autohotel</h3><span class="native">motel · autohotel</span></div>
+  <ul class="rate"><li class="r"><b>blocks</b> of four or eight hours</li></ul>
+  <div class="body">
+    <p>One account describes a plan much like Brazil’s. Mexico News Daily describes being waved to an open garage whose door closes behind the car, usually automatically, with the room up a stair, and ordering and paying through a turnstile-like device in the wall that connects to a service area. Rooms are often let in blocks of four or eight hours.<sup><a href="#s61">61</a></sup> This is one detailed account, and we found no national regulation specific to the type.</p>
+  </div>
+</article>
+
+<!-- ITALY -->
+<article class="entry" id="italy">
+  <div class="entry-head"><h3>Italy: the albergo a ore</h3><span class="native">a colloquial term, not a legal one</span></div>
+  <ul class="rate">
+    <li class="r"><b>Motel Firenze</b> €59 for 3 h, €79 for 5 h</li>
+    <li><b>five-star day use</b> €159–209, 12:00–17:00</li>
+    <li>Florence, reported July 2026<sup><a href="#s66">66</a></sup></li>
+  </ul>
+  <div class="body">
+    <h4>A hotel with no category</h4>
+    <p>Italy has no building type called the “hourly hotel”. The phrase is slang, and we found no national or regional rule against letting a room for part of a day. Two pieces of law shape the trade instead. Every guest must be registered with the police under article 109 of the public-security code, including short stays, within 24 hours of arrival.<sup><a href="#s62">62</a></sup> And the 1958 Merlin law, which closed the state-regulated brothels, punishes a hotel manager who “habitually tolerates” prostitution on the premises. Italy’s Court of Cassation has drawn the line at habit: occasional consent to sporadic use is not habitual tolerance, while repetition over an appreciable time is.<sup><a href="#s64">64</a></sup> The Constitutional Court upheld the provision in 1964 and again in 2019.<sup><a href="#s63">63</a>,<a href="#s65">65</a></sup></p>
+    <h4>The diurnal hotel</h4>
+    <p>Italy did build an hourly hotel of a different kind. The <em>albergo diurno</em>, the “day hotel”, was an underground public bath near a station, with barbers, shops and ticket offices. Cleopatro Cobianchi opened the first Diurno Cobianchi in 1911, on a London model, and they spread to Milan, Rome, Naples and other cities before declining from the 1960s.<sup><a href="#s67">67</a></sup> The best survivor is the Albergo Diurno Venezia under Milan’s Piazza Oberdan, with interiors by Piero Portaluppi among others. It opened in 1925 or 1926 (the sources differ), had six luxury bathrooms and 30 shared baths and showers, closed its baths in 1985, and is now cared for by the heritage trust FAI under an agreement with the city.<sup><a href="#s68">68</a>,<a href="#s69">69</a>,<a href="#s70">70</a></sup></p>
+    <h4>Hourly rooms now</h4>
+    <p>The hourly room has gone mainstream through day-use booking. La Nazione’s survey of Florence in July 2026 found a five-star villa selling 12:00 to 17:00 for €159–209, Motel Firenze charging €59 for three hours, €79 for five and €120 for twelve, and guests booking for business, rest and “clandestine stories”.<sup><a href="#s66">66</a></sup> DayBreakHotels, which launched an Italian marketplace in June 2026, says it lists 8,000 properties in 16 countries and sells day use at up to 75 per cent below the night rate.<sup><a href="#s84">84</a></sup></p>
+  </div>
+</article>
+
+<!-- US -->
+<article class="entry" id="us">
+  <div class="entry-head"><h3>United States: the hourly motel</h3><span class="native">regulated by the minimum stay</span></div>
+  <ul class="rate">
+    <li><b>Dallas</b> under 10 h = “adult motel” (upheld 1990)</li>
+    <li><b>Nashville</b> under 10 h banned (2017)</li>
+    <li><b>Louisville</b> under 12 h banned</li>
+  </ul>
+  <div class="body">
+    <p>The American motel invented the drive-up room but did not keep the short stay as a respectable line of business. In February 1940 the FBI director J. Edgar Hoover, writing with Courtney Ryley Cooper in The American Magazine, called tourist camps “a new home of crime in America”; the Society for Commercial Archeology’s account of the article judges that it “went much too far”.<sup><a href="#s71">71</a></sup></p>
+    <p>American cities regulate the type through the clock. Dallas classed motels letting rooms for under ten hours as “adult motels” needing a licence, and in <em>FW/PBS v. City of Dallas</em> (1990) the Supreme Court accepted that rule as reasonable.<sup><a href="#s72">72</a></sup> Nashville’s council voted unanimously in 2017 to ban hourly rates or any rental shorter than ten hours, after its sponsor argued that hourly rates encourage illegal activity.<sup><a href="#s73">73</a></sup> Louisville prohibits rentals of fewer than 12 hours and early-checkout rebates inside that time; Waterbury, Connecticut, barred discounts tied to hourly rates or stays of 12 hours or less in September 2025; Portland, Oregon, treats a motel that rents by the hour three times in 30 days as a public nuisance.<sup><a href="#s74">74</a>,<a href="#s75">75</a>,<a href="#s76">76</a></sup> Day-use apps work around this by selling fixed daytime blocks at ordinary hotels.</p>
+  </div>
+</article>
+
+<!-- DAY USE -->
+<article class="entry" id="dayuse">
+  <div class="entry-head"><h3>Everywhere: the day-use app</h3><span class="native">the ordinary hotel, sold in blocks</span></div>
+  <ul class="rate">
+    <li><b>ByHours</b> 3, 6 or 12-hour “microstays” (2015)<sup><a href="#s82">82</a></sup></li>
+    <li><b>Recharge</b> 67¢ a minute (reported 2016)<sup><a href="#s83">83</a></sup></li>
+    <li><b>Toyoko Inn</b> day use from ¥4,845<sup><a href="#s19">18</a></sup></li>
+  </ul>
+  <div class="body">
+    <p>Dayuse was founded in Paris in 2010 by David Lebée and Thibaud D’Agrèves, who had both worked at Hotel Amour.<sup><a href="#s86">86</a></sup> It now claims more than 7,000 partner hotels in 25 countries, and put its 2024 business volume at $194 million in a post published that September.<sup><a href="#s77">77</a>,<a href="#s79">79</a></sup> In 2016 its founder said rooms sold at up to 75 per cent off.<sup><a href="#s78">78</a></sup> HotelsByDay, founded in 2014, launched with about 40 hotels, mainly in New York and Chicago, and rates roughly 40 per cent below the night price.<sup><a href="#s81">81</a></sup> ByHours, founded in Barcelona in 2012, sells blocks of three, six or 12 hours; Recharge, in San Francisco, priced rooms by the minute.<sup><a href="#s82">82</a>,<a href="#s83">83</a></sup> In Japan, the business-hotel chain Toyoko Inn sells day-use packages of up to 11 hours, and Rakuten Travel has a category for day-use plans.<sup><a href="#s19">18</a>,<a href="#s85">85</a></sup></p>
+    <p>Who uses them depends on when Dayuse is asked. In 2016 it said its customers were 40 per cent business, 20 per cent in transit and 40 per cent leisure. A 2021 survey of 467 of its guests at British hotels found more than 60 per cent booking for romance. A 2024 company post put travellers between flights at 42 per cent.<sup><a href="#s78">78</a>,<a href="#s80">80</a>,<a href="#s79">79</a></sup> All three are the company’s own figures. We found no reliable estimate of the size of the global day-use market.</p>
+  </div>
+</article>
+
+<div class="col">
+<h2 id="compare">What the hour buys</h2>
+<p>The table sets the seven versions side by side. Prices are examples from the date shown, not averages.</p>
+</div>
+<div class="scroll" tabindex="0" role="region" aria-label="Comparison table, scrolls sideways">
+<table class="cmp">
+  <thead><tr><th scope="col">Place</th><th scope="col">Short block</th><th scope="col">Example price</th><th scope="col">How you arrive unseen</th><th scope="col">How you pay</th><th scope="col">Legal status</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Japan</th><td>“Rest”, 1–3 h</td><td>¥4,000–8,000 (May 2025)</td><td>Screened entrance, garage, photo panel</td><td>Hidden window, machine or pneumatic tube</td><td>Police-notified “type 4” business, or ordinary hotel built to avoid it</td></tr>
+    <tr><th scope="row">Brazil</th><td><em>Período</em>, usually 2–3 h</td><td>R$40–235 for 2 h (June 2026)</td><td>Garage per suite, closed behind the car</td><td>Revolving hatch; card, cash or Pix</td><td>No lodging category; bill before the Senate (Dec 2026)</td></tr>
+    <tr><th scope="row">South Korea</th><td><em>Daesil</em>, about 3–4 h</td><td>₩30,000 for 3 h (2015)</td><td>Curtained car park, kiosk or frosted booth</td><td>Desk wicket, kiosk or app</td><td>Ordinary lodging licence</td></tr>
+    <tr><th scope="row">Argentina</th><td>Under 24 h</td><td>—</td><td>Screened garage, one small plaque</td><td>—</td><td>Specific category in Buenos Aires since 1980</td></tr>
+    <tr><th scope="row">Mexico</th><td>4 or 8 h</td><td>—</td><td>Garage door closes behind the car, often automatically</td><td>Turnstile hatch</td><td>No specific national rule found</td></tr>
+    <tr><th scope="row">Italy</th><td>3–5 h</td><td>€59 for 3 h, Florence (July 2026)</td><td>Ordinary hotel or motel</td><td>Hotel’s usual means, or by app</td><td>Ordinary hotel; guests must be registered</td></tr>
+    <tr><th scope="row">US cities</th><td>Often banned under 10–12 h</td><td>—</td><td>—</td><td>—</td><td>Restricted by local ordinance</td></tr>
+    <tr><th scope="row">Day-use apps</th><td>3 to 12 h, or by the minute</td><td>Up to 75% off the night rate (company claim)</td><td>Ordinary hotel lobby</td><td>In the app</td><td>Ordinary hotel</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="scrollhint">On a narrow screen, swipe the table sideways.</p>
+
+<div class="col">
+<h2 id="themes">The themed-room economy</h2>
+<p>A short-stay hotel sells the same room several times a day, so the room itself is the advertisement. In Japan, karaoke machines and video games spread through love hotels in the 1980s, after the 1985 rules had ended the rotating bed.<sup><a href="#s7">7</a>,<a href="#s8">8</a></sup> Kim says women choose the room about 90 per cent of the time, which pushed hotels towards “ladies’ plans”; the chain Hotel Varian started a <em>joshikai</em> (girls’ night) package at one site in 2010 and says more than 300,000 people had used it by January 2020, alongside cosplay photo plans and gatherings for fans of idols and anime.<sup><a href="#s7">7</a>,<a href="#s16">16</a></sup></p>
+<p>Korea followed the same route with whirlpool baths, big televisions and surround sound by 2005, and private karaoke stages and themed rooms by 2024.<sup><a href="#s41">40</a>,<a href="#s44">43</a></sup> The head of a firm that trains motel owners told Reuters in 2015 that owners who modernise could double or triple revenue.<sup><a href="#s43">42</a></sup> Brazilian motels sell suites from simple to “presidential”, and Brasília motels have added private pools, spa services and chef’s menus; in Greater Belo Horizonte in June 2026, two hours in a presidential suite cost up to R$800 against R$235 for the dearest simple suite.<sup><a href="#s29">28</a>,<a href="#s30">29</a></sup> Some new Brazilian motels are now designed by architects who publish their work, such as Rodapé Arquitetura’s Nuu Motel in São Paulo, completed in 2022.<sup><a href="#s40">39</a></sup></p>
+
+<h2 id="survival">How the type survives</h2>
+<p>The figures point one way in the two countries that count them. Japan’s notified love hotels fell by about a fifth between 2016 and 2025; Korea’s inns and motels by about a sixth between 2019 and 2025, and the share of Korean lodging trips that used one fell from 6.2 per cent in 2020 to 4.2 per cent in 2024.<sup><a href="#s2">2</a>,<a href="#s53">52</a></sup></p>
+<p>Survival has mostly meant becoming more like a hotel. In 2016, facing a shortage of rooms for tourists, Japan’s health ministry, according to Gendai Business, asked state lenders to look favourably on loans to convert love hotels into ordinary hotels; Japan Today, citing Sankei, reported that converted hotels would have to accept families and serve food.<sup><a href="#s9">9</a>,<a href="#s10">10</a></sup> A Japanese lawyer interviewed in 2025 said existing type-4 rights are tied to the operator and he expected no relaxation of the rules.<sup><a href="#s3">3</a></sup> Korean motels rename themselves “hotels” to charge more and to appear in the hotel category on booking platforms.<sup><a href="#s88">53</a></sup> Brazilian motels are pushing for recognition as lodging and courting customers who just want a pool for the afternoon.<sup><a href="#s39">38</a>,<a href="#s33">32</a></sup></p>
+<p>Ordinary hotels, in turn, have learnt the tariff. Day-use apps sell the same daytime blocks the love hotel invented, with a lobby, a front desk and a booking confirmation in place of the panel and the hatch. Dayuse’s own pitch to hotels is that their rooms stand empty for much of the day.<sup><a href="#s79">79</a></sup> What the specialised building still sells is the route from the car to the room without passing anyone, and that is the part the police checklist was written to find.</p>
+</div>
+
+<section class="sources" id="sources" aria-labelledby="src-h">
+  <h2 id="src-h" style="margin-top:24px">Sources</h2>
+  <p class="note">Non-English sources were read in the original; translations are ours. Company figures are attributed as claims.</p>
+  <ol>
+    <li id="s1"><a href="https://www.npa.go.jp/laws/notification/seian/hoan/hoan20220301-1.pdf">風営法等の解釈運用基準 (interpretation standards for the amusement business law), 1 March 2022</a>, National Police Agency (Japan)</li>
+    <li id="s2"><a href="https://www.npa.go.jp/toukei/soubunkan/R07/pdf/R07_09.pdf">風俗営業等の現状 (state of amusement businesses), R07</a>, National Police Agency (Japan)</li>
+    <li id="s3"><a href="https://www.ben54.jp/news/2502">Love-hotel licensing explainer, 27 July 2025</a>, 弁護士JPニュース (Bengoshi JP News)</li>
+    <li id="s4"><a href="https://www.pref.aichi.jp/uploaded/attachment/21100.pdf">Notice on the 2010 cabinet-order revision</a>, Aichi Prefecture</li>
+    <li id="s5"><a href="https://www.j-cast.com/2010/11/22081522.html?p=all">Love hotels and the 2011 rule change, 22 November 2010</a>, J-CAST News</li>
+    <li id="s6"><a href="https://www.nippon.com/en/views/b02701/">Kim Ikkyon, “Japan’s Affection for Love Hotels”, 3 June 2013</a>, Nippon.com</li>
+    <li id="s7"><a href="https://www.nippon.com/en/views/b02702/">Kim Ikkyon, “Love Hotels Clean Up Their Image”, 4 June 2013</a>, Nippon.com</li>
+    <li id="s8"><a href="https://www.japantimes.co.jp/culture/2007/08/26/books/its-ladies-first-now-in-japanese-love-hotels">“It’s ladies first now in Japanese love hotels” (review of Sarah Chaplin, Japanese Love Hotels), 26 August 2007</a>, The Japan Times</li>
+    <li id="s9"><a href="https://japantimes.co.jp/news/2016/05/14/national/love-hotels-targeted-for-conversion-amid-lodging-shortage">“Love hotels targeted for conversion amid lodging shortage”, 14 May 2016</a>, The Japan Times; and <a href="https://japantoday.com/category/national/govt-to-convert-love-hotels-into-regular-lodging-facilities-ahead-of-2020-olympics">“Gov’t to convert love hotels into regular lodging facilities”</a>, Japan Today</li>
+    <li id="s10"><a href="https://gendai.media/articles/-/49115">Itō Hirotoshi on the love-hotel conversion notice, July 2016</a>, 現代ビジネス (Gendai Business)</li>
+    <li id="s11"><a href="https://bunshun.jp/articles/-/5879">Takizawa Nobuaki on “No. 4” and “new-law” hotels, 20 January 2018</a>, 文春オンライン (Bunshun Online)</li>
+    <li id="s12"><a href="https://bunshun.jp/articles/-/13013?page=3">Takizawa Nobuaki on love-hotel numbers, 2 September 2019</a>, Bunshun Online</li>
+    <li id="s13"><a href="https://bunshun.jp/articles/-/50303">Asamin on the history of love hotels, 5 December 2021</a>, Bunshun Online</li>
+    <li id="s14"><a href="https://w.atwiki.jp/mainichi-matome/pages/5409.html">Ryann Connell, “Love hotels adapt to women changing spots” (Shukan Post, 13 October 2004, via Mainichi Daily News; unofficial archived copy)</a></li>
+    <li id="s15"><a href="https://japan-guide.com/e/e2031.html">Love hotels (updated 11 May 2025)</a>, japan-guide.com</li>
+    <li id="s16"><a href="https://www.walkerplus.com/article/219464/">Hotel Varian joshikai plan, 31 January 2020</a>, Walker+</li>
+    <li id="s18"><a href="https://unseen-japan.com/love-hotels-japan-booking-travelers/">Love hotels and booking for travellers</a>, Unseen Japan; and <a href="https://president.jp/articles/-/34612">Hinata Kotoko on love-hotel booking sites, 20 April 2020</a>, President Online</li>
+    <li id="s19"><a href="https://www.nzherald.co.nz/travel/japans-love-hotels-to-be-converted-for-rugby-world-cup-fan-accommodation/D65X7WX3FOHMXHSR25DYD5Z63I/">“Japan’s love hotels to be converted for Rugby World Cup fan accommodation”, 28 June 2018</a>, NZ Herald; and <a href="https://www.toyoko-inn.com/eng/campaign/dayuse/">Day Use package</a>, Toyoko Inn</li>
+    <li id="s20"><a href="https://www.ucs.br/ucs/eventos/seminarios_semintur/semin_tur_6/arquivos/08/Moteis%20e%20Hospitalidade.pdf">Inês Machado Przybylski, “Motéis e Hospitalidade: A Identidade Preservada”</a>, Universidade de Caxias do Sul</li>
+    <li id="s21"><a href="https://tconline.feevale.br/tc/files/9100_1027.pdf">Vanessa M. F. Varisco, “Motel” (architecture thesis), 2014</a>, Universidade Feevale</li>
+    <li id="s22"><a href="https://www.alagoas24horas.com.br/381005/primeiro-motel-do-brasil-fingia-ser-clube-para-despistar-ditadura-militar">“Primeiro motel do Brasil fingia ser clube…”, 30 November 2014</a>, Alagoas 24 Horas (credited to G1)</li>
+    <li id="s23"><a href="https://braziljournal.com/moteis-como-a-industria-do-prazer-esta-se-reinventando">Pedro Arbex, “Motéis: como a indústria do prazer está se reinventando”, 19 January 2020</a>, Brazil Journal</li>
+    <li id="s24"><a href="https://www.agazeta.com.br/hz/cultura/livro-relata-escandalo-do-seguros-dos-moteis-no-es-na-decada-de-1970-1121">On Guedes and Fiuza de Melo, Os Motéis e o Poder</a>, A Gazeta</li>
+    <li id="s25"><a href="https://www.correiobraziliense.com.br/diversao-e-arte/2021/10/4955434-moteis-e-o-poder-a-relacao-entre-empresarios-e-governo-na-ditadura.html">“Motéis e o poder”, 14 October 2021</a>, Correio Braziliense</li>
+    <li id="s26"><a href="https://www.bigmotel.com.br/primeira-vez-no-motel/">“Primeira vez no motel” (operator’s guide)</a>, Big Motel</li>
+    <li id="s27"><a href="https://www.mixmotel.com.br/D%C3%BAvidas_comuns">“Dúvidas comuns” (operator’s FAQ)</a>, Mix Motel</li>
+    <li id="s28"><a href="https://www.campograndenews.com.br/lado-b/consumo/noite-dos-namorados-varia-de-r-40-a-r-429-em-moteis-da-capital">Motel prices in Campo Grande, 11 June 2025</a>, Campo Grande News</li>
+    <li id="s29"><a href="https://www.hojeemdia.com.br/economiaefinancas/flores-jantar-e-motel-dia-dos-namorados-pode-custar-mais-de-r-1-7-mil-para-os-romanticos-em-bh-1.1120406">Motel prices in Greater Belo Horizonte, 10 June 2026</a>, Hoje em Dia</li>
+    <li id="s30"><a href="https://edicao.correiobraziliense.com.br/correiobraziliense/2025/06/08/1422a7/pdf/R09-REV-0806-DIG.pdf">Revista feature on motels, 8 June 2025 (print edition PDF)</a>, Correio Braziliense</li>
+    <li id="s31"><a href="https://diariodoturismo.com.br/equipotel-2019-mercado-de-moteis-no-pais-registra-faturamento-de-r-4-bi/">“Equipotel 2019: mercado de motéis… R$4 bi”, 13 September 2019</a>, Diário do Turismo</li>
+    <li id="s32"><a href="https://monitormercantil.com.br/motelaria-sai-da-escuridao-e-movimenta-cerca-de-r-4-bilhoes-por-ano/">“Motelaria sai da escuridão…”, 15 August 2024</a>, Monitor Mercantil</li>
+    <li id="s33"><a href="https://brazileconomy.com.br/empresas/2026/12/plataforma-de-reservas-motz-quer-levar-aos-moteis-quem-nao-esta-em-busca-de-sexo/">“Plataforma de reservas Motz…”, December 2026</a>, Brazil Economy</li>
+    <li id="s34"><a href="https://www.mobiletime.com.br/noticias/07/12/2018/guia-de-moteis-go-busca-crescer-com-reserva-de-suite-in-app/">“Guia de Motéis Go busca crescer com reserva de suíte in-app”, 7 December 2018</a>, Mobile Time</li>
+    <li id="s35"><a href="https://www.santander.com.br/blog/shopping/descobrir-estabelecimento-fatura-cartao/">How to identify a business on your card statement</a>, Santander Brasil</li>
+    <li id="s36"><a href="https://globalfoodlaws.georgetown.edu/wp-content/uploads/2021/12/L8069-1.pdf">Lei 8.069/1990, Estatuto da Criança e do Adolescente, art. 82 (full text)</a>, Georgetown University mirror</li>
+    <li id="s37"><a href="https://www2.camara.leg.br/legin/fed/lei/2009/lei-12038-1-outubro-2009-591436-publicacaooriginal-116517-pl.html">Lei 12.038/2009</a>, Câmara dos Deputados</li>
+    <li id="s38"><a href="https://www.camara.leg.br/noticias/1058978-proposta-inclui-os-moteis-entre-os-como-meios-de-hospedagem">“Proposta inclui os motéis entre os meios de hospedagem”, 20 August 2024</a>, Agência Câmara</li>
+    <li id="s39"><a href="https://prensamercosur.org/2026/11/25/ccj-aprova-registro-de-moteis-como-meio-de-hospedagem-no-ministerio-do-turismo/">“CCJ aprova registro de motéis como meio de hospedagem”, 25 November 2026</a>, Prensa Mercosur</li>
+    <li id="s40"><a href="https://www.archdaily.com/994102/nuu-motel-rodape-arquitetura">Nuu Motel / Rodapé Arquitetura</a>, ArchDaily</li>
+    <li id="s41"><a href="https://weekly.khan.co.kr/article/10267">Jung Jae-yong, “모텔만한 곳이 없다”, 9 August 2005</a>, Weekly Kyunghyang</li>
+    <li id="s42"><a href="https://weekly.khan.co.kr/article/201312021652491">Jung Yoon-soo, “럭셔리하게, 쉼 없이 회전하는 모텔”, 2 December 2013</a>, Weekly Kyunghyang</li>
+    <li id="s43"><a href="https://www.malaymail.com/news/life/2015/08/12/south-koreas-love-hotels-go-upscale-in-bid-to-woo-youthful-clients-video/950671">“South Korea’s love hotels go upscale in bid to woo youthful clients”, 12 August 2015</a>, Reuters via Malay Mail</li>
+    <li id="s44"><a href="https://outofedenwalk.nationalgeographic.org/2024-12-no-tell-motel/">Paul Salopek, “No-Tell Motel”, December 2024</a>, National Geographic Out of Eden Walk</li>
+    <li id="s45"><a href="https://lareviewofbooks.org/blog/the-korea-blog/korea-need-love-love-motel-least/">Stefano Young on Korean love motels, 22 October 2017</a>, Los Angeles Review of Books, Korea Blog</li>
+    <li id="s46"><a href="https://www.emerald.com/insight/content/doi/10.1108/IJCHM-03-2017-0127/full/html">Kim and Kim, “A qualitative approach to automated motels: a rising issue in South Korea”, 2018</a>, International Journal of Contemporary Hospitality Management</li>
+    <li id="s47"><a href="https://view.asiae.co.kr/en/article/2020072008032700787">Supreme Court ruling on an unstaffed motel, 20 July 2020</a>, Asia Economy</li>
+    <li id="s48"><a href="https://www.koreaherald.com/view.php?ud=20160824000748">Kim Young-won, interview with Yanolja’s founder, 24 August 2016</a>, The Korea Herald</li>
+    <li id="s49"><a href="https://www.koreajoongangdaily.com/business/rooms-serviced-app-helps-motels-expand/11784961">Kim Jee-hee, “Rooms serviced: app helps motels expand”, 9 August 2016</a>, Korea JoongAng Daily</li>
+    <li id="s52b"><a href="https://www.bloomberg.com/news/articles/2017-11-21/love-hotel-janitor-turns-tycoon-with-plans-to-sweep-away-sleaze">“Love Hotel Janitor Turns Tycoon With Plans to Sweep Away Sleaze”, 21 November 2017</a>, Bloomberg</li>
+    <li id="s51"><a href="https://skift.com/2021/07/15/softbanks-1-7-billion-bet-on-yanolja-is-largest-investment-in-a-travel-startup-since-pandemic-began/">“SoftBank’s $1.7 billion bet on Yanolja…”, 15 July 2021</a>, Skift</li>
+    <li id="s87"><a href="https://www.cio.com/article/3503098/">CVC Capital acquires control of WithInnovation, 19 September 2019</a>, CIO Korea</li>
+    <li id="s53"><a href="https://www.hankyung.com/article/202602026786Y">Yonhap fact-check on motel numbers, 2 February 2026</a>, via Hankyung</li>
+    <li id="s88"><a href="https://www.hankyung.com/article/2026021194897">“요즘 누가 모텔 가요”, 11 February 2026</a>, Hankyung; and <a href="https://www.twig24.com/news/2026/02/02/20260202500198">same figures, 2 February 2026</a>, Seoul Shinmun Twig24</li>
+    <li id="s54"><a href="https://www.korea.kr/multi/visualNewsView.do?newsId=148930496">Policy briefing on minors in lodging, 25 June 2024</a>, Korea.kr</li>
+    <li id="s55"><a href="https://www.easylaw.go.kr/CSA/template/hwp/csm/1967/3-3-1-4/parsed/content.view.html">Lodging-business restrictions under the Public Health Control Act</a>, Easy Law (Ministry of Government Legislation)</li>
+    <li id="s56"><a href="https://time.com/5554773/south-korea-hotels-spycam">“Hidden cameras livestreamed 1,600 hotel guests in South Korea”, 21 March 2019</a>, TIME</li>
+    <li id="s57"><a href="https://boletinoficial.buenosaires.gob.ar/normativaba/norma/50262">Ordenanza 35.561, 7 February 1980 (marked as repealed by Ley 6513)</a>, Boletín Oficial de la Ciudad de Buenos Aires</li>
+    <li id="s58"><a href="https://www.diariopanorama.com/noticia/301347/buenos-aires-albergues-transitorios-podran-recibir-trios-o-parejas-sw">Buenos Aires albergues transitorios reform, October 2018</a>, Diario Panorama</li>
+    <li id="s59"><a href="https://www.derechoenzapatillas.com/2026/las-leyes-del-telo-hotel-alojamiento-de-la-caceria-de-infieles-a-la-corte-suprema/">Sergio Mohadeb, “Las leyes del telo”, 2026</a>, Derecho en Zapatillas</li>
+    <li id="s60"><a href="https://www.tiempoar.com.ar/ta_article/vuelven-los-telos-a-la-ciudad-con-reserva-previa-y-desinfeccion-posterior/amp/">“Vuelven los telos a la Ciudad…”, 16 October 2020</a>, Tiempo Argentino</li>
+    <li id="s61"><a href="https://mexiconewsdaily.com/mexico-living/the-motel-a-mexican-institution">Sarah DeVries, “The motel: a Mexican institution”, 26 October 2025</a>, Mexico News Daily</li>
+    <li id="s62"><a href="https://www.fi.camcom.gov.it/print/3503">“Attività ricettive: obbligo di registrazione degli alloggiati”</a>, Camera di Commercio di Firenze; and <a href="https://www.regione.piemonte.it/web/media/10007/download">guest-reporting manual</a>, Regione Piemonte</li>
+    <li id="s63"><a href="https://www.cortecostituzionale.it/stampa-pdf-pronuncia/1964/108">Sentenza 108/1964</a>, Corte costituzionale</li>
+    <li id="s64"><a href="https://www.filodiritto.com/favoreggiamento-della-prostituzione-comportamenti-implicanti-una-tolleranza-abituale">“Favoreggiamento della prostituzione: tolleranza abituale” (Cassation case law)</a>, Filodiritto; and <a href="https://www.studiocataldi.it/guide_legali/diritto-penale-parte-speciale/favoreggiamento-e-sfruttamento-della-prostituzione">commentary</a>, StudioCataldi</li>
+    <li id="s65"><a href="https://www.cortecostituzionale.it/stampa-pdf-pronuncia/2019/278">Sentenza 278/2019</a>, Corte costituzionale</li>
+    <li id="s66"><a href="https://www.lanazione.it/firenze/cronaca/camere-a-ore-hnkrfogf">Barbara Berti, “Camere a ore ma a 5 stelle…”, 30 July 2026</a>, La Nazione</li>
+    <li id="s67"><a href="https://www.linkiesta.it/2014/03/gli-alberghi-diurni-dimenticati-sotto-lasfalto/">“Gli alberghi diurni dimenticati sotto l’asfalto”, March 2014</a>, Linkiesta</li>
+    <li id="s68"><a href="https://en.wikipedia.org/wiki/Albergo_diurno_Venezia">Albergo diurno Venezia</a>, Wikipedia</li>
+    <li id="s69"><a href="https://fondoambiente.it/news/milano-fai-e-comune-insieme-per-l-albergo-diurno">“Milano, FAI e Comune insieme per l’Albergo Diurno”, 2015</a>, FAI</li>
+    <li id="s70"><a href="https://fondoambiente.it/news/albergo-diurno-venezia-cantiere-della-conoscenza">“Albergo Diurno Venezia: cantiere della conoscenza”, 2017</a>, FAI</li>
+    <li id="s71"><a href="https://sca-roadside.org/exposing-the-motel-menace/">Lyell Henry, “Exposing the Motel Menace”</a>, Society for Commercial Archeology</li>
+    <li id="s72"><a href="https://supreme.justia.com/cases/federal/us/493/215">FW/PBS, Inc. v. City of Dallas, 493 U.S. 215 (1990)</a>, Justia</li>
+    <li id="s73"><a href="https://twt-assets.washtimes.com/news/2017/jul/7/citing-illegal-activity-city-bans-hourly-room-rent">“Citing illegal activity, city bans hourly room rentals”, 7 July 2017</a>, Associated Press via The Washington Times</li>
+    <li id="s74"><a href="https://codelibrary.amlegal.com/codes/louisvillemetro/latest/loukymetro/0-0-0-69987">Louisville Metro Code § 121.11</a>, American Legal Publishing</li>
+    <li id="s75"><a href="https://waterburyct.org/filestorage/103431/106697/106749/106756/Hotel_%26_Motel_Ordinance_Sec._154.115_%289.8.25%29.pdf">Ordinance § 154.115, Hourly Rentals Prohibited (8 September 2025)</a>, City of Waterbury</li>
+    <li id="s76"><a href="https://www.portland.gov/code/14/b70">City Code 14B.70</a>, City of Portland, Oregon</li>
+    <li id="s77"><a href="https://au.dayuse.com/pages/dayuse/company">Company page</a>, Dayuse</li>
+    <li id="s78"><a href="https://boutiquehotelnews.com/features/interview-david-lebee-ceo-and-founder-of-dayuse-com/">Interview with David Lebée, 3 May 2016</a>, Boutique Hotel News</li>
+    <li id="s79"><a href="https://partners-blog.dayuse.com/rise-daytime-stays">“The Rise of Daytime Stays”, 18 September 2024</a>, Dayuse partner blog</li>
+    <li id="s80"><a href="https://www.dayuse.co.uk/pages/press/dayuse-allows-people-to-rent-hotel-rooms-for-the-day">Globetrender report on Dayuse’s UK survey, 2021 (company repost)</a>, Dayuse UK</li>
+    <li id="s81"><a href="https://techcrunch.com/?p=1117831">HotelsByDay launch, 11 February 2015</a>, TechCrunch</li>
+    <li id="s82"><a href="https://www.phocuswire.com/article/startup-pitch-well-funded-byhours-lets-book-hotels-3-hour-slots/">“Startup pitch: ByHours…”, 22 February 2015</a>, PhocusWire</li>
+    <li id="s83"><a href="https://techcrunch.com/2016/03/24/recharge-lets-you-book-a-hotel-room-for-minutes-at-a-time">“Recharge lets you book a hotel room for minutes at a time”, 24 March 2016</a>, TechCrunch</li>
+    <li id="s84"><a href="https://www.teleborsa.it/News/2026/06/17/prenotare-servizi-d-hotel-per-il-giorno-e-senza-pernottamento-daybrakhotels-lancia-primo-marketplace-italiano-209.html">DayBreakHotels launches Italian marketplace, 17 June 2026</a>, Teleborsa</li>
+    <li id="s85"><a href="https://hotel.travel.rakuten.co.jp/hotelinfo/dayuse/147621">Day-use plans (example listing)</a>, Rakuten Travel</li>
+    <li id="s86"><a href="https://en.wikipedia.org/wiki/Dayuse.com">Dayuse.com</a>, Wikipedia</li>
+  </ol>
+</section>
+</main>
+
+<footer class="foot">
+  <p>Published 12 December 2026 in <a href="/daily/">Daily</a> by Nick Carbone · Researched and designed with Claude</p>
+  <p><a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20The%20Hourly%20Room&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-12-the-hourly-room%2F">Spot an error? Suggest a correction</a></p>
+</footer>
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.steps button');
+  var zones=document.querySelectorAll('.plate svg .z');
+  function show(n){
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.step===n?'true':'false');});
+    zones.forEach(function(z){z.classList.toggle('on',z.dataset.z===n);});
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.step);});});
+  show('1');
+})();
+</script>
+</body>
+</html>
