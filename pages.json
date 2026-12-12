@@ -1,7 +1,17 @@
 {
-  "generated": "2026-12-12T14:22:43.448Z",
-  "count": 108,
+  "generated": "2026-12-12T19:57:25.269Z",
+  "count": 109,
   "pages": [
+    {
+      "slug": "trading-as",
+      "url": "https://nickcarbone.github.io/trading-as/",
+      "title": "Trading As",
+      "description": "A field guide to ten legal businesses whose licence describes one trade while the till rings up another: manga cafés, gold loans, laundrettes, chair rent, storage units, virtual offices, dark kitchens, clothes banks, queue sitters and party houses.",
+      "updated": "2026-12-12T17:35:32Z",
+      "created": "2026-12-12T17:35:03Z",
+      "category": "Unsorted",
+      "tags": []
+    },
     {
       "slug": "gilded-handset",
       "url": "https://nickcarbone.github.io/gilded-handset/",
@@ -17,7 +27,7 @@
       "url": "https://nickcarbone.github.io/world-away/",
       "title": "World Away",
       "description": "Live radio from places around the world, one at a time.",
-      "updated": "2026-12-12T14:14:49Z",
+      "updated": "2026-12-12T14:33:00Z",
       "created": "2026-12-12T14:10:09Z",
       "category": "Unsorted",
       "tags": []
@@ -609,7 +619,7 @@
       "slug": "pdo-cookbook",
       "url": "https://nickcarbone.github.io/pdo-cookbook/",
       "title": "The Register",
-      "description": "",
+      "description": "�� nickcarbone.github.io/pdo-cookbook/",
       "updated": "2026-08-21T21:17:09Z",
       "created": "2026-08-21T20:58:41Z",
       "category": "Food",
