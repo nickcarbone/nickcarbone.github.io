@@ -49,6 +49,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--neon);outline-offse
 .tariff td.price{font-weight:800;font-size:26px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--sign-dk)}
 .tariff td.price small{display:block;font-weight:400;font-size:14px;color:var(--muted)}
 .tariff tr.rest td.price{color:var(--neon)}
+.tariff td.price small.usdline{font-size:16px;font-weight:600;color:var(--ink)}
 .sign-foot{background:#eef2f3;padding:10px 20px;font-family:var(--display);font-size:15px;color:var(--muted);border-top:2px solid #d5dde0}
 @media (max-width:620px){
   .tariff,.tariff tbody,.tariff tr,.tariff th,.tariff td{display:block}
@@ -142,14 +143,14 @@ footer.foot a{display:inline-flex;align-items:center;min-height:44px}
     <table class="tariff">
       <caption class="sr-only" style="position:absolute;left:-9999px">Sample short-stay tariffs, with the date each price was reported</caption>
       <tbody>
-        <tr class="rest"><th scope="row">Japan, love hotel <small>休憩 “rest”</small></th><td class="dur">1–3 hours</td><td class="price">¥4,000–8,000<small>guide price, May 2025</small></td></tr>
-        <tr><th scope="row">Japan, love hotel <small>宿泊 “stay”, usually from 22:00</small></th><td class="dur">overnight</td><td class="price">¥8,000–14,000<small>guide price, May 2025</small></td></tr>
-        <tr class="rest"><th scope="row">Brazil, motel <small>período, simple suite, Belo Horizonte</small></th><td class="dur">first 2 hours</td><td class="price">R$40–235<small>survey, June 2026</small></td></tr>
-        <tr class="rest"><th scope="row">South Korea, motel <small>대실 daesil, one Seoul motel</small></th><td class="dur">3 hours</td><td class="price">₩30,000<small>reported 2015</small></td></tr>
-        <tr class="rest"><th scope="row">Italy, Florence motel <small>camera a ore</small></th><td class="dur">3 hours</td><td class="price">€59<small>reported July 2026</small></td></tr>
+        <tr class="rest"><th scope="row">Japan, love hotel <small>休憩 “rest”</small></th><td class="dur">1–3 hours</td><td class="price">¥4,000–8,000<small class="usdline">about $25–50</small><small>guide price, May 2025</small></td></tr>
+        <tr><th scope="row">Japan, love hotel <small>宿泊 “stay”, usually from 22:00</small></th><td class="dur">overnight</td><td class="price">¥8,000–14,000<small class="usdline">about $50–87</small><small>guide price, May 2025</small></td></tr>
+        <tr class="rest"><th scope="row">Brazil, motel <small>período, simple suite, Belo Horizonte</small></th><td class="dur">first 2 hours</td><td class="price">R$40–235<small class="usdline">about $7–41</small><small>survey, June 2026</small></td></tr>
+        <tr class="rest"><th scope="row">South Korea, motel <small>대실 daesil, one Seoul motel</small></th><td class="dur">3 hours</td><td class="price">₩30,000<small class="usdline">about $23</small><small>reported 2015</small></td></tr>
+        <tr class="rest"><th scope="row">Italy, Florence motel <small>camera a ore</small></th><td class="dur">3 hours</td><td class="price">€59<small class="usdline">about $64</small><small>reported July 2026</small></td></tr>
       </tbody>
     </table>
-    <div class="sign-foot">Prices change; each figure is the one reported on the date shown. Sources in the entries below.</div>
+    <div class="sign-foot">Prices change; each figure is the one reported on the date shown. Dollar amounts throughout are rough conversions at the European Central Bank’s reference rates of 11 December 2026<sup><a href="#sfx">87</a></sup>, one rate for every price, so older prices are not adjusted for the rate at the time or for inflation. Sources in the entries below.</div>
   </div>
 </header>
 
@@ -249,8 +250,8 @@ footer.foot a{display:inline-flex;align-items:center;min-height:44px}
 <article class="entry" id="japan">
   <div class="entry-head"><h3>Japan: the love hotel</h3><span class="native">ラブホテル · officially a “type 4” business</span></div>
   <ul class="rate">
-    <li class="r"><b>休憩 rest</b> about 1–3 h, ¥4,000–8,000</li>
-    <li><b>宿泊 stay</b> from about 22:00, ¥8,000–14,000</li>
+    <li class="r"><b>休憩 rest</b> about 1–3 h, ¥4,000–8,000 (about $25–50)</li>
+    <li><b>宿泊 stay</b> from about 22:00, ¥8,000–14,000 (about $50–87)</li>
     <li>guide prices as of May 2025<sup><a href="#s15">15</a></sup></li>
   </ul>
   <div class="body">
@@ -291,8 +292,8 @@ footer.foot a{display:inline-flex;align-items:center;min-height:44px}
 <article class="entry" id="brazil">
   <div class="entry-head"><h3>Brazil: the motel with a garage per suite</h3><span class="native">motel · not a registered lodging category</span></div>
   <ul class="rate">
-    <li class="r"><b>período</b> first 2 h, simple suite R$40–235, Greater Belo Horizonte, June 2026<sup><a href="#s29">28</a></sup></li>
-    <li class="r"><b>3 h</b> simple suite average R$89.40, Campo Grande, June 2025<sup><a href="#s28">27</a></sup></li>
+    <li class="r"><b>período</b> first 2 h, simple suite R$40–235 (about $7–41), Greater Belo Horizonte, June 2026<sup><a href="#s29">28</a></sup></li>
+    <li class="r"><b>3 h</b> simple suite average R$89.40 (about $16), Campo Grande, June 2025<sup><a href="#s28">27</a></sup></li>
     <li><b>pernoite</b> overnight; one 2025 industry offer ran 8pm to 1pm with breakfast<sup><a href="#s30">29</a></sup></li>
   </ul>
   <div class="body">
@@ -302,7 +303,7 @@ footer.foot a{display:inline-flex;align-items:center;min-height:44px}
     <h4>The plan</h4>
     <p>A guest never enters a main building. An architecture thesis from Feevale University describes the type plainly: each suite’s garage is individual “with direct access to the suite”.<sup><a href="#s21">20</a></sup> Przybylski describes the second device, a revolving hatch in the suite wall: staff leave towels or food in it and withdraw before the guest turns it round.<sup><a href="#s20">19</a></sup> Operators’ own guides describe the full sequence: check in by intercom, receive the key in a drawer, shut the gate behind the car, have orders delivered “with no physical or visual contact” and pay through the same hatch.<sup><a href="#s26">25</a></sup> Another lists Pix instant transfers among the ways to pay and says the system then releases the exit gate.<sup><a href="#s27">26</a></sup> A card statement may show a business’s registered company name rather than the name on its sign.<sup><a href="#s35">34</a></sup></p>
     <h4>Size and business</h4>
-    <p>The industry association ABMotéis has put the sector at about 5,000 motels and about R$4 billion a year in revenue since at least 2019, a figure that has barely moved and should be read as an estimate, not audited data.<sup><a href="#s31">30</a>,<a href="#s32">31</a></sup> Its surveys say most customers are couples in stable relationships: 71 per cent in 2019, 85 per cent in 2023.<sup><a href="#s31">30</a>,<a href="#s32">31</a></sup> The Guia de Motéis Go app began selling suites for a chosen length of stay, paid by card in the app, in 2018; even so, in 2020 more than 90 per cent of customers still simply turned up at the gate.<sup><a href="#s34">33</a></sup><sup><a href="#s23">22</a></sup> The booking platform Motz says about 800 motels are on it and that bookings reached R$154 million between January and November 2026; it now markets motel suites to people “not in search of sex”.<sup><a href="#s33">32</a></sup></p>
+    <p>The industry association ABMotéis has put the sector at about 5,000 motels and about R$4 billion (about $700 million) a year in revenue since at least 2019, a figure that has barely moved and should be read as an estimate, not audited data.<sup><a href="#s31">30</a>,<a href="#s32">31</a></sup> Its surveys say most customers are couples in stable relationships: 71 per cent in 2019, 85 per cent in 2023.<sup><a href="#s31">30</a>,<a href="#s32">31</a></sup> The Guia de Motéis Go app began selling suites for a chosen length of stay, paid by card in the app, in 2018; even so, in 2020 more than 90 per cent of customers still simply turned up at the gate.<sup><a href="#s34">33</a></sup><sup><a href="#s23">22</a></sup> The booking platform Motz says about 800 motels are on it and that bookings reached R$154 million (about $27 million) between January and November 2026; it now markets motel suites to people “not in search of sex”.<sup><a href="#s33">32</a></sup></p>
     <h4>The law</h4>
     <p>The Statute of the Child and Adolescent forbids lodging children or adolescents “in a hotel, motel, pension or similar establishment” unless a parent or guardian is with them or has authorised it; a 2009 amendment added temporary and then permanent closure for repeat offences.<sup><a href="#s36">35</a>,<a href="#s37">36</a></sup> Motels are not a lodging category in the tourism ministry’s Cadastur register. A bill to add them, PL 1383/2024, passed the Chamber of Deputies and was approved by the Senate’s constitution committee on 25 November 2026; as of mid-December 2026 it was still before the Senate and not yet law.<sup><a href="#s38">37</a>,<a href="#s39">38</a></sup></p>
   </div>
@@ -313,7 +314,7 @@ footer.foot a{display:inline-flex;align-items:center;min-height:44px}
   <div class="entry-head"><h3>South Korea: the motel</h3><span class="native">모텔 · licensed as a lodging business</span></div>
   <ul class="rate">
     <li class="r"><b>대실 daesil</b> daytime block, usually about 3–4 h; “unlimited” about 8 h (2013)<sup><a href="#s42">41</a></sup></li>
-    <li class="r"><b>3 h</b> ₩30,000 at one Seoul motel, 2015<sup><a href="#s43">42</a></sup></li>
+    <li class="r"><b>3 h</b> ₩30,000 (about $23) at one Seoul motel, 2015<sup><a href="#s43">42</a></sup></li>
     <li><b>숙박 sukbak</b> overnight</li>
   </ul>
   <div class="body">
@@ -350,8 +351,8 @@ footer.foot a{display:inline-flex;align-items:center;min-height:44px}
 <article class="entry" id="italy">
   <div class="entry-head"><h3>Italy: the albergo a ore</h3><span class="native">a colloquial term, not a legal one</span></div>
   <ul class="rate">
-    <li class="r"><b>Motel Firenze</b> €59 for 3 h, €79 for 5 h</li>
-    <li><b>five-star day use</b> €159–209, 12:00–17:00</li>
+    <li class="r"><b>Motel Firenze</b> €59 (about $64) for 3 h, €79 (about $85) for 5 h</li>
+    <li><b>five-star day use</b> €159–209 (about $172–226), 12:00–17:00</li>
     <li>Florence, reported July 2026<sup><a href="#s66">66</a></sup></li>
   </ul>
   <div class="body">
@@ -360,7 +361,7 @@ footer.foot a{display:inline-flex;align-items:center;min-height:44px}
     <h4>The diurnal hotel</h4>
     <p>Italy did build an hourly hotel of a different kind. The <em>albergo diurno</em>, the “day hotel”, was an underground public bath near a station, with barbers, shops and ticket offices. Cleopatro Cobianchi opened the first Diurno Cobianchi in 1911, on a London model, and they spread to Milan, Rome, Naples and other cities before declining from the 1960s.<sup><a href="#s67">67</a></sup> The best survivor is the Albergo Diurno Venezia under Milan’s Piazza Oberdan, with interiors by Piero Portaluppi among others. It opened in 1925 or 1926 (the sources differ), had six luxury bathrooms and 30 shared baths and showers, closed its baths in 1985, and is now cared for by the heritage trust FAI under an agreement with the city.<sup><a href="#s68">68</a>,<a href="#s69">69</a>,<a href="#s70">70</a></sup></p>
     <h4>Hourly rooms now</h4>
-    <p>The hourly room has gone mainstream through day-use booking. La Nazione’s survey of Florence in July 2026 found a five-star villa selling 12:00 to 17:00 for €159–209, Motel Firenze charging €59 for three hours, €79 for five and €120 for twelve, and guests booking for business, rest and “clandestine stories”.<sup><a href="#s66">66</a></sup> DayBreakHotels, which launched an Italian marketplace in June 2026, says it lists 8,000 properties in 16 countries and sells day use at up to 75 per cent below the night rate.<sup><a href="#s84">84</a></sup></p>
+    <p>The hourly room has gone mainstream through day-use booking. La Nazione’s survey of Florence in July 2026 found a five-star villa selling 12:00 to 17:00 for €159–209 (about $172–226), Motel Firenze charging €59 (about $64) for three hours, €79 ($85) for five and €120 ($130) for twelve, and guests booking for business, rest and “clandestine stories”.<sup><a href="#s66">66</a></sup> DayBreakHotels, which launched an Italian marketplace in June 2026, says it lists 8,000 properties in 16 countries and sells day use at up to 75 per cent below the night rate.<sup><a href="#s84">84</a></sup></p>
   </div>
 </article>
 
@@ -384,7 +385,7 @@ footer.foot a{display:inline-flex;align-items:center;min-height:44px}
   <ul class="rate">
     <li><b>ByHours</b> 3, 6 or 12-hour “microstays” (2015)<sup><a href="#s82">82</a></sup></li>
     <li><b>Recharge</b> 67¢ a minute (reported 2016)<sup><a href="#s83">83</a></sup></li>
-    <li><b>Toyoko Inn</b> day use from ¥4,845<sup><a href="#s19">18</a></sup></li>
+    <li><b>Toyoko Inn</b> day use from ¥4,845 (about $30)<sup><a href="#s19">18</a></sup></li>
   </ul>
   <div class="body">
     <p>Dayuse was founded in Paris in 2010 by David Lebée and Thibaud D’Agrèves, who had both worked at Hotel Amour.<sup><a href="#s86">86</a></sup> It now claims more than 7,000 partner hotels in 25 countries, and put its 2024 business volume at $194 million in a post published that September.<sup><a href="#s77">77</a>,<a href="#s79">79</a></sup> In 2016 its founder said rooms sold at up to 75 per cent off.<sup><a href="#s78">78</a></sup> HotelsByDay, founded in 2014, launched with about 40 hotels, mainly in New York and Chicago, and rates roughly 40 per cent below the night price.<sup><a href="#s81">81</a></sup> ByHours, founded in Barcelona in 2012, sells blocks of three, six or 12 hours; Recharge, in San Francisco, priced rooms by the minute.<sup><a href="#s82">82</a>,<a href="#s83">83</a></sup> In Japan, the business-hotel chain Toyoko Inn sells day-use packages of up to 11 hours, and Rakuten Travel has a category for day-use plans.<sup><a href="#s19">18</a>,<a href="#s85">85</a></sup></p>
@@ -400,12 +401,12 @@ footer.foot a{display:inline-flex;align-items:center;min-height:44px}
 <table class="cmp">
   <thead><tr><th scope="col">Place</th><th scope="col">Short block</th><th scope="col">Example price</th><th scope="col">How you arrive unseen</th><th scope="col">How you pay</th><th scope="col">Legal status</th></tr></thead>
   <tbody>
-    <tr><th scope="row">Japan</th><td>“Rest”, 1–3 h</td><td>¥4,000–8,000 (May 2025)</td><td>Screened entrance, garage, photo panel</td><td>Hidden window, machine or pneumatic tube</td><td>Police-notified “type 4” business, or ordinary hotel built to avoid it</td></tr>
-    <tr><th scope="row">Brazil</th><td><em>Período</em>, usually 2–3 h</td><td>R$40–235 for 2 h (June 2026)</td><td>Garage per suite, closed behind the car</td><td>Revolving hatch; card, cash or Pix</td><td>No lodging category; bill before the Senate (Dec 2026)</td></tr>
-    <tr><th scope="row">South Korea</th><td><em>Daesil</em>, about 3–4 h</td><td>₩30,000 for 3 h (2015)</td><td>Curtained car park, kiosk or frosted booth</td><td>Desk wicket, kiosk or app</td><td>Ordinary lodging licence</td></tr>
+    <tr><th scope="row">Japan</th><td>“Rest”, 1–3 h</td><td>¥4,000–8,000 (May 2025); about $25–50</td><td>Screened entrance, garage, photo panel</td><td>Hidden window, machine or pneumatic tube</td><td>Police-notified “type 4” business, or ordinary hotel built to avoid it</td></tr>
+    <tr><th scope="row">Brazil</th><td><em>Período</em>, usually 2–3 h</td><td>R$40–235 for 2 h (June 2026); about $7–41</td><td>Garage per suite, closed behind the car</td><td>Revolving hatch; card, cash or Pix</td><td>No lodging category; bill before the Senate (Dec 2026)</td></tr>
+    <tr><th scope="row">South Korea</th><td><em>Daesil</em>, about 3–4 h</td><td>₩30,000 for 3 h (2015); about $23</td><td>Curtained car park, kiosk or frosted booth</td><td>Desk wicket, kiosk or app</td><td>Ordinary lodging licence</td></tr>
     <tr><th scope="row">Argentina</th><td>Under 24 h</td><td>—</td><td>Screened garage, one small plaque</td><td>—</td><td>Specific category in Buenos Aires since 1980</td></tr>
     <tr><th scope="row">Mexico</th><td>4 or 8 h</td><td>—</td><td>Garage door closes behind the car, often automatically</td><td>Turnstile hatch</td><td>No specific national rule found</td></tr>
-    <tr><th scope="row">Italy</th><td>3–5 h</td><td>€59 for 3 h, Florence (July 2026)</td><td>Ordinary hotel or motel</td><td>Hotel’s usual means, or by app</td><td>Ordinary hotel; guests must be registered</td></tr>
+    <tr><th scope="row">Italy</th><td>3–5 h</td><td>€59 for 3 h, Florence (July 2026); about $64</td><td>Ordinary hotel or motel</td><td>Hotel’s usual means, or by app</td><td>Ordinary hotel; guests must be registered</td></tr>
     <tr><th scope="row">US cities</th><td>Often banned under 10–12 h</td><td>—</td><td>—</td><td>—</td><td>Restricted by local ordinance</td></tr>
     <tr><th scope="row">Day-use apps</th><td>3 to 12 h, or by the minute</td><td>Up to 75% off the night rate (company claim)</td><td>Ordinary hotel lobby</td><td>In the app</td><td>Ordinary hotel</td></tr>
   </tbody>
@@ -416,7 +417,7 @@ footer.foot a{display:inline-flex;align-items:center;min-height:44px}
 <div class="col">
 <h2 id="themes">The themed-room economy</h2>
 <p>A short-stay hotel sells the same room several times a day, so the room itself is the advertisement. In Japan, karaoke machines and video games spread through love hotels in the 1980s, after the 1985 rules had ended the rotating bed.<sup><a href="#s7">7</a>,<a href="#s8">8</a></sup> Kim says women choose the room about 90 per cent of the time, which pushed hotels towards “ladies’ plans”; the chain Hotel Varian started a <em>joshikai</em> (girls’ night) package at one site in 2010 and says more than 300,000 people had used it by January 2020, alongside cosplay photo plans and gatherings for fans of idols and anime.<sup><a href="#s7">7</a>,<a href="#s16">16</a></sup></p>
-<p>Korea followed the same route with whirlpool baths, big televisions and surround sound by 2005, and private karaoke stages and themed rooms by 2024.<sup><a href="#s41">40</a>,<a href="#s44">43</a></sup> The head of a firm that trains motel owners told Reuters in 2015 that owners who modernise could double or triple revenue.<sup><a href="#s43">42</a></sup> Brazilian motels sell suites from simple to “presidential”, and Brasília motels have added private pools, spa services and chef’s menus; in Greater Belo Horizonte in June 2026, two hours in a presidential suite cost up to R$800 against R$235 for the dearest simple suite.<sup><a href="#s29">28</a>,<a href="#s30">29</a></sup> Some new Brazilian motels are now designed by architects who publish their work, such as Rodapé Arquitetura’s Nuu Motel in São Paulo, completed in 2022.<sup><a href="#s40">39</a></sup></p>
+<p>Korea followed the same route with whirlpool baths, big televisions and surround sound by 2005, and private karaoke stages and themed rooms by 2024.<sup><a href="#s41">40</a>,<a href="#s44">43</a></sup> The head of a firm that trains motel owners told Reuters in 2015 that owners who modernise could double or triple revenue.<sup><a href="#s43">42</a></sup> Brazilian motels sell suites from simple to “presidential”, and Brasília motels have added private pools, spa services and chef’s menus; in Greater Belo Horizonte in June 2026, two hours in a presidential suite cost up to R$800 (about $139) against R$235 (about $41) for the dearest simple suite.<sup><a href="#s29">28</a>,<a href="#s30">29</a></sup> Some new Brazilian motels are now designed by architects who publish their work, such as Rodapé Arquitetura’s Nuu Motel in São Paulo, completed in 2022.<sup><a href="#s40">39</a></sup></p>
 
 <h2 id="survival">How the type survives</h2>
 <p>The figures point one way in the two countries that count them. Japan’s notified love hotels fell by about a fifth between 2016 and 2025; Korea’s inns and motels by about a sixth between 2019 and 2025, and the share of Korean lodging trips that used one fell from 6.2 per cent in 2020 to 4.2 per cent in 2024.<sup><a href="#s2">2</a>,<a href="#s53">52</a></sup></p>
@@ -514,6 +515,7 @@ footer.foot a{display:inline-flex;align-items:center;min-height:44px}
     <li id="s84"><a href="https://www.teleborsa.it/News/2026/06/17/prenotare-servizi-d-hotel-per-il-giorno-e-senza-pernottamento-daybrakhotels-lancia-primo-marketplace-italiano-209.html">DayBreakHotels launches Italian marketplace, 17 June 2026</a>, Teleborsa</li>
     <li id="s85"><a href="https://hotel.travel.rakuten.co.jp/hotelinfo/dayuse/147621">Day-use plans (example listing)</a>, Rakuten Travel</li>
     <li id="s86"><a href="https://en.wikipedia.org/wiki/Dayuse.com">Dayuse.com</a>, Wikipedia</li>
+    <li id="sfx"><a href="https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf">Euro foreign exchange reference rates, 11 December 2026</a> (EUR 1 = USD 1.0820, JPY 174.42, BRL 6.2078, KRW 1,434.19), European Central Bank</li>
   </ol>
 </section>
 </main>
