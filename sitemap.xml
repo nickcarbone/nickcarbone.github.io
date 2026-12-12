@@ -291,7 +291,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://nickcarbone.github.io/gilded-handset/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://nickcarbone.github.io/world-away/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nickcarbone.github.io/customs-game/</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
