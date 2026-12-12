@@ -1,7 +1,17 @@
 {
-  "generated": "2026-12-12T14:11:27.618Z",
-  "count": 105,
+  "generated": "2026-12-12T14:15:13.317Z",
+  "count": 106,
   "pages": [
+    {
+      "slug": "world-away",
+      "url": "https://nickcarbone.github.io/world-away/",
+      "title": "World Away",
+      "description": "",
+      "updated": "2026-12-12T14:14:49Z",
+      "created": "2026-12-12T14:10:09Z",
+      "category": "Unsorted",
+      "tags": []
+    },
     {
       "slug": "night-desk-game",
       "url": "https://nickcarbone.github.io/night-desk-game/",
