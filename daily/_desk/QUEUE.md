@@ -24,6 +24,24 @@ Look: something like a licensing ledger
 
 # Ideas
 
+The One-Thing Towns (filterable atlas)
+Towns that make a huge share of the world's supply of one object, and the accident that put it there.
+Datang, China: estimates range from about a third of world sock output to a bit more.
+Danyang, China: widely described as the world's largest maker of spectacle lenses, with an industry going back to the 1960s.
+Qiaotou, China: makes more than half of the buttons sold in China.
+Sialkot, Pakistan: roughly 60–70% of hand-stitched footballs. When one Bundesliga contract wasn't renewed in June 2026, daily output reportedly fell from 18,000 balls to 14,000.
+Tsubame-Sanjo, Japan: has worked metal since billhook-making skills arrived in 1661. Violin makers around the world now seek out its files.
+Still to check: Seki (knives), Pforzheim (jewellery) and Cremona (violins).
+
+Made Twice (paired dossiers)
+Each heritage town set beside the mass-production town that now makes the same thing. Likely pairs are Cremona and Huangqiao (violins), Solingen and Yangjiang (knives), Jingdezhen and Stoke (ceramics), Pforzheim and Shenzhen's Shuibei district (jewellery), and Dafen, the oil-painting village. For each pair: what the old town still does better, what the new one does better, and how a buyer can tell them apart. I haven't checked these pairings yet.
+
+Where Your Junk Drawer Was Made (illustrated index)
+The "generic China" piece you asked about. Take ten forgettable objects, such as a phone case, umbrella, Christmas bauble, zip, lighter and USB cable, and trace each to its town and its market hall. Yiwu is the hub for small commodity goods. Shenzhen's Huaqiangbei has 35 specialised markets and more than 115,000 businesses, and the city says it exports to over 190 countries.
+
+The Bar Cart Supply Chain (annotated map)
+One bottle of gin and one cocktail, broken into parts: juniper, citrus peel, the glass, the cork, the label paper, the ice machine. Show where each part comes from and how it travels. This brings the series back to your drinks pieces.
+
 Red Windows
 The world's red-light districts as urban form. How the trade gets zoned, signposted, priced, and policed — and how the same trade looks completely different as a window, a street, a bar, a brothel, and an app. Take Amsterdam's De Wallen, Antwerp's Schipperskwartier, Hamburg's Herbertstraße, Bangkok's Nana and Soi Cowboy, Tijuana's Zona Norte, Kolkata's Sonagachi and Mumbai's Kamathipura.
 Must include: the legal models side by side (Netherlands and Germany's window systems against the UK's near-absence of statute), the going rate dated and sourced, who owns the buildings, and the current fight over De Wallen's redevelopment.
