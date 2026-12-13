@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The One-Thing Towns · Daily</title>
+<meta name="description" content="Sixteen towns that make a startling share of one object, from socks and buttons to footballs and motorhomes, with the accident that put each trade there and how sure we can be of the numbers.">
+<meta property="og:title" content="The One-Thing Towns">
+<meta property="og:description" content="Sixteen towns that make a startling share of one object, from socks and buttons to footballs and motorhomes, with the accident that put each trade there and how sure we can be of the numbers.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-13-the-one-thing-towns/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-13-the-one-thing-towns/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Fragment+Mono&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f1e4; --card:#fffdf7; --ink:#231a1f; --soft:#5f554f; --rule:#d9d0bd;
+  --plum:#6e2350; --mustard:#d9a514; --mustard-d:#8a6500;
+  --cn:#6e2350; --sa:#a3470a; --jp:#1d6863; --eu:#36468a; --us:#56661a;
+  --display:'Bricolage Grotesque',system-ui,sans-serif;
+  --body:'Libre Caslon Text',Georgia,serif;
+  --mono:'Fragment Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.62}
+a{color:var(--plum)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--mustard);outline-offset:2px}
+.strip{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:.55rem 1.2rem;background:var(--ink);color:#f6f1e4;font-family:var(--mono);font-size:13px;letter-spacing:.02em}
+.strip a{color:#f6f1e4;text-decoration:none;display:inline-flex;align-items:center;min-height:40px}
+.strip a:hover{color:var(--mustard)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.2rem}
+.prose{max-width:690px}
+/* hero */
+.hero{padding-top:2.6rem;padding-bottom:1.6rem;border-bottom:3px solid var(--ink)}
+.kicker{font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--plum);margin:0 0 .8rem}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.7rem,9vw,6.4rem);line-height:.9;letter-spacing:-.035em;margin:0 0 1rem}
+h1 .one{display:inline-block;background:var(--mustard);padding:0 .12em;transform:rotate(-2deg)}
+.dek{font-size:1.2rem;line-height:1.45;max-width:640px;margin:0 0 1.6rem;color:var(--ink)}
+.board{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:1.4rem}
+.tile{background:var(--card);border:1px solid var(--rule);padding:8px 6px 6px;text-align:center;font-family:var(--mono);font-size:11px;line-height:1.25;color:var(--soft);position:relative}
+.tile svg{width:100%;max-width:56px;height:auto;display:block;margin:0 auto 4px}
+.tile b{display:block;font-family:var(--display);font-weight:800;font-size:15px;color:var(--ink)}
+.tile::before{content:"";position:absolute;top:5px;left:50%;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:var(--pin,#999)}
+@media(min-width:761px){.filters{position:sticky;top:0}}
+@media(max-width:760px){.board{grid-template-columns:repeat(4,1fr)}}
+.byline{font-family:var(--mono);font-size:13px;color:var(--soft);margin-top:1.2rem}
+/* sections */
+h2{font-family:var(--display);font-weight:800;font-size:clamp(1.7rem,4.5vw,2.6rem);letter-spacing:-.02em;line-height:1.05;margin:2.8rem 0 .8rem}
+h3{font-family:var(--display);font-weight:600}
+.note{font-family:var(--mono);font-size:13.5px;line-height:1.5;color:var(--soft);border-left:4px solid var(--mustard);padding:.4rem .8rem;margin:1.2rem 0;background:rgba(217,165,20,.08)}
+sup a{font-family:var(--mono);font-size:.68em;text-decoration:none;padding:0 1px}
+/* filters */
+.filters{z-index:5;background:var(--paper);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:.5rem 0;margin:1.4rem 0 1rem}
+.fgroup{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:.2rem 0}
+.fgroup span{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--soft);margin-right:4px;min-width:64px}
+.chip{font-family:var(--mono);font-size:13px;min-height:40px;padding:0 .8rem;border:1.5px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer;border-radius:0}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.chip i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.count{font-family:var(--mono);font-size:13px;color:var(--soft);margin-left:auto}
+/* map */
+.mapbox{background:var(--card);border:1.5px solid var(--ink);padding:.6rem;position:relative}
+.maps{display:grid;grid-template-columns:2fr 1fr;gap:.6rem}
+.maps figure{margin:0}
+.maps figcaption{font-family:var(--mono);font-size:12px;color:var(--soft);padding-top:.3rem}
+.maps svg{width:100%;height:auto;display:block;background:#efe8d6}
+.insets{display:grid;grid-template-rows:1fr 1fr;gap:.6rem}
+@media(max-width:760px){.maps{grid-template-columns:1fr}.insets{grid-template-columns:1fr;grid-template-rows:auto}}
+.land{fill:#dcd2bb;stroke:#f6f1e4;stroke-width:.5}
+.mk{transition:opacity .2s}
+.mk.dim{opacity:.12}
+.mk text{font-family:var(--mono);font-size:12px;fill:#fff;font-weight:700;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.placelist{columns:2;column-gap:2rem;font-family:var(--mono);font-size:13px;line-height:1.55;margin:.8rem 0 0;padding-left:1.4rem}
+@media(max-width:560px){.placelist{columns:1}}
+.placelist li.dim{opacity:.35}
+/* ladder */
+.ladder{background:var(--card);border:1.5px solid var(--ink);padding:1rem 1rem .6rem}
+.lgroup{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--plum);margin:.6rem 0 .4rem}
+.lrow{display:grid;grid-template-columns:minmax(118px,30%) 1fr 92px;align-items:center;gap:.6rem;padding:.25rem 0;border-bottom:1px dotted var(--rule);font-size:15px}
+.lrow .nm{font-family:var(--display);font-weight:600;line-height:1.15}
+.lrow .nm small{display:block;font-family:var(--mono);font-weight:400;font-size:11.5px;color:var(--soft)}
+.track{position:relative;height:16px;background:repeating-linear-gradient(90deg,#efe8d6 0 calc(10% - 1px),#ddd3bd calc(10% - 1px) 10%)}
+.bar{position:absolute;top:0;bottom:0;left:0;background:var(--c,var(--ink))}
+.bar.rng{background:repeating-linear-gradient(45deg,var(--c) 0 3px,transparent 3px 6px);border:1.5px solid var(--c)}
+.lrow .v{font-family:var(--mono);font-size:13px;text-align:right}
+.lrow.dim{opacity:.25}
+@media(max-width:560px){.lrow{grid-template-columns:1fr 70px}.lrow .track{grid-column:1/3;grid-row:2}}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;margin-top:1rem}
+@media(max-width:820px){.cards{grid-template-columns:1fr}}
+.card{background:var(--card);border:1.5px solid var(--ink);padding:1.2rem 1.2rem 1rem;position:relative;box-shadow:5px 5px 0 var(--pin)}
+.card[hidden]{display:none}
+.card .hole{position:absolute;top:14px;right:16px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:1.5px solid var(--ink)}
+.card header{display:grid;grid-template-columns:64px 1fr;gap:.9rem;align-items:start;margin-bottom:.6rem}
+.card header svg{width:64px;height:64px;border:1px solid var(--rule);background:#faf6ec}
+.card .no{font-family:var(--mono);font-size:12px;color:var(--pin);letter-spacing:.08em;text-transform:uppercase}
+.card h3{font-size:1.65rem;line-height:1.05;margin:.1rem 0 .15rem;letter-spacing:-.015em}
+.card .where{font-family:var(--mono);font-size:12.5px;color:var(--soft)}
+.share{display:flex;gap:.7rem;align-items:baseline;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:.45rem 0;margin:.4rem 0 .7rem}
+.share .big{font-family:var(--display);font-weight:800;font-size:2rem;line-height:1;color:var(--pin);white-space:nowrap}
+.share .what{font-family:var(--mono);font-size:13px;line-height:1.35}
+.card h4{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin:.8rem 0 .2rem;color:var(--plum)}
+.card p{margin:.2rem 0 .6rem}
+.flag{display:inline-block;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;background:var(--mustard);color:var(--ink);padding:1px 6px;margin-left:4px;vertical-align:2px}
+/* sources */
+.sources ol{font-size:15px;line-height:1.5;padding-left:2.2rem}
+.sources li{margin:.3rem 0}
+.sources .pub{font-family:var(--mono);font-size:12.5px;color:var(--soft)}
+.sources a{word-break:break-word}
+footer{margin-top:3rem;border-top:3px solid var(--ink);padding:1.4rem 0 3rem;font-family:var(--mono);font-size:13.5px;line-height:1.7}
+footer a{display:inline-flex;align-items:center;min-height:40px}
+@media(max-width:560px){body{font-size:17px}.wrap{padding:0 1rem}.card{padding:1rem .95rem .9rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="strip"><a href="/daily/">← Daily</a><span>No. 057 · Sunday 13 December 2026</span></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="i-sock" viewBox="0 0 64 64"><path d="M24 8h16v26l8 10a8 8 0 0 1-6 13H30L18 47a8 8 0 0 1 2-11l4-3z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M24 15h16M24 21h16" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-lens" viewBox="0 0 64 64"><ellipse cx="32" cy="32" rx="20" ry="22" fill="none" stroke="currentColor" stroke-width="3"/><path d="M22 22c3-5 8-7 12-7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-button" viewBox="0 0 64 64"><circle cx="32" cy="32" r="20" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="32" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="27" cy="27" r="2.5" fill="currentColor"/><circle cx="37" cy="27" r="2.5" fill="currentColor"/><circle cx="27" cy="37" r="2.5" fill="currentColor"/><circle cx="37" cy="37" r="2.5" fill="currentColor"/></symbol>
+  <symbol id="i-tie" viewBox="0 0 64 64"><path d="M26 6h12l-3 9 8 33-11 10-11-10 8-33z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M28 26l10 8M27 36l10 8" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 64 64"><path d="M44 8l12 12-28 28-14 4 4-14z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M38 14l12 12M18 38l8 8" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-ball" viewBox="0 0 64 64"><circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 22l9 7-3 11H26l-3-11z" fill="currentColor"/><path d="M32 22V10M41 29l11-4M38 40l7 9M26 40l-7 9M23 29l-11-4" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-rocket" viewBox="0 0 64 64"><path d="M32 30V58" stroke="currentColor" stroke-width="3"/><path d="M32 22l-4-14 4 3 4-3z" fill="currentColor"/><path d="M32 26l-14-8M32 26l14-8M32 26l-16 4M32 26l16 4M32 26l-9-14M32 26l9-14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-cutlery" viewBox="0 0 64 64"><path d="M20 8v14a5 5 0 0 0 10 0V8M25 8v48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><ellipse cx="42" cy="18" rx="6" ry="10" fill="none" stroke="currentColor" stroke-width="3"/><path d="M42 28v28" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="i-knife" viewBox="0 0 64 64"><path d="M10 40L44 10c4 6 4 14-2 20L26 44z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M26 44l-6 6 8 6 6-6z" fill="currentColor"/><path d="M14 38l9 9" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-frame" viewBox="0 0 64 64"><rect x="6" y="24" width="22" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="3"/><rect x="36" y="24" width="22" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M28 30c2-3 6-3 8 0M6 28L2 20M58 28l4-8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="i-towel" viewBox="0 0 64 64"><path d="M14 10h36v44H14z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 18h36M14 46h36" stroke="currentColor" stroke-width="2"/><path d="M18 50v6M24 50v6M30 50v6M36 50v6M42 50v6M46 50v6" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-ring" viewBox="0 0 64 64"><circle cx="32" cy="40" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M24 18l8-10 8 10-8 8z" fill="currentColor"/></symbol>
+  <symbol id="i-violin" viewBox="0 0 64 64"><path d="M32 34c-8 0-12 4-12 10s5 12 12 12 12-6 12-12-4-10-12-10zM32 34c-6 0-9-3-9-8s4-8 9-8 9 3 9 8-3 8-9 8z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M32 18V4M29 4h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M28 40c1 2 1 4 0 6M36 40c-1 2-1 4 0 6" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-rose" viewBox="0 0 64 64"><path d="M24 50h16l-2 8H26z" fill="currentColor"/><path d="M32 50V38" stroke="currentColor" stroke-width="2.5"/><path d="M32 38c-10 0-14-8-12-16 4 2 7 3 12 2 5 1 8 0 12-2 2 8-2 16-12 16z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M26 24c0-6 3-10 6-12 3 2 6 6 6 12" fill="none" stroke="currentColor" stroke-width="2.5"/></symbol>
+  <symbol id="i-carpet" viewBox="0 0 64 64"><circle cx="16" cy="22" r="10" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="22" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 12h40v30H16" fill="none" stroke="currentColor" stroke-width="3"/><path d="M16 32h40M24 42v8M32 42v8M40 42v8M48 42v8" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-rv" viewBox="0 0 64 64"><path d="M6 18h42l10 14v14H6z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M12 24h10v8H12zM28 24h10v8H28z" fill="currentColor"/><circle cx="18" cy="48" r="5" fill="var(--card,#fff)" stroke="currentColor" stroke-width="3"/><circle cx="46" cy="48" r="5" fill="var(--card,#fff)" stroke="currentColor" stroke-width="3"/></symbol>
+ </defs>
+</svg>
+
+<header class="hero wrap">
+  <p class="kicker">Atlas · sixteen towns, sixteen objects</p>
+  <h1>The <span class="one">One-Thing</span> Towns</h1>
+  <p class="dek">Sixteen towns that make a startling share of one object, from socks and buttons to footballs and motorhomes, with the accident that put each trade there and how sure we can be of the numbers.</p>
+  <div class="board" aria-label="The sixteen objects">
+    <div class="tile" style="--pin:var(--cn)"><svg viewBox="0 0 64 64" style="color:var(--cn)"><use href="#i-sock"/></svg><b>≈⅓</b>world's socks</div>
+    <div class="tile" style="--pin:var(--cn)"><svg viewBox="0 0 64 64" style="color:var(--cn)"><use href="#i-lens"/></svg><b>≈½</b>world's lenses</div>
+    <div class="tile" style="--pin:var(--cn)"><svg viewBox="0 0 64 64" style="color:var(--cn)"><use href="#i-button"/></svg><b>&gt;½</b>China's buttons</div>
+    <div class="tile" style="--pin:var(--cn)"><svg viewBox="0 0 64 64" style="color:var(--cn)"><use href="#i-tie"/></svg><b>½–⅔</b>world's ties</div>
+    <div class="tile" style="--pin:var(--cn)"><svg viewBox="0 0 64 64" style="color:var(--cn)"><use href="#i-pen"/></svg><b>35–40%</b>China's biros</div>
+    <div class="tile" style="--pin:var(--sa)"><svg viewBox="0 0 64 64" style="color:var(--sa)"><use href="#i-ball"/></svg><b>60–70%</b>hand-stitched balls</div>
+    <div class="tile" style="--pin:var(--sa)"><svg viewBox="0 0 64 64" style="color:var(--sa)"><use href="#i-rocket"/></svg><b>≈90%</b>India's fireworks</div>
+    <div class="tile" style="--pin:var(--jp)"><svg viewBox="0 0 64 64" style="color:var(--jp)"><use href="#i-cutlery"/></svg><b>&gt;90%</b>Japan's metal tableware</div>
+    <div class="tile" style="--pin:var(--jp)"><svg viewBox="0 0 64 64" style="color:var(--jp)"><use href="#i-knife"/></svg><b>≈50%</b>Japan's kitchen knives</div>
+    <div class="tile" style="--pin:var(--jp)"><svg viewBox="0 0 64 64" style="color:var(--jp)"><use href="#i-frame"/></svg><b>&gt;90%</b>Japan's frames</div>
+    <div class="tile" style="--pin:var(--jp)"><svg viewBox="0 0 64 64" style="color:var(--jp)"><use href="#i-towel"/></svg><b>&gt;50%</b>Japan's towels</div>
+    <div class="tile" style="--pin:var(--eu)"><svg viewBox="0 0 64 64" style="color:var(--eu)"><use href="#i-ring"/></svg><b>70–75%</b>German jewellery</div>
+    <div class="tile" style="--pin:var(--eu)"><svg viewBox="0 0 64 64" style="color:var(--eu)"><use href="#i-violin"/></svg><b>3–6</b>violins a maker a year</div>
+    <div class="tile" style="--pin:var(--eu)"><svg viewBox="0 0 64 64" style="color:var(--eu)"><use href="#i-rose"/></svg><b>≈½?</b>world's rose oil</div>
+    <div class="tile" style="--pin:var(--us)"><svg viewBox="0 0 64 64" style="color:var(--us)"><use href="#i-carpet"/></svg><b>&gt;80%</b>US tufted carpet</div>
+    <div class="tile" style="--pin:var(--us)"><svg viewBox="0 0 64 64" style="color:var(--us)"><use href="#i-rv"/></svg><b>≈80%</b>world's RVs</div>
+  </div>
+  <p class="byline">By Nick Carbone · Researched and designed with Claude · about 17 minutes</p>
+</header>
+
+<main class="wrap">
+<section class="prose">
+  <p>Somewhere in eastern China there is a subdistrict that makes 25 billion pairs of socks a year. A few hours' drive away, a city grinds half the world's spectacle lenses. In Pakistan, one city stitches most of the world's hand-sewn footballs; in Tamil Nadu, one town makes nine in ten of India's fireworks. These places are rarely famous in their own right. Their products are everywhere, and nobody turns a sock over to see where it was made.</p>
+  <p>What makes them worth looking at is how they started. Almost none of them had a natural monopoly. Sanjo's blacksmiths began hammering nails because fires kept burning the town down. Sabae's farmers made spectacle frames because snow kept them out of the fields every winter. Dalton, Georgia, became the carpet capital because a 15-year-old copied an old bedspread. Once a trade arrives, the suppliers, skills and buyers follow it, and a town that makes one thing tends to keep making it.</p>
+  <p>Each entry below gives the share the town is credited with, what that share is a share <em>of</em> (the world, or only its own country), the accident that put the trade there and what has happened since. Most of the big percentages come from local governments, trade bodies and state media, which have reasons to round up, and the figures often disagree with each other. Where they do, both are given.</p>
+  <p class="note">Money: sums in other currencies are converted to US dollars at the European Central Bank's euro reference rates of 10 December 2026 (US$1.0855, CN¥7.2427 and JP¥174.98 to the euro).<sup><a href="#s53">54</a></sup> Older figures are not adjusted for the exchange rate at the time or for inflation.</p>
+</section>
+
+<div class="filters" role="group" aria-label="Filter the towns">
+  <div class="fgroup" id="f-region"><span>Region</span>
+    <button class="chip" data-region="all" aria-pressed="true">All</button>
+    <button class="chip" data-region="cn" aria-pressed="false"><i style="background:var(--cn)"></i>China</button>
+    <button class="chip" data-region="sa" aria-pressed="false"><i style="background:var(--sa)"></i>South Asia</button>
+    <button class="chip" data-region="jp" aria-pressed="false"><i style="background:var(--jp)"></i>Japan</button>
+    <button class="chip" data-region="eu" aria-pressed="false"><i style="background:var(--eu)"></i>Europe</button>
+    <button class="chip" data-region="us" aria-pressed="false"><i style="background:var(--us)"></i>United States</button>
+  </div>
+  <div class="fgroup" id="f-scope"><span>Share of</span>
+    <button class="chip" data-scope="all" aria-pressed="true">Any</button>
+    <button class="chip" data-scope="world" aria-pressed="false">The world</button>
+    <button class="chip" data-scope="national" aria-pressed="false">Its own country</button>
+    <span class="count" id="count" aria-live="polite">16 towns</span>
+  </div>
+</div>
+
+<section aria-labelledby="h-map">
+  <h2 id="h-map">Where they are</h2>
+  <div class="mapbox">
+    <div class="maps">
+      <figure><svg id="map-world" viewBox="0 0 960 500" role="img" aria-label="World map placing all sixteen towns"></svg><figcaption>The sixteen towns. Numbers match the entries below.</figcaption></figure>
+      <div class="insets">
+        <figure><svg id="map-china" viewBox="0 0 480 360" role="img" aria-label="Map of eastern China: Danyang, Datang, Shengzhou, Fenshui and Qiaotou"></svg><figcaption>Eastern China: five towns within about 450 km</figcaption></figure>
+        <figure><svg id="map-japan" viewBox="0 0 480 360" role="img" aria-label="Map of central and western Japan: Tsubame–Sanjo, Seki, Sabae and Imabari"></svg><figcaption>Japan: four towns</figcaption></figure>
+      </div>
+    </div>
+    <ol class="placelist" id="placelist">
+      <li data-k="datang">Datang, Zhuji, Zhejiang, China</li>
+      <li data-k="danyang">Danyang, Jiangsu, China</li>
+      <li data-k="qiaotou">Qiaotou, Yongjia, Zhejiang, China</li>
+      <li data-k="shengzhou">Shengzhou, Zhejiang, China</li>
+      <li data-k="fenshui">Fenshui, Tonglu, Zhejiang, China</li>
+      <li data-k="sialkot">Sialkot, Punjab, Pakistan</li>
+      <li data-k="sivakasi">Sivakasi, Tamil Nadu, India</li>
+      <li data-k="tsubame">Tsubame–Sanjo, Niigata, Japan</li>
+      <li data-k="seki">Seki, Gifu, Japan</li>
+      <li data-k="sabae">Sabae, Fukui, Japan</li>
+      <li data-k="imabari">Imabari, Ehime, Japan</li>
+      <li data-k="pforzheim">Pforzheim, Baden-Württemberg, Germany</li>
+      <li data-k="cremona">Cremona, Lombardy, Italy</li>
+      <li data-k="kazanlak">Kazanlak, Stara Zagora, Bulgaria</li>
+      <li data-k="dalton">Dalton, Georgia, United States</li>
+      <li data-k="elkhart">Elkhart, Indiana, United States</li>
+    </ol>
+  </div>
+</section>
+
+<section aria-labelledby="h-ladder">
+  <h2 id="h-ladder">How big the shares are</h2>
+  <p class="prose">Solid bars run to the lowest figure we found; hatched sections show how far higher estimates go. Kazanlak is all hatched because its claim is contested. World shares and national shares are measured against very different totals, so they are kept apart. Cremona has no share to plot.</p>
+  <div class="ladder" id="ladder">
+    <div class="lgroup">Share of world output</div>
+    <div class="lrow" data-k="shengzhou" style="--c:var(--cn)"><div class="nm">Shengzhou<small>neckties</small></div><div class="track"><div class="bar" style="width:50%"></div><div class="bar rng" style="left:50%;width:16%"></div></div><div class="v">~50–66%</div></div>
+    <div class="lrow" data-k="sialkot" style="--c:var(--sa)"><div class="nm">Sialkot<small>hand-stitched footballs</small></div><div class="track"><div class="bar" style="width:60%"></div><div class="bar rng" style="left:60%;width:10%"></div></div><div class="v">60–70%</div></div>
+    <div class="lrow" data-k="danyang" style="--c:var(--cn)"><div class="nm">Danyang<small>spectacle lenses</small></div><div class="track"><div class="bar" style="width:45%"></div><div class="bar rng" style="left:45%;width:5%"></div></div><div class="v">45–50%</div></div>
+    <div class="lrow" data-k="kazanlak" style="--c:var(--eu)"><div class="nm">Kazanlak<small>rose oil · disputed</small></div><div class="track"><div class="bar rng" style="left:0%;width:50%"></div></div><div class="v">≈½?</div></div>
+    <div class="lrow" data-k="elkhart" style="--c:var(--us)"><div class="nm">Elkhart<small>RVs</small></div><div class="track"><div class="bar" style="width:80%"></div></div><div class="v">~80%</div></div>
+    <div class="lrow" data-k="datang" style="--c:var(--cn)"><div class="nm">Datang<small>socks</small></div><div class="track"><div class="bar" style="width:30%"></div><div class="bar rng" style="left:30%;width:4%"></div></div><div class="v">30–33%+</div></div>
+    <div class="lgroup">Share of its own country's output</div>
+    <div class="lrow" data-k="sabae" style="--c:var(--jp)"><div class="nm">Sabae<small>spectacle frames, Japan</small></div><div class="track"><div class="bar" style="width:90%"></div><div class="bar rng" style="left:90%;width:6%"></div></div><div class="v">90–96%</div></div>
+    <div class="lrow" data-k="tsubame" style="--c:var(--jp)"><div class="nm">Tsubame<small>metal tableware, Japan</small></div><div class="track"><div class="bar" style="width:90%"></div></div><div class="v">&gt;90%</div></div>
+    <div class="lrow" data-k="sivakasi" style="--c:var(--sa)"><div class="nm">Sivakasi<small>fireworks, India</small></div><div class="track"><div class="bar" style="width:90%"></div></div><div class="v">~90%</div></div>
+    <div class="lrow" data-k="dalton" style="--c:var(--us)"><div class="nm">Dalton area<small>tufted carpet, US</small></div><div class="track"><div class="bar" style="width:80%"></div><div class="bar rng" style="left:80%;width:5%"></div></div><div class="v">80–85%</div></div>
+    <div class="lrow" data-k="pforzheim" style="--c:var(--eu)"><div class="nm">Pforzheim<small>jewellery, Germany</small></div><div class="track"><div class="bar" style="width:70%"></div><div class="bar rng" style="left:70%;width:5%"></div></div><div class="v">70–75%</div></div>
+    <div class="lrow" data-k="qiaotou" style="--c:var(--cn)"><div class="nm">Qiaotou<small>buttons, China</small></div><div class="track"><div class="bar" style="width:52%"></div></div><div class="v">&gt;50%</div></div>
+    <div class="lrow" data-k="imabari" style="--c:var(--jp)"><div class="nm">Imabari<small>towels, Japan</small></div><div class="track"><div class="bar" style="width:52%"></div></div><div class="v">&gt;50%</div></div>
+    <div class="lrow" data-k="seki" style="--c:var(--jp)"><div class="nm">Seki<small>kitchen knives, Japan</small></div><div class="track"><div class="bar" style="width:50%"></div></div><div class="v">~50%</div></div>
+    <div class="lrow" data-k="fenshui" style="--c:var(--cn)"><div class="nm">Fenshui<small>ballpoint pens, China</small></div><div class="track"><div class="bar" style="width:35%"></div><div class="bar rng" style="left:35%;width:5%"></div></div><div class="v">35–40%</div></div>
+  </div>
+</section>
+
+<section aria-labelledby="h-towns">
+  <h2 id="h-towns">The towns</h2>
+  <div class="cards" id="cards">
+
+  <article class="card" data-k="datang" data-region="cn" data-scope="world" style="--pin:var(--cn)">
+    <span class="hole" aria-hidden="true"></span>
+    <header><svg viewBox="0 0 64 64" style="color:var(--cn)" aria-hidden="true"><use href="#i-sock"/></svg><div><div class="no">01 · China</div><h3>Datang</h3><div class="where">Zhuji, Zhejiang · socks</div></div></header>
+    <div class="share"><span class="big">≈⅓</span><span class="what">of the world's socks, and more than 70% of China's, by Chinese official media accounts</span></div>
+    <p>Chinese state media put Datang's output at 25 billion pairs a year in 2023, a figure the trade platform Global Sources repeats.<sup><a href="#s1">1</a></sup><sup><a href="#s2">2</a></sup> Estimates of its world share run from Xinhua's 30% in 2017 to "more than a third".<sup><a href="#s3">3</a></sup><sup><a href="#s2">2</a></sup></p>
+    <h4>The accident</h4>
+    <p>In the early 1980s Datang was a township of about 1,000 people. Designated an industrial development zone, it filled with hosiery workshops quickly enough to earn the name "Sock City".<sup><a href="#s4">4</a></sup></p>
+    <h4>Since</h4>
+    <p>Global Sources counts about 13,000 businesses in manufacturing and related services, with up to 200,000 workers.<sup><a href="#s2">2</a></sup> The town has also been shrinking its long tail: Xinhua reported in 2017 that it had closed more than 3,000 small companies in three years, and that output fell in both 2015 and 2016.<sup><a href="#s3">3</a></sup> Chinese state media counted 201 "enterprises above designated size", China's statistical term for larger firms, in 2023.<sup><a href="#s1">1</a></sup></p>
+  </article>
+
+  <article class="card" data-k="danyang" data-region="cn" data-scope="world" style="--pin:var(--cn)">
+    <span class="hole" aria-hidden="true"></span>
+    <header><svg viewBox="0 0 64 64" style="color:var(--cn)" aria-hidden="true"><use href="#i-lens"/></svg><div><div class="no">02 · China</div><h3>Danyang</h3><div class="where">Jiangsu · spectacle lenses</div></div></header>
+    <div class="share"><span class="big">45–50%</span><span class="what">of the world's spectacle lenses; 75% of China's</span></div>
+    <p>People's Daily calls Danyang the world's largest production base for spectacle lenses: more than 400 million a year from over 1,600 businesses employing more than 50,000 people.<sup><a href="#s5">5</a></sup> Its world share is put at 45% in a 2022 report and 50% in 2023 and 2025 ones.<sup><a href="#s6">6</a></sup><sup><a href="#s5">5</a></sup><sup><a href="#s7">7</a></sup></p>
+    <h4>The accident</h4>
+    <p>Every account dates the trade to the 1960s. Tang Longbao, who started as an apprentice then, told Shanghai Daily that "the story began in the 1960s".<sup><a href="#s8">8</a></sup><sup><a href="#s5">5</a></sup> English-language sources say little about why it was Danyang.</p>
+    <h4>Since</h4>
+    <p>Growth has been steep: about 250 million lenses and 720 factories around 2014, against 400 million and 1,600 firms now.<sup><a href="#s8">8</a></sup><sup><a href="#s5">5</a></sup> The city also turns out more than 100 million frames a year, and CGTN puts the industry's output value at nearly 20 billion yuan (about $3.0 billion).<sup><a href="#s6">6</a></sup><sup><a href="#s7">7</a></sup></p>
+  </article>
+
+  <article class="card" data-k="qiaotou" data-region="cn" data-scope="national" style="--pin:var(--cn)">
+    <span class="hole" aria-hidden="true"></span>
+    <header><svg viewBox="0 0 64 64" style="color:var(--cn)" aria-hidden="true"><use href="#i-button"/></svg><div><div class="no">03 · China</div><h3>Qiaotou</h3><div class="where">Yongjia, Wenzhou, Zhejiang · buttons</div></div></header>
+    <div class="share"><span class="big">&gt;50%</span><span class="what">of the buttons on the Chinese market</span></div>
+    <p>Xinhua reported in 2025 that Qiaotou's 250-plus button firms make about 60 billion buttons a year, employ about 16,000 people and sell more than 4 billion yuan (about $600 million) worth.<sup><a href="#s10">10</a></sup> People's Daily says the town makes more than half the buttons sold in China.<sup><a href="#s9">9</a></sup> The often-repeated claim that it makes 60% of the <em>world's</em> buttons comes from a 2006 NPR report;<sup><a href="#s11">11</a></sup><sup><a href="#s12">12</a></sup> we found no recent source that confirms it.</p>
+    <h4>The accident</h4>
+    <p>The story told to NPR in 2006: about three decades earlier, three brothers walking down the street noticed discarded buttons in the gutter and decided to sell them.<sup><a href="#s11">11</a></sup> Xinhua dates the industry to the late 1970s.<sup><a href="#s10">10</a></sup> The town's button market opened in 1983 and is described as the earliest specialised rural market in China.<sup><a href="#s9">9</a></sup></p>
+  </article>
+
+  <article class="card" data-k="shengzhou" data-region="cn" data-scope="world" style="--pin:var(--cn)">
+    <span class="hole" aria-hidden="true"></span>
+    <header><svg viewBox="0 0 64 64" style="color:var(--cn)" aria-hidden="true"><use href="#i-tie"/></svg><div><div class="no">04 · China</div><h3>Shengzhou</h3><div class="where">Shaoxing, Zhejiang · neckties</div></div></header>
+    <div class="share"><span class="big">½–⅔</span><span class="what">of the world's ties, depending on the source and year</span></div>
+    <p>Shaoxing's government said in 2021 that Shengzhou makes 90% of China's ties and 66% of the world's.<sup><a href="#s13">13</a></sup> Forbes Česko, writing in 2026, put it at "almost every second tie".<sup><a href="#s14">14</a></sup></p>
+    <h4>The accident</h4>
+    <p>According to Forbes Česko, the trade was brought by a Shengzhou-born businessman who had made his money in Hong Kong and came home in 1979. With a local technician and two outdated looms bought from a Shanghai silk factory, the first tie company was founded in June 1984.<sup><a href="#s14">14</a></sup></p>
+    <h4>Since</h4>
+    <p>By 2007, the same account says, more than 1,100 manufacturers and suppliers were making over 300 million ties a year, and producers kept only about a tenth of a tie's shop price.<sup><a href="#s14">14</a></sup> In 2025 an e-commerce park opened on a site founded in 1992 that was once the national centre for ties and fabrics; its 49 firms now include apparel and kitchenware makers as well as tie businesses.<sup><a href="#s15b">16</a></sup></p>
+  </article>
+
+  <article class="card" data-k="fenshui" data-region="cn" data-scope="national" style="--pin:var(--cn)">
+    <span class="hole" aria-hidden="true"></span>
+    <header><svg viewBox="0 0 64 64" style="color:var(--cn)" aria-hidden="true"><use href="#i-pen"/></svg><div><div class="no">05 · China</div><h3>Fenshui</h3><div class="where">Tonglu, Hangzhou, Zhejiang · ballpoint pens</div></div></header>
+    <div class="share"><span class="big">35–40%</span><span class="what">of China's ballpoint pens</span></div>
+    <p>People's Daily Online reported in May 2026 that this town of nearly 900 pen makers and related firms turned out more than 8.5 billion pens in 2025, worth more than 8.2 billion yuan (about $1.2 billion).<sup><a href="#s15">15</a></sup> Its headline said four in ten of China's ballpoint pens; the body of the same article said roughly 35%.<sup><a href="#s15">15</a></sup></p>
+    <h4>The accident</h4>
+    <p>Wikipedia, citing a local business article, says the Hangzhou Ballpoint Pen Factory began making bamboo ballpoint pens in the township in 1974, after which it specialised in pens.<sup><a href="#s56">56</a></sup> We found no second source for that date. What the 2026 report does show is how specialised the cluster has become: one local supplier makes 2 billion ballpoint tips a month.<sup><a href="#s15">15</a></sup></p>
+  </article>
+
+  <article class="card" data-k="sialkot" data-region="sa" data-scope="world" style="--pin:var(--sa)">
+    <span class="hole" aria-hidden="true"></span>
+    <header><svg viewBox="0 0 64 64" style="color:var(--sa)" aria-hidden="true"><use href="#i-ball"/></svg><div><div class="no">06 · Pakistan</div><h3>Sialkot</h3><div class="where">Punjab · footballs</div></div></header>
+    <div class="share"><span class="big">60–70%</span><span class="what">of the world's hand-stitched footballs</span></div>
+    <p>The figure comes from the Lahore University of Management Sciences (LUMS) in 2026; Dawn put Pakistan's share of hand-stitched balls at 80–85% in 2014.<sup><a href="#s16">17</a></sup><sup><a href="#s17">18</a></sup> Its share of <em>all</em> footballs is far lower now. Dawn reported that Pakistan's share of the world football trade had fallen from an estimated 70–75% to 40%.<sup><a href="#s17">18</a></sup></p>
+    <h4>The accident</h4>
+    <p>LUMS traces the trade to the late colonial period, when the British military presence created local demand for sports equipment. Al Jazeera dates Sialkot's recorded sports-goods history to 1895, when it became known for tennis racquets.<sup><a href="#s16">17</a></sup><sup><a href="#s18">19</a></sup></p>
+    <h4>Since</h4>
+    <p>Sialkot made its first World Cup ball, Adidas's Tango, for 1982.<sup><a href="#s17">18</a></sup><sup><a href="#s18">19</a></sup> In the 1990s the industry was hit by a child-labour scandal: an International Labour Organization survey found 17% of its workforce was under age in 1997, the year of the Atlanta Agreement that began its clean-up.<sup><a href="#s18">19</a></sup><sup><a href="#s16">17</a></sup> Then the ball changed. Machine-made balls from China undercut hand-stitching in the early 2000s, and a skilled stitcher can make only five or six balls a day.<sup><a href="#s16">17</a></sup><sup><a href="#s19">20</a></sup> Sialkot's Forward Sports has made the official World Cup ball for four tournaments in a row, up to 2026's Trionda, but these are machine-bonded, not stitched; Forward Sports told The National in 2022 that it no longer makes a single hand-stitched ball.<sup><a href="#s19">20</a></sup> Hand-stitched balls have fallen from 80–90% of Sialkot's output to about 20% in five or six years.<sup><a href="#s16">17</a></sup></p>
+  </article>
+
+  <article class="card" data-k="sivakasi" data-region="sa" data-scope="national" style="--pin:var(--sa)">
+    <span class="hole" aria-hidden="true"></span>
+    <header><svg viewBox="0 0 64 64" style="color:var(--sa)" aria-hidden="true"><use href="#i-rocket"/></svg><div><div class="no">07 · India</div><h3>Sivakasi</h3><div class="where">Virudhunagar, Tamil Nadu · fireworks and matches</div></div></header>
+    <div class="share"><span class="big">≈90%</span><span class="what">of India's fireworks; about 70% of its safety matches</span></div>
+    <p>Sources put Sivakasi's share of India's fireworks at anywhere from "nearly" to "more than" 90%.<sup><a href="#s20">21</a></sup><sup><a href="#s21">22</a></sup><sup><a href="#s22">23</a></sup> Madras Musings adds about 70% of the country's safety matches and more than 60% of its colour offset printing, with close to 3,500 match units and about 450 printing presses.<sup><a href="#s20">21</a></sup></p>
+    <h4>The accident</h4>
+    <p>Two cousins, P. Ayya Nadar and A. Shanmuga Nadar, went to Calcutta as young men and spent about eight months learning to make matches. Accounts date the trip to 1922 or 1923, and their first match factory, set up with a German machine, to 1923.<sup><a href="#s20">21</a></sup><sup><a href="#s23">24</a></sup><sup><a href="#s21">22</a></sup> The district's hot, dry climate, with about 80 cm of rain a year, suits drying matches and gunpowder.<sup><a href="#s20">21</a></sup><sup><a href="#s22">23</a></sup> Fireworks followed. Sources disagree on when: Wikipedia dates the cousins' first fireworks firm to 1925, while Madras Musings says they went back to Calcutta in 1930 to learn the trade.<sup><a href="#s23">24</a></sup><sup><a href="#s20">21</a></sup></p>
+    <h4>Since</h4>
+    <p>The town is often called "Mini Japan" or "Little Japan" for its industriousness. It is claimed that Jawaharlal Nehru coined the name, but we found no first-hand record of it.<sup><a href="#s20">21</a></sup><sup><a href="#s22">23</a></sup></p>
+  </article>
+
+  <article class="card" data-k="tsubame" data-region="jp" data-scope="national" style="--pin:var(--jp)">
+    <span class="hole" aria-hidden="true"></span>
+    <header><svg viewBox="0 0 64 64" style="color:var(--jp)" aria-hidden="true"><use href="#i-cutlery"/></svg><div><div class="no">08 · Japan</div><h3>Tsubame–Sanjo</h3><div class="where">Niigata · metal tableware and tools</div></div></header>
+    <div class="share"><span class="big">&gt;90%</span><span class="what">of Japan's metal tableware is made in Tsubame</span></div>
+    <p>Tsubame has about 80,000 people. Nippon.com credits it with more than 90% of Japan's metal tableware.<sup><a href="#s24">25</a></sup> Its neighbour Sanjo is one of Japan's main kitchen-knife centres.<sup><a href="#s28">29</a></sup></p>
+    <h4>The accident</h4>
+    <p>From around 1650, according to Japan's tourism agency, Sanjo's blacksmiths faced rising demand for huge quantities of nails to rebuild homes and shops destroyed by fires and other disasters. Sickles, scissors and carpentry tools followed.<sup><a href="#s25">26</a></sup> Japan's national tourism organisation says nails from the area are kept at the Ise Grand Shrine.<sup><a href="#s26">27</a></sup> Tsubame added nails, tobacco pipes and hammered copperware from the middle of the Edo period.<sup><a href="#s24">25</a></sup></p>
+    <h4>Since</h4>
+    <p>The skills switched to Western cutlery and then to precision finishing. A Tsubame polishing firm, Kobayashi Kengyō, buffed the steel backs of Apple's first iPod in 2001, and the cutlery made for the Nobel Foundation's 90th-anniversary dinner in 1991 came from the town.<sup><a href="#s24">25</a></sup></p>
+  </article>
+
+  <article class="card" data-k="seki" data-region="jp" data-scope="national" style="--pin:var(--jp)">
+    <span class="hole" aria-hidden="true"></span>
+    <header><svg viewBox="0 0 64 64" style="color:var(--jp)" aria-hidden="true"><use href="#i-knife"/></svg><div><div class="no">09 · Japan</div><h3>Seki</h3><div class="where">Gifu · kitchen knives</div></div></header>
+    <div class="share"><span class="big">≈50%</span><span class="what">of Japan's kitchen knife production</span></div>
+    <p>The Japanese government's English-language magazine credits Seki with about half of the country's kitchen-knife production. Nippon.com counts about 300 businesses in the trade and says the city accounts for about half of Japan's cutlery exports.<sup><a href="#s28">29</a></sup><sup><a href="#s27">28</a></sup> The two figures measure different things.</p>
+    <h4>The accident</h4>
+    <p>About 800 years ago, during the Kamakura period, a swordsmith from Yamato Province settled in Seki. The place had what a smith needed: clear water from the Nagara and Tsubo rivers for quenching hot steel, pine forests for fuel and red clay for coating blades before hardening.<sup><a href="#s27">28</a></sup></p>
+    <h4>Since</h4>
+    <p>When the Meiji government banned the wearing of swords, Seki's smiths turned to household goods, including kitchen knives and Western cutlery, and to exports.<sup><a href="#s27">28</a></sup><sup><a href="#s28">29</a></sup> The city now promotes itself as one of the world's three great cutlery centres, alongside Solingen and Sheffield.<sup><a href="#s27">28</a></sup></p>
+  </article>
+
+  <article class="card" data-k="sabae" data-region="jp" data-scope="national" style="--pin:var(--jp)">
+    <span class="hole" aria-hidden="true"></span>
+    <header><svg viewBox="0 0 64 64" style="color:var(--jp)" aria-hidden="true"><use href="#i-frame"/></svg><div><div class="no">10 · Japan</div><h3>Sabae</h3><div class="where">Fukui · spectacle frames</div></div></header>
+    <div class="share"><span class="big">90–96%</span><span class="what">of the spectacle frames made in Japan</span></div>
+    <p>The city's own figure is about 90%. Nippon.com gave 96% in 2012.<sup><a href="#s30">31</a></sup><sup><a href="#s29">30</a></sup><sup><a href="#s32">33</a></sup></p>
+    <h4>The accident</h4>
+    <p>In 1905 Masunaga Gozaemon brought frame-makers from Osaka to teach local farmers, who were snowbound and out of work every winter. Strictly, the first workshop was in Asouzu, a village that is now part of neighbouring Fukui city.<sup><a href="#s31">32</a></sup><sup><a href="#s29">30</a></sup><sup><a href="#s32">33</a></sup></p>
+    <h4>Since</h4>
+    <p>Local makers developed the world's first titanium frames in 1981.<sup><a href="#s31">32</a></sup> Shipments from Fukui peaked in 1992 at more than ¥110 billion (about $680 million). Cheap frames from China followed, and Nippon.com reported in 2012 that about 40% of Sabae's eyewear companies had gone out of business.<sup><a href="#s32">33</a></sup><sup><a href="#s29">30</a></sup></p>
+  </article>
+
+  <article class="card" data-k="imabari" data-region="jp" data-scope="national" style="--pin:var(--jp)">
+    <span class="hole" aria-hidden="true"></span>
+    <header><svg viewBox="0 0 64 64" style="color:var(--jp)" aria-hidden="true"><use href="#i-towel"/></svg><div><div class="no">11 · Japan</div><h3>Imabari</h3><div class="where">Ehime · towels</div></div></header>
+    <div class="share"><span class="big">&gt;50%</span><span class="what">of the Japanese-made towels sold in Japan</span></div>
+    <p>About 200 factories produce around 11,000 tonnes of towels a year.<sup><a href="#s33">34</a></sup><sup><a href="#s35">36</a></sup></p>
+    <h4>The accident</h4>
+    <p>Imabari was already a cotton-weaving district when towel production began in 1894. The towel maker Ikeuchi says it started with Abe Heisuke and four looms.<sup><a href="#s35">36</a></sup><sup><a href="#s34">35</a></sup> What kept the trade there is water. Local towels are made with yarn that is bleached and dyed before weaving, which needs large amounts of water, and the groundwater from the Soja River is unusually soft, with little calcium or magnesium.<sup><a href="#s33">34</a></sup><sup><a href="#s36">37</a></sup></p>
+    <h4>Since</h4>
+    <p>Output peaked at 50,456 tonnes in 1991 and fell for 18 years in a row to 9,381 tonnes in 2009, according to Ikeuchi.<sup><a href="#s34">35</a></sup> The number of makers dropped from about 500 in the 1970s to about 100.<sup><a href="#s33">34</a></sup> A rescue began in 2006 with the Imabari Towel brand project; the designer Kashiwa Sato created its logo.<sup><a href="#s33">34</a></sup><sup><a href="#s36">37</a></sup><sup><a href="#s34">35</a></sup></p>
+  </article>
+
+  <article class="card" data-k="pforzheim" data-region="eu" data-scope="national" style="--pin:var(--eu)">
+    <span class="hole" aria-hidden="true"></span>
+    <header><svg viewBox="0 0 64 64" style="color:var(--eu)" aria-hidden="true"><use href="#i-ring"/></svg><div><div class="no">12 · Germany</div><h3>Pforzheim</h3><div class="where">Baden-Württemberg · jewellery and watches</div></div></header>
+    <div class="share"><span class="big">70–75%</span><span class="what">of German jewellery, by the region's own trade marketing</span></div>
+    <p>The same industry website gives two versions: about 75% of German jewellery produced in the city, and about 70% of the industry's turnover.<sup><a href="#s37">38</a></sup></p>
+    <h4>The accident</h4>
+    <p>In 1767 Margrave Karl Friedrich of Baden let a Frenchman, Jean-François Autran, set up a pocket-watch factory in the town's orphanage, and it soon added jewellery and steel goods. A school for goldsmiths and watchmakers followed in 1768.<sup><a href="#s37">38</a></sup><sup><a href="#s38">39</a></sup><sup><a href="#s39">40</a></sup> One account says the original watch factory struggled and closed in 1821, but the jewellery trade it seeded did not.<sup><a href="#s38">39</a></sup></p>
+    <h4>Since</h4>
+    <p>By 1913 Pforzheim had 75,000 residents and 37,500 jobs in jewellery and watchmaking.<sup><a href="#s37">38</a></sup> On 23 February 1945 an air raid destroyed the town centre; the city says almost 20,000 people died within 22 minutes.<sup><a href="#s39">40</a></sup> It still calls itself the Goldstadt, the "Golden City", and marked 250 years of the trade in 2017.<sup><a href="#s39">40</a></sup></p>
+  </article>
+
+  <article class="card" data-k="cremona" data-region="eu" data-scope="none" style="--pin:var(--eu)">
+    <span class="hole" aria-hidden="true"></span>
+    <header><svg viewBox="0 0 64 64" style="color:var(--eu)" aria-hidden="true"><use href="#i-violin"/></svg><div><div class="no">13 · Italy</div><h3>Cremona</h3><div class="where">Lombardy · violins</div></div></header>
+    <div class="share"><span class="big">3–6</span><span class="what">instruments a year from each maker; no volume share to give</span></div>
+    <p>Cremona is the exception here. It does not make a large share of the world's violins. It is a one-thing town in reputation, not volume. UNESCO added its traditional violin craftsmanship to its intangible heritage list in 2012, noting that each maker builds three to six instruments a year without semi-industrial materials.<sup><a href="#s40">41</a></sup> Italy chose it over Neapolitan pizza as its nomination that year.<sup><a href="#s42">43</a></sup></p>
+    <h4>The accident</h4>
+    <p>The tradition began with the Amati family and was refined by Stradivari, the Guarneri and the Bergonzi.<sup><a href="#s41">42</a></sup> Its modern revival rests on the violin-making school founded in the city on 12 September 1938.<sup><a href="#s41">42</a></sup></p>
+    <h4>Since</h4>
+    <p>A violin is assembled by hand from more than 70 pieces of wood. Makers train at the school and then apprentice in local workshops. One of the two makers' associations, the Associazione Liutaria Italiana, represents more than 140 craftsmen.<sup><a href="#s41">42</a></sup><sup><a href="#s40">41</a></sup></p>
+  </article>
+
+  <article class="card" data-k="kazanlak" data-region="eu" data-scope="world" style="--pin:var(--eu)">
+    <span class="hole" aria-hidden="true"></span>
+    <header><svg viewBox="0 0 64 64" style="color:var(--eu)" aria-hidden="true"><use href="#i-rose"/></svg><div><div class="no">14 · Bulgaria</div><h3>Kazanlak <span class="flag">disputed</span></h3><div class="where">Rose Valley, Stara Zagora · rose oil</div></div></header>
+    <div class="share"><span class="big">≈½?</span><span class="what">of the world's rose oil, a claim contested by Turkey's Isparta</span></div>
+    <p>Wikipedia says the Rose Valley, centred on Kazanlak, makes close to half of the world's rose oil, about 1.7 tonnes.<sup><a href="#s43">44</a></sup> Turkey's Isparta province says it makes about 65%, according to Daily Sabah in 2026.<sup><a href="#s45">46</a></sup> Both cannot be right. The safe statement is that Bulgaria and Turkey are the two largest producers.<sup><a href="#s46">47</a></sup></p>
+    <h4>The accident</h4>
+    <p>Rose growing on what is now Bulgarian land is documented from the early 18th century. Exports to Edirne, Paris, Vienna and London followed in the 19th.<sup><a href="#s44">45</a></sup> The Kazanlak rose institute's estimate is that a kilo of oil takes about a tonne of petals, and three to four tonnes in a bad year; a 2015 report put it at 3,500 kg.<sup><a href="#s44">45</a></sup><sup><a href="#s46">47</a></sup></p>
+    <h4>Since</h4>
+    <p>Picking starts at the end of May, about 95% of Bulgarian rose oil is exported, and Bulgarian National Radio gave its price as €5,000–6,000 a kilo (about $5,400–6,500).<sup><a href="#s44">45</a></sup> The EU registered Bulgarian rose oil as a protected geographical indication in 2014.<sup><a href="#s43">44</a></sup></p>
+  </article>
+
+  <article class="card" data-k="dalton" data-region="us" data-scope="national" style="--pin:var(--us)">
+    <span class="hole" aria-hidden="true"></span>
+    <header><svg viewBox="0 0 64 64" style="color:var(--us)" aria-hidden="true"><use href="#i-carpet"/></svg><div><div class="no">15 · United States</div><h3>Dalton</h3><div class="where">Georgia · tufted carpet</div></div></header>
+    <div class="share"><span class="big">&gt;80%</span><span class="what">of the tufted carpet made in the US comes from within 100 miles of Dalton</span></div>
+    <p>That is the New Georgia Encyclopedia's figure. The economic historian Randall Patton put it at about 85% of the carpet sold in the US, made within 65 miles, in 2006.<sup><a href="#s47">48</a></sup><sup><a href="#s49">50</a></sup> The city calls itself the carpet capital of the world.</p>
+    <h4>The accident</h4>
+    <p>In 1895 Catherine Evans, aged 15, saw an old hand-tufted bedspread and copied it, reviving a colonial technique.<sup><a href="#s47">48</a></sup><sup><a href="#s49">50</a></sup> Her bedspreads became a cottage industry and then a machine one. Around 1950, tufting machines wide enough to make room-sized carpet arrived, and Du Pont's bulked continuous filament nylon followed in 1957.<sup><a href="#s48">49</a></sup><sup><a href="#s49">50</a></sup></p>
+    <h4>Since</h4>
+    <p>Tufted carpet made up 90% of American carpet by volume by 1970.<sup><a href="#s48">49</a></sup> Around 2000, four companies controlled more than 80% of the US carpet market, all based in Georgia and three in the Dalton area.<sup><a href="#s48">49</a></sup></p>
+  </article>
+
+  <article class="card" data-k="elkhart" data-region="us" data-scope="world" style="--pin:var(--us)">
+    <span class="hole" aria-hidden="true"></span>
+    <header><svg viewBox="0 0 64 64" style="color:var(--us)" aria-hidden="true"><use href="#i-rv"/></svg><div><div class="no">16 · United States</div><h3>Elkhart</h3><div class="where">Indiana · recreational vehicles</div></div></header>
+    <div class="share"><span class="big">≈80%</span><span class="what">of the world's RVs are built in this corner of northern Indiana, according to regional business press</span></div>
+    <p>Inside Indiana Business and IndustryWeek both give the 80% figure for global production in the region. The RV Industry Association calls Elkhart "the RV capital of the world".<sup><a href="#s50">51</a></sup><sup><a href="#s51">52</a></sup><sup><a href="#s52">53</a></sup> The figure is widely repeated, but we found no published method for it.</p>
+    <h4>The accident</h4>
+    <p>Three local men, Milo Miller, Wilbur Schult and Harold Platt, took to building trailers in the mid-1930s.<sup><a href="#s50">51</a></sup><sup><a href="#s51">52</a></sup> By 1948 the national press was calling Elkhart the "Trailer Capital of the World", with about 100 companies building trailers in and around Elkhart County.<sup><a href="#s50">51</a></sup></p>
+  </article>
+
+  </div>
+</section>
+
+<section class="prose" aria-labelledby="h-left">
+  <h2 id="h-left">What we left out</h2>
+  <p>The idea for this atlas came with leads we could not confirm, and they are not used above. We found no source for a 1661 starting date for Tsubame–Sanjo's metalwork, nor for the claim that violin makers seek out its files. We also found no reliable report of a 2026 drop in Sialkot's daily ball output tied to a lost Bundesliga contract. Wikipedia credits Qiaotou with 80% of the world's zips; no other source we found repeats it.</p>
+</section>
+
+<section class="sources prose" id="sources" aria-labelledby="h-sources">
+  <h2 id="h-sources">Sources</h2>
+  <ol>
+    <li id="s1">"E China's Datang Subdistrict of Zhuji, largest hosiery production base in world", 26 May 2023. <span class="pub">People's Daily Online / Xinhua</span> <a href="https://en.people.cn/n3/2023/0526/c90000-20024234.html">en.people.cn</a></li>
+    <li id="s2">"Datang secures place as world's top socks hub", 2023. <span class="pub">Global Sources</span> <a href="https://www.globalsources.com/knowledge/datang-secures-place-as-world-s-top-socks-hub/">globalsources.com</a></li>
+    <li id="s3">"Across China: Sock capital on the front foot", 23 November 2017. <span class="pub">Xinhua</span> <a href="https://www.xinhuanet.com/english/2017-11/23/c_136774699.htm">xinhuanet.com</a></li>
+    <li id="s4">"Datang, Zhuji". <span class="pub">Wikipedia</span> <a href="https://en.wikipedia.org/wiki/Datang,_Zhuji">en.wikipedia.org</a></li>
+    <li id="s5">"China's Danyang tops global spectacle lens manufacturing", 13 July 2023. <span class="pub">People's Daily Online</span> <a href="https://en.people.cn/n3/2023/0713/c98649-20043881.html">en.people.cn</a></li>
+    <li id="s6">"City of Glasses plays crucial role in global eyewear market", 16 March 2022. <span class="pub">China Daily / Invest in China</span> <a href="https://investinchina.chinadaily.com.cn/s/202203/16/WS6231abc0498e6a12c1225a79/city-of-glasses-plays-crucial-role-in-global-eyewear-market.html">investinchina.chinadaily.com.cn</a></li>
+    <li id="s7">"Through the lens: How China's eyewear capital smartly reinvents itself", 6 June 2025. <span class="pub">CGTN</span> <a href="https://news.cgtn.com/news/2025-06-06/Through-the-lens-How-China-s-eyewear-capital-smartly-reinvents-itself-1DZl6TqJjTa/share_amp.html">news.cgtn.com</a></li>
+    <li id="s8">"City of glasses helps bring the world into focus", c. 2014. <span class="pub">Shanghai Daily</span> <a href="https://archive.shine.cn/supplement/City-of-glasses-helps-bring-the-world-into-focus/shdaily.shtml">archive.shine.cn</a></li>
+    <li id="s9">"Small township in east China makes big success in button industry", 7 June 2023. <span class="pub">People's Daily Online</span> <a href="https://en.people.cn/n3/2023/0607/c90000-20028630.html">en.people.cn</a></li>
+    <li id="s10">"Button industry thrives in Qiaotou Town of E China's Zhejiang", 28 March 2025. <span class="pub">Xinhua via english.gov.cn</span> <a href="https://english.www.gov.cn/news/202503/28/content_WS67e65317c6d0868f4e8f147f.html">english.www.gov.cn</a></li>
+    <li id="s11">"Chinese Button Town Struggles with Success", Louisa Lim, 22 August 2006. <span class="pub">NPR, Morning Edition</span> <a href="https://www.npr.org/transcripts/5686805">npr.org</a></li>
+    <li id="s12">"Qiaotou, Yongjia County". <span class="pub">Wikipedia</span> <a href="https://en.wikipedia.org/wiki/Qiaotou,_Yongjia_County">en.wikipedia.org</a></li>
+    <li id="s13">"Investment focus: Shengzhou", 17 March 2021. <span class="pub">Shaoxing government via China Daily regional</span> <a href="https://regional.chinadaily.com.cn/ezhejiang/shaoxing/2021-03/17/c_464634.htm">regional.chinadaily.com.cn</a></li>
+    <li id="s14">"Příběh Šen-čou: tohle čínské město šije kravaty pro miliardáře i celý svět", Filip Vokoun, 22 August 2026. <span class="pub">Forbes Česko</span> <a href="https://forbes.cz/pribeh-sen-cou-tohle-cinske-mesto-sije-kravaty-pro-miliardare-i-cely-svet/">forbes.cz</a></li>
+    <li id="s15">"Four in every 10 ballpoint pens in China come from one town in Zhejiang", 19 May 2026. <span class="pub">People's Daily Online via eHangzhou</span> <a href="https://www.ehangzhou.gov.cn/2026-05/19/c_297684.htm">ehangzhou.gov.cn</a></li>
+    <li id="s15b">E-commerce park opens in Shengzhou, 12 November 2025. <span class="pub">China Daily regional / eZhejiang</span> <a href="https://regional.chinadaily.com.cn/ezhejiang/2025-11/12/c_1140187.htm">regional.chinadaily.com.cn</a></li>
+    <li id="s16">"Stitching the World's Game: Inside Sialkot's Football Industry", 24 July 2026. <span class="pub">LUMS Centre for Entrepreneurship</span> <a href="https://lce.lums.edu.pk/stitching-the-worlds-game-inside-sialkots-football-industry/">lce.lums.edu.pk</a></li>
+    <li id="s17">"Regaining global leadership", Nasir Jamal, 3 February 2014. <span class="pub">Dawn</span> <a href="https://www.dawn.com/news/1084585">dawn.com</a></li>
+    <li id="s18">"The World Cup ball", Faras Ghani, 2014. <span class="pub">Al Jazeera</span> <a href="https://interactive.aljazeera.com/aje/2014/WCball/index.html">interactive.aljazeera.com</a></li>
+    <li id="s19">"How Pakistan plays a prominent role at the Fifa World Cup", Tariq Ullah, 9 December 2022. <span class="pub">The National</span> <a href="https://www.thenationalnews.com/weekend/2022/12/09/how-pakistan-plays-a-prominent-role-at-the-fifa-world-cup">thenationalnews.com</a></li>
+    <li id="s20">"Ayya and Shanmugam who steered Sivakasi into becoming a mini-Japan", A. Raman, May 2025. <span class="pub">Madras Musings</span> <a href="https://madrasmusings.com/vol-35-no-2/ayya-and-shanmugam-who-steered-sivakasi-into-becoming-a-mini-japan/">madrasmusings.com</a></li>
+    <li id="s21">"Matchmaking in Colonial India", Nikhil Joseph Dharan, 4 April 2024. <span class="pub">Science History Institute, Distillations</span> <a href="https://www.sciencehistory.org/stories/magazine/matchmaking-in-colonial-india/">sciencehistory.org</a></li>
+    <li id="s22">"Sivakasi and Diwali: Tracing the Tamil Nadu town's history of becoming India's firecrackers hub", Akanksha Saxena, 3 November 2021. <span class="pub">The Logical Indian</span> <a href="https://www.thelogicalindian.com/history/sivakasi-firecrackers-diwali-31679">thelogicalindian.com</a></li>
+    <li id="s23">"Ayya Nadar". <span class="pub">Wikipedia</span> <a href="https://en.wikipedia.org/wiki/Ayya_Nadar">en.wikipedia.org</a></li>
+    <li id="s24">Tōjirō and the Tsubame metal industry, 16 November 2017. <span class="pub">Nippon.com</span> <a href="https://www.nippon.com/en/articles/-/12739">nippon.com</a></li>
+    <li id="s25">Sanjō blacksmithing, multilingual commentary database. <span class="pub">Japan Tourism Agency (MLIT)</span> <a href="https://www.mlit.go.jp/tagengo-db/common/001782047.pdf">mlit.go.jp (PDF)</a></li>
+    <li id="s26">Tsubame-Sanjo. <span class="pub">Japan National Tourism Organization</span> <a href="https://www.japan.travel/en/spot/2063/">japan.travel</a></li>
+    <li id="s27">"Seki: Gifu's Traditional Center of Swordsmiths", 10 February 2023. <span class="pub">Nippon.com</span> <a href="https://www.nippon.com/en/articles/-/17032">nippon.com</a></li>
+    <li id="s28">Japanese kitchen knives, November 2016. <span class="pub">Highlighting Japan, Government of Japan</span> <a href="https://gov-online.go.jp/eng/publicity/book/hlj/html/201611/201611_08_en.html">gov-online.go.jp</a></li>
+    <li id="s29">Sabae eyewear, 2012. <span class="pub">Nippon.com</span> <a href="https://www.nippon.com/en/articles/-/12356">nippon.com</a></li>
+    <li id="s30">"A Pinnacle of Technology". <span class="pub">Sabae City</span> <a href="https://www.city.sabae.fukui.jp/technology/en/index.html">city.sabae.fukui.jp</a></li>
+    <li id="s31">About the Megane production centre, Fukui and Sabae. <span class="pub">Sabae Megane Messe / Fukui Optical Industry Association</span> <a href="https://www.megane.gr.jp/megane-messe/en/locality">megane.gr.jp</a></li>
+    <li id="s32">"Adjusting to stay in the frame game", 7 November 2013. <span class="pub">The Japan Times</span> <a href="https://japantimes.co.jp/news/2013/11/07/national/adjusting-to-stay-in-the-frame-game">japantimes.co.jp</a></li>
+    <li id="s33">Imabari towels, September 2020. <span class="pub">Highlighting Japan, Government of Japan</span> <a href="https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202009/202009_06_en.html">gov-online.go.jp</a></li>
+    <li id="s34">"Imabari towel history". <span class="pub">Ikeuchi Organic (a towel maker)</span> <a href="https://www.ikeuchi.org/en/about-us/craftsperson/imabari_towel_history/">ikeuchi.org</a></li>
+    <li id="s35">"Imabari", E-Magazine, March 2024. <span class="pub">Japan Creative Centre, Embassy of Japan in Singapore</span> <a href="https://www.sg.emb-japan.go.jp/JCC/E-Magazine-Mar-2024-Imabari.html">sg.emb-japan.go.jp</a></li>
+    <li id="s36">About Imabari Towel. <span class="pub">Imabari Towel Japan (brand site)</span> <a href="https://www.imabaritowel.jp/en">imabaritowel.jp</a></li>
+    <li id="s37">"Pforzheim". <span class="pub">Watches &amp; Jewellery Germany (regional industry site)</span> <a href="https://watches-jewellery-germany.com/en/region/pforzheim/">watches-jewellery-germany.com</a></li>
+    <li id="s38">"The golden age and rebirth of Pforzheim watchmaking", Eric Mulder. <span class="pub">Coronet</span> <a href="https://www.coronet.org/new-1minute-reads/the-golden-age-and-rebirth-of-pforzheim-watchmaking">coronet.org</a></li>
+    <li id="s39">"Discovering Pforzheim". <span class="pub">City of Pforzheim tourism (PDF)</span> <a href="https://pfenz-test.digiportal.de/_Resources/Persistent/a/4/7/e/a47e80dc433a77746566234a3d4081bed47861ff/Pforzheim_entdecken_eng.pdf">pforzheim tourism PDF</a></li>
+    <li id="s40">"Traditional violin craftsmanship in Cremona", inscribed 2012. <span class="pub">UNESCO Intangible Cultural Heritage</span> <a href="https://ich.unesco.org/en/RL/traditional-violin-craftsmanship-in-cremona-00719">ich.unesco.org</a></li>
+    <li id="s41">"Traditional violin craftsmanship in Cremona". <span class="pub">Wikipedia</span> <a href="https://en.wikipedia.org/wiki/Traditional_violin_craftsmanship_in_Cremona">en.wikipedia.org</a></li>
+    <li id="s42">"Cremonese violin making recognised by UNESCO", 2012. <span class="pub">The Strad</span> <a href="https://thestrad.com/cremonese-violin-making-recognised-by-unesco/1711.article">thestrad.com</a></li>
+    <li id="s43">"Rose Valley, Bulgaria". <span class="pub">Wikipedia</span> <a href="https://en.wikipedia.org/wiki/Rose_Valley,_Bulgaria">en.wikipedia.org</a></li>
+    <li id="s44">"Bulgarian rose oil keeps its top place on world market", c. 2024. <span class="pub">Bulgarian National Radio</span> <a href="https://bnr.bg/en/post/100837137/bulgarian-rose-oil-keeps-its-top-place-on-world-market">bnr.bg</a></li>
+    <li id="s45">"Rose harvest begins in Türkiye's world-famous Isparta fields", 21 May 2026. <span class="pub">Daily Sabah</span> <a href="https://www.dailysabah.com/turkiye/rose-harvest-begins-in-turkiyes-world-famous-isparta-fields/news">dailysabah.com</a></li>
+    <li id="s46">Bulgaria's rose harvest, 14 June 2015. <span class="pub">Taipei Times</span> <a href="https://www.taipeitimes.com/News/biz/archives/2015/06/14/2003620630">taipeitimes.com</a></li>
+    <li id="s47">"Dalton", Thomas M. Deaton. <span class="pub">New Georgia Encyclopedia</span> <a href="https://www.georgiaencyclopedia.org/articles/counties-cities-neighborhoods/dalton/">georgiaencyclopedia.org</a></li>
+    <li id="s48">"Carpet Industry", Randall L. Patton. <span class="pub">New Georgia Encyclopedia</span> <a href="https://georgiaencyclopedia.org/articles/business-economy/carpet-industry">georgiaencyclopedia.org</a></li>
+    <li id="s49">"A History of the U.S. Carpet Industry", Randall L. Patton, 2006. <span class="pub">EH.Net Encyclopedia</span> <a href="https://eh.net/encyclopedia/a-history-of-the-u-s-carpet-industry/">eh.net</a></li>
+    <li id="s50">"How Elkhart became the RV capital of the world", 1 June 2016. <span class="pub">Inside Indiana Business</span> <a href="https://www.insideindianabusiness.com/articles/thursday-how-elkhart-became-the-rv-capital-of-the-world">insideindianabusiness.com</a></li>
+    <li id="s51">"How did 80% of the global RV production end up in Northeast Indiana?", 11 December 2017. <span class="pub">IndustryWeek</span> <a href="https://www.industryweek.com/leadership/why-are-hoosiers-so-good-manufacturing-rvs">industryweek.com</a></li>
+    <li id="s52">"What my first trip to Elkhart taught me", John-Vincent Nichols, 24 January 2019. <span class="pub">RV Industry Association</span> <a href="https://www.rvia.org/news-insights/what-my-first-trip-elkhart-taught-me">rvia.org</a></li>
+    <li id="s53">Euro foreign exchange reference rates (ECB), 10 December 2026. <span class="pub">European Central Bank, published by Banca d'Italia</span> <a href="https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261210">bancaditalia.it</a>; ECB table: <a href="https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf">ecb.europa.eu</a></li>
+    <li id="s54">Map data: Natural Earth (public domain), via the world-atlas package. <span class="pub">Natural Earth / jsDelivr</span> <a href="https://www.naturalearthdata.com/">naturalearthdata.com</a></li>
+    <li id="s56">"Fenshui Township, Tonglu". <span class="pub">Wikipedia</span> <a href="https://en.wikipedia.org/wiki/Fenshui_Township,_Tonglu">en.wikipedia.org</a></li>
+  </ol>
+</section>
+</main>
+
+<footer class="wrap">
+  <div>Published 13 December 2026 in <a href="/daily/">Daily</a> by Nick Carbone · Researched and designed with Claude</div>
+  <div><a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20The%20One-Thing%20Towns&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-13-the-one-thing-towns%2F">Spot an error? Suggest a correction</a></div>
+  <div><a href="/daily/">← Back to Daily</a></div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3-array@3.2.4/dist/d3-array.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3-geo@3.1.1/dist/d3-geo.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+(function(){
+  var TOWNS=[
+    {k:'datang',n:1,name:'Datang',r:'cn',lat:29.693,lon:120.167},
+    {k:'danyang',n:2,name:'Danyang',r:'cn',lat:32.00,lon:119.58},
+    {k:'qiaotou',n:3,name:'Qiaotou',r:'cn',lat:28.24,lon:120.53},
+    {k:'shengzhou',n:4,name:'Shengzhou',r:'cn',lat:29.59,lon:120.82},
+    {k:'fenshui',n:5,name:'Fenshui',r:'cn',lat:29.93,lon:119.43},
+    {k:'sialkot',n:6,name:'Sialkot',r:'sa',lat:32.49,lon:74.53},
+    {k:'sivakasi',n:7,name:'Sivakasi',r:'sa',lat:9.45,lon:77.80},
+    {k:'tsubame',n:8,name:'Tsubame–Sanjo',r:'jp',lat:37.65,lon:138.92},
+    {k:'seki',n:9,name:'Seki',r:'jp',lat:35.50,lon:136.92},
+    {k:'sabae',n:10,name:'Sabae',r:'jp',lat:35.96,lon:136.18},
+    {k:'imabari',n:11,name:'Imabari',r:'jp',lat:34.07,lon:133.00},
+    {k:'pforzheim',n:12,name:'Pforzheim',r:'eu',lat:48.89,lon:8.70},
+    {k:'cremona',n:13,name:'Cremona',r:'eu',lat:45.13,lon:10.02},
+    {k:'kazanlak',n:14,name:'Kazanlak',r:'eu',lat:42.62,lon:25.40},
+    {k:'dalton',n:15,name:'Dalton',r:'us',lat:34.77,lon:-84.97},
+    {k:'elkhart',n:16,name:'Elkhart',r:'us',lat:41.68,lon:-85.98}
+  ];
+  var COL={cn:'#6e2350',sa:'#a3470a',jp:'#1d6863',eu:'#36468a',us:'#56661a'};
+  var state={region:'all',scope:'all'};
+  var scopeOf={};
+  document.querySelectorAll('.card').forEach(function(c){scopeOf[c.dataset.k]=c.dataset.scope;});
+  function visible(t){
+    return (state.region==='all'||t.r===state.region)&&(state.scope==='all'||scopeOf[t.k]===state.scope);
+  }
+  function apply(){
+    var n=0;
+    TOWNS.forEach(function(t){
+      var v=visible(t); if(v)n++;
+      document.querySelectorAll('[data-k="'+t.k+'"]').forEach(function(el){
+        if(el.classList.contains('card')){el.hidden=!v;}
+        else{el.classList.toggle('dim',!v);}
+      });
+      document.querySelectorAll('.mk[data-m="'+t.k+'"]').forEach(function(el){el.classList.toggle('dim',!v);});
+    });
+    document.getElementById('count').textContent=n+(n===1?' town':' towns');
+  }
+  function bind(id,key){
+    var g=document.getElementById(id);
+    g.addEventListener('click',function(e){
+      var b=e.target.closest('button'); if(!b)return;
+      g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      state[key]=b.dataset[key]; apply();
+    });
+  }
+  bind('f-region','region'); bind('f-scope','scope');
+
+  if(!window.d3||!window.topojson)return;
+  var NS='http://www.w3.org/2000/svg';
+  function el(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);return e;}
+  function draw(svgId,proj,land,towns,r){
+    var svg=document.getElementById(svgId), path=d3.geoPath(proj);
+    svg.appendChild(el('path',{d:path(land),class:'land'}));
+    towns.forEach(function(t){
+      var p=proj([t.lon,t.lat]); if(!p)return;
+      var g=el('g',{class:'mk','data-m':t.k,transform:'translate('+p[0].toFixed(1)+','+p[1].toFixed(1)+')'});
+      var ttl=el('title',{}); ttl.textContent=t.n+'. '+t.name; g.appendChild(ttl);
+      g.appendChild(el('circle',{r:r,fill:COL[t.r],stroke:'#fffdf7','stroke-width':1.5}));
+      var tx=el('text',{}); tx.textContent=t.n; g.appendChild(tx);
+      svg.appendChild(g);
+    });
+  }
+  fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json').then(function(r){return r.json();}).then(function(topo){
+    var land=topojson.feature(topo,topo.objects.land);
+    var world=d3.geoNaturalEarth1().fitExtent([[6,6],[954,494]],{type:'Sphere'});
+    var wl=topojson.feature(topo,topo.objects.land);
+    draw('map-world',world,wl,TOWNS,12);
+    function box(w,s,e,n){return {type:'Feature',geometry:{type:'Polygon',coordinates:[[[w,s],[w,n],[e,n],[e,s],[w,s]]]}};}
+    var cn=d3.geoMercator().fitExtent([[10,10],[470,350]],box(117.6,27.6,122.4,32.8));
+    draw('map-china',cn,land,TOWNS.filter(function(t){return t.r==='cn';}),11);
+    var jp=d3.geoMercator().fitExtent([[10,10],[470,350]],box(131.6,32.8,140.4,38.6));
+    draw('map-japan',jp,land,TOWNS.filter(function(t){return t.r==='jp';}),11);
+    ['map-china','map-japan'].forEach(function(id){
+      var s=document.getElementById(id);
+      s.insertBefore(el('rect',{x:0,y:0,width:480,height:360,fill:'#d4e0dc'}),s.firstChild);
+    });
+    apply();
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>

@@ -24,15 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The One-Thing Towns (filterable atlas)
-Towns that make a huge share of the world's supply of one object, and the accident that put it there.
-Datang, China: estimates range from about a third of world sock output to a bit more.
-Danyang, China: widely described as the world's largest maker of spectacle lenses, with an industry going back to the 1960s.
-Qiaotou, China: makes more than half of the buttons sold in China.
-Sialkot, Pakistan: roughly 60–70% of hand-stitched footballs. When one Bundesliga contract wasn't renewed in June 2026, daily output reportedly fell from 18,000 balls to 14,000.
-Tsubame-Sanjo, Japan: has worked metal since billhook-making skills arrived in 1661. Violin makers around the world now seek out its files.
-Still to check: Seki (knives), Pforzheim (jewellery) and Cremona (violins).
-
 Made Twice (paired dossiers)
 Each heritage town set beside the mass-production town that now makes the same thing. Likely pairs are Cremona and Huangqiao (violins), Solingen and Yangjiang (knives), Jingdezhen and Stoke (ceramics), Pforzheim and Shenzhen's Shuibei district (jewellery), and Dafen, the oil-painting village. For each pair: what the old town still does better, what the new one does better, and how a buyer can tell them apart. I haven't checked these pairings yet.
 

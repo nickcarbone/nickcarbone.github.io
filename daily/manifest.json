@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 57,
+      "slug": "2026-12-13-the-one-thing-towns",
+      "date": "2026-12-13",
+      "title": "The One-Thing Towns",
+      "dek": "Sixteen towns that make a startling share of one object, from socks and buttons to footballs and motorhomes, with the accident that put each trade there and how sure we can be of the numbers.",
+      "kind": "Filterable atlas",
+      "readingMinutes": 17,
+      "design": "Bricolage Grotesque, Libre Caslon Text, Fragment Mono; plum, mustard and four regional pin inks on ivory; pinned sample-card board hero, inset maps, range-hatched share ladder, swing-tag entries.",
+      "source": "queue",
+      "brief": "The One-Thing Towns (filterable atlas)\nTowns that make a huge share of the world's supply of one object, and the accident that put it there.\nDatang, China: estimates range from about a third of world sock output to a bit more.\nDanyang, China: widely described as the world's largest maker of spectacle lenses, with an industry going back to the 1960s.\nQiaotou, China: makes more than half of the buttons sold in China.\nSialkot, Pakistan: roughly 60–70% of hand-stitched footballs. When one Bundesliga contract wasn't renewed in June 2026, daily output reportedly fell from 18,000 balls to 14,000.\nTsubame-Sanjo, Japan: has worked metal since billhook-making skills arrived in 1661. Violin makers around the world now seek out its files.\nStill to check: Seki (knives), Pforzheim (jewellery) and Cremona (violins).",
+      "factcheck": {
+        "claims": 110,
+        "fixed": 12
+      },
+      "corrections": []
+    },
+    {
       "no": 56,
       "slug": "2026-12-12-the-hourly-room",
       "date": "2026-12-12",
