@@ -1,7 +1,17 @@
 {
-  "generated": "2026-12-14T01:10:48.851Z",
-  "count": 109,
+  "generated": "2026-12-14T11:56:46.949Z",
+  "count": 110,
   "pages": [
+    {
+      "slug": "outliers",
+      "url": "https://nickcarbone.github.io/outliers/",
+      "title": "Outliers",
+      "description": "",
+      "updated": "2026-12-14T04:07:28Z",
+      "created": "2026-12-14T03:14:03Z",
+      "category": "Unsorted",
+      "tags": []
+    },
     {
       "slug": "trading-as",
       "url": "https://nickcarbone.github.io/trading-as/",
@@ -147,7 +157,7 @@
       "url": "https://nickcarbone.github.io/far-stands/",
       "title": "The Far Stands",
       "description": "",
-      "updated": "2026-12-13T20:48:17Z",
+      "updated": "2026-12-14T02:10:08Z",
       "created": "2026-11-27T21:41:55Z",
       "category": "Unsorted",
       "tags": [],
@@ -465,7 +475,7 @@
       "url": "https://nickcarbone.github.io/evening-edition/",
       "title": "Evening Edition",
       "description": "",
-      "updated": "2026-12-13T20:22:12Z",
+      "updated": "2026-12-14T09:10:32Z",
       "created": "2026-10-20T14:56:45Z",
       "category": "Live",
       "tags": [
@@ -873,7 +883,7 @@
       "url": "https://nickcarbone.github.io/scoop-tracker/",
       "title": "Scoop Tracker",
       "description": "",
-      "updated": "2026-12-13T10:55:40Z",
+      "updated": "2026-12-14T11:00:58Z",
       "created": "2026-07-10T01:19:16Z",
       "category": "Live",
       "tags": [
