@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-Made Twice (paired dossiers)
-Each heritage town set beside the mass-production town that now makes the same thing. Likely pairs are Cremona and Huangqiao (violins), Solingen and Yangjiang (knives), Jingdezhen and Stoke (ceramics), Pforzheim and Shenzhen's Shuibei district (jewellery), and Dafen, the oil-painting village. For each pair: what the old town still does better, what the new one does better, and how a buyer can tell them apart. I haven't checked these pairings yet.
-
 Where Your Junk Drawer Was Made (illustrated index)
 The "generic China" piece you asked about. Take ten forgettable objects, such as a phone case, umbrella, Christmas bauble, zip, lighter and USB cable, and trace each to its town and its market hall. Yiwu is the hub for small commodity goods. Shenzhen's Huaqiangbei has 35 specialised markets and more than 115,000 businesses, and the city says it exports to over 190 countries.
 

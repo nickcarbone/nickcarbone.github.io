@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 58,
+      "slug": "2026-12-14-made-twice",
+      "date": "2026-12-14",
+      "title": "Made Twice",
+      "dek": "Five heritage craft towns set beside the Chinese towns that now make the same thing in volume, with what each does better and how a buyer can tell them apart.",
+      "kind": "Paired dossiers",
+      "readingMinutes": 18,
+      "design": "IM Fell DW Pica, Saira Condensed, PT Serif, Courier Prime; sepia on laid cream against carbon-copy blue flimsy; misregistered hero, original/copy facing-page spreads, three-column ledgers.",
+      "source": "queue",
+      "brief": "Made Twice (paired dossiers)\nEach heritage town set beside the mass-production town that now makes the same thing. Likely pairs are Cremona and Huangqiao (violins), Solingen and Yangjiang (knives), Jingdezhen and Stoke (ceramics), Pforzheim and Shenzhen's Shuibei district (jewellery), and Dafen, the oil-painting village. For each pair: what the old town still does better, what the new one does better, and how a buyer can tell them apart. I haven't checked these pairings yet.",
+      "factcheck": {
+        "claims": 150,
+        "fixed": 34
+      },
+      "corrections": []
+    },
+    {
       "no": 57,
       "slug": "2026-12-13-the-one-thing-towns",
       "date": "2026-12-13",
