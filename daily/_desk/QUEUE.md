@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-Where Your Junk Drawer Was Made (illustrated index)
-The "generic China" piece you asked about. Take ten forgettable objects, such as a phone case, umbrella, Christmas bauble, zip, lighter and USB cable, and trace each to its town and its market hall. Yiwu is the hub for small commodity goods. Shenzhen's Huaqiangbei has 35 specialised markets and more than 115,000 businesses, and the city says it exports to over 190 countries.
-
 The Bar Cart Supply Chain (annotated map)
 One bottle of gin and one cocktail, broken into parts: juniper, citrus peel, the glass, the cork, the label paper, the ice machine. Show where each part comes from and how it travels. This brings the series back to your drinks pieces.
 

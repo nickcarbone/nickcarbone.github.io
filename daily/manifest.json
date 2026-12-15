@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 59,
+      "slug": "2026-12-15-where-your-junk-drawer-was-made",
+      "date": "2026-12-15",
+      "title": "Where Your Junk Drawer Was Made",
+      "dek": "Ten forgettable objects traced to the Chinese towns that make them and the market halls that sell them, with every big number checked for who is claiming it.",
+      "kind": "Illustrated index",
+      "readingMinutes": 15,
+      "design": "Stardos Stencil, Libre Franklin, Noto Sans SC; corrugated kraft, stencil ink, inspection-sticker red on drawer-liner grey; top-down drawer hero, shipping-mark carton entries, who-says badges.",
+      "source": "queue",
+      "brief": "Where Your Junk Drawer Was Made (illustrated index)\nThe \"generic China\" piece you asked about. Take ten forgettable objects, such as a phone case, umbrella, Christmas bauble, zip, lighter and USB cable, and trace each to its town and its market hall. Yiwu is the hub for small commodity goods. Shenzhen's Huaqiangbei has 35 specialised markets and more than 115,000 businesses, and the city says it exports to over 190 countries.",
+      "factcheck": {
+        "claims": 95,
+        "fixed": 24
+      },
+      "corrections": []
+    },
+    {
       "no": 58,
       "slug": "2026-12-14-made-twice",
       "date": "2026-12-14",

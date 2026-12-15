@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where Your Junk Drawer Was Made · Daily</title>
+<meta name="description" content="Ten forgettable objects traced to the Chinese towns that make them and the market halls that sell them, with every big number checked for who is claiming it.">
+<meta property="og:title" content="Where Your Junk Drawer Was Made">
+<meta property="og:description" content="Ten forgettable objects traced to the Chinese towns that make them and the market halls that sell them, with every big number checked for who is claiming it.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-15-where-your-junk-drawer-was-made/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-15-where-your-junk-drawer-was-made/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Stardos+Stencil:wght@400;700&family=Libre+Franklin:ital,wght@0,400;0,600;0,800;1,400&family=Noto+Sans+SC:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --liner:#e6eaec;      /* drawer-liner grey */
+  --paper:#f7f8f8;
+  --kraft:#c99b6a;      /* corrugated carton */
+  --kraft-lt:#e3c7a4;
+  --walnut:#4e3422;
+  --ink:#1c1b19;        /* stencil ink */
+  --ink-2:#45413b;
+  --red:#b3102a;        /* inspection-sticker red */
+  --green:#1c6b45;
+  --blue:#24527a;
+  --tape:rgba(214,170,92,.55);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--liner);color:var(--ink);font-family:"Libre Franklin",system-ui,sans-serif;font-size:17px;line-height:1.6}
+a{color:var(--blue)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+img,svg{max-width:100%}
+sup{line-height:0;font-size:.72em}
+sup a{text-decoration:none;font-weight:600;padding:0 1px}
+.zh{font-family:"Noto Sans SC",sans-serif;font-weight:700}
+.stencil{font-family:"Stardos Stencil",Impact,sans-serif;font-weight:700}
+
+/* top strip */
+.strip{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:.35rem 1rem;background:var(--ink);color:#e9e6df;font-size:.9rem}
+.strip a{color:#fff;text-decoration:none;font-weight:600;display:inline-block;padding:.5rem 0;min-height:40px}
+.strip a:hover{text-decoration:underline}
+
+/* hero */
+.hero{max-width:1180px;margin:0 auto;padding:2.2rem 1.2rem 1.4rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:2.2rem;align-items:center}
+.hero h1{font-family:"Stardos Stencil",Impact,sans-serif;font-weight:700;font-size:clamp(2.6rem,6.4vw,5rem);line-height:.95;margin:0 0 1rem;letter-spacing:.01em}
+.dek{font-size:1.2rem;line-height:1.45;margin:0 0 1rem;color:var(--ink-2);max-width:34em}
+.hero .how{font-size:.95rem;color:var(--ink-2);margin:0}
+.drawer{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 18px rgba(40,25,10,.25))}
+.drawer a{cursor:pointer}
+.drawer a:hover .tag circle+circle, .drawer a:focus .tag circle+circle{fill:var(--red)}
+.drawer a:hover .tag text, .drawer a:focus .tag text{fill:#fff}
+.drawer-cap{font-size:.85rem;color:var(--ink-2);margin:.5rem 0 0;text-align:right}
+
+main{max-width:1180px;margin:0 auto;padding:0 1.2rem 3rem}
+.col{max-width:42rem}
+h2{font-family:"Stardos Stencil",Impact,sans-serif;font-size:clamp(1.8rem,3.6vw,2.5rem);line-height:1.05;margin:2.8rem 0 .8rem}
+h3{font-size:1.1rem;margin:1.6rem 0 .4rem}
+p{margin:0 0 1rem}
+
+/* numbers note: a packing slip taped down */
+.slip{background:var(--paper);border:1px solid #cfd4d6;padding:1.1rem 1.3rem;margin:1.6rem 0;position:relative;max-width:42rem}
+.slip::before,.slip::after{content:"";position:absolute;top:-10px;width:70px;height:22px;background:var(--tape)}
+.slip::before{left:18px;transform:rotate(-4deg)}
+.slip::after{right:18px;transform:rotate(3deg)}
+.slip h3{margin-top:0}
+.slip p:last-child{margin-bottom:0}
+.key{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0 .8rem;padding:0;list-style:none}
+
+/* who-says badges */
+.by{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.02em;padding:.05rem .45rem;border-radius:2px;margin-right:.35rem;vertical-align:.12em;white-space:nowrap;border:1.5px solid currentColor}
+.by-state{color:#8a0d20;background:#fbe9ec}
+.by-local{color:#7a4a05;background:#fbf0dc}
+.by-ind{color:#145236;background:#e4f3ea}
+.by-trade{color:#1e4466;background:#e4edf6}
+
+/* map */
+.mapwrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1.6rem;align-items:start;margin-top:1rem}
+.mapbox{background:#cfe0e8;border:2px solid var(--ink);position:relative}
+.mapbox svg{display:block;width:100%;height:auto}
+.mapnote{font-size:.85rem;color:var(--ink-2);margin:.4rem 0 0}
+.places{list-style:none;margin:0;padding:0;font-size:.95rem}
+.places li{display:grid;grid-template-columns:2.2rem 1fr;gap:.5rem;padding:.45rem 0;border-bottom:1px dashed #a9b0b3}
+.places .n{display:inline-grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:50%;background:#fff;border:2px solid var(--ink);font-weight:800;font-size:.85rem}
+.places .n.sq{border-radius:2px;background:var(--red);color:#fff;border-color:var(--red)}
+.places .n.sec{background:transparent;border-style:dashed}
+.places small{color:var(--ink-2)}
+
+/* routing table */
+.tablewrap{overflow-x:auto;border:2px solid var(--ink);background:var(--paper);margin-top:1rem;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:780px;font-size:.92rem}
+th,td{padding:.6rem .7rem;text-align:left;vertical-align:top;border-bottom:1px solid #d6dadc}
+th{background:var(--ink);color:#fff;font-weight:600;position:sticky;top:0}
+tbody tr:nth-child(even){background:#eef0f1}
+td a{font-weight:600}
+.tablenote{font-size:.85rem;color:var(--ink-2);margin:.4rem 0 0}
+
+/* entries: carton faces */
+.cartons{display:grid;gap:2.4rem;margin-top:1.4rem}
+.carton{background:var(--kraft);background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.035) 0 2px,transparent 2px 7px);color:var(--ink);border:2px solid #8b6640;position:relative;scroll-margin-top:1rem}
+.carton::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:min(18%,120px);transform:translateX(-50%);background:var(--tape);pointer-events:none;opacity:.55}
+.mark{display:grid;grid-template-columns:auto 1fr auto;gap:1rem 1.4rem;align-items:center;padding:1.2rem 1.4rem;border-bottom:3px solid var(--ink);position:relative;z-index:1}
+.mark .ctn{font-family:"Stardos Stencil",Impact,sans-serif;font-size:1rem;line-height:1.1;text-align:center;border:3px solid var(--ink);padding:.35rem .5rem}
+.mark .ctn b{display:block;font-size:2.2rem}
+.mark h3{font-family:"Stardos Stencil",Impact,sans-serif;font-size:clamp(1.6rem,3.2vw,2.3rem);margin:0;line-height:1}
+.mark .where{margin:.2rem 0 0;font-weight:600}
+.mark .hz{font-size:clamp(2rem,5vw,3.4rem);line-height:1;opacity:.88}
+.obj{width:110px;height:110px}
+.cbody{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1.6rem;padding:1.3rem 1.4rem 1.4rem;position:relative;z-index:1}
+.cbody .prose{background:rgba(255,255,255,.82);padding:1rem 1.15rem;border:1px solid rgba(0,0,0,.08)}
+.cbody .prose p:last-child{margin-bottom:0}
+.facts{background:var(--paper);border:2px solid var(--ink);padding:.9rem 1rem;align-self:start}
+.facts h4{margin:0 0 .5rem;font-size:1rem}
+.facts dl{margin:0}
+.facts dt{font-weight:800;font-size:.85rem;margin-top:.6rem}
+.facts dt:first-child{margin-top:0}
+.facts dd{margin:.1rem 0 0;font-size:.93rem}
+.hall{background:var(--ink);color:#f2efe9;padding:.7rem .9rem;margin:-.9rem -1rem .9rem;font-size:.93rem}
+.hall strong{color:#fff}
+.hall a{color:#ffd9a0}
+.xref{font-size:1rem}
+
+.unver li{margin-bottom:.5rem}
+.sources ol{padding-left:1.6rem;font-size:.9rem;columns:2 28rem;column-gap:2rem}
+.sources li{margin-bottom:.45rem;break-inside:avoid;word-wrap:break-word;overflow-wrap:anywhere}
+.sources li:target{background:#fff3c4}
+footer{background:var(--ink);color:#e9e6df;padding:1.6rem 1.2rem 2rem;font-size:.95rem}
+footer .in{max-width:1180px;margin:0 auto}
+footer a{color:#fff;display:inline-block;padding:.45rem 0;min-height:40px}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;padding-top:1.4rem;gap:1.2rem}
+  .mapwrap{grid-template-columns:1fr}
+  .cbody{grid-template-columns:1fr}
+  .mark{grid-template-columns:auto 1fr}
+  .mark .hz{grid-column:1 / -1;font-size:2.2rem}
+  .obj{width:80px;height:80px}
+}
+@media (max-width:480px){
+  body{font-size:16.5px}
+  .mark{padding:1rem;gap:.7rem 1rem}
+  .cbody{padding:.6rem .5rem .8rem}
+  .cbody .prose{padding:.85rem .8rem}
+  .facts{padding:.8rem}
+  .hall{margin:-.8rem -.8rem .8rem}
+  .mark .ctn b{font-size:1.7rem}
+  .sources ol{padding-left:1.3rem}
+}
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  .carton:target{animation:thud .5s ease-out}
+  @keyframes thud{0%{transform:translateY(-8px)}60%{transform:translateY(2px)}100%{transform:none}}
+}
+</style>
+</head>
+<body>
+<div class="strip"><a href="/daily/">← Daily</a><span>No. 059 · Tuesday 15 December 2026</span></div>
+
+<header class="hero">
+  <div>
+    <h1>Where Your Junk Drawer Was Made</h1>
+    <p class="dek">Ten forgettable objects traced to the Chinese towns that make them and the market halls that sell them, with every big number checked for who is claiming it.</p>
+    <p class="how">Tap anything in the drawer to open its carton.</p>
+  </div>
+  <figure style="margin:0">
+    <svg class="drawer" viewBox="0 0 600 430" role="img" aria-labelledby="drawerTitle">
+      <title id="drawerTitle">An open drawer, seen from above, holding a bauble, phone case, USB cable, zip, umbrella, lighter, toothbrush, toy car, tape measure and torch, each tagged with a number that links to its entry.</title>
+      <defs>
+        <pattern id="grain" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#5a3c27"/><path d="M0 2h8M0 6h8" stroke="#4a3120" stroke-width="1"/></pattern>
+        <pattern id="felt" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#d3d8d6"/><circle cx="1" cy="1" r=".6" fill="#c7cdcb"/></pattern>
+      </defs>
+      <rect x="0" y="0" width="600" height="430" rx="10" fill="url(#grain)"/>
+      <rect x="22" y="22" width="556" height="386" rx="3" fill="url(#felt)"/>
+      <rect x="22" y="22" width="556" height="14" fill="rgba(0,0,0,.12)"/>
+      <!-- 5 umbrella (underneath) -->
+      <a href="#o5" aria-label="5: Umbrella">
+        <g transform="translate(150 285) rotate(-28)">
+          <path d="M-120 0 L80 -16 L92 0 L80 16 Z" fill="#3b3769"/>
+          <path d="M-120 0 L80 -6 M-120 0 L80 6" stroke="#2a2750" stroke-width="2"/>
+          <rect x="88" y="-4" width="40" height="8" fill="#9aa0a6"/>
+          <path d="M128 0 h26 a14 14 0 0 1 0 28 h-6" fill="none" stroke="#2b1d12" stroke-width="9" stroke-linecap="round"/>
+          <path d="M-120 0 l-14 0" stroke="#9aa0a6" stroke-width="4"/>
+        </g>
+        <g class="tag" transform="translate(64 352)"><circle r="24" fill="transparent"/><circle r="14" fill="#fff" stroke="#1c1b19" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-weight="800" font-size="14" fill="#1c1b19">5</text></g>
+      </a>
+      <!-- 1 bauble -->
+      <a href="#o1" aria-label="1: Christmas bauble">
+        <g transform="translate(92 98)">
+          <path d="M0 -50 a8 8 0 1 1 -1 0" fill="none" stroke="#b9a46a" stroke-width="2"/>
+          <rect x="-9" y="-44" width="18" height="10" rx="2" fill="#c9b27a"/>
+          <circle r="36" fill="#b3102a"/>
+          <ellipse cx="-12" cy="-13" rx="10" ry="6" fill="#fff" opacity=".45" transform="rotate(-35 -12 -13)"/>
+          <path d="M-34 6 q34 12 68 0" fill="none" stroke="#f1d27a" stroke-width="3"/>
+        </g>
+        <g class="tag" transform="translate(130 64)"><circle r="24" fill="transparent"/><circle r="14" fill="#fff" stroke="#1c1b19" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-weight="800" font-size="14" fill="#1c1b19">1</text></g>
+      </a>
+      <!-- 2 phone case -->
+      <a href="#o2" aria-label="2: Phone case">
+        <g transform="translate(205 110) rotate(-9)">
+          <rect x="-36" y="-72" width="72" height="144" rx="14" fill="#24527a"/>
+          <rect x="-30" y="-66" width="60" height="132" rx="10" fill="none" stroke="#3d6f99" stroke-width="2"/>
+          <rect x="-26" y="-62" width="26" height="30" rx="8" fill="#d3d8d6"/>
+        </g>
+        <g class="tag" transform="translate(246 52)"><circle r="24" fill="transparent"/><circle r="14" fill="#fff" stroke="#1c1b19" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-weight="800" font-size="14" fill="#1c1b19">2</text></g>
+      </a>
+      <!-- 3 USB cable -->
+      <a href="#o3" aria-label="3: USB cable">
+        <g transform="translate(330 105)">
+          <path d="M-46 -40 c40 -20 70 10 50 30 c-20 20 -60 0 -40 -20 c20 -20 70 -10 66 22 c-4 32 -56 36 -70 14 c-12 -18 20 -38 52 -18 c22 14 20 40 40 44" fill="none" stroke="#f7f8f8" stroke-width="6" stroke-linecap="round"/>
+          <rect x="-66" y="-48" width="22" height="13" rx="3" fill="#bfc4c8" transform="rotate(-20 -55 -41)"/>
+          <rect x="50" y="56" width="22" height="12" rx="5" fill="#bfc4c8" transform="rotate(25 61 62)"/>
+        </g>
+        <g class="tag" transform="translate(392 70)"><circle r="24" fill="transparent"/><circle r="14" fill="#fff" stroke="#1c1b19" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-weight="800" font-size="14" fill="#1c1b19">3</text></g>
+      </a>
+      <!-- 4 zip -->
+      <a href="#o4" aria-label="4: Zip">
+        <g transform="translate(500 120) rotate(18)">
+          <rect x="-20" y="-80" width="40" height="160" fill="#2e3437"/>
+          <path d="M0 -80 V80" stroke="#c9cdd0" stroke-width="7" stroke-dasharray="3 3"/>
+          <rect x="-10" y="-36" width="20" height="26" rx="4" fill="#c9cdd0"/>
+          <rect x="-5" y="-12" width="10" height="26" rx="4" fill="#aeb3b7"/>
+        </g>
+        <g class="tag" transform="translate(546 56)"><circle r="24" fill="transparent"/><circle r="14" fill="#fff" stroke="#1c1b19" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-weight="800" font-size="14" fill="#1c1b19">4</text></g>
+      </a>
+      <!-- 10 torch -->
+      <a href="#o10" aria-label="10: Torch">
+        <g transform="translate(110 210) rotate(-12)">
+          <rect x="-54" y="-12" width="86" height="24" rx="5" fill="#4b4f52"/>
+          <path d="M32 -12 L58 -20 L58 20 L32 12 Z" fill="#6b7074"/>
+          <rect x="58" y="-20" width="6" height="40" fill="#e8e1b0"/>
+          <rect x="-18" y="-15" width="12" height="6" rx="2" fill="#b3102a"/>
+        </g>
+        <g class="tag" transform="translate(48 196)"><circle r="24" fill="transparent"/><circle r="14" fill="#fff" stroke="#1c1b19" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-weight="800" font-size="13" fill="#1c1b19">10</text></g>
+      </a>
+      <!-- 6 lighter -->
+      <a href="#o6" aria-label="6: Lighter">
+        <g transform="translate(285 250) rotate(14)">
+          <rect x="-17" y="-34" width="34" height="74" rx="6" fill="#f2a900" opacity=".9"/>
+          <rect x="-17" y="-48" width="34" height="16" rx="2" fill="#b0b4b8"/>
+          <circle cx="-6" cy="-40" r="5" fill="#7d8287"/>
+          <path d="M-10 -6 h20 M-10 4 h20" stroke="#c98500" stroke-width="2"/>
+        </g>
+        <g class="tag" transform="translate(320 214)"><circle r="24" fill="transparent"/><circle r="14" fill="#fff" stroke="#1c1b19" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-weight="800" font-size="14" fill="#1c1b19">6</text></g>
+      </a>
+      <!-- 8 toy car -->
+      <a href="#o8" aria-label="8: Plastic toy">
+        <g transform="translate(440 238) rotate(-6)">
+          <path d="M-50 10 L-44 -8 L-22 -10 L-10 -28 L22 -28 L36 -10 L50 -6 L52 10 Z" fill="#e2560b"/>
+          <path d="M-6 -24 L18 -24 L28 -11 L-14 -11 Z" fill="#cde6f2"/>
+          <circle cx="-28" cy="12" r="11" fill="#1c1b19"/><circle cx="-28" cy="12" r="4" fill="#bfc4c8"/>
+          <circle cx="32" cy="12" r="11" fill="#1c1b19"/><circle cx="32" cy="12" r="4" fill="#bfc4c8"/>
+        </g>
+        <g class="tag" transform="translate(500 204)"><circle r="24" fill="transparent"/><circle r="14" fill="#fff" stroke="#1c1b19" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-weight="800" font-size="14" fill="#1c1b19">8</text></g>
+      </a>
+      <!-- 7 toothbrush -->
+      <a href="#o7" aria-label="7: Toothbrush">
+        <g transform="translate(330 352) rotate(-8)">
+          <rect x="-96" y="-7" width="150" height="14" rx="7" fill="#3fa69b"/>
+          <rect x="54" y="-6" width="44" height="12" rx="4" fill="#3fa69b"/>
+          <path d="M60 -6 v-14 M66 -6 v-14 M72 -6 v-14 M78 -6 v-14 M84 -6 v-14 M90 -6 v-14" stroke="#f7f8f8" stroke-width="4"/>
+        </g>
+        <g class="tag" transform="translate(228 372)"><circle r="24" fill="transparent"/><circle r="14" fill="#fff" stroke="#1c1b19" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-weight="800" font-size="14" fill="#1c1b19">7</text></g>
+      </a>
+      <!-- 9 tape measure -->
+      <a href="#o9" aria-label="9: Tape measure">
+        <g transform="translate(508 336) rotate(10)">
+          <rect x="-38" y="-38" width="76" height="76" rx="18" fill="#f2c21b"/>
+          <circle r="18" fill="#1c1b19"/><circle r="7" fill="#f2c21b"/>
+          <rect x="-50" y="22" width="28" height="12" fill="#e8e3c8"/>
+          <path d="M-50 22 v12" stroke="#1c1b19" stroke-width="4"/>
+          <rect x="16" y="-46" width="16" height="10" rx="2" fill="#1c1b19"/>
+        </g>
+        <g class="tag" transform="translate(560 292)"><circle r="24" fill="transparent"/><circle r="14" fill="#fff" stroke="#1c1b19" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-weight="800" font-size="14" fill="#1c1b19">9</text></g>
+      </a>
+      <!-- odds and ends -->
+      <circle cx="400" cy="300" r="6" fill="none" stroke="#7d8287" stroke-width="2"/>
+      <path d="M190 200 l14 4 l-3 6 l-14 -4z" fill="#c9cdd0"/>
+      <rect x="230" y="186" width="10" height="26" rx="2" fill="#b3102a" transform="rotate(30 235 199)"/>
+    </svg>
+    <figcaption class="drawer-cap">Drawn for Daily. Objects not to scale.</figcaption>
+  </figure>
+</header>
+
+<main>
+<div class="col">
+  <p>Open a kitchen drawer almost anywhere and much of what rattles around inside began as an order placed with a town in southern or eastern China. Each of these towns tends to make one thing in enormous quantity. Hangji makes toothbrushes. Shaogang makes tape measures. Songxia makes umbrellas and Shaodong makes disposable lighters. A great deal of it then passes through one wholesale complex in Yiwu, where buyers walk corridors of booths with order books and leave the goods to be shipped.</p>
+  <p>The towns are proud of it. Several hold official titles such as “China Umbrella City” or “China Toothbrush Capital”, awarded by national industry associations. This guide takes ten objects, finds the town behind each, and then looks for the room where a buyer would actually see it on sale.</p>
+</div>
+
+<aside class="slip" aria-labelledby="slipH">
+  <h3 id="slipH">Who is counting</h3>
+  <p>Nearly every output and market-share figure for these towns comes from local government or Chinese state media. Few have been independently measured, and some cannot all be true at once: two umbrella towns between them claim more than half the world’s umbrellas. Each claim below carries a label for who made it.</p>
+  <ul class="key">
+    <li><span class="by by-state">State media</span></li>
+    <li><span class="by by-local">Local government</span></li>
+    <li><span class="by by-trade">Trade or company source</span></li>
+    <li><span class="by by-ind">Independent press or official data</span></li>
+  </ul>
+  <p>Yuan sums are converted at the European Central Bank reference rates of 14 December 2026 ($1.0754 and 7.1966 yuan to the euro, so 1 yuan is about 15 US cents).<sup><a href="#s64">64</a></sup> Older figures are converted at that same rate, not the rate at the time, and are not adjusted for inflation.</p>
+</aside>
+
+<section aria-labelledby="mapH">
+  <h2 id="mapH">The map</h2>
+  <div class="col"><p>The ten towns sit in a band from Henan in the north to the Pearl River Delta in the south, with a cluster in Zhejiang. The red square is the Yiwu market.</p></div>
+  <div class="mapwrap">
+    <figure style="margin:0">
+      <div class="mapbox" id="map" role="img" aria-label="Map of eastern and southern China marking the ten towns listed beside it, plus Yiwu, Wenzhou and Dongguan."></div>
+      <figcaption class="mapnote">Country outlines: Natural Earth.<sup><a href="#s65">65</a></sup> Points are town or district centres, from the gazetteers listed in Sources. Songxia is plotted at the centre of Shangyu district, which contains it. If the map does not load, the list beside it gives every place.</figcaption>
+    </figure>
+    <ol class="places" id="places">
+      <li><span class="n sq" aria-hidden="true">Y</span><span><strong>Yiwu</strong>, Zhejiang <small>· International Trade City, the market (29.34° N, 120.11° E)</small></span></li>
+      <li><span class="n" aria-hidden="true">1</span><span><strong>Yiwu</strong> and the surrounding Jinhua region · baubles <small>(29.31° N, 120.08° E)</small></span></li>
+      <li><span class="n" aria-hidden="true">2</span><span><strong>Huaqiangbei</strong>, Shenzhen, Guangdong · phone cases <small>(22.54° N, 114.08° E)</small></span></li>
+      <li><span class="n" aria-hidden="true">3</span><span><strong>Shenzhen</strong> and <strong>Dongguan</strong>, Guangdong · USB cables <small>(Dongguan 23.05° N, 113.75° E)</small></span></li>
+      <li><span class="n" aria-hidden="true">4</span><span><strong>Qiaotou</strong>, Yongjia county, Zhejiang · zips and buttons <small>(28.17° N, 120.48° E)</small></span></li>
+      <li><span class="n" aria-hidden="true">5</span><span><strong>Songxia</strong>, Shangyu, Zhejiang <small>(district centre 30.02° N, 120.87° E)</small> and <strong>Dongshi</strong>, Jinjiang, Fujian <small>(24.67° N, 118.47° E)</small> · umbrellas</span></li>
+      <li><span class="n" aria-hidden="true">6</span><span><strong>Shaodong</strong>, Hunan · disposable lighters <small>(27.26° N, 111.74° E)</small>; <strong>Wenzhou</strong>, Zhejiang · metal lighters <small>(27.99° N, 120.70° E)</small></span></li>
+      <li><span class="n" aria-hidden="true">7</span><span><strong>Hangji</strong>, Yangzhou, Jiangsu · toothbrushes <small>(32.37° N, 119.53° E)</small></span></li>
+      <li><span class="n" aria-hidden="true">8</span><span><strong>Chenghai</strong>, Shantou, Guangdong · plastic toys <small>(23.47° N, 116.77° E)</small></span></li>
+      <li><span class="n" aria-hidden="true">9</span><span><strong>Shaogang</strong>, Yucheng county, Henan · tape measures <small>(34.43° N, 115.97° E)</small></span></li>
+      <li><span class="n" aria-hidden="true">10</span><span><strong>Xidian</strong>, Ninghai county, Zhejiang · torches <small>(29.48° N, 121.44° E)</small></span></li>
+    </ol>
+  </div>
+</section>
+
+<section aria-labelledby="tabH">
+  <h2 id="tabH">The routing table</h2>
+  <div class="col"><p>Each object, its town, the place a wholesale buyer would go to see it, and the boldest claim made for the town, with who made it.</p></div>
+  <div class="tablewrap" tabindex="0" role="region" aria-label="Routing table, scrolls sideways">
+    <table>
+      <thead><tr><th scope="col">Object</th><th scope="col">Town</th><th scope="col">Where it is sold</th><th scope="col">The boldest claim</th><th scope="col">Who says so</th></tr></thead>
+      <tbody>
+        <tr><td><a href="#o1">Christmas bauble</a></td><td>Yiwu, Zhejiang</td><td>Yiwu International Trade City, District 1</td><td>Nearly 80% of the world’s Christmas goods</td><td><span class="by by-state">State media</span></td></tr>
+        <tr><td><a href="#o2">Phone case</a></td><td>Huaqiangbei, Shenzhen</td><td>Huaqiangbei malls such as Yuanwang Digital Mall</td><td>35 markets, 115,000 businesses</td><td><span class="by by-local">Local government</span></td></tr>
+        <tr><td><a href="#o3">USB cable</a></td><td>Dongguan and Shenzhen</td><td>SEG Electronics Market, Huaqiangbei</td><td>Over half of China’s USB-C makers in Guangdong</td><td><span class="by by-trade">Trade platform</span></td></tr>
+        <tr><td><a href="#o4">Zip</a></td><td>Qiaotou, Zhejiang</td><td>Qiaotou button market, opened 1983</td><td>30% of the world’s buttons</td><td><span class="by by-state">State media</span></td></tr>
+        <tr><td><a href="#o5">Umbrella</a></td><td>Songxia, Zhejiang; Dongshi, Fujian</td><td>Songxia umbrella-parts market</td><td>One in three umbrellas worldwide (Shangyu)</td><td><span class="by by-state">State media</span></td></tr>
+        <tr><td><a href="#o6">Lighter</a></td><td>Shaodong, Hunan</td><td>No market hall found</td><td>About 70% of the world’s disposable lighters</td><td><span class="by by-state">State media</span></td></tr>
+        <tr><td><a href="#o7">Toothbrush</a></td><td>Hangji, Jiangsu</td><td>No dedicated hall; sold through Yiwu and Linyi</td><td>About a third of the world’s toothbrushes</td><td><span class="by by-state">State media</span></td></tr>
+        <tr><td><a href="#o8">Plastic toy</a></td><td>Chenghai, Guangdong</td><td>Bao’ao International Toy City</td><td>One in three plastic toys worldwide (Shantou)</td><td><span class="by by-state">State media</span></td></tr>
+        <tr><td><a href="#o9">Tape measure</a></td><td>Shaogang, Henan</td><td>Local wholesale market, unnamed in reports; Yiwu</td><td>Over 65% of the world market</td><td><span class="by by-state">State media</span></td></tr>
+        <tr><td><a href="#o10">Torch</a></td><td>Xidian, Zhejiang</td><td>No market hall; the Canton Fair</td><td>60–70% of China’s torch exports</td><td><span class="by by-state">State media</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="tablenote">Scroll sideways on a phone. Details and sources in each entry below.</p>
+</section>
+
+<section aria-labelledby="cartH">
+  <h2 id="cartH">The ten cartons</h2>
+  <div class="cartons">
+
+  <!-- 1 BAUBLE -->
+  <article class="carton" id="o1" aria-labelledby="o1h">
+    <div class="mark">
+      <div class="ctn">CTN<b>1</b>OF 10</div>
+      <div><h3 id="o1h">The Christmas bauble</h3><p class="where">Yiwu, Jinhua, Zhejiang</p></div>
+      <div class="hz zh" lang="zh-Hans">义乌</div>
+    </div>
+    <div class="cbody">
+      <div class="prose">
+        <p>Yiwu’s market began in 1982;<sup><a href="#s4">4</a></sup> the city opened the first district of its present complex, Yiwu International Trade City, in October 2002.<sup><a href="#s1">1</a></sup> It now has nearly 80,000 booths offering more than 2.1 million types of goods, according to state media citing Yiwu Customs.<sup><a href="#s2">2</a></sup> Independent counts are smaller: National Geographic described some 70,000 stalls and more than a million products in 2018.<sup><a href="#s4">4</a></sup> From January to November 2024 the market reported 252.2 billion yuan (about $38bn) of transactions and an average of 224,000 visitors a day.<sup><a href="#s3">3</a></sup></p>
+        <p>Christmas goods are the city’s best-known line. They are made by hundreds of small factories and workshops in and around Yiwu, most of them privately run and staffed by migrant workers.<sup><a href="#s14">14</a></sup> The Guardian counted about 600 factories in 2014; the Irish Times put it at more than 600 businesses a decade later.<sup><a href="#s7">7</a>,<a href="#s12">12</a></sup> At one, Elim Christmas Decorations, which has about 400 workers, the Irish Times found the balls being painted by hand.<sup><a href="#s12">12</a></sup> State media in 2025 showed the other end of the trade: a firm called Zhejiang Aoshan Crafts using robotic arms to assemble a bauble in two seconds.<sup><a href="#s11">11</a></sup></p>
+        <p>The season runs back to front. Buyers place orders in early spring and goods leave China by summer; June and July are the busy months on the factory floor, and December is quiet.<sup><a href="#s8">8</a>,<a href="#s12">12</a></sup> Customs data put the city’s Christmas-goods sales at 1.92 billion yuan (about $287m) in 2019.<sup><a href="#s15">15</a></sup> Its Christmas exports in the first nine months of 2025 alone came to 5.17 billion yuan (about $773m).<sup><a href="#s11">11</a></sup></p>
+        <p>The world-share claim has grown with each retelling: 60% in the Guardian in 2014 and Al Jazeera in 2016, two-thirds in ITV’s 2023 report and in Xinhua copy in 2025, and “nearly 80 percent” in China Daily in 2024.<sup><a href="#s7">7</a>,<a href="#s8">8</a>,<a href="#s9">9</a>,<a href="#s11">11</a>,<a href="#s10">10</a></sup> None of them is a measurement. The firmest independent figure is national: Reuters reported in 2025 that US retailers source 87% of their Christmas decorations from China, worth roughly $4bn.<sup><a href="#s13">13</a></sup></p>
+      </div>
+      <div class="facts">
+        <div class="hall"><strong>Where to see it:</strong> Yiwu International Trade City, District 1. The market’s own floor guide puts festival handicrafts on the third floor;<sup><a href="#s5">5</a></sup> a Global Sources guide puts holiday accessories on the fourth.<sup><a href="#s6">6</a></sup></div>
+        <h4>The claims</h4>
+        <dl>
+          <dt>World share</dt>
+          <dd><span class="by by-ind">Press</span>About 60% (2014, 2016)<sup><a href="#s7">7</a>,<a href="#s8">8</a></sup></dd>
+          <dd><span class="by by-state">State media</span>Nearly 80% (2024)<sup><a href="#s10">10</a></sup></dd>
+          <dt>Trade City booths</dt>
+          <dd><span class="by by-state">State media</span>Nearly 80,000 (2025)<sup><a href="#s2">2</a></sup></dd>
+          <dt>Yiwu’s total trade, 2025</dt>
+          <dd><span class="by by-state">State media</span>836.5 billion yuan (about $125bn), with 233 countries and regions<sup><a href="#s2">2</a></sup></dd>
+          <dt>US check</dt>
+          <dd><span class="by by-ind">Reuters</span>US retailers source 87% of Christmas decorations from China<sup><a href="#s13">13</a></sup></dd>
+        </dl>
+      </div>
+    </div>
+  </article>
+
+  <!-- 2 PHONE CASE -->
+  <article class="carton" id="o2" aria-labelledby="o2h">
+    <div class="mark">
+      <div class="ctn">CTN<b>2</b>OF 10</div>
+      <div><h3 id="o2h">The phone case</h3><p class="where">Huaqiangbei, Futian, Shenzhen, Guangdong</p></div>
+      <div class="hz zh" lang="zh-Hans">华强北</div>
+    </div>
+    <div class="cbody">
+      <div class="prose">
+        <p>Huaqiangbei, “Huaqiang North”, is the northern part of an industrial complex begun in 1979, when three military-industrial factories were moved to the new city of Shenzhen and merged.<sup><a href="#s20">20</a></sup> The state electronics group that grew out of them, SEG, proposed a components market in 1986, modelled, according to Sixth Tone, on Tokyo’s Akihabara; it opened in March 1988.<sup><a href="#s20">20</a>,<a href="#s19">19</a></sup></p>
+        <p>The local subdistrict office says the area covers 1.45 sq km and holds 35 specialised markets and about 115,000 business entities, and a People’s Daily report carried on Shenzhen’s government website says its electronics are exported to more than 190 countries and regions.<sup><a href="#s17">17</a>,<a href="#s16">16</a></sup> Those are official figures that no outside source has checked. Reuters counted about 38,000 businesses in 2020, which may reflect a narrower definition.<sup><a href="#s18">18</a></sup> The same Reuters report found 1,400 stalls in one mall, Mingtong, selling wholesale cosmetics, and quoted its general manager saying that by 2016 some of the markets were half empty.<sup><a href="#s18">18</a></sup></p>
+        <p>Phone cases are the trade at its fastest. In 2017 Sixth Tone found Huaqiangbei case makers producing cases for the iPhone 8 before Apple had announced it, using specifications bought months earlier from people who claimed to work in Apple’s supply chain. “If you make a mold after Apple’s press conference, it’ll take a month or more,” Liu Shihua of the case maker AIQAA told the site; his firm had spent 5 million yuan (about $747,000) on data, moulds and trial runs.<sup><a href="#s23">23</a></sup></p>
+        <p>We could not find a reliable source for where most cheap cases are physically moulded. One Chinese technology column credits Panyu in Guangzhou with more than 70% of the trade, but we found nothing to back it, so it stays out of the claims box.</p>
+      </div>
+      <div class="facts">
+        <div class="hall"><strong>Where to see it:</strong> Shenzhen’s government shopping guide points to Yuanwang Digital Mall for phone cases and accessories.<sup><a href="#s22">22</a></sup> A 2026 Cathay Pacific guide sends case buyers to the Huitong Communication building, where it says cases wholesale from about 5 to 10 yuan (about $1).<sup><a href="#s21">21</a></sup></div>
+        <h4>The claims</h4>
+        <dl>
+          <dt>Size of Huaqiangbei</dt>
+          <dd><span class="by by-local">Subdistrict office</span>35 markets, about 115,000 business entities, 1.45 sq km<sup><a href="#s17">17</a></sup></dd>
+          <dd><span class="by by-ind">Reuters, 2020</span>About 38,000 businesses<sup><a href="#s18">18</a></sup></dd>
+          <dt>Reach</dt>
+          <dd><span class="by by-state">State media</span>Electronics exported to more than 190 countries and regions<sup><a href="#s16">16</a></sup></dd>
+        </dl>
+      </div>
+    </div>
+  </article>
+
+  <!-- 3 USB CABLE -->
+  <article class="carton" id="o3" aria-labelledby="o3h">
+    <div class="mark">
+      <div class="ctn">CTN<b>3</b>OF 10</div>
+      <div><h3 id="o3h">The USB cable</h3><p class="where">Dongguan and Shenzhen, Guangdong</p></div>
+      <div class="hz zh" lang="zh-Hans">东莞</div>
+    </div>
+    <div class="cbody">
+      <div class="prose">
+        <p>Cables have no single famous town, but they have a clear centre of gravity. The trade platform Global Sources reported that more than half of China’s makers of USB-C connectors and cables were in Guangdong, mainly in Shenzhen and Dongguan, with smaller groups in Suzhou and Ningbo.<sup><a href="#s24">24</a></sup> In Humen, a town in Dongguan, it counted more than 200 suppliers of wire, cable and harnesses; 120 of them produced $2.41bn of goods in 2024.<sup><a href="#s25">25</a></sup></p>
+        <p>The best independent measure is trade data, and it covers far more than phone leads. In 2022 China exported $16.4bn of the $41.1bn world trade in low-voltage insulated cable fitted with connectors, about 40%. Germany came next, at $2.7bn.<sup><a href="#s26">26</a></sup></p>
+        <p>The cable in your drawer is increasingly likely to be USB-C at both ends. Since 28 December 2024 phones, tablets, headphones and similar devices sold in the EU must charge through USB-C, and laptops have had to since 28 April 2026.<sup><a href="#s27">27</a></sup> The European Commission’s case for the rule was the drawer itself: it estimates that discarded and unused chargers produce about 11,000 tonnes of electronic waste a year.<sup><a href="#s28">28</a></sup></p>
+      </div>
+      <div class="facts">
+        <div class="hall"><strong>Where to see it:</strong> SEG Electronics Market in Huaqiangbei, which Shenzhen’s government describes as ten floors of cables, tools and electronic parts.<sup><a href="#s22">22</a></sup></div>
+        <h4>The claims</h4>
+        <dl>
+          <dt>Cluster</dt>
+          <dd><span class="by by-trade">Global Sources</span>Over half of China’s USB-C cable makers in Guangdong<sup><a href="#s24">24</a></sup></dd>
+          <dt>Exports, 2022</dt>
+          <dd><span class="by by-ind">Trade data</span>China about 40% of world exports of connector-fitted cable<sup><a href="#s26">26</a></sup></dd>
+          <dt>Share of world cable production</dt>
+          <dd>No credible figure found</dd>
+        </dl>
+      </div>
+    </div>
+  </article>
+
+  <!-- 4 ZIP -->
+  <article class="carton" id="o4" aria-labelledby="o4h">
+    <div class="mark">
+      <div class="ctn">CTN<b>4</b>OF 10</div>
+      <div><h3 id="o4h">The zip</h3><p class="where">Qiaotou, Yongjia county, Wenzhou, Zhejiang</p></div>
+      <div class="hz zh" lang="zh-Hans">桥头</div>
+    </div>
+    <div class="cbody">
+      <div class="prose">
+        <p>Qiaotou’s trade began in the late 1970s, state media say, with a man named Wang Suinai selling surplus buttons on the town’s stone bridge. In 1983 the county licensed a button market, which Xinhua calls the first specialised small-commodity market in rural China.<sup><a href="#s29">29</a>,<a href="#s30">30</a></sup> By 1993 it had 1,030 stalls, and in 2002 the town took the titles of China’s button capital and its home of zips.<sup><a href="#s31">31</a></sup></p>
+        <p>Buttons are the town’s documented product. Xinhua reported 60 billion a year from more than 250 firms, about 30% of the world market; NPR reported about 60% in 2006.<sup><a href="#s29">29</a>,<a href="#s32">32</a></sup> For zips we could not find a credible Qiaotou share. A figure of 80% of the world’s zips circulates online with no source behind it.</p>
+        <p>The world’s biggest zip maker is Japanese. YKK holds about 40% of the global zip market by value but only about 20% by volume, according to the economist François Lévêque, so most of the world’s cheaper zips come from other makers.<sup><a href="#s33">33</a></sup></p>
+        <p class="xref">Qiaotou also appears in Daily’s <a href="/daily/2026-12-13-the-one-thing-towns/">The One-Thing Towns</a>.</p>
+      </div>
+      <div class="facts">
+        <div class="hall"><strong>Where to see it:</strong> the Qiaotou button market, open since 1983.<sup><a href="#s29">29</a></sup></div>
+        <h4>The claims</h4>
+        <dl>
+          <dt>Buttons</dt>
+          <dd><span class="by by-state">Xinhua</span>60 billion a year, about 30% of the world market<sup><a href="#s29">29</a></sup></dd>
+          <dd><span class="by by-ind">NPR, 2006</span>About 60% of the world’s buttons<sup><a href="#s32">32</a></sup></dd>
+          <dt>Zips</dt>
+          <dd>No verified share</dd>
+          <dt>YKK</dt>
+          <dd><span class="by by-ind">Fast Company</span>About 40% of the world market by value<sup><a href="#s33">33</a></sup></dd>
+        </dl>
+      </div>
+    </div>
+  </article>
+
+  <!-- 5 UMBRELLA -->
+  <article class="carton" id="o5" aria-labelledby="o5h">
+    <div class="mark">
+      <div class="ctn">CTN<b>5</b>OF 10</div>
+      <div><h3 id="o5h">The umbrella</h3><p class="where">Songxia, Shangyu, Shaoxing, Zhejiang; Dongshi, Jinjiang, Fujian</p></div>
+      <div class="hz zh" lang="zh-Hans">崧厦 · 东石</div>
+    </div>
+    <div class="cbody">
+      <div class="prose">
+        <p>Two towns claim the umbrella, with titles chosen so as not to collide. Songxia was named “China Umbrella City” by the China Light Industry Federation in 2002.<sup><a href="#s34">34</a>,<a href="#s35">35</a></sup> Dongshi, more than 600 km to the south in Fujian, became “China Umbrella Capital” in 2003.<sup><a href="#s39">39</a></sup></p>
+        <p>Songxia’s trade goes back to the 1950s, when farmers spent the slack season travelling the country repairing umbrellas; family workshops followed in the 1970s and 1980s.<sup><a href="#s35">35</a></sup> In 1987 an umbrella-parts market opened in the town, which the provincial paper describes as the only one in the country.<sup><a href="#s36">36</a></sup> Shangyu district, which contains Songxia, reported 2025 umbrella sales of 15.1 billion yuan (about $2.3bn) from more than 1,400 firms employing 45,000 people, and claims one in three umbrellas made worldwide.<sup><a href="#s71">71</a>,<a href="#s37">37</a></sup></p>
+        <p>Dongshi’s industry arrived in the late 1980s with investors from Hong Kong, Macau and Taiwan, its town head told The Paper in 2017.<sup><a href="#s39">39</a></sup> The town built a hardware market for umbrella parts from 2009, modelled on Yiwu; by 2017 most of its shops were shut and locals called it a ghost town.<sup><a href="#s39">39</a></sup> Its own output figures move about: 562 million umbrellas in 2016, about 560 million in a 2024 report, about 460 million in a 2025 provincial release.<sup><a href="#s39">39</a>,<a href="#s40">40</a>,<a href="#s41">41</a></sup></p>
+        <p>Add the two towns’ world-share claims together and you get somewhere near 60% of all umbrellas. We found no independent count of world umbrella output to test that against.</p>
+      </div>
+      <div class="facts">
+        <div class="hall"><strong>Where to see it:</strong> the Songxia umbrella-parts market, open since 1987.<sup><a href="#s36">36</a></sup> Dongshi launched a “Global Umbrella Supply Chain Center” in June 2025.<sup><a href="#s41">41</a></sup></div>
+        <h4>The claims</h4>
+        <dl>
+          <dt>Songxia and Shangyu</dt>
+          <dd><span class="by by-state">Xinhua</span>One in three umbrellas worldwide; 1,400+ firms<sup><a href="#s71">71</a>,<a href="#s37">37</a></sup></dd>
+          <dd><span class="by by-local">City government</span>620 million umbrellas a year (reported 2023)<sup><a href="#s38">38</a></sup></dd>
+          <dt>Dongshi</dt>
+          <dd><span class="by by-state">The Paper (state-owned), 2017</span>About 30% of world output<sup><a href="#s39">39</a></sup></dd>
+          <dd><span class="by by-state">China Daily, 2024</span>One in four globally<sup><a href="#s40">40</a></sup></dd>
+        </dl>
+      </div>
+    </div>
+  </article>
+
+  <!-- 6 LIGHTER -->
+  <article class="carton" id="o6" aria-labelledby="o6h">
+    <div class="mark">
+      <div class="ctn">CTN<b>6</b>OF 10</div>
+      <div><h3 id="o6h">The lighter</h3><p class="where">Shaodong, Shaoyang, Hunan</p></div>
+      <div class="hz zh" lang="zh-Hans">邵东</div>
+    </div>
+    <div class="cbody">
+      <div class="prose">
+        <p>The cheap plastic lighter is one of the few objects here made far inland. Shaodong’s first lighter firm, Shunfa, was founded in 1992; the city now reports 114 firms in the trade, of which 30 make lighters and the rest supply parts.<sup><a href="#s42">42</a></sup> Xinhua says more than 200 parts are sourced within 20 km of the factories.<sup><a href="#s43">43</a></sup></p>
+        <p>Official figures put output at up to 15 billion lighters a year and Shaodong’s share of the world’s disposable lighters at about 70%. In 2022 the city exported 3.52 billion, about half of all China’s lighter exports.<sup><a href="#s42">42</a>,<a href="#s43">43</a></sup> The world share is hard to square with older data. In 2012 China Daily gave a figure of about 11 billion for global lighter sales, which, if it counts lighters, is fewer than Shaodong alone now says it makes.<sup><a href="#s44">44</a></sup></p>
+        <p>Before Shaodong, the lighter town was Wenzhou, on the coast. Reuters reported in 2002 that it made about 70% of the world’s refillable lighters, 550 million a year, a boom that began in the early 1990s with imported Japanese and Korean machinery.<sup><a href="#s45">45</a></sup> That year Wenzhou’s makers fought a European anti-dumping complaint, which was withdrawn in 2003.<sup><a href="#s46">46</a></sup> They also fought a European child-safety rule,<sup><a href="#s45">45</a></sup> adopted as a Commission decision in 2006, that allows only child-resistant lighters to be sold to consumers and bans novelty lighters outright.<sup><a href="#s47">47</a></sup> By 2011 CNBC was reporting factories squeezed by labour costs and production moving to India, Vietnam and inland China.<sup><a href="#s48">48</a></sup></p>
+      </div>
+      <div class="facts">
+        <div class="hall"><strong>Where to see it:</strong> we found no lighter market hall in Shaodong or Wenzhou. The factories sell through trade fairs and the general markets.</div>
+        <h4>The claims</h4>
+        <dl>
+          <dt>Output</dt>
+          <dd><span class="by by-state">State media</span>Up to 15 billion a year<sup><a href="#s42">42</a></sup></dd>
+          <dt>World share</dt>
+          <dd><span class="by by-state">State media</span>About 70% of disposable lighters<sup><a href="#s43">43</a></sup></dd>
+          <dt>Exports, 2022</dt>
+          <dd><span class="by by-state">State media</span>3.52 billion lighters, 50.1% of China’s lighter exports<sup><a href="#s42">42</a></sup></dd>
+        </dl>
+      </div>
+    </div>
+  </article>
+
+  <!-- 7 TOOTHBRUSH -->
+  <article class="carton" id="o7" aria-labelledby="o7h">
+    <div class="mark">
+      <div class="ctn">CTN<b>7</b>OF 10</div>
+      <div><h3 id="o7h">The toothbrush</h3><p class="where">Hangji, Yangzhou, Jiangsu</p></div>
+      <div class="hz zh" lang="zh-Hans">杭集</div>
+    </div>
+    <div class="cbody">
+      <div class="prose">
+        <p>Hangji is a town of about 40 sq km on the eastern edge of Yangzhou, and it reports making about 7.5 billion toothbrushes a year.<sup><a href="#s49">49</a>,<a href="#s50">50</a></sup> China Daily credits it with about 80% of China’s output and about 35% of the world’s; Xinhua says one in three.<sup><a href="#s49">49</a>,<a href="#s50">50</a></sup> The town counts more than 2,000 firms in toothbrushes and their supply chain.<sup><a href="#s49">49</a></sup></p>
+        <p>The origin story is old and specific. People’s Daily dates it to 1826, when a farmer named Liu Wanxing began making brushes with cow-bone handles and horsehair bristles; other state accounts say only that it was the Qing dynasty.<sup><a href="#s51">51</a>,<a href="#s49">49</a></sup> The first toothbrush factory dates from 1976.<sup><a href="#s49">49</a></sup> In 1992, according to People’s Daily’s overseas edition, one local firm, Sanxiao, became the first in China to import German brush-making machines; the 2026 People’s Daily account instead dates its first German line to 1999.<sup><a href="#s52">52</a>,<a href="#s51">51</a></sup> People’s Daily lists Colgate among the brands concentrated in the town.<sup><a href="#s52">52</a></sup></p>
+        <p>We found no dedicated toothbrush market in Hangji. People’s Daily says the town’s brushes moved from department-store counters into the big small-commodity markets of Yiwu and of Linyi, in Shandong.<sup><a href="#s52">52</a></sup></p>
+      </div>
+      <div class="facts">
+        <div class="hall"><strong>Where to see it:</strong> no dedicated hall found. Sold through the Yiwu and Linyi small-commodity markets.<sup><a href="#s52">52</a></sup></div>
+        <h4>The claims</h4>
+        <dl>
+          <dt>Output</dt>
+          <dd><span class="by by-state">State media</span>About 7.5 billion a year<sup><a href="#s49">49</a>,<a href="#s51">51</a></sup></dd>
+          <dt>Share</dt>
+          <dd><span class="by by-state">State media</span>About 80% of China’s; a third to 35% worldwide<sup><a href="#s49">49</a>,<a href="#s50">50</a></sup></dd>
+          <dt>Output value</dt>
+          <dd><span class="by by-state">China Daily</span>13 billion yuan (about $1.9bn)<sup><a href="#s49">49</a></sup></dd>
+        </dl>
+      </div>
+    </div>
+  </article>
+
+  <!-- 8 TOY -->
+  <article class="carton" id="o8" aria-labelledby="o8h">
+    <div class="mark">
+      <div class="ctn">CTN<b>8</b>OF 10</div>
+      <div><h3 id="o8h">The plastic toy</h3><p class="where">Chenghai, Shantou, Guangdong</p></div>
+      <div class="hz zh" lang="zh-Hans">澄海</div>
+    </div>
+    <div class="cbody">
+      <div class="prose">
+        <p>The little car from a cracker or a party bag very likely came from Chenghai, a district of Shantou on the Guangdong coast. Its toy trade began in the late 1970s with family workshops doing assembly work for Hong Kong firms.<sup><a href="#s53">53</a></sup> The financial daily Yicai traced its toy output from 12 million yuan (about $1.8m) in 1979 to 46 billion yuan (about $6.9bn) in 2021, by then about 78% of the district’s industry. Between 2012 and 2021 the number of toy firms rose from about 5,000 to 43,000.<sup><a href="#s53">53</a></sup> Xinhua now counts more than 68,000 producers and traders.<sup><a href="#s56">56</a></sup></p>
+        <p>China Daily says about six in every ten toys made in China come from Chenghai; the business magazine Caixin puts it at nearly half of China’s plastic toys.<sup><a href="#s54">54</a>,<a href="#s55">55</a></sup> CGTN attributes a claim of one in three plastic toys worldwide to Shantou as a whole.<sup><a href="#s57">57</a></sup> The district has also drawn official attention of another kind: the US Trade Representative’s 2021 review of notorious markets described Chenghai as well known for factories producing counterfeit toys.<sup><a href="#s58">58</a></sup></p>
+      </div>
+      <div class="facts">
+        <div class="hall"><strong>Where to see it:</strong> Bao’ao International Toy City, opened in 2016, whose fourth floor is a wholesale and retail floor of more than 5,000 products.<sup><a href="#s53">53</a></sup> The older Chenghai Plastic City wholesale market dates from 1998, and the district’s 25th toy fair, in October 2026, filled 11 halls.<sup><a href="#s53">53</a>,<a href="#s56">56</a></sup></div>
+        <h4>The claims</h4>
+        <dl>
+          <dt>Share of China</dt>
+          <dd><span class="by by-state">China Daily</span>About six in ten toys<sup><a href="#s54">54</a></sup></dd>
+          <dd><span class="by by-ind">Caixin</span>Nearly half of plastic toys<sup><a href="#s55">55</a></sup></dd>
+          <dt>World share</dt>
+          <dd><span class="by by-state">CGTN</span>One in three plastic toys (Shantou)<sup><a href="#s57">57</a></sup></dd>
+        </dl>
+      </div>
+    </div>
+  </article>
+
+  <!-- 9 TAPE MEASURE -->
+  <article class="carton" id="o9" aria-labelledby="o9h">
+    <div class="mark">
+      <div class="ctn">CTN<b>9</b>OF 10</div>
+      <div><h3 id="o9h">The tape measure</h3><p class="where">Shaogang, Yucheng county, Shangqiu, Henan</p></div>
+      <div class="hz zh" lang="zh-Hans">稍岗</div>
+    </div>
+    <div class="cbody">
+      <div class="prose">
+        <p>The northernmost town here started with home workshops. In the 1980s villagers from Nanzhuang, in Shaogang, began assembling tape measures at home; the county’s first factory opened in 1992.<sup><a href="#s60">60</a></sup> By about 1996 the tapes were on sale in Yiwu.<sup><a href="#s61">61</a></sup></p>
+        <p>Xinhua reports nearly 1.5 billion steel tape measures a year from nearly 1,000 firms and more than 4,800 individual businesses, worth 12 billion yuan (about $1.8bn). It claims more than 85% of China’s market and more than 65% of the world’s.<sup><a href="#s59">59</a></sup> The commercial site Huxiu notes that the firm counts double up on suppliers and assemblers.<sup><a href="#s61">61</a></sup></p>
+      </div>
+      <div class="facts">
+        <div class="hall"><strong>Where to see it:</strong> People’s Daily says Shaogang has the largest steel-tape wholesale market in central China, but does not name it.<sup><a href="#s60">60</a></sup> Outside the town, Yiwu.<sup><a href="#s61">61</a></sup></div>
+        <h4>The claims</h4>
+        <dl>
+          <dt>Output</dt>
+          <dd><span class="by by-state">Xinhua</span>Nearly 1.5 billion a year<sup><a href="#s59">59</a></sup></dd>
+          <dt>Share</dt>
+          <dd><span class="by by-state">Xinhua</span>Over 85% of China’s market; over 65% of the world’s<sup><a href="#s59">59</a></sup></dd>
+        </dl>
+      </div>
+    </div>
+  </article>
+
+  <!-- 10 TORCH -->
+  <article class="carton" id="o10" aria-labelledby="o10h">
+    <div class="mark">
+      <div class="ctn">CTN<b>10</b>OF 10</div>
+      <div><h3 id="o10h">The torch</h3><p class="where">Xidian, Ninghai county, Ningbo, Zhejiang</p></div>
+      <div class="hz zh" lang="zh-Hans">西店</div>
+    </div>
+    <div class="cbody">
+      <div class="prose">
+        <p>Xidian is a town in Ninghai county, south of Ningbo, whose household workshops began making torches in the early 1980s. In October 2000, Xinhua reports, 50 local firms chartered a plane to the Canton Fair in Guangzhou, and exports that year reached $45m.<sup><a href="#s62">62</a></sup> A township government page cited by Wikipedia ranked Xidian the largest township-level torch producer in China in 2001.<sup><a href="#s63">63</a></sup></p>
+        <p>Xinhua now counts about 800 makers producing about 8 billion yuan (about $1.2bn) of torches a year, and says the town accounts for 60% to 70% of China’s torch exports.<sup><a href="#s62">62</a></sup> All of these figures trace to that one wire story and local officials.</p>
+      </div>
+      <div class="facts">
+        <div class="hall"><strong>Where to see it:</strong> no market hall. Xidian sells at the twice-yearly Canton Fair, where nearly 100 of its firms exhibited in April 2025.<sup><a href="#s62">62</a></sup></div>
+        <h4>The claims</h4>
+        <dl>
+          <dt>Exports</dt>
+          <dd><span class="by by-state">Xinhua</span>60–70% of China’s torch exports<sup><a href="#s62">62</a></sup></dd>
+          <dt>Makers</dt>
+          <dd><span class="by by-state">Xinhua</span>About 800<sup><a href="#s62">62</a></sup></dd>
+        </dl>
+      </div>
+    </div>
+  </article>
+
+  </div>
+</section>
+
+<section aria-labelledby="unH" class="col">
+  <h2 id="unH">What we could not pin down</h2>
+  <ul class="unver">
+    <li>An independent measurement of any of these towns’ shares of world output. Every world-share figure above is a claim by the town, its province or state media.</li>
+    <li>Where most cheap phone cases are moulded. A Chinese technology column credits Panyu, Guangzhou, with more than 70%; we found no support for it.</li>
+    <li>Qiaotou’s share of world zip production.</li>
+    <li>China’s share of world production of USB cables or chargers. Trade data covers exports of a much wider category.</li>
+    <li>A named market hall for lighters, toothbrushes or torches, and the name of Shaogang’s tape-measure market.</li>
+    <li>Which district of the Yiwu market holds the Christmas trade. The market’s guide and most reports say District 1; the Guardian’s 2014 report placed it in District 2.</li>
+  </ul>
+</section>
+
+<section class="sources" aria-labelledby="srcH">
+  <h2 id="srcH">Sources</h2>
+  <ol>
+    <li id="s1"><a href="https://www.yw.gov.cn/art/2008/12/29/art_1229142437_50763517.html">Market Introduction</a>, Yiwu Municipal Government, 2008.</li>
+    <li id="s2"><a href="https://investinchina.chinadaily.com.cn/s/202601/19/WS696df434498e368550339f96/chinas-yiwu-witnesses-record-high-foreign-trade-in-2025.html">China’s Yiwu witnesses record-high foreign trade in 2025</a>, China Daily, 19 January 2026.</li>
+    <li id="s3"><a href="https://www.chinadaily.com.cn/a/202501/17/WS6789b70aa310f1265a1db739.html">Yiwu market figures for 2024</a>, China Daily, 17 January 2025.</li>
+    <li id="s4"><a href="https://www.nationalgeographic.com/magazine/article/explore-yiwu-international-trade-city-china">Explore Yiwu International Trade City</a>, Catherine Zuckerman, National Geographic, February 2018.</li>
+    <li id="s5"><a href="https://en.yiwufair.com/wizard/market/t19602.html">District 1 floor guide</a>, Yiwu China Commodities City (yiwufair.com).</li>
+    <li id="s6"><a href="https://www.globalsources.com/knowledge/yiwu-market/">Yiwu market guide</a>, Global Sources.</li>
+    <li id="s7"><a href="https://www.theguardian.com/artanddesign/architecture-design-blog/2014/dec/19/santas-real-workshop-the-town-in-china-that-makes-the-worlds-christmas-decorations">Santa’s real workshop: the town in China that makes the world’s Christmas decorations</a>, Oliver Wainwright, The Guardian, 19 December 2014.</li>
+    <li id="s8"><a href="https://www.aljazeera.com/gallery/2016/12/19/yiwu-the-chinese-city-where-its-christmas-every-day">Yiwu: the Chinese city where it’s Christmas every day</a>, Dave Tacon, Al Jazeera, 19 December 2016.</li>
+    <li id="s9"><a href="https://www.itv.com/news/2023-12-21/inside-chinas-trinket-town-where-two-thirds-of-the-worlds-decorations-are-made">Inside China’s trinket town where two-thirds of the world’s decorations are made</a>, Debi Edward, ITV News, 21 December 2023.</li>
+    <li id="s10"><a href="https://www.chinadaily.com.cn/a/202411/20/WS673d4d54a310f1265a1ce985.html">Yiwu Christmas goods</a>, China Daily, 20 November 2024.</li>
+    <li id="s11"><a href="https://global.chinadaily.com.cn/a/202512/30/WS69532a25a310d6866eb3121e.html">Yiwu festive products (Xinhua)</a>, China Daily, 30 December 2025.</li>
+    <li id="s12"><a href="https://www.irishtimes.com/life-style/people/2024/12/08/pink-christmas-trees-elf-specialists-and-santas-of-all-sizes-how-china-makes-christmas-for-the-world">Pink Christmas trees, elf specialists and Santas of all sizes: how China makes Christmas for the world</a>, The Irish Times, 8 December 2024.</li>
+    <li id="s13"><a href="https://www.ksl.com/article/51291762/plenty-of-christmas-decorations-and-trees-come-from-china-maybe-not-this-year">Plenty of Christmas decorations and trees come from China. Maybe not this year</a>, Andrew Silver and Casey Hall, Reuters (via KSL), 10 April 2025.</li>
+    <li id="s14"><a href="https://www.theworldofchinese.com/2022/12/behind-the-scenes-at-chinas-christmas-factories/">Behind the scenes at China’s Christmas factories</a>, The World of Chinese, updated December 2022.</li>
+    <li id="s15"><a href="https://www.sixthtone.com/news/1006573">Yiwu’s Christmas vendors</a>, Sixth Tone, 16 December 2020.</li>
+    <li id="s16"><a href="https://www.sz.gov.cn/en_szgov/news/latest/content/post_12950959.html">Shenzhen’s Huaqiangbei: a global gateway for Chinese smart technology</a>, Shenzhen Government Online (from People’s Daily Online), August 2026.</li>
+    <li id="s17"><a href="https://news.cgtn.com/news/2026-08-15/Why-global-visitors-are-shopping-in-Shenzhen-s-Huaqiangbei-1PCyrXwvENq/p.html">Why global visitors are shopping in Shenzhen’s Huaqiangbei</a>, Zhao Chenchen, CGTN, 15 August 2026.</li>
+    <li id="s18"><a href="https://www.dhakatribune.com/business/230727/in-shenzhen-the-world-s-largest-electronics">In Shenzhen, the world’s largest electronics market</a>, David Kirton, Reuters (via Dhaka Tribune), 19 November 2020.</li>
+    <li id="s19"><a href="https://www.sz.gov.cn/szstory/202303/content/post_10466042.html">Huaqiangbei, a Shenzhen story</a>, Shenzhen Municipal Government, March 2023.</li>
+    <li id="s20"><a href="https://www.sixthtone.com/news/1018763">History of Huaqiangbei</a>, Wang Chao, Sixth Tone, 13 July 2026.</li>
+    <li id="s21"><a href="https://www.cathaypacific.com/cx/en_IE/inspiration/shopping/shenzhen-guide-huaqiangbei-electronics-market.html">Shenzhen guide: Huaqiangbei electronics market</a>, Junjie Wang, Cathay Pacific, 6 June 2026.</li>
+    <li id="s22"><a href="https://drc.sz.gov.cn/ywb/szfj/gw/content/post_3259761.html">Shopping in Huaqiangbei</a>, Shenzhen Municipal Government, January 2017.</li>
+    <li id="s23"><a href="https://www.sixthtone.com/news/1000826">Shenzhen factories make cases for never-before-seen iPhone 8</a>, Matthew Walsh, Sixth Tone, 8 September 2017.</li>
+    <li id="s24"><a href="https://www.globalsources.com/knowledge/usb-c-gains-mainstream-status-in-china-s-usb-interconnects/">USB-C gains mainstream status in China’s USB interconnects</a>, Global Sources.</li>
+    <li id="s25"><a href="https://www.globalsources.com/knowledge/dongguan-consolidating-manufacturing-industry-for-cables-and-assemblies/">Dongguan consolidating manufacturing industry for cables and assemblies</a>, Oscar Pereira, Global Sources, 15 April 2026.</li>
+    <li id="s26"><a href="https://oec.world/profile/hs/insulated-electric-conductors-for-a-voltage-not-exceeding-1000-volts-fitted-with-connectors">Insulated electric conductors, not exceeding 1,000 V, fitted with connectors (HS 854442)</a>, Observatory of Economic Complexity, 2022 data.</li>
+    <li id="s27"><a href="https://single-market-economy.ec.europa.eu/sectors/electrical-and-electronic-engineering-industries-eei/radio-equipment-directive-red/one-common-charging-solution-all_en">One common charging solution for all</a>, European Commission.</li>
+    <li id="s28"><a href="https://commission.europa.eu/news-and-media/news/eu-common-charger-rules-power-all-your-devices-single-charger-2024-12-28_en">EU common charger rules: power all your devices with a single charger</a>, European Commission, 28 December 2024.</li>
+    <li id="s29"><a href="https://www.news.cn/fortune/20241219/bedd7f5ca6954fa78c1103cf6094069a/c.html">Qiaotou button market</a> (Chinese), Xinhua, 19 December 2024.</li>
+    <li id="s30"><a href="https://en.people.cn/n3/2023/0607/c90000-20028630.html">Qiaotou, button town</a>, People’s Daily Online, 7 June 2023.</li>
+    <li id="s31"><a href="https://www.qianzhan.com/cluster/detail/182/20111230-b05706314a86e36c.html">Qiaotou button cluster profile</a> (Chinese), Qianzhan, 30 December 2011.</li>
+    <li id="s32"><a href="https://www.npr.org/transcripts/5686805">Chinese town’s button industry</a>, Louisa Lim, NPR Morning Edition, 2006.</li>
+    <li id="s33"><a href="https://www.fastcompany.com/90321912/the-global-zipper-war-is-heating-up">The global zipper war is heating up</a>, François Lévêque, Fast Company, 19 March 2019.</li>
+    <li id="s34"><a href="https://www.qianzhan.com/cluster/detail/182/20111205-8756a22f672e863a.html">Songxia umbrella cluster profile</a> (Chinese), Qianzhan, 5 December 2011.</li>
+    <li id="s35"><a href="https://www.tmtpost.com/6090459.html">Songxia umbrella industry</a> (Chinese), TMTPost, 26 April 2022.</li>
+    <li id="s36"><a href="https://tidenews.com.cn/news.html?id=3565947">Shangyu umbrella industry</a> (Chinese), Zhejiang Daily / Chao News, 22 September 2026.</li>
+    <li id="s37"><a href="https://en.people.cn/n3/2026/1118/c90000-20520180.html">Shangyu umbrellas (Xinhua)</a>, People’s Daily Online, 18 November 2026.</li>
+    <li id="s38"><a href="https://regional.chinadaily.com.cn/ezhejiang/shaoxing/2023-03/30/c_873666.htm">Shangyu umbrella output</a>, Shaoxing Municipal Government Information Office via China Daily, 30 March 2023.</li>
+    <li id="s39"><a href="https://www.thepaper.cn/newsDetail_forward_1756029">Dongshi, China Umbrella Capital</a> (Chinese), Chen Xuhou, The Paper, 10 August 2017.</li>
+    <li id="s40"><a href="https://global.chinadaily.com.cn/a/202401/17/WS65a73201a3105f21a507cb69.html">Dongshi umbrella industry</a>, Zheng Yiran and Hu Meidong, China Daily, 17 January 2024.</li>
+    <li id="s41"><a href="https://www.fujian.gov.cn/english/business/news/202506/t20250626_6935469.htm">Jinjiang umbrella supply chain centre</a>, Fujian Provincial Government, 26 June 2025.</li>
+    <li id="s42"><a href="https://www.gov.cn/lianbo/difang/202312/content_6921833.htm">Shaodong lighter industry</a> (Chinese), Economic Daily via gov.cn, 22 December 2023.</li>
+    <li id="s43"><a href="https://www.news.cn/politics/20250504/125f638104ea4161b3db8cdc76d7a571/c.html">Shaodong lighters</a> (Chinese), Xinhua, 4 May 2025.</li>
+    <li id="s44"><a href="https://europe.chinadaily.com.cn/business/2012-11/29/content_15970217.htm">EU duties on Chinese lighters lapse</a>, China Daily, 29 November 2012.</li>
+    <li id="s45"><a href="https://www.taipeitimes.com/News/bizfocus/archives/2002/03/04/0000126340">Chinese lighter company fuming over EU rules</a>, Reuters (via Taipei Times), 4 March 2002.</li>
+    <li id="s46"><a href="https://www.chinadaily.com.cn/en/doc/2003-09/14/content_263942.htm">Wenzhou lighter makers win anti-dumping case</a>, Xinhua via China Daily, 14 September 2003.</li>
+    <li id="s47"><a href="https://www.legislation.gov.uk/eudn/2006/502/data.html">Commission Decision 2006/502/EC on child-resistant lighters</a>, European Commission (via legislation.gov.uk), 11 May 2006.</li>
+    <li id="s48"><a href="https://www.cnbc.com/2011/07/11/wenzhou-factories-adapt-to-the-times.html">Wenzhou factories adapt to the times</a>, CNBC, 11 July 2011.</li>
+    <li id="s49"><a href="https://www.chinadaily.com.cn/a/202408/08/WS66b42513a3104e74fddb902b.html">Toothbrush hub bristles with big biz, high-tech</a>, Chen Meiling and Guo Jun, China Daily, 8 August 2024.</li>
+    <li id="s50"><a href="https://english.www.gov.cn/news/202406/23/content_WS66777dbcc6d0868f4e8e8753.html">Hangji toothbrush town (Xinhua)</a>, gov.cn, 23 June 2024.</li>
+    <li id="s51"><a href="https://paper.people.com.cn/rmrb/pc/content/202605/13/content_30156493.html">Hangji toothbrushes</a> (Chinese), People’s Daily, 13 May 2026.</li>
+    <li id="s52"><a href="https://paper.people.com.cn/hwbwap/html/2023-06/16/content_25997826.htm">Hangji toothbrush industry</a> (Chinese), People’s Daily Overseas Edition, 16 June 2023.</li>
+    <li id="s53"><a href="https://finance.sina.cn/2022-10-10/detail-imqmmthc0413910.d.html">Chenghai toy industry</a> (Chinese), Yicai via Sina, 10 October 2022.</li>
+    <li id="s54"><a href="https://www.chinadaily.com.cn/a/202308/02/WS64c9b124a31035260b819d00.html">Chenghai toys</a>, Qiu Quanlin, China Daily, 2 August 2023.</li>
+    <li id="s55"><a href="https://www.caixinglobal.com/2026-01-08/in-depth-chinas-ai-toy-story-102401645.html">In depth: China’s AI toy story</a>, Feng Yiming and Michael Bellart, Caixin Global, 8 January 2026.</li>
+    <li id="s56"><a href="https://www.news.cn/tech/20261101/20ba47aa97df4a019a40c9590f9e3765/c.html">Chenghai toy fair</a> (Chinese), Xinhua, 1 November 2026.</li>
+    <li id="s57"><a href="https://news.cgtn.com/news/2026-11-09/Toy-capital-links-the-Asia-Pacific-1RVWVvqXRu0/p.html">Toy capital links the Asia-Pacific</a>, CGTN, 9 November 2026.</li>
+    <li id="s58"><a href="https://ustr.gov/sites/default/files/IssueAreas/IP/2021%20Notorious%20Markets%20List.pdf">2021 Review of Notorious Markets for Counterfeiting and Piracy</a>, Office of the United States Trade Representative, p. 43.</li>
+    <li id="s59"><a href="https://www.news.cn/fortune/20250114/9d8ac220324c4b9bbf95e000d8390aff/c.html">Shaogang tape measures</a> (Chinese), Xinhua, 14 January 2025.</li>
+    <li id="s60"><a href="https://paper.people.com.cn/rmrbwap/html/2022-01/11/nw.D110000renmrb_20220111_1-08.htm">Yucheng tape measures</a> (Chinese), People’s Daily, 11 January 2022.</li>
+    <li id="s61"><a href="https://www.huxiu.com/article/4904966.html">Two of every three tape measures</a> (Chinese), Huxiu, 12 November 2026.</li>
+    <li id="s62"><a href="https://en.people.cn/n3/2025/0623/c90000-20330909.html">Xidian torch industry (Xinhua)</a>, People’s Daily Online, 23 June 2025.</li>
+    <li id="s63"><a href="https://en.wikipedia.org/wiki/Xidian,_Zhejiang">Xidian, Zhejiang</a>, Wikipedia (also for coordinates).</li>
+    <li id="s64"><a href="https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml">Euro foreign exchange reference rates, 14 December 2026</a>, European Central Bank (also published as <a href="https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf">PDF</a>).</li>
+    <li id="s65"><a href="https://github.com/topojson/world-atlas">world-atlas 2.0.2</a>, Natural Earth country boundaries in TopoJSON (public domain).</li>
+    <li id="s66">Coordinates: <a href="https://en.wikipedia.org/wiki/Yiwu">Yiwu</a> and <a href="https://en.wikipedia.org/wiki/Yiwu_market">Yiwu International Trade City</a>, Wikipedia.</li>
+    <li id="s67">Coordinates: <a href="https://en.wikipedia.org/wiki/SEG_Plaza">SEG Plaza</a>, Wikipedia (Huaqiangbei).</li>
+    <li id="s68">Coordinates: <a href="https://geonames.nga.mil/geon-ags/rest/services/RESEARCH/GIS_OUTPUT/MapServer/0/2901268/htmlPopup?f=html">Dongguan</a>, US National Geospatial-Intelligence Agency GEOnet Names Server.</li>
+    <li id="s69">Coordinates: <a href="https://en.wikipedia.org/wiki/Qiaotou,_Yongjia_County">Qiaotou</a>, <a href="https://en.wikipedia.org/wiki/Dongshi,_Fujian">Dongshi</a>, <a href="https://en.wikipedia.org/wiki/Shaodong">Shaodong</a>, <a href="https://en.wikipedia.org/wiki/Wenzhou">Wenzhou</a>, <a href="https://en.wikipedia.org/wiki/Shaogang,_Henan">Shaogang</a> and <a href="https://en.wikipedia.org/wiki/Chenghai,_Shantou">Chenghai</a>, Wikipedia.</li>
+    <li id="s70">Coordinates: <a href="https://www.geonames.org/1548713">Hangji</a>, GeoNames; <a href="https://www.worldatlas.com/as/cn/33/where-is-shangyu.html">Shangyu</a>, WorldAtlas.</li>
+      <li id="s71"><a href="https://www.news.cn/photo/20261112/b26aff68dab64d3b8dc14764ef5bf986/c.html">Shangyu umbrella industry</a> (Chinese), Xinhua, 12 November 2026.</li>
+  </ol>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <p>Published 15 December 2026 in <a href="/daily/">Daily</a> by Nick Carbone · Researched and designed with Claude</p>
+    <p><a href="/daily/">← Back to Daily</a> · <a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20Where%20Your%20Junk%20Drawer%20Was%20Made&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-15-where-your-junk-drawer-was-made%2F">Spot an error? Suggest a correction</a></p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3-array@3.2.4/dist/d3-array.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3-geo@3.1.1/dist/d3-geo.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+(function(){
+  var box=document.getElementById('map');
+  if(!box||!window.d3||!window.topojson)return;
+  var W=560,H=600;
+  var pts=[
+    {n:'Y',name:'Yiwu market',lon:120.11,lat:29.34,k:'mkt',dx:-30,dy:-8},
+    {n:'1',name:'Yiwu',lon:120.075,lat:29.307,k:'obj',dx:-30,dy:22},
+    {n:'2',name:'Huaqiangbei',lon:114.081,lat:22.544,k:'obj',dx:14,dy:24},
+    {n:'3',name:'Dongguan',lon:113.751,lat:23.045,k:'obj',dx:-30,dy:-14},
+    {n:'4',name:'Qiaotou',lon:120.48,lat:28.17,k:'obj',dx:-34,dy:-6},
+    {n:'5',name:'Songxia',lon:120.871,lat:30.016,k:'obj',dx:6,dy:-30},
+    {n:'5',name:'Dongshi',lon:118.47,lat:24.67,k:'obj',dx:24,dy:18},
+    {n:'6',name:'Shaodong',lon:111.74,lat:27.26,k:'obj',dx:0,dy:-28},
+    {n:'',name:'Wenzhou',lon:120.70,lat:27.99,k:'sec',dx:30,dy:16},
+    {n:'7',name:'Hangji',lon:119.533,lat:32.368,k:'obj',dx:-30,dy:-14},
+    {n:'8',name:'Chenghai',lon:116.77,lat:23.47,k:'obj',dx:20,dy:22},
+    {n:'9',name:'Shaogang',lon:115.97,lat:34.43,k:'obj',dx:0,dy:-28},
+    {n:'10',name:'Xidian',lon:121.44,lat:29.48,k:'obj',dx:32,dy:6}
+  ];
+  var ns='http://www.w3.org/2000/svg';
+  function el(t,a,p){var e=document.createElementNS(ns,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+  fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json').then(function(r){return r.json();}).then(function(w){
+    var land=topojson.feature(w,w.objects.countries);
+    var borders=topojson.mesh(w,w.objects.countries,function(a,b){return a!==b;});
+    var frame={type:'Feature',geometry:{type:'MultiPoint',coordinates:[[109.6,21.2],[123.6,35.9]]}};
+    var proj=d3.geoMercator().fitExtent([[18,18],[W-18,H-18]],frame);
+    var path=d3.geoPath(proj);
+    var svg=el('svg',{viewBox:'0 0 '+W+' '+H,'aria-hidden':'true'},null);
+    el('rect',{width:W,height:H,fill:'#cfe0e8'},svg);
+    el('path',{d:path(land),fill:'#f3f1ea',stroke:'none'},svg);
+    el('path',{d:path(borders),fill:'none',stroke:'#8d9396','stroke-width':'1','stroke-dasharray':'4 3'},svg);
+    // sea labels
+    var t1=el('text',{x:proj([123.4,26.4])[0],y:proj([123.4,26.4])[1],'text-anchor':'end','font-size':'13','font-style':'italic',fill:'#4f6d7c','font-family':'Libre Franklin, sans-serif'},svg);t1.textContent='East China Sea';
+    var t2=el('text',{x:proj([118.6,21.5])[0],y:proj([118.6,21.5])[1],'text-anchor':'middle','font-size':'13','font-style':'italic',fill:'#4f6d7c','font-family':'Libre Franklin, sans-serif'},svg);t2.textContent='South China Sea';
+    pts.forEach(function(p){
+      var xy=proj([p.lon,p.lat]),x=xy[0],y=xy[1];
+      var g=el('g',{},svg);
+      if(p.k!=='mkt') el('line',{x1:x,y1:y,x2:x+p.dx,y2:y+p.dy,stroke:'#1c1b19','stroke-width':'1.2'},g);
+      el('circle',{cx:x,cy:y,r:3,fill:'#1c1b19'},g);
+      var lx=x+p.dx,ly=y+p.dy;
+      if(p.k==='mkt'){
+        el('line',{x1:x,y1:y,x2:lx,y2:ly,stroke:'#b3102a','stroke-width':'1.2'},g);
+        el('rect',{x:lx-10,y:ly-10,width:20,height:20,fill:'#b3102a'},g);
+        var tm=el('text',{x:lx,y:ly+5,'text-anchor':'middle','font-size':'13','font-weight':'800',fill:'#fff','font-family':'Libre Franklin, sans-serif'},g);tm.textContent='Y';
+      } else if(p.k==='sec'){
+        el('circle',{cx:lx,cy:ly,r:5,fill:'#fff',stroke:'#1c1b19','stroke-width':'1.5'},g);
+      } else {
+        el('circle',{cx:lx,cy:ly,r:11,fill:'#fff',stroke:'#1c1b19','stroke-width':'2'},g);
+        var tn=el('text',{x:lx,y:ly+4.5,'text-anchor':'middle','font-size':p.n.length>1?'11':'12.5','font-weight':'800',fill:'#1c1b19','font-family':'Libre Franklin, sans-serif'},g);tn.textContent=p.n;
+      }
+      var right=p.dx>=0;
+      var nx=lx+(right?15:-15), ny=ly+4;
+      if(p.k==='mkt'){nx=lx-15;right=false;}
+      if(p.k==='sec'){nx=lx+(right?9:-9);}
+      var lab=el('text',{x:nx,y:ny,'text-anchor':right?'start':'end','font-size':'12.5','font-weight':'600',fill:'#1c1b19',stroke:'#f3f1ea','stroke-width':'3','paint-order':'stroke','font-family':'Libre Franklin, sans-serif'},g);
+      lab.textContent=p.name;
+    });
+    box.appendChild(svg);
+  }).catch(function(){
+    var p=document.createElement('p');p.style.padding='1rem';p.textContent='The map could not load. Every place is listed beside it.';box.appendChild(p);
+  });
+})();
+</script>
+</body>
+</html>
