@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T06:40:55.510Z",
+  "generated": "2026-12-16T11:51:36.043Z",
   "count": 111,
   "pages": [
     {
@@ -502,7 +502,7 @@
       "url": "https://nickcarbone.github.io/new-networks/",
       "title": "New Networks",
       "description": "A slow gazette of mobile network codes assigned and withdrawn worldwide, from the ITU Operational Bulletin, checked against national registries.",
-      "updated": "2026-12-02T10:53:37Z",
+      "updated": "2026-12-16T11:04:40Z",
       "created": "2026-10-20T14:53:19Z",
       "category": "Mobile",
       "tags": [
@@ -893,7 +893,7 @@
       "url": "https://nickcarbone.github.io/scoop-tracker/",
       "title": "Scoop Tracker",
       "description": "",
-      "updated": "2026-12-15T17:44:59Z",
+      "updated": "2026-12-16T10:19:27Z",
       "created": "2026-07-10T01:19:16Z",
       "category": "Live",
       "tags": [
