@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bar Cart Supply Chain · Daily</title>
+<meta name="description" content="A bottle of London dry gin and the gin and tonic poured from it, taken apart into sixteen parts, with where each comes from, how it is made and where the trail goes cold.">
+<meta property="og:title" content="The Bar Cart Supply Chain">
+<meta property="og:description" content="A bottle of London dry gin and the gin and tonic poured from it, taken apart into sixteen parts, with where each comes from, how it is made and where the trail goes cold.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-16-the-bar-cart-supply-chain/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-16-the-bar-cart-supply-chain/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,400&family=Charis+SIL:ital,wght@0,400;0,700;1,400&family=Azeret+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mirror:#e6ece8;   /* bar-back mirror, frosted */
+  --sheet:#f5f8f6;
+  --ink:#1d2547;      /* juniper navy */
+  --ink-2:#424a68;
+  --rule:#b9c4c0;
+  --juniper:#4b4f9e;  /* botanicals */
+  --glass:#2c6a61;    /* spirit and package */
+  --peel:#b24a12;     /* the serve */
+  --lime:#6c9620;
+  --quinine:#3157e0;
+  --uvbg:#0f1233;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--mirror);color:var(--ink);font-family:"Charis SIL",Georgia,serif;font-size:18px;line-height:1.65}
+a{color:var(--glass);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--peel);outline-offset:2px}
+svg{max-width:100%;height:auto}
+sup{line-height:0;font-size:.7em}
+sup a{text-decoration:none;font-family:"Azeret Mono",monospace;font-weight:600;padding:2px 2px}
+.mono{font-family:"Azeret Mono",monospace}
+
+/* top strip */
+.strip{display:flex;justify-content:space-between;align-items:center;gap:.25rem 1rem;flex-wrap:wrap;padding:.3rem 1.25rem;background:var(--ink);color:#e7ebf5;font-size:.88rem;font-family:"Azeret Mono",monospace}
+.strip a{color:#fff;display:inline-flex;align-items:center;min-height:40px;text-decoration:none;font-weight:600}
+.strip a:hover{text-decoration:underline}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:2rem;max-width:1220px;margin:0 auto;padding:2.5rem 1.25rem 1.5rem;align-items:center}
+.hero h1{font-family:"Fraunces",serif;font-weight:700;font-variation-settings:"opsz" 144;font-size:clamp(2.7rem,6.4vw,5.2rem);line-height:.95;letter-spacing:-.02em;margin:0 0 1rem}
+.dek{font-size:1.2rem;line-height:1.5;margin:0 0 1.2rem;color:var(--ink-2);max-width:34em}
+.byline{font-size:.95rem;color:var(--ink-2);margin:0}
+.plate{position:relative;background:var(--sheet);border:1px solid var(--rule);padding:.6rem .6rem .4rem;transition:background .5s}
+.plate svg{display:block;width:100%}
+.plate .cap{font-size:.85rem;color:var(--ink-2);margin:.2rem .3rem .3rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;flex-wrap:wrap}
+.key{display:none;grid-template-columns:1fr 1fr;gap:.15rem 1rem;list-style:none;margin:.3rem .3rem .5rem;padding:0;font-size:1rem;line-height:1.35}
+.key b{font-family:"Azeret Mono",monospace;font-weight:600;margin-right:.35rem}
+.plate.uv .key{color:#d7dcff}
+.uvbtn{font:600 .85rem "Azeret Mono",monospace;background:var(--ink);color:#fff;border:0;padding:0 .9rem;min-height:40px;cursor:pointer}
+.uvbtn[aria-pressed="true"]{background:var(--quinine)}
+/* drawing parts */
+.d-line{stroke:var(--ink);stroke-width:1.6;fill:none}
+.d-thin{stroke:var(--ink-2);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.d-fill{fill:#fff;stroke:var(--ink);stroke-width:1.6}
+.d-liquid{fill:#d9e6e1;transition:fill .5s}
+.d-gin{fill:#eef3f1}
+.d-tag circle{fill:var(--sheet);stroke:var(--ink);stroke-width:1.3}
+.d-tag text{font:600 15px "Azeret Mono",monospace;fill:var(--ink);text-anchor:middle;dominant-baseline:central}
+.d-lbl,.d-tag text.d-lbl{font:400 20px "Charis SIL",serif;fill:var(--ink-2);text-anchor:start;dominant-baseline:auto}
+.d-bubble{fill:none;stroke:#8fa6a0;stroke-width:1}
+.plate.uv{background:var(--uvbg)}
+.plate.uv .cap{color:#cfd6ff}
+.plate.uv .d-line,.plate.uv .d-fill{stroke:#8c93c9}
+.plate.uv .d-fill{fill:#151a45}
+.plate.uv .d-gin{fill:#151a45}
+.plate.uv .d-thin{stroke:#6e76b6}
+.plate.uv .d-liquid{fill:#5d8bff;filter:url(#glow)}
+.plate.uv .d-tag circle{fill:var(--uvbg);stroke:#aeb5ec}
+.plate.uv .d-tag text,.plate.uv .d-lbl{fill:#d7dcff}
+.plate.uv .d-bubble{stroke:#c9d6ff}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* body */
+main{max-width:1220px;margin:0 auto;padding:0 1.25rem 3rem}
+.col{max-width:40rem}
+.wide{max-width:1220px}
+h2{font-family:"Fraunces",serif;font-weight:650;font-variation-settings:"opsz" 72;font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.1;margin:3rem 0 .8rem;letter-spacing:-.01em}
+h3{font-family:"Fraunces",serif;font-weight:600;font-size:1.35rem;line-height:1.2;margin:0 0 .4rem}
+p{margin:0 0 1rem}
+.lede::first-letter{font-family:"Fraunces",serif;font-weight:700;float:left;font-size:3.4em;line-height:.85;padding:.06em .08em 0 0;color:var(--glass)}
+
+/* map */
+.mapwrap{background:var(--sheet);border:1px solid var(--rule);padding:1rem;margin:1rem 0 0}
+.maps{display:grid;grid-template-columns:1.6fr 1fr;gap:1rem}
+.maps figure{margin:0}
+.maps figcaption{font-size:.85rem;color:var(--ink-2);margin-top:.3rem}
+.map-svg{width:100%;height:auto;display:block;background:#dfe8ec}
+.map-svg .land{fill:#f7f7f2;stroke:#aab6b3;stroke-width:.5}
+.map-svg .sph{fill:#dfe8ec}
+.map-svg .grat{fill:none;stroke:#c7d3d6;stroke-width:.4}
+.map-svg .inset{fill:none;stroke:var(--ink);stroke-width:1;stroke-dasharray:4 3}
+.mk circle{stroke:#fff;stroke-width:1.2}
+.mk text{font:600 9px "Azeret Mono",monospace;fill:#fff;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.mk.hist circle{fill:#fff;stroke:var(--ink);stroke-width:1.5}
+.mk.hist text{fill:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.9rem;margin:.8rem 0 0;padding:0;list-style:none}
+.legend li{display:flex;align-items:center;gap:.4rem}
+.sw{width:14px;height:14px;border-radius:50%;display:inline-block}
+.placelist{columns:3 16rem;column-gap:2rem;font-size:.92rem;line-height:1.45;margin:1rem 0 0;padding:0;list-style:none}
+.placelist li{break-inside:avoid;margin:0 0 .45rem;padding-left:1.1rem;position:relative}
+.placelist li::before{content:"";position:absolute;left:0;top:.42em;width:9px;height:9px;border-radius:50%;background:var(--c,var(--ink))}
+.placelist .h::before{background:#fff;border:1.5px solid var(--ink)}
+.note{font-size:.88rem;color:var(--ink-2)}
+
+/* bill of materials */
+.bomwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;background:var(--sheet);border:1px solid var(--rule);margin:1rem 0}
+table.bom{border-collapse:collapse;width:100%;min-width:760px;font-size:.92rem;line-height:1.4}
+.bom caption{text-align:left;padding:.8rem 1rem .2rem;font-family:"Fraunces",serif;font-weight:600;font-size:1.1rem}
+.bom th,.bom td{text-align:left;vertical-align:top;padding:.55rem .8rem;border-bottom:1px solid #d3dbd8}
+.bom thead th{font-family:"Azeret Mono",monospace;font-size:.78rem;font-weight:600;color:var(--ink-2);border-bottom:2px solid var(--ink)}
+.bom td.no{font-family:"Azeret Mono",monospace;font-weight:600;white-space:nowrap}
+.bom tr.grp td{background:#e9efec;font-family:"Fraunces",serif;font-weight:600;font-size:1rem;color:var(--ink)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:.4rem;vertical-align:baseline}
+
+/* part entries */
+.parts{display:grid;gap:0;margin-top:1rem}
+.part{display:grid;grid-template-columns:4.5rem minmax(0,40rem);gap:0 1.25rem;padding:1.6rem 0;border-top:1px solid var(--rule)}
+.part .pno{font-family:"Azeret Mono",monospace;font-weight:600;font-size:1.05rem;padding-top:.2rem}
+.part .pno span{display:block;width:3.2rem;height:3.2rem;border-radius:50%;border:2px solid var(--c);color:var(--c);display:flex;align-items:center;justify-content:center}
+.part .from{font-size:1rem;color:var(--ink-2);margin:0 0 .6rem;font-style:italic}
+.part p:last-child{margin-bottom:0}
+.grouphead{margin-top:3rem}
+.groupkick{font-size:1.05rem;color:var(--ink-2);max-width:40rem}
+
+/* cold trail */
+.cold{background:var(--ink);color:#e7ebf5;padding:1.6rem 1.4rem;margin:3rem 0 0;max-width:46rem}
+.cold h2{margin-top:0;color:#fff}
+.cold a{color:#b9c6ff}
+.cold ul{margin:0;padding-left:1.2rem}
+.cold li{margin:0 0 .6rem}
+
+/* sources & footer */
+.sources ol{font-size:.88rem;line-height:1.45;padding-left:2.4rem;max-width:52rem}
+.sources li{margin:0 0 .5rem;overflow-wrap:anywhere}
+.sources li:target{background:#fff3c4}
+footer{background:var(--ink);color:#dde3f2;font-size:.92rem;padding:1.6rem 1.25rem}
+footer .in{max-width:1220px;margin:0 auto;display:flex;flex-wrap:wrap;gap:.4rem 2rem;justify-content:space-between;align-items:center}
+footer a{color:#fff;display:inline-flex;align-items:center;min-height:40px}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;padding-top:1.6rem;gap:1.2rem}
+  .maps{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  body{font-size:17px}
+  .part{grid-template-columns:1fr;padding:1.3rem 0}
+  .part .pno{margin-bottom:.5rem}
+  .part .pno span{width:2.7rem;height:2.7rem}
+  .placelist{columns:1}
+  .mapwrap{padding:.6rem}
+  .placelist,.note,.sources ol,table.bom,.legend,.plate .cap,.maps figcaption{font-size:1rem}
+  .key{display:grid}
+}
+</style>
+</head>
+<body>
+
+<div class="strip">
+  <a href="/daily/">← Daily</a>
+  <span>No. 060 · Wednesday 16 December 2026</span>
+</div>
+
+<header class="hero">
+  <div>
+    <h1>The Bar Cart Supply Chain</h1>
+    <p class="dek">A bottle of London dry gin and the gin and tonic poured from it, taken apart into sixteen parts, with where each comes from, how it is made and where the trail goes cold.</p>
+    <p class="byline">Published 16 December 2026 · An annotated map and parts list, with every origin sourced</p>
+  </div>
+  <figure class="plate" id="plate" style="margin:0">
+    <svg viewBox="0 0 700 500" role="img" aria-labelledby="dtitle">
+      <title id="dtitle">Exploded drawing of a gin bottle and a gin and tonic, with numbered callouts for each part</title>
+      <defs>
+        <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <!-- BOTTLE, exploded -->
+      <g>
+        <!-- stopper head -->
+        <rect class="d-fill" x="92" y="22" width="56" height="26" rx="4"/>
+        <!-- cork shank -->
+        <rect class="d-fill" x="106" y="62" width="28" height="40" rx="3"/>
+        <line class="d-thin" x1="120" y1="48" x2="120" y2="62"/>
+        <line class="d-thin" x1="120" y1="102" x2="120" y2="124"/>
+        <!-- bottle -->
+        <path class="d-fill" d="M104 126 h32 v34 c0 18 44 26 44 56 v236 c0 10 -6 16 -16 16 h-88 c-10 0 -16 -6 -16 -16 v-236 c0 -30 44 -38 44 -56 z"/>
+        <path class="d-gin" d="M65 236 h110 v214 c0 7 -4 11 -11 11 h-88 c-7 0 -11 -4 -11 -11z"/>
+        <!-- label, pulled out -->
+        <rect class="d-fill" x="8" y="282" width="70" height="92" rx="2"/>
+        <line class="d-line" x1="18" y1="302" x2="68" y2="302"/>
+        <line class="d-line" x1="18" y1="318" x2="60" y2="318"/>
+        <line class="d-line" x1="18" y1="334" x2="64" y2="334"/>
+        <line class="d-thin" x1="78" y1="328" x2="98" y2="328"/>
+        <!-- botanicals sprig inside -->
+        <g class="d-line">
+          <circle cx="104" cy="300" r="5"/><circle cx="117" cy="292" r="5"/><circle cx="126" cy="306" r="5"/>
+          <path d="M120 360 c-6 -20 -2 -40 10 -52 M120 360 c8 -14 20 -20 30 -20"/>
+          <ellipse cx="146" cy="398" rx="14" ry="6"/>
+          <path d="M92 420 q12 -18 26 -6 q-12 16 -26 6z"/>
+        </g>
+      </g>
+      <!-- GLASS, exploded -->
+      <g>
+        <!-- lime wheel -->
+        <circle class="d-fill" cx="470" cy="46" r="30"/>
+        <circle class="d-line" cx="470" cy="46" r="22"/>
+        <path class="d-line" d="M470 24 v44 M448 46 h44 M454 30 l32 32 M486 30 l-32 32"/>
+        <line class="d-thin" x1="470" y1="76" x2="470" y2="110"/>
+        <!-- ice cubes -->
+        <rect class="d-fill" x="400" y="112" width="44" height="44" rx="5" transform="rotate(-12 422 134)"/>
+        <rect class="d-fill" x="456" y="118" width="44" height="44" rx="5" transform="rotate(9 478 140)"/>
+        <rect class="d-fill" x="512" y="110" width="44" height="44" rx="5" transform="rotate(-6 534 132)"/>
+        <line class="d-thin" x1="478" y1="166" x2="478" y2="196"/>
+        <!-- highball -->
+        <path class="d-liquid" d="M402 250 h152 l-8 226 c0 7 -5 10 -12 10 h-112 c-7 0 -12 -3 -12 -10z"/>
+        <path class="d-line" d="M394 200 h168 l-10 276 c-1 10 -8 16 -18 16 h-112 c-10 0 -17 -6 -18 -16z"/>
+        <circle class="d-bubble" cx="430" cy="300" r="3"/><circle class="d-bubble" cx="438" cy="270" r="2"/>
+        <circle class="d-bubble" cx="470" cy="330" r="3.5"/><circle class="d-bubble" cx="462" cy="290" r="2"/>
+        <circle class="d-bubble" cx="505" cy="380" r="3"/><circle class="d-bubble" cx="520" cy="300" r="2.5"/>
+        <circle class="d-bubble" cx="488" cy="420" r="2"/><circle class="d-bubble" cx="446" cy="410" r="3"/>
+        <circle class="d-bubble" cx="530" cy="440" r="2"/><circle class="d-bubble" cx="458" cy="455" r="2.5"/>
+        <!-- tonic stream from bottle -->
+        <path class="d-thin" d="M186 300 C 270 300 310 260 392 262"/>
+        <text class="d-lbl" x="250" y="292">pour</text>
+      </g>
+      <!-- callouts -->
+      <g class="d-tag">
+        <line class="d-thin" x1="148" y1="35" x2="196" y2="35"/><circle cx="214" cy="35" r="17"/><text x="214" y="35">10</text>
+        <text class="d-lbl" x="238" y="41">stopper</text>
+        <line class="d-thin" x1="22" y1="282" x2="22" y2="268"/><circle cx="22" cy="250" r="17"/><text x="22" y="250">11</text>
+        <text class="d-lbl" x="4" y="220">label</text>
+        <line class="d-thin" x1="180" y1="200" x2="200" y2="180"/><circle cx="216" cy="170" r="17"/><text x="216" y="170">09</text>
+        <text class="d-lbl" x="240" y="176">glass</text>
+        <line class="d-thin" x1="175" y1="250" x2="200" y2="238"/><circle cx="216" cy="232" r="17"/><text x="216" y="232">01</text>
+        <text class="d-lbl" x="240" y="238">spirit, water</text>
+        <line class="d-thin" x1="130" y1="306" x2="200" y2="340"/><circle cx="216" cy="346" r="17"/><text x="216" y="346">03</text>
+        <text class="d-lbl" x="240" y="344">juniper,</text>
+        <text class="d-lbl" x="240" y="366">botanicals</text>
+        <line class="d-thin" x1="500" y1="46" x2="572" y2="46"/><circle cx="590" cy="46" r="17"/><text x="590" y="46">15</text>
+        <text class="d-lbl" x="614" y="52">lime</text>
+        <line class="d-thin" x1="556" y1="134" x2="572" y2="134"/><circle cx="590" cy="134" r="17"/><text x="590" y="134">16</text>
+        <text class="d-lbl" x="614" y="140">ice</text>
+        <line class="d-thin" x1="552" y1="300" x2="572" y2="300"/><circle cx="590" cy="300" r="17"/><text x="590" y="300">12</text>
+        <text class="d-lbl" x="614" y="306">quinine</text>
+        <line class="d-thin" x1="530" y1="424" x2="572" y2="404"/><circle cx="590" cy="404" r="17"/><text x="590" y="404">13</text>
+        <text class="d-lbl" x="614" y="410">CO₂</text>
+        <line class="d-thin" x1="530" y1="424" x2="572" y2="446"/><circle cx="590" cy="446" r="17"/><text x="590" y="446">14</text>
+        <text class="d-lbl" x="614" y="452">sugar</text>
+      </g>
+    </svg>
+    <ul class="key" aria-hidden="true"><li><b>01</b>spirit</li><li><b>02</b>water</li><li><b>03</b>juniper</li><li><b>04–08</b>botanicals</li><li><b>09</b>glass</li><li><b>10</b>stopper</li><li><b>11</b>label</li><li><b>12</b>quinine</li><li><b>13</b>CO₂</li><li><b>14</b>sugar</li><li><b>15</b>lime</li><li><b>16</b>ice</li></ul>
+    <figcaption class="cap"><span>Fig. 1: the parts, exploded. Numbers match the parts list below.</span>
+      <button class="uvbtn" id="uv" type="button" aria-pressed="false">Switch on the UV lamp</button></figcaption>
+  </figure>
+</header>
+
+<main>
+<div class="col">
+  <p class="lede">The menu lists a gin and tonic as two things, and the bartender adds ice and a wedge of lime. Taken apart the way an engineer takes apart a gearbox, the drink has at least sixteen parts. Some are picked by hand from wild shrubs on Balkan hillsides. One is a by-product of the fertiliser industry. The glass it comes in depends partly on a mineral mined in south-west Wyoming. The tonic’s bitterness is extracted from tree bark, and one of the world’s few quinine makers gets most of its bark from the eastern edge of the Democratic Republic of the Congo.<sup><a href="#s41">41</a></sup></p>
+  <p>This is a parts list for one bottle of London dry gin and one gin and tonic made from it. Recipes and suppliers differ from brand to brand and year to year, so where a fact concerns one distiller’s supply, it is credited to that distiller. The drinks trade publishes a great deal about where its botanicals grow and very little about how they travel, so this piece also marks where the trail goes cold.</p>
+
+  <h2>What the law says the bottle must be</h2>
+  <p>In the European Union, and in the UK, which kept the same rules after Brexit, gin is alcohol of agricultural origin flavoured with juniper so that “the taste is predominantly that of juniper”, bottled at no less than 37.5 per cent alcohol.<sup><a href="#s1">1</a></sup> <em>London</em> gin, despite the name, can be made anywhere. The label describes a method. It must be made by redistilling high-strength agricultural alcohol with natural botanicals, the distillate must reach at least 70 per cent alcohol, and afterwards nothing may be added except more alcohol and water. It may not be coloured and may contain no more than 0.1 grams of sweetening per litre.<sup><a href="#s2">2</a></sup></p>
+  <p>The United States sets the floor higher, at 40 per cent alcohol (80 proof), and asks only that gin “derive its main characteristic flavor from juniper berries”.<sup><a href="#s3">3</a></sup> Under both regimes, then, one botanical is compulsory. The rest of the recipe is the distiller’s business.</p>
+</div>
+
+<section class="wide" aria-labelledby="maph">
+  <h2 id="maph" class="col">Where the parts come from</h2>
+  <p class="col">Each marker stands for a country or region a source names, placed at a representative town. It marks no particular farm or factory unless the text says so. Hollow markers are historical, places that shaped the drink but no longer supply it.</p>
+  <div class="mapwrap">
+    <div class="maps">
+      <figure>
+        <svg class="map-svg" id="world" viewBox="0 0 960 500" role="img" aria-label="World map placing each part's origin"><rect class="sph" width="960" height="500"/></svg>
+        <figcaption>The world. The dashed box is enlarged on the right (or below).</figcaption>
+      </figure>
+      <figure>
+        <svg class="map-svg" id="europe" viewBox="0 0 560 500" role="img" aria-label="Map of Europe and North Africa placing each part's origin"><rect class="sph" width="560" height="500"/></svg>
+        <figcaption>Europe and north Africa, enlarged.</figcaption>
+      </figure>
+    </div>
+    <ul class="legend" aria-label="Map key">
+      <li><span class="sw" style="background:var(--juniper)"></span>Botanicals (03–08)</li>
+      <li><span class="sw" style="background:var(--glass)"></span>Spirit and package (01, 09–11)</li>
+      <li><span class="sw" style="background:var(--peel)"></span>Mixer and serve (12–16)</li>
+      <li><span class="sw" style="background:#fff;border:1.5px solid var(--ink)"></span>Historical</li>
+    </ul>
+    <ul class="placelist" id="placelist"></ul>
+    <p class="note" style="margin:.8rem 0 0">Map data: Natural Earth, public domain, via the world-atlas package.<sup><a href="#s60">60</a></sup> Positions are representative points for the named place; the list above gives every entry in text.</p>
+  </div>
+</section>
+
+<section class="wide" aria-labelledby="bomh">
+  <h2 id="bomh" class="col">The parts list</h2>
+  <div class="bomwrap" tabindex="0" role="region" aria-label="Parts list, scrolls sideways">
+    <table class="bom">
+      <caption>Bill of materials: one bottle of London dry gin, one gin and tonic</caption>
+      <thead><tr><th>Part</th><th>Item</th><th>Made from</th><th>Main origins named by sources</th><th>Sources</th></tr></thead>
+      <tbody>
+        <tr class="grp"><td colspan="5"><span class="dot" style="background:var(--glass)"></span>The spirit</td></tr>
+        <tr><td class="no">01</td><td>Neutral spirit</td><td>Grain (wheat, barley, maize), molasses, grapes and others, distilled to at least 96%</td><td>Bought in by most brands; one large maker is Diageo’s Cameronbridge, Fife</td><td>4–8</td></tr>
+        <tr><td class="no">02</td><td>Water</td><td>Water, added to bring the distillate down to bottling strength</td><td>Local to the distillery</td><td>2, 7</td></tr>
+        <tr class="grp"><td colspan="5"><span class="dot" style="background:var(--juniper)"></span>The botanicals</td></tr>
+        <tr><td class="no">03</td><td>Juniper</td><td>Cones of <i>Juniperus communis</i>, wild-harvested</td><td>North Macedonia, Serbia, Bosnia, Italy (Tuscany); India per one guide</td><td>9–16</td></tr>
+        <tr><td class="no">04</td><td>Coriander seed</td><td>Dried fruit of <i>Coriandrum sativum</i></td><td>Morocco, Romania, Moldova, Bulgaria, Russia; Hungary for one supplier</td><td>14, 17, 18</td></tr>
+        <tr><td class="no">05</td><td>Angelica root</td><td>Dried root</td><td>Saxony (Germany), Flanders (Belgium)</td><td>14, 19</td></tr>
+        <tr><td class="no">06</td><td>Orris root</td><td>Iris rhizome, dried and aged for years</td><td>Tuscany (Italy), Morocco</td><td>20–22</td></tr>
+        <tr><td class="no">07</td><td>Citrus peel</td><td>Bitter orange and lemon peel, hand-cut and dried</td><td>Spain (Andalusia, Murcia), Turkey</td><td>14, 23, 24</td></tr>
+        <tr><td class="no">08</td><td>Bark and root</td><td>Cassia, cinnamon, liquorice</td><td>Vietnam, China, Madagascar, Indonesia, Sri Lanka</td><td>14, 24, 25</td></tr>
+        <tr class="grp"><td colspan="5"><span class="dot" style="background:var(--glass)"></span>The package</td></tr>
+        <tr><td class="no">09</td><td>Bottle</td><td>Sand, soda ash, limestone, recycled glass (cullet)</td><td>Soda ash: Wyoming trona or synthetic, much of it from China</td><td>26–30</td></tr>
+        <tr><td class="no">10</td><td>Stopper</td><td>Cork shank with a wood, plastic, metal or ceramic head; or an aluminium cap</td><td>Cork: Portugal (46% of world output). Aluminium ore: Guinea, Australia, China</td><td>31–37</td></tr>
+        <tr><td class="no">11</td><td>Label</td><td>Self-adhesive paper or film, or wet-strength paper</td><td>Not traceable from public sources</td><td>38, 39</td></tr>
+        <tr class="grp"><td colspan="5"><span class="dot" style="background:var(--peel)"></span>The mixer and the serve</td></tr>
+        <tr><td class="no">12</td><td>Quinine</td><td>Alkaloid extracted from cinchona bark</td><td>Eastern DR Congo, Indonesia, India, Guatemala</td><td>41–49</td></tr>
+        <tr><td class="no">13</td><td>Carbon dioxide</td><td>By-product of ammonia (fertiliser) and bioethanol plants</td><td>In Britain, mainly CF Fertilisers, Billingham</td><td>50–53</td></tr>
+        <tr><td class="no">14</td><td>Sugar</td><td>Cane or beet</td><td>Cane: Brazil the largest producer. Beet: chiefly the EU</td><td>54</td></tr>
+        <tr><td class="no">15</td><td>Lime</td><td>Persian lime, <i>Citrus × latifolia</i></td><td>US supply: almost entirely Mexico (Veracruz)</td><td>55–57</td></tr>
+        <tr><td class="no">16</td><td>Ice</td><td>Drinking water, frozen in a machine on the premises</td><td>Machines from makers in Japan, Wisconsin and Illinois</td><td>58, 59, 61–63</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section aria-labelledby="g1">
+  <h2 id="g1" class="grouphead">The spirit</h2>
+  <div class="parts">
+    <article class="part" style="--c:var(--glass)"><div class="pno"><span>01</span></div><div>
+      <h3>Neutral spirit</h3>
+      <p class="from">Grain or molasses, mostly bought in</p>
+      <p>Most of what is in the bottle is ethanol and water, and most gin brands do not make their own ethanol. The base is a neutral spirit distilled to at least 96 per cent alcohol, the minimum the EU sets for “ethyl alcohol of agricultural origin”, so pure that it carries almost none of its raw material’s character.<sup><a href="#s4">4</a></sup> It is usually made from a grain mash of wheat, barley or maize, though grapes, molasses, potatoes and rye are used too.<sup><a href="#s5">5</a></sup><sup><a href="#s6">6</a></sup> Most distillers buy it in from specialist producers. VinePair, reporting on the trade, found that “even established brands like Bombay Sapphire and Beefeater” do so, and that only a handful work from grain to glass.<sup><a href="#s5">5</a></sup><sup><a href="#s6">6</a></sup></p>
+      <p>One large source is in Fife. Cameronbridge is Diageo’s largest distillery. The company says it makes grain whisky for Johnnie Walker and also “produces Smirnoff, Gordon’s and Tanqueray”.<sup><a href="#s7">7</a></sup><sup><a href="#s8">8</a></sup></p>
+    </div></article>
+    <article class="part" style="--c:var(--glass)"><div class="pno"><span>02</span></div><div>
+      <h3>Water</h3>
+      <p class="from">The distillery’s own supply</p>
+      <p>London gin comes off the still at 70 per cent alcohol or more, and the only things that may be added afterwards are alcohol and water.<sup><a href="#s2">2</a></sup> So a bottle at 40 per cent is, by volume, well over half water, and that water comes from wherever the gin is reduced. Cameronbridge, for instance, is “fed by boreholes along the River Leven”.<sup><a href="#s7">7</a></sup></p>
+    </div></article>
+  </div>
+</section>
+
+<section aria-labelledby="g2">
+  <h2 id="g2" class="grouphead">The botanicals</h2>
+  <p class="groupkick">The flavour comes from dried seeds, roots, bark and peel, distilled with the spirit. Juniper is the only one the law insists on.</p>
+  <div class="parts">
+    <article class="part" style="--c:var(--juniper)"><div class="pno"><span>03</span></div><div>
+      <h3>Juniper</h3>
+      <p class="from">Wild shrubs in the Balkans and central Italy</p>
+      <p>Juniper “berries” are cones. Their fleshy scales fuse into something that looks like a one-seeded berry.<sup><a href="#s9">9</a></sup><sup><a href="#s11">11</a></sup> They take about 18 months to turn from green to purple-black, so ripe and unripe cones grow on the same bush.<sup><a href="#s9">9</a></sup><sup><a href="#s10">10</a></sup> Almost all gin juniper is gathered from wild plants. Pickers in the hills hit the branches with sticks and catch the ripe cones in baskets or on sheets below. The season runs from roughly September into winter, though the exact window differs from source to source.<sup><a href="#s12">12</a></sup><sup><a href="#s13">13</a></sup><sup><a href="#s14">14</a></sup></p>
+      <p>Trade references name the same handful of origins: North Macedonia, Serbia, Bosnia and Italy, especially Tuscany, with one guide adding India.<sup><a href="#s12">12</a></sup><sup><a href="#s14">14</a></sup> The Gin Guild says Macedonian berries “are prized for their rich, oily profile”.<sup><a href="#s12">12</a></sup> Serbia, according to its chamber of commerce, exports about 1,000 tonnes a year, as AFP reported in May 2026.<sup><a href="#s16">16</a></sup> No source this desk found ranks the countries, and claims that any single one is the largest supplier should be treated as unproven. Bombay Sapphire says its juniper comes from Tuscany.<sup><a href="#s13">13</a></sup> Distillers commonly hold juniper in store for up to two years before using it.<sup><a href="#s14">14</a></sup> In a 2024 report on botanical supply, <cite>The Spirits Business</cite> quoted Myriam Hendrickx of the Dutch distiller Rutte: “juniper tastes different whether it comes from Italy or Macedonia”.<sup><a href="#s15">15</a></sup></p>
+    </div></article>
+    <article class="part" style="--c:var(--juniper)"><div class="pno"><span>04</span></div><div>
+      <h3>Coriander seed</h3>
+      <p class="from">Morocco and eastern Europe</p>
+      <p>Difford’s Guide lists Morocco, Romania, Moldova, Bulgaria and Russia as the origins distillers use.<sup><a href="#s14">14</a></sup> The Dutch government’s market-access agency names Russia, India, Bulgaria, Ukraine and Morocco as the main competing origins in Europe’s wider coriander market.<sup><a href="#s17">17</a></sup> Santa Maria, a supplier of gin botanicals, says it buys its seed in Hungary.<sup><a href="#s18">18</a></sup></p>
+    </div></article>
+    <article class="part" style="--c:var(--juniper)"><div class="pno"><span>05</span></div><div>
+      <h3>Angelica root</h3>
+      <p class="from">Saxony and Flanders</p>
+      <p>The two classic sources of angelica are the Saxony region around Dresden, which Difford’s says yields “the smoothest and mellowest” angelica, and Flanders, whose root is more pungent.<sup><a href="#s14">14</a></sup> Bombay Sapphire says its roots grow in woodland around Dresden and are lifted at two years old.<sup><a href="#s19">19</a></sup></p>
+    </div></article>
+    <article class="part" style="--c:var(--juniper)"><div class="pno"><span>06</span></div><div>
+      <h3>Orris root</h3>
+      <p class="from">The hills around Florence</p>
+      <p>Orris is the rhizome of the iris, <i>Iris pallida</i> or <i>Iris germanica</i>, and it is one of the slowest parts of the bottle to make.<sup><a href="#s20">20</a></sup> In Tuscany the main growing areas are Pratomagno and Chianti Fiorentino. Rhizomes are dug at two to four years old, then left to mature “in burlap sacks for at least 36 months”. A 2025 study in the journal <cite>Agronomy</cite> put the whole process at six to eight years.<sup><a href="#s21">21</a></sup> The Gin Guild lists Morocco as a second origin.<sup><a href="#s20">20</a></sup> Distillers use orris as a fixative: it binds the more volatile aromas and makes them last.<sup><a href="#s20">20</a></sup><sup><a href="#s22">22</a></sup></p>
+    </div></article>
+    <article class="part" style="--c:var(--juniper)"><div class="pno"><span>07</span></div><div>
+      <h3>Citrus peel</h3>
+      <p class="from">Southern Spain</p>
+      <p>The dried orange peel in gin is bitter orange, the same fruit Spain grows in the Guadalquivir valley mainly for marmalade.<sup><a href="#s23">23</a></sup> Difford’s says orange peel for gin “tends to come from Spain, often Seville”. The Gin Guild lists Spain and Turkey and describes the fruit being peeled by hand and hung to dry in the sun.<sup><a href="#s14">14</a></sup><sup><a href="#s23">23</a></sup> Lemon peel also comes mostly from southern Spain: Andalusia for most distillers, according to Difford’s, and Murcia for Bombay Sapphire.<sup><a href="#s14">14</a></sup><sup><a href="#s24">24</a></sup></p>
+    </div></article>
+    <article class="part" style="--c:var(--juniper)"><div class="pno"><span>08</span></div><div>
+      <h3>Bark and root: cassia, cinnamon, liquorice</h3>
+      <p class="from">South-east Asia, Madagascar, Sri Lanka</p>
+      <p>The spice end of the recipe travels farthest. Cassia is the bark of a tree native to south-east China and Vietnam.<sup><a href="#s25">25</a></sup> Difford’s lists Vietnam, China and Madagascar as sources, and Bombay Sapphire says its cassia comes from Indonesia.<sup><a href="#s14">14</a></sup><sup><a href="#s24">24</a></sup> Cinnamon comes from Sri Lanka.<sup><a href="#s14">14</a></sup> Liquorice root is the most loosely sourced of all: Difford’s says Indo-China, and Bombay Sapphire says China.<sup><a href="#s14">14</a></sup><sup><a href="#s24">24</a></sup></p>
+    </div></article>
+  </div>
+</section>
+
+<section aria-labelledby="g3">
+  <h2 id="g3" class="grouphead">The package</h2>
+  <div class="parts">
+    <article class="part" style="--c:var(--glass)"><div class="pno"><span>09</span></div><div>
+      <h3>The bottle</h3>
+      <p class="from">Sand, soda ash, limestone and old bottles</p>
+      <p>Container glass is made from four things: silica sand, soda ash, limestone and cullet, which is broken recycled glass.<sup><a href="#s26">26</a></sup> Cullet melts more easily than the raw materials. The US Glass Packaging Institute says that each 10 per cent more cullet in the mix cuts the furnace’s energy needs by nearly 3 per cent, and that cullet can bring the melting temperature down from about 2,800°F to 2,600°F (about 1,540°C to 1,430°C).<sup><a href="#s27">27</a></sup> Colour limits how much can be reused. British Glass reported that clear bottles made in the UK could take at most 60 per cent recycled glass, against an average of 82 per cent in green ones. Those figures date from 2007.<sup><a href="#s28">28</a></sup></p>
+      <p>Glass is the biggest single use of soda ash in the US, taking 45 per cent of it.<sup><a href="#s29">29</a></sup> It reaches the glassworks by one of two routes. In the US it is refined from trona, a mineral mined in the Green River Basin of south-west Wyoming, the largest known trona deposit in the world.<sup><a href="#s29">29</a></sup><sup><a href="#s30">30</a></sup> Elsewhere it is mostly synthesised in chemical plants. Of an estimated 71 million tonnes made worldwide in 2025, the US Geological Survey puts China’s share at about 38 million tonnes, most of it synthetic.<sup><a href="#s29">29</a></sup></p>
+    </div></article>
+    <article class="part" style="--c:var(--glass)"><div class="pno"><span>10</span></div><div>
+      <h3>The stopper</h3>
+      <p class="from">Portuguese cork, or aluminium</p>
+      <p>Many gins close with a bar-top: a cork shank fixed into a head of wood, plastic, metal or ceramic.<sup><a href="#s34">34</a></sup><sup><a href="#s35">35</a></sup> The cork is most likely Portuguese. According to the Portuguese Cork Association, the country produces about 85,000 tonnes of cork a year, 46 per cent of the world total, from more than 720,000 hectares of cork oak, a third of the world’s area. A 2024 study in <cite>Forests</cite> gives the same figures for 2020.<sup><a href="#s31">31</a></sup><sup><a href="#s33">33</a></sup> The traditional cork regions are Ribatejo and Alentejo.<sup><a href="#s33">33</a></sup> A cork oak is first stripped at about 25 years old, and after that every nine years for around two centuries.<sup><a href="#s32">32</a></sup> An FAO paper noted that Portuguese law forbids stripping a tree more often than once every nine years.<sup><a href="#s33">33</a></sup></p>
+      <p>The alternative is an aluminium roll-on cap with plastic inner parts.<sup><a href="#s36">36</a></sup> Its ore, bauxite, is mined above all in Guinea, which produced an estimated 150 million tonnes in 2025, ahead of Australia (97 million) and China (87 million), according to the US Geological Survey.<sup><a href="#s37">37</a></sup></p>
+    </div></article>
+    <article class="part" style="--c:var(--glass)"><div class="pno"><span>11</span></div><div>
+      <h3>The label</h3>
+      <p class="from">Paper or film, origin untraceable</p>
+      <p>Spirits labels have to survive ice buckets and condensation. Most are pressure-sensitive, meaning self-adhesive paper or plastic film supplied on a roll by converters such as Avery Dennison, which says the labels must stay white “even after a bath in an ice bucket”.<sup><a href="#s39">39</a></sup> The older method glues wet-strength paper to the glass.<sup><a href="#s38">38</a></sup> Where the wood pulp in any given label grew is not something the public record shows.</p>
+    </div></article>
+  </div>
+</section>
+
+<section aria-labelledby="g4">
+  <h2 id="g4" class="grouphead">The mixer and the serve</h2>
+  <div class="parts">
+    <article class="part" style="--c:var(--peel)"><div class="pno"><span>12</span></div><div>
+      <h3>Quinine</h3>
+      <p class="from">Cinchona bark, now chiefly from central Africa and Indonesia</p>
+      <p>Tonic water is bitter because of quinine, an alkaloid from the bark of the cinchona tree, which is native to the tropical Andes.<sup><a href="#s41">41</a></sup><sup><a href="#s42">42</a></sup> In the nineteenth century European empires carried the tree out of South America because quinine treated malaria. A British expedition of 1859–60 led by Clements Markham brought plants to Ootacamund in the Nilgiri hills of southern India, where they arrived in 1861.<sup><a href="#s43">43</a></sup> The Dutch did better in Java with seed from Bolivia, collected for the trader Charles Ledger by his servant Manuel Incra Mamani (spelled Manami in some accounts) and sold to the Dutch government after Britain turned it down.<sup><a href="#s44">44</a></sup> In the late 1920s and early 1930s the Dutch Cinchona Producers Association controlled more than 90 per cent of the raw material, and a government-backed restriction scheme begun in 1934 lasted until Japan invaded the Dutch East Indies in 1942.<sup><a href="#s45">45</a></sup></p>
+      <p>Today the bark is grown in Guatemala, India, Indonesia and central Africa. ChemistryViews counted seven quinine producers in the world: six in India, Indonesia and the DR Congo, plus Buchler in Germany, which told the magazine: “We obtain our bark primarily from the eastern edge of the Democratic Republic of the Congo.” Buchler sends about a fifth of its output to makers of tonic water and bitter lemon.<sup><a href="#s41">41</a></sup> In Bukavu, South Kivu, the firm Pharmakina processes cinchona from tree to finished molecule on site. Cinchona was introduced to the province in the 1930s.<sup><a href="#s46">46</a></sup> In West Java, PT Sinkona Indonesia Lestari, part of the Indonesian pharmaceutical group Kimia Farma, makes quinine salts for drug, drinks and cosmetics customers.<sup><a href="#s47">47</a></sup></p>
+      <p>In the US, quinine is permitted in fizzy drinks only as a flavour, at no more than 83 parts per million, and the label must declare it.<sup><a href="#s48">48</a></sup> Quinine also fluoresces: under an ultraviolet lamp, tonic water glows bright blue. The switch on the drawing at the top shows the effect.<sup><a href="#s49">49</a></sup></p>
+      <p>The story that British officers in India invented the drink as a daily anti-malarial is mostly later embroidery. The drinks historian Anistatia Miller told <cite>Smithsonian</cite> that “the gin and tonic was not invented in India as an anti-malarial” and that troops were not issued it as rations. Commercial tonic water was on sale in Britain by 1858, and London newspapers in the 1870s mention travellers back from India asking for gin and tonics.<sup><a href="#s42">42</a></sup></p>
+    </div></article>
+    <article class="part" style="--c:var(--peel)"><div class="pno"><span>13</span></div><div>
+      <h3>Carbon dioxide</h3>
+      <p class="from">A by-product of fertiliser</p>
+      <p>The bubbles depend on an unrelated industry. Much of Britain’s carbon dioxide supply, including the gas used in food and drink, is captured from plants that make ammonia for fertiliser. At the time of the 2018 shortage, the Food and Drink Federation estimated that about 60 per cent of UK consumption came from two CF Fertilisers plants, at Billingham on Teesside and Ince in Cheshire. About a fifth came from bioethanol plants and a fifth was imported.<sup><a href="#s50">50</a></sup> That June, maintenance shutdowns and breakdowns cut production just as a heatwave and the football World Cup pushed demand up. Suppliers invoked force majeure, and Billingham did not come back online until 2 July.<sup><a href="#s50">50</a></sup></p>
+      <p>The pattern repeated when gas prices rose. In September 2021 the government struck a deal for CF to restart CO₂ production at Billingham, saying the company produced “around 60 per cent of UK’s CO2”.<sup><a href="#s51">51</a></sup> In 2022 CF proposed closing Ince for good, and that August it paused ammonia production at Billingham, warning that CO₂ output “will stop until the plant is restarted”.<sup><a href="#s52">52</a></sup><sup><a href="#s53">53</a></sup> Whether a particular tonic’s fizz began on Teesside depends on where it was bottled.</p>
+    </div></article>
+    <article class="part" style="--c:var(--peel)"><div class="pno"><span>14</span></div><div>
+      <h3>Sugar</h3>
+      <p class="from">Mostly cane</p>
+      <p>Full-sugar tonic is sweetened with cane or beet sugar, and labels rarely say which. Worldwide, the OECD and FAO expect sugarcane to keep supplying more than 85 per cent of production, with Brazil the largest producer and the EU the main region for sugar beet.<sup><a href="#s54">54</a></sup></p>
+    </div></article>
+    <article class="part" style="--c:var(--peel)"><div class="pno"><span>15</span></div><div>
+      <h3>Lime</h3>
+      <p class="from">Northern Veracruz, for the United States</p>
+      <p>For an American bar, the lime comes from a single country. According to the US Department of Agriculture, nearly all fresh limes eaten in the US are imported, “almost exclusively from Mexico”: 97 per cent of imports in 2010.<sup><a href="#s55">55</a></sup><sup><a href="#s56">56</a></sup> More than 90 per cent of the limes from Mexico are Persian limes, the large seedless kind, which grow mostly in northern Veracruz. The smaller, sharper key lime is grown mainly in Colima, Michoacán, Guerrero and Oaxaca. Florida once had a lime industry of its own. A 1926 hurricane wiped out most of its key limes, and its Persian lime groves were hit by Hurricane Andrew in 1992 and then by citrus canker, which may have arrived with the storm. The USDA reports little to no commercial US production after 2002.<sup><a href="#s56">56</a></sup></p>
+      <p>That concentration showed in 2014. The Mexican shipping-point price of limes peaked at $79.65 for a 40-pound carton that April. The USDA put the spike down to heavy rain in Veracruz in late 2013. It noted speculation that a drug cartel in Michoacán was responsible, but pointed out that Michoacán grows mainly key limes, not the Persian limes sent north.<sup><a href="#s55">55</a></sup> In Europe a gin and tonic is as likely to come with lemon. In the 2025–26 season Spanish lemons held more than 90 per cent of the European market, according to José Antonio García, director of the Murcia-based lemon trade body AILIMPO.<sup><a href="#s57">57</a></sup></p>
+    </div></article>
+    <article class="part" style="--c:var(--peel)"><div class="pno"><span>16</span></div><div>
+      <h3>Ice</h3>
+      <p class="from">Local water and an imported machine</p>
+      <p>In restaurants and bars the ice usually comes from a commercial ice machine, which freezes drinking water on the premises. Depending on the model, the US Environmental Protection Agency puts the water use of these machines at 12 to more than 50 gallons for every 100 pounds of ice.<sup><a href="#s58">58</a></sup> The machines themselves come from a few large makers. Hoshizaki’s head office is in Toyoake, Aichi.<sup><a href="#s59">59</a></sup> Manitowoc Ice is based in Manitowoc, Wisconsin, and has belonged to the water company Pentair since July 2022.<sup><a href="#s59">59</a></sup> Scotsman Ice Systems is based in Vernon Hills, Illinois.<sup><a href="#s59">59</a></sup></p>
+      <p>Two centuries ago ice was a cargo. In 1806 the Boston merchant Frederic Tudor shipped 130 tons of Massachusetts ice to Martinique. In 1833 he sent a cargo to Calcutta, a voyage of about four months, and his diary records 180 tons aboard the <i>Tuscany</i>.<sup><a href="#s61">61</a></sup><sup><a href="#s62">62</a></sup> In 1851 John Gorrie was granted US Patent No. 8,080 for a machine that made ice artificially using expanding air.<sup><a href="#s63">63</a></sup></p>
+    </div></article>
+  </div>
+</section>
+
+<section class="cold" aria-labelledby="coldh">
+  <h2 id="coldh">Where the trail goes cold</h2>
+  <ul>
+    <li>Movement. About 80 per cent of world trade in goods by volume goes by sea, according to the UN trade agency UNCTAD.<sup><a href="#s40">40</a></sup> This desk found no authoritative public account of how bulk neutral spirit or dried botanicals specifically travel to distilleries.</li>
+    <li>Rankings. No source found ranks juniper-exporting countries or gives a global share for any of them.</li>
+    <li>Brand recipes. Origins named for Bombay Sapphire and Beefeater come from the companies, via their own pages or Difford’s Guide, and were not independently verified. The two published accounts of Beefeater’s lemon peel disagree, one saying Sicily and the other Spain.<sup><a href="#s24">24</a></sup></li>
+    <li>Labels and sugar. Neither the pulp in a label nor the cane-or-beet origin of tonic sugar can be traced from public information.</li>
+  </ul>
+</section>
+
+<section class="sources" aria-labelledby="srch">
+  <h2 id="srch">Sources</h2>
+  <ol>
+    <li id="s1"><a href="https://eur-lex.europa.eu/eli/reg/2019/787/oj/eng">Regulation (EU) 2019/787 on spirit drinks</a>, Annex I, categories 20–22. EUR-Lex, Publications Office of the European Union.</li>
+    <li id="s2"><a href="https://legislation.gov.uk/eur/2019/787/annexes/adopted">Regulation (EU) 2019/787, Annexes (as adopted)</a>. legislation.gov.uk, The National Archives.</li>
+    <li id="s3"><a href="https://www.law.cornell.edu/cfr/text/27/5.144">27 CFR § 5.144, Gin</a>. Legal Information Institute, Cornell Law School.</li>
+    <li id="s4"><a href="https://www.fsai.ie/getmedia/1d956e8b-f7b1-45bf-a5ac-88670055b623/Labelling-of-Gin-Produced-in-Ireland.pdf?ext=.pdf">Labelling of Gin Produced in Ireland</a>. Food Safety Authority of Ireland.</li>
+    <li id="s5"><a href="https://www.decanter.com/spirits/learn-about-gin-402162/">Learn about gin</a>. Decanter.</li>
+    <li id="s6"><a href="https://vinepair.com/articles/gin-brands-base-alcohol/">Gin brands and base alcohol</a>. VinePair.</li>
+    <li id="s7"><a href="https://www.diageo.com/en/news-and-media/stories/2022/diageo-s-largest-distillery-has-received-world-first-recognition-for-water-stewardship">Diageo’s largest distillery has received world-first recognition for water stewardship</a> (2022). Diageo.</li>
+    <li id="s8"><a href="https://www.fifechamber.co.uk/news/cameronbridge-distillery-set-for-over-90-emissions-reduction-in-major-electrification-project">Cameronbridge distillery set for over 90% emissions reduction</a> (2025). Fife Chamber of Commerce.</li>
+    <li id="s9"><a href="https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/juniper">Juniper (<i>Juniperus communis</i>)</a>. Woodland Trust.</li>
+    <li id="s10"><a href="https://ucc.ie/en/tree-explorers/trees/a-z/juniperuscommunis">Juniperus communis</a>, Tree Explorers. University College Cork.</li>
+    <li id="s11"><a href="https://stories.rbge.org.uk/archives/9650">The ideal berry for a seasonal tipple</a>. Royal Botanic Garden Edinburgh.</li>
+    <li id="s12"><a href="https://theginguild.com/ginopedia/gin-botanicals/juniper/">Ginopedia: Juniper</a>. The Gin Guild.</li>
+    <li id="s13"><a href="https://www.diffordsguide.com/producer/1166/bombay-sapphire-distillery/juniper-from-tuscany-italy">Juniper from Tuscany, Italy</a> (Bombay Sapphire). Difford’s Guide.</li>
+    <li id="s14"><a href="https://www.diffordsguide.com/en-au/g/1108/gin/gin-botanicals">Gin botanicals</a>. Difford’s Guide.</li>
+    <li id="s15"><a href="https://www.thespiritsbusiness.com/?p=840689">Is gin facing a botanical crisis?</a> (2024). The Spirits Business.</li>
+    <li id="s16"><a href="https://www.thestar.com.my/lifestyle/living/2026/05/13/wild-balkan-juniper-berries-keep-gin-taste-steady-as-climate-shifts">Wild Balkan juniper berries keep gin taste steady as climate shifts</a> (AFP, 13 May 2026). The Star.</li>
+    <li id="s17"><a href="https://cbi.eu/market-information/spices-herbs/coriander-seeds/market-entry">Entering the European market for coriander seeds</a>. CBI, Netherlands Ministry of Foreign Affairs.</li>
+    <li id="s18"><a href="https://www.santamariaworld.com/globalassets/uk/gin/coriander_gin.pdf">Coriander (gin botanicals)</a>. Santa Maria.</li>
+    <li id="s19"><a href="https://www.diffordsguide.com/producer/1166/bombay-sapphire-distillery/angelica-root-from-saxony-germany">Angelica root from Saxony, Germany</a> (Bombay Sapphire). Difford’s Guide.</li>
+    <li id="s20"><a href="https://www.theginguild.com/ginopedia/gin-botanicals/orris">Ginopedia: Orris</a>. The Gin Guild.</li>
+    <li id="s21"><a href="https://www.mdpi.com/2073-4395/15/7/1719">Study of orris production in Tuscany</a>, <i>Agronomy</i> 15(7):1719 (2025). MDPI.</li>
+    <li id="s22"><a href="https://www.diffordsguide.com/producer/1166/bombay-sapphire-distillery/orris-root-from-tuscany-italy">Orris root from Tuscany, Italy</a> (Bombay Sapphire). Difford’s Guide.</li>
+    <li id="s23"><a href="https://www.theginguild.com/?p=320">Ginopedia: Orange, bitter</a>. The Gin Guild; and <a href="https://www.foodswinesfromspain.com/en/food/products/fruits---vegetables/bitter-orange">Bitter orange</a>, Foods &amp; Wines from Spain (ICEX).</li>
+    <li id="s24"><a href="https://www.diffordsguide.com/producer/1166/bombay-sapphire-distillery/botanicals">Bombay Sapphire botanicals</a>, Difford’s Guide; <a href="https://www.diffordsguide.com/producer/1222/beefeater/production">Beefeater production</a>, Difford’s Guide; <a href="https://www.beefeatergin.com/en-gb/blog/gin-botanicals-guide/">Gin botanicals guide</a>, Beefeater.</li>
+    <li id="s25"><a href="https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463288-1">Cinnamomum cassia</a>, Plants of the World Online. Royal Botanic Gardens, Kew.</li>
+    <li id="s26"><a href="https://gpi.org/what-glass">What is glass</a>. Glass Packaging Institute.</li>
+    <li id="s27"><a href="https://gpi.org/glass-recycling-facts">Facts about glass recycling</a>. Glass Packaging Institute.</li>
+    <li id="s28"><a href="https://www.britglass.org.uk/knowledge-base/digital-library-and-information-services/how-much-recycled-glass-most-bottles-what">How much recycled glass is in most bottles?</a> British Glass.</li>
+    <li id="s29"><a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-soda-ash.pdf">Mineral Commodity Summaries 2026: Soda ash</a>. US Geological Survey.</li>
+    <li id="s30"><a href="https://www.hmdb.org/m.asp?m=90068">The 24-Hour Town</a> (Green River, Wyoming). Historical Marker Database.</li>
+    <li id="s31"><a href="https://apcor.pt/en/social-and-economic">Social and economic</a>. APCOR, Portuguese Cork Association.</li>
+    <li id="s32"><a href="https://apcor.pt/en/transformation-process">Transformation process</a>. APCOR, Portuguese Cork Association.</li>
+    <li id="s33"><a href="https://www.mdpi.com/1999-4907/15/12/2163/html">Mata and Dos-Santos, Modeling cork yield in the Portuguese cork oak montado</a>, <i>Forests</i> 15(12):2163 (2024). MDPI; and <a href="https://www.fao.org/4/x5362e/x5362e03.htm">Cork oak</a>, FAO.</li>
+    <li id="s34"><a href="https://www.thecarycompany.com/insights/articles/bar-top-closures-finding-the-right-fit">Bar top closures: finding the right fit</a>. The Cary Company.</li>
+    <li id="s35"><a href="https://www.amorim.com/en/media/news/amorim-tops-it-off-in-luxury/1004/">Amorim tops it off in luxury</a>. Corticeira Amorim.</li>
+    <li id="s36"><a href="https://www.gualaclosures.com/products/above-spirits">Above Spirits</a>. Guala Closures.</li>
+    <li id="s37"><a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bauxite-alumina.pdf">Mineral Commodity Summaries 2026: Bauxite and alumina</a>. US Geological Survey.</li>
+    <li id="s38"><a href="https://www.sappi.com/en-gb/products-services/products/parade/parade-label-ws">Parade Label WS</a>. Sappi.</li>
+    <li id="s39"><a href="https://label.averydennison.com/eu/en/home/products/food-drink/wine-spirits.html">Wine and spirits labels</a>. Avery Dennison.</li>
+    <li id="s40"><a href="https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport">Review of Maritime Transport</a>. UNCTAD.</li>
+    <li id="s41"><a href="https://chemistryviews.org/?p=40605">From pharmacy to the pub: a bark conquers the world, part 2</a>. ChemistryViews.</li>
+    <li id="s42"><a href="https://www.smithsonianmag.com/innovation/gin-and-tonic-is-a-cocktail-with-a-storied-history-dont-overlook-scotlands-connection-to-the-classic-180988875/">Gin and tonic is a cocktail with a storied history</a>. Smithsonian Magazine.</li>
+    <li id="s43"><a href="https://core.ac.uk/download/42499138.pdf">Lucy Veale, An historical geography of the Nilgiri cinchona plantations, 1860–1900</a> (PhD thesis, 2010). University of Nottingham; and <a href="https://www.scientificamerican.com/blog/food-matters/quinine-and-empire/">Quinine and empire</a>, Scientific American.</li>
+    <li id="s44"><a href="https://adb.anu.edu.au/biography/ford-richard-3550/ledger-charles-4004">Ledger, Charles</a>. Australian Dictionary of Biography, Australian National University.</li>
+    <li id="s45"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4887601">Roersch van der Hoogte and Pieters, Quinine, malaria, and the Cinchona Bureau</a>, <i>Journal of the History of Medicine and Allied Sciences</i> 71(2) (2016).</li>
+    <li id="s46"><a href="https://fr.allafrica.com/stories/202304260158.html">La Pharmakina produit près de 10 millions de curés par an</a> (2023). allAfrica.</li>
+    <li id="s47"><a href="https://kimiafarma.co.id/en/pt-sinkona-indonesia-lestari">PT Sinkona Indonesia Lestari</a>. Kimia Farma.</li>
+    <li id="s48"><a href="https://www.law.cornell.edu/cfr/text/21/172.575">21 CFR § 172.575, Quinine</a>. Legal Information Institute, Cornell Law School.</li>
+    <li id="s49"><a href="https://www.scientificamerican.com/article/shining-science-explore-glow-in-the-dark-water/">Shining science: explore glow-in-the-dark water</a>. Scientific American.</li>
+    <li id="s50"><a href="https://www.fdf.org.uk/globalassets/resources/publications/falling-flat-lessons-from-the-2018-uk-co2-shortage.pdf">Falling flat: lessons from the 2018 UK CO2 shortage</a>. Food and Drink Federation.</li>
+    <li id="s51"><a href="https://www.gov.uk/government/news/government-secures-agreement-to-ensure-co2-supplies">Government secures agreement to ensure CO2 supplies</a> (21 September 2021). GOV.UK.</li>
+    <li id="s52"><a href="https://www.businesswire.com/news/home/20220607006350/en/">CF Fertilisers UK proposes permanent closure of Ince manufacturing complex</a> (7 June 2022). Business Wire.</li>
+    <li id="s53"><a href="https://www.cfindustries.com/newsroom/2022/billingham-import-ammonia">CF Industries to temporarily halt ammonia production at Billingham</a> (24 August 2022). CF Industries.</li>
+    <li id="s54"><a href="https://www.oecd.org/en/publications/oecd-fao-agricultural-outlook-2025-2034_601276cd-en/full-report/sugar_a824c3c3.html">OECD-FAO Agricultural Outlook 2025–2034: Sugar</a>. OECD and FAO.</li>
+    <li id="s55"><a href="https://www.ers.usda.gov/data-products/charts-of-note/77740">Chart of Note: lime prices</a>. USDA Economic Research Service.</li>
+    <li id="s56"><a href="https://ers.usda.gov/webdocs/outlooks/37059/49132_fresh-market-limes-special-article.pdf?v=5204.2">Fresh-market limes (special article)</a>. USDA Economic Research Service.</li>
+    <li id="s57"><a href="https://www.freshplaza.com/europe/article/9818483/spanish-lemon-dominates-the-european-market-with-a-share-of-more-than-90-this-season/">Spanish lemon dominates the European market with a share of more than 90% this season</a> (11 March 2026). FreshPlaza.</li>
+    <li id="s58"><a href="https://www.epa.gov/system/files/documents/2023-05/ws-commercial-watersense-at-work_Section_4.2_Ice_Machines.pdf">WaterSense at Work, section 4.2: Ice machines</a>. US Environmental Protection Agency.</li>
+    <li id="s59"><a href="https://hoshizaki.com/en/story/profile">Corporate profile</a>, Hoshizaki; <a href="https://www.gov.uk/cma-cases/ali-holding-srl-slash-welbilt-inc-merger-inquiry">Ali Holding / Welbilt merger inquiry</a>, Competition and Markets Authority; <a href="https://investors.pentair.com/node/20846/pdf">Press release on the completed Manitowoc Ice acquisition</a> (2022), Pentair; <a href="https://www.startribune.com/pentair-makes-1-6b-deal-to-acquire-a-wisconsin-ice-machine-maker/600152454">Pentair makes $1.6B deal to acquire a Wisconsin ice machine maker</a>, Star Tribune; <a href="https://www.aligroup.com/news/ali-group-and-scotsman-ice-systems-announce-new-office-space-facility/">Ali Group and Scotsman Ice Systems announce new office</a>, Ali Group.</li>
+    <li id="s60"><a href="https://www.naturalearthdata.com/">Natural Earth</a> (public domain), via <a href="https://github.com/topojson/world-atlas">world-atlas</a> 2.0.2.</li>
+    <li id="s61"><a href="https://www.nationalgeographic.com/culture/article/frederic-tudor-king-ice">Frederic Tudor, the ice king</a>. National Geographic.</li>
+    <li id="s62"><a href="https://www.americanheritage.com/cold-mine">Cold mine</a>. American Heritage.</li>
+    <li id="s63"><a href="https://www.si.edu/object/gorrie-ice-machine-patent-model%3Anmah_846192">Gorrie ice machine patent model</a>. Smithsonian National Museum of American History.</li>
+  </ol>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <span>Published 16 December 2026 in <a href="/daily/">Daily</a> by Nick Carbone · Researched and designed with Claude</span>
+    <a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20The%20Bar%20Cart%20Supply%20Chain&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-16-the-bar-cart-supply-chain%2F">Spot an error? Suggest a correction</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.getElementById('uv'),p=document.getElementById('plate');
+  b.addEventListener('click',function(){var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);p.classList.toggle('uv',on);b.textContent=on?'Switch off the UV lamp':'Switch on the UV lamp';});
+})();
+// Places: [name, lat, lon, group, parts, note]  group: b=botanical, p=package/spirit, s=serve, h=historical
+var PLACES=[
+ ["Cameron Bridge, Fife, Scotland",56.1894,-3.0561,"p","01, 02","Diageo’s Cameronbridge distillery"],
+ ["Tuscany, Italy (Florence)",43.7717,11.2536,"b","03, 06","juniper; orris from Pratomagno and Chianti Fiorentino"],
+ ["North Macedonia",41.60,21.70,"b","03","wild juniper"],
+ ["Serbia",43.32,21.90,"b","03","wild juniper, about 1,000 t exported a year"],
+ ["Bosnia and Herzegovina",43.92,17.68,"b","03","wild juniper"],
+ ["India",22.5,79.0,"b","03, 12","juniper (one guide); cinchona and quinine"],
+ ["Morocco",32.0,-6.5,"b","04, 06","coriander; orris"],
+ ["Romania",45.9,24.9,"b","04","coriander"],
+ ["Moldova",47.0,28.8,"b","04","coriander"],
+ ["Bulgaria",42.7,25.3,"b","04","coriander"],
+ ["Russia",55.75,37.62,"b","04","coriander"],
+ ["Hungary",47.16,19.50,"b","04","coriander, for one supplier"],
+ ["Saxony, Germany (Dresden)",51.05,13.74,"b","05","angelica root"],
+ ["Flanders, Belgium (Ghent)",51.05,3.72,"b","05","angelica root"],
+ ["Andalusia, Spain (Seville)",37.39,-5.98,"b","07","bitter orange and lemon peel"],
+ ["Murcia, Spain",37.98,-1.13,"b","07","lemon peel; AILIMPO, the lemon trade body"],
+ ["Turkey",39.0,35.0,"b","07","bitter orange peel"],
+ ["Vietnam",21.03,105.85,"b","08","cassia"],
+ ["Southern China",22.82,108.32,"b","08, 09","cassia, liquorice; synthetic soda ash"],
+ ["Madagascar",-18.88,47.51,"b","08","cassia"],
+ ["Sri Lanka",6.93,79.86,"b","08","cinnamon"],
+ ["Green River, Wyoming, US",41.5367,-109.4806,"p","09","trona for soda ash"],
+ ["Coruche, Portugal",38.9595,-8.5275,"p","10","cork-oak country of Ribatejo and Alentejo"],
+ ["Guinea",10.94,-14.30,"p","10","bauxite for aluminium caps"],
+ ["Australia",-23.7,133.9,"p","10","bauxite"],
+ ["Bukavu, DR Congo",-2.4908,28.8428,"s","12","cinchona plantations and Pharmakina"],
+ ["West Java, Indonesia (Subang)",-6.57,107.76,"s","08, 12","cassia; quinine salts from PT Sinkona Indonesia Lestari"],
+ ["Guatemala",15.5,-90.3,"s","12","cinchona"],
+ ["Braunschweig, Germany",52.27,10.52,"s","12","Buchler, quinine maker"],
+ ["Billingham, Teesside, England",54.5944,-1.2915,"s","13","CF Fertilisers, ammonia and CO₂"],
+ ["Brazil",-15.8,-47.9,"s","14","the largest sugar producer"],
+ ["Martínez de la Torre, Veracruz, Mexico",20.0606,-97.0542,"s","15","Persian limes"],
+ ["Toyoake, Aichi, Japan",35.0509,137.0128,"s","16","Hoshizaki head office"],
+ ["Manitowoc, Wisconsin, US",44.0919,-87.6573,"s","16","Manitowoc Ice"],
+ ["Vernon Hills, Illinois, US",42.2342,-87.9631,"s","16","Scotsman Ice Systems"],
+ ["Boston, Massachusetts, US",42.3611,-71.0571,"h","16","Frederic Tudor’s ice trade from 1806"],
+ ["Martinique",14.64,-61.02,"h","16","Tudor’s first ice cargo, 1806"],
+ ["Calcutta (Kolkata), India",22.57,88.36,"h","16","Tudor’s ice arrives, 1833"],
+ ["Ootacamund, Nilgiris, India",11.41,76.70,"h","12","British cinchona plantations from 1861"],
+ ["Java, Dutch East Indies",-7.0,110.0,"h","12","Dutch cinchona from the 1860s to 1942"]
+];
+var COL={b:"#4b4f9e",p:"#2c6a61",s:"#b24a12",h:"#ffffff"};
+(function(){
+  var ul=document.getElementById('placelist');
+  PLACES.forEach(function(d){var li=document.createElement('li');li.style.setProperty('--c',COL[d[3]]);if(d[3]==='h')li.className='h';li.innerHTML='<strong>'+d[0]+'</strong> <span class="mono">'+d[4]+'</span>: '+d[5];ul.appendChild(li);});
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+(function(){
+  if(!window.d3||!window.topojson)return;
+  var NS='http://www.w3.org/2000/svg';
+  d3.json('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then(function(w){
+    var land=topojson.feature(w,w.objects.countries);
+    function draw(id,proj,W,H,opts){
+      var svg=d3.select('#'+id),path=d3.geoPath(proj);
+      if(opts.grat)svg.append('path').attr('class','grat').attr('d',path(d3.geoGraticule10()));
+      svg.append('g').selectAll('path').data(land.features).join('path').attr('class','land').attr('d',path);
+      if(opts.box){var a=proj(opts.box[0]),b=proj(opts.box[1]);svg.append('rect').attr('class','inset').attr('x',a[0]).attr('y',b[1]).attr('width',b[0]-a[0]).attr('height',a[1]-b[1]);}
+      var g=svg.append('g');
+      PLACES.forEach(function(d){
+        if(opts.filter&&!opts.filter(d))return;
+        var xy=proj([d[2],d[1]]);if(!xy||xy[0]<0||xy[0]>W||xy[1]<0||xy[1]>H)return;
+        var m=g.append('g').attr('class','mk'+(d[3]==='h'?' hist':'')).attr('transform','translate('+xy[0]+','+xy[1]+')');
+        m.append('circle').attr('r',opts.r).attr('fill',COL[d[3]]);
+        m.append('title').text(d[0]+' — '+d[4]+': '+d[5]);
+      });
+    }
+    var wp=d3.geoNaturalEarth1().fitExtent([[6,6],[954,494]],{type:'Sphere'});
+    draw('world',wp,960,500,{grat:true,r:5.5,box:[[-12,30],[32,58]],filter:function(d){return !(d[2]>-12&&d[2]<32&&d[1]>30&&d[1]<58);}});
+    // in the world view, show Europe markers too but smaller? keep clean: Europe ones are in the inset
+    var ep=d3.geoConicConformal().rotate([-10,0]).parallels([35,60]).fitExtent([[0,0],[560,500]],{type:'MultiPoint',coordinates:[[-12,30],[32,30],[-12,58],[32,58],[10,59],[10,30]]});
+    draw('europe',ep,560,500,{grat:true,r:7});
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>

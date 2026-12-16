@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The Bar Cart Supply Chain (annotated map)
-One bottle of gin and one cocktail, broken into parts: juniper, citrus peel, the glass, the cork, the label paper, the ice machine. Show where each part comes from and how it travels. This brings the series back to your drinks pieces.
-
 Red Windows
 The world's red-light districts as urban form. How the trade gets zoned, signposted, priced, and policed — and how the same trade looks completely different as a window, a street, a bar, a brothel, and an app. Take Amsterdam's De Wallen, Antwerp's Schipperskwartier, Hamburg's Herbertstraße, Bangkok's Nana and Soi Cowboy, Tijuana's Zona Norte, Kolkata's Sonagachi and Mumbai's Kamathipura.
 Must include: the legal models side by side (Netherlands and Germany's window systems against the UK's near-absence of statute), the going rate dated and sourced, who owns the buildings, and the current fight over De Wallen's redevelopment.
