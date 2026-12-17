@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red Windows · Daily</title>
+<meta name="description" content="How eight of the world’s best-known red-light districts are zoned, signed, priced, policed and owned, and why the same trade looks like a window in one city, a bar in another and a rented room in a third.">
+<meta property="og:title" content="Red Windows">
+<meta property="og:description" content="How eight of the world’s best-known red-light districts are zoned, signed, priced, policed and owned, and why the same trade looks like a window in one city, a bar in another and a rented room in a third.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-17-red-windows/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-17-red-windows/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,300..900&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plaster:#efe6e3;   /* old pink plaster */
+  --sheet:#f8f3f1;
+  --ink:#271b21;       /* aubergine-brown */
+  --ink-2:#56464d;
+  --rule:#cdbfbd;
+  --tube:#e0183a;      /* neon tube, on dark only */
+  --red:#a10f2b;       /* red for text on light */
+  --night:#1f1420;     /* hero night ground */
+  --lic:#2e6b4f;       /* licensed / regulated */
+  --dec:#2a5a9c;       /* decriminalised */
+  --crim:#8a5a10;      /* criminalised, tolerated */
+  --mix:#5d4e7a;       /* lawful, ringed by offences */
+  --buy:#7a2e5c;       /* buyer criminalised */
+  --wide:"Anybody",system-ui,sans-serif;
+  --serif:"Crimson Pro",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--plaster);color:var(--ink);font-family:var(--serif);font-size:19px;line-height:1.6}
+a{color:var(--red);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--dec);outline-offset:2px}
+svg{max-width:100%;height:auto;display:block}
+sup{line-height:0;font-size:.68em}
+sup a{text-decoration:none;font-family:var(--wide);font-weight:700;font-stretch:80%;padding:0 2px}
+h1,h2,h3,h4{font-family:var(--wide);line-height:1.08;margin:0}
+h2{font-size:clamp(1.7rem,4.6vw,2.6rem);font-weight:800;font-stretch:75%;letter-spacing:-.005em;margin:0 0 .9rem}
+h3{font-size:1.35rem;font-weight:700;font-stretch:90%}
+p{margin:0 0 1rem}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.wide{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* strip */
+.strip{background:var(--night);color:#f2e3e5;font-family:var(--wide);font-size:15px;font-stretch:85%}
+.strip .wide{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.strip a{color:#f2e3e5;text-decoration:none;display:inline-flex;align-items:center;min-height:40px;font-weight:700}
+.strip span{opacity:.85}
+
+/* hero */
+.hero{background:var(--night);color:#f6eaec;padding:28px 0 0;overflow:hidden}
+.hero .wide{display:grid;grid-template-columns:1fr;gap:20px}
+.hero h1{font-size:clamp(3.4rem,13vw,8.6rem);font-weight:900;font-stretch:62%;letter-spacing:-.01em;line-height:.88;color:#fff}
+.hero .dek{font-size:1.25rem;line-height:1.45;max-width:620px;color:#ead9dc;margin:14px 0 6px}
+.hero .by{font-family:var(--wide);font-size:16px;font-stretch:85%;color:#cdb7bc;margin:0 0 18px}
+.facade{margin-top:8px}
+.facade figcaption{font-family:var(--wide);font-size:14px;font-stretch:85%;color:#c9b2b8;padding:8px 0 16px}
+@media (min-width:900px){.hero .wide{grid-template-columns:1.05fr 1fr;align-items:end}.facade{margin-top:0}}
+@media (prefers-reduced-motion:no-preference){
+  .lit{animation:hum 5s ease-in-out 1 both}
+  @keyframes hum{0%{opacity:.15}8%{opacity:1}11%{opacity:.4}14%{opacity:1}100%{opacity:1}}
+}
+
+/* body */
+main{padding:36px 0 0}
+section{margin:0 0 54px}
+.lede p:first-child{font-size:1.28rem;line-height:1.5}
+.note{font-size:16px;line-height:1.5;color:var(--ink-2);border-left:4px solid var(--rule);padding:4px 0 4px 14px;margin:0 0 1.2rem}
+
+/* legend key */
+.key{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0 0 14px;font-family:var(--wide);font-size:15px;font-stretch:85%}
+.key span{display:inline-flex;align-items:center;gap:7px}
+.sw{width:18px;height:18px;display:inline-block;border:1.5px solid var(--ink)}
+.sw.lic{background:repeating-linear-gradient(45deg,var(--lic) 0 3px,#cfe3d8 3px 6px)}
+.sw.dec{background:repeating-linear-gradient(0deg,var(--dec) 0 3px,#d3dff0 3px 6px)}
+.sw.crim{background:repeating-linear-gradient(-45deg,var(--crim) 0 3px,#f0e1c6 3px 6px)}
+.sw.mix{background:radial-gradient(circle at 3px 3px,var(--mix) 1.6px,#e2dcec 1.8px) 0 0/6px 6px}
+.sw.buy{background:repeating-linear-gradient(90deg,var(--buy) 0 3px,#efd5e3 3px 6px)}
+
+/* tables */
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1.5px solid var(--ink);background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.4}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--rule)}
+thead th{font-family:var(--wide);font-stretch:80%;font-weight:700;font-size:15px;background:#e6d9d6;position:sticky;top:0}
+tbody th{font-family:var(--wide);font-stretch:85%;font-weight:700;white-space:nowrap}
+.law{min-width:880px}
+.law td .sw{vertical-align:-3px;margin-right:6px}
+.prices{min-width:720px}
+.prices td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+caption{caption-side:bottom;text-align:left;font-size:15px;color:var(--ink-2);padding:10px 12px}
+
+/* forms */
+.forms{display:grid;grid-template-columns:1fr;gap:0;border:1.5px solid var(--ink);background:var(--sheet)}
+.form{padding:16px 16px 14px;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:start}
+.form:last-child{border-bottom:0}
+.form h3{font-size:1.2rem;margin:0 0 4px}
+.form p{font-size:17px;margin:0}
+@media (min-width:860px){.forms{grid-template-columns:1fr 1fr}.form:nth-child(odd){border-right:1px solid var(--rule)}}
+
+/* filter */
+.filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.filter button{font-family:var(--wide);font-stretch:85%;font-size:15px;font-weight:700;min-height:42px;padding:0 14px;border:1.5px solid var(--ink);background:var(--sheet);color:var(--ink);cursor:pointer}
+.filter button[aria-pressed="true"]{background:var(--ink);color:#fff}
+
+/* district sheets */
+.sheet{background:var(--sheet);border:1.5px solid var(--ink);margin:0 0 28px}
+.sheet[hidden]{display:none}
+.sheet header{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;padding:14px 16px;border-bottom:1.5px solid var(--ink);background:linear-gradient(90deg,var(--band) 0 10px,transparent 10px)}
+.sheet .no{grid-row:span 2;font-family:var(--wide);font-weight:900;font-stretch:60%;font-size:3rem;line-height:.9;color:var(--red);padding-left:10px}
+.sheet h3{font-size:clamp(1.4rem,4vw,1.9rem);font-stretch:80%;font-weight:800}
+.sheet .where{font-family:var(--wide);font-size:15px;font-stretch:85%;color:var(--ink-2)}
+.sheet .body{padding:16px}
+.facts{display:grid;grid-template-columns:1fr;border-top:1px solid var(--rule);margin:14px 0 0}
+.facts div{padding:10px 0;border-bottom:1px solid var(--rule)}
+.facts dt{font-family:var(--wide);font-stretch:85%;font-weight:700;font-size:15px;color:var(--ink-2);margin:0 0 2px}
+.facts dd{margin:0;font-size:17px;line-height:1.5}
+@media (min-width:760px){.facts{grid-template-columns:1fr 1fr;column-gap:22px}}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
+.tag{font-family:var(--wide);font-stretch:85%;font-size:14px;font-weight:700;padding:3px 9px;border:1.5px solid var(--ink);display:inline-flex;align-items:center;gap:6px}
+.plan{margin:6px 0 10px;border:1px solid var(--rule);background:#fff}
+.plan figcaption{font-family:var(--wide);font-stretch:85%;font-size:14px;color:var(--ink-2);padding:6px 10px;border-top:1px solid var(--rule)}
+
+/* counts chart */
+.ladder text{font-family:"Anybody",sans-serif}
+
+/* maps */
+.maps{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:900px){.maps{grid-template-columns:1.7fr 1fr}}
+.mapbox{background:#e3d6d3;border:1.5px solid var(--ink);position:relative;min-height:120px}
+.mapbox svg{width:100%;height:auto}
+.mapbox .lbl{font-family:var(--wide);font-stretch:85%;font-size:14px;padding:6px 10px;border-top:1px solid var(--ink);background:var(--sheet)}
+.placelist{columns:1;font-size:16px;line-height:1.45;padding-left:1.4rem;margin:14px 0 0}
+@media (min-width:700px){.placelist{columns:2;column-gap:28px}}
+.placelist li{break-inside:avoid;margin:0 0 6px}
+
+/* timeline */
+.tl{list-style:none;padding:0;margin:0;border-left:3px solid var(--red)}
+.tl li{position:relative;padding:0 0 14px 18px;font-size:17px;line-height:1.5}
+.tl li::before{content:"";position:absolute;left:-8px;top:8px;width:13px;height:13px;background:var(--plaster);border:3px solid var(--red)}
+.tl b{font-family:var(--wide);font-stretch:85%}
+
+/* gaps */
+.gaps li{margin:0 0 8px;font-size:17px}
+
+/* sources */
+.sources ol{padding-left:1.6rem;font-size:16px;line-height:1.45}
+.sources li{margin:0 0 7px;word-break:break-word}
+.sources li:target{background:#f5d3da}
+
+footer{background:var(--night);color:#ead9dc;font-family:var(--wide);font-stretch:85%;font-size:15px;padding:22px 0 30px}
+footer .wide{display:flex;flex-direction:column;gap:6px}
+footer a{color:#fff;display:inline-flex;align-items:center;min-height:40px}
+
+@media (max-width:600px){
+  body{font-size:18px}
+  .wrap,.wide{padding:0 16px}
+  .form{grid-template-columns:48px 1fr}
+  .form svg{width:48px}
+}
+</style>
+</head>
+<body>
+
+<div class="strip"><div class="wide">
+  <a href="/daily/">← Daily</a>
+  <span>No. 061 · Thursday 17 December 2026</span>
+</div></div>
+
+<header class="hero">
+  <div class="wide">
+    <div>
+      <h1>Red<br>Windows</h1>
+      <p class="dek">How eight of the world’s best-known red-light districts are zoned, signed, priced, policed and owned, and why the same trade looks like a window in one city, a bar in another and a rented room in a third.</p>
+      <p class="by">A comparative atlas, with the law as of December 2026</p>
+    </div>
+    <figure class="facade" aria-labelledby="facade-cap">
+      <svg viewBox="0 0 560 300" role="img" aria-label="Illustration of a row of five narrow gabled canal houses at night. Several ground-floor and first-floor windows are framed in red light; others are dark or boarded.">
+        <defs>
+          <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          <pattern id="brick" width="14" height="7" patternUnits="userSpaceOnUse"><rect width="14" height="7" fill="#3a2630"/><path d="M0 6.5H14M7 0V3.5M0 3.5H14M3.5 3.5V7M10.5 3.5V7" stroke="#2c1c24" stroke-width="1"/></pattern>
+        </defs>
+        <rect x="0" y="282" width="560" height="18" fill="#140d15"/>
+        <!-- five houses -->
+        <g fill="url(#brick)" stroke="#120b12" stroke-width="2">
+          <path d="M10 282V96h20l20-34 20 34h20v186z"/>
+          <path d="M110 282V70h18l24-40 24 40h18v212z"/>
+          <path d="M214 282V104h16l26-36 26 36h16v178z"/>
+          <path d="M318 282V84h22v-22h44v22h22v198z"/>
+          <path d="M426 282V92h18l22-38 22 38h18v190z"/>
+        </g>
+        <!-- upper windows (dark, domestic) -->
+        <g fill="#2a2433" stroke="#120b12" stroke-width="1.5">
+          <rect x="24" y="112" width="24" height="34"/><rect x="62" y="112" width="24" height="34"/>
+          <rect x="126" y="92" width="26" height="36"/><rect x="164" y="92" width="26" height="36"/>
+          <rect x="230" y="124" width="24" height="32"/><rect x="266" y="124" width="24" height="32"/>
+          <rect x="336" y="104" width="28" height="36"/><rect x="376" y="104" width="28" height="36"/>
+          <rect x="442" y="110" width="26" height="34"/><rect x="482" y="110" width="26" height="34"/>
+        </g>
+        <rect x="164" y="92" width="26" height="36" fill="#d9b25a" opacity=".55"/>
+        <rect x="442" y="110" width="26" height="34" fill="#d9b25a" opacity=".4"/>
+        <!-- working floors: lit windows -->
+        <g class="lit" filter="url(#glow)" fill="none" stroke="#ff2b4f" stroke-width="3.2">
+          <rect x="22" y="196" width="28" height="62"/><rect x="60" y="196" width="28" height="62"/>
+          <rect x="124" y="190" width="30" height="68"/>
+          <rect x="228" y="192" width="28" height="66"/><rect x="266" y="192" width="28" height="66"/>
+          <rect x="482" y="192" width="28" height="66"/>
+          <rect x="126" y="146" width="26" height="30"/>
+        </g>
+        <g fill="#5c1a2c" opacity=".55">
+          <rect x="22" y="196" width="28" height="62"/><rect x="60" y="196" width="28" height="62"/>
+          <rect x="124" y="190" width="30" height="68"/>
+          <rect x="228" y="192" width="28" height="66"/><rect x="266" y="192" width="28" height="66"/>
+          <rect x="482" y="192" width="28" height="66"/><rect x="126" y="146" width="26" height="30"/>
+        </g>
+        <!-- closed windows: dark glass, a boarded one, a shop -->
+        <g stroke="#120b12" stroke-width="1.5">
+          <rect x="162" y="190" width="30" height="68" fill="#2a2433"/>
+          <rect x="336" y="192" width="70" height="66" fill="#3c4a4a"/>
+          <rect x="442" y="192" width="28" height="66" fill="#4a3b2c"/>
+          <path d="M442 202h28M442 214h28M442 226h28M442 238h28M442 250h28" stroke="#2c2218"/>
+        </g>
+        <text x="371" y="230" text-anchor="middle" font-family="Anybody,sans-serif" font-stretch="70%" font-weight="700" font-size="11" fill="#d6e2e0">GALLERY</text>
+        <!-- doors -->
+        <g fill="#170f16"><rect x="98" y="232" width="8" height="50"/><rect x="200" y="236" width="10" height="46"/><rect x="304" y="236" width="10" height="46"/><rect x="414" y="236" width="8" height="46"/></g>
+        <!-- canal edge and reflection -->
+        <rect x="0" y="284" width="560" height="2" fill="#3b2e3d"/>
+        <g opacity=".35" class="lit"><rect x="22" y="290" width="66" height="3" fill="#ff2b4f"/><rect x="124" y="290" width="30" height="3" fill="#ff2b4f"/><rect x="228" y="292" width="66" height="3" fill="#ff2b4f"/><rect x="482" y="290" width="28" height="3" fill="#ff2b4f"/></g>
+      </svg>
+      <figcaption id="facade-cap">Illustration, not a real street: a canal-house row in which some workplaces are lit, one has been converted to a gallery and one is boarded. Amsterdam closed more than a hundred windows this way after 2007.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+  <div class="wrap lede">
+    <section>
+      <p>Every red-light district is a planning decision, even where no planner admits to having made it. Somebody decides which streets may hold the trade, what a workplace must look like, when it must close, who may own the building and which police team walks past it. Change those decisions and the same transaction takes a different physical form: a glass door on a canal, a stool in a go-go bar, a rented cot in a lane.</p>
+      <p>This atlas takes eight of the best-known districts and reads each one the way a planner would. It sets their legal models side by side, counts the windows where anyone has counted them, gives the prices that reputable sources have actually reported (with the year, because most of them are old), says who owns the buildings where that is on the record, and follows the fight over Amsterdam’s De Wallen, which in 2026 ended with the city abandoning its purpose-built replacement.</p>
+      <p class="note">Prices are given in local currency with an approximate US dollar equivalent, converted at the European Central Bank’s euro reference rates for 16 December 2026, cross-converted through the euro.<sup><a href="#s70">70</a></sup> Older prices are not adjusted for the exchange rate at the time or for inflation. Several figures here are a decade old or more; where that is the newest reputable figure, it says so.</p>
+    </section>
+  </div>
+
+  <section class="wide" aria-labelledby="map-h">
+    <h2 id="map-h">Where the eight are</h2>
+    <div class="maps">
+      <div class="mapbox"><div id="worldmap" aria-hidden="true"></div><div class="lbl">World. Bangkok’s two districts share one marker.</div></div>
+      <div class="mapbox"><div id="euromap" aria-hidden="true"></div><div class="lbl">The three window districts of north-west Europe</div></div>
+    </div>
+    <ul class="placelist" style="list-style:none;padding-left:0">
+      <li><b>1 · De Wallen</b>, Amsterdam, Netherlands: Oudezijds Achterburgwal, 52.373° N, 4.898° E<sup><a href="#s71">71</a></sup></li>
+      <li><b>2 · Schipperskwartier</b>, Antwerp, Belgium: 51.226° N, 4.405° E<sup><a href="#s72">72</a></sup></li>
+      <li><b>3 · Herbertstraße</b>, St Pauli, Hamburg, Germany: 53.548° N, 9.962° E<sup><a href="#s73">73</a></sup></li>
+      <li><b>4 · Nana Plaza</b>, Sukhumvit Soi 4, Bangkok, Thailand: 13.741° N, 100.553° E;<sup><a href="#s44">44</a></sup> and <b>Soi Cowboy</b>, between Sukhumvit Sois 21 and 23: 13.737° N, 100.563° E<sup><a href="#s74">74</a></sup></li>
+      <li><b>5 · Zona Norte</b>, Tijuana, Mexico: 32.539° N, 117.046° W<sup><a href="#s51">51</a></sup></li>
+      <li><b>6 · Sonagachi</b>, north Kolkata, India: about 22.60° N, 88.36° E (approximate centre, near Sovabazar)<sup><a href="#s75">75</a></sup></li>
+      <li><b>7 · Kamathipura</b>, south Mumbai, India: about 18.97° N, 72.82° E (approximate centre)<sup><a href="#s76">76</a></sup></li>
+    </ul>
+  </section>
+
+  <div class="wrap">
+    <section aria-labelledby="law-h">
+      <h2 id="law-h">The legal models, side by side</h2>
+      <p>The form a district takes follows from a small number of legal choices: whether selling sex is itself an offence, whether buying it is, whether anyone else may profit or provide premises, and who issues the permission. Below are the seven jurisdictions in this atlas, plus Northern Ireland, the one part of the UK that took a different route.</p>
+    </section>
+  </div>
+  <section class="wide" aria-labelledby="law-h" style="margin-top:-30px">
+    <div class="key" aria-label="Key">
+      <span><i class="sw lic"></i>Legal and licensed</span>
+      <span><i class="sw dec"></i>Decriminalised</span>
+      <span><i class="sw mix"></i>Lawful, ringed by offences</span>
+      <span><i class="sw crim"></i>Criminalised, often tolerated</span>
+      <span><i class="sw buy"></i>Buyer criminalised</span>
+    </div>
+    <div class="tscroll" tabindex="0" role="region" aria-label="Legal models table, scrolls sideways">
+    <table class="law">
+      <thead><tr><th scope="col">Jurisdiction</th><th scope="col">Selling sex</th><th scope="col">Buying</th><th scope="col">Brothels and third parties</th><th scope="col">Who gives permission</th><th scope="col">Where the argument stands, late 2026</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><i class="sw lic"></i>Netherlands</th><td>Legal</td><td>Legal</td><td>Brothel ban lifted 1 October 2000; operators need a municipal licence<sup><a href="#s3">3</a></sup></td><td>The municipality. Amsterdam requires workers in the licensed sector to be 21<sup><a href="#s4">4</a></sup></td><td>Cabinet dropped the national Sex Work Regulation Bill (Wrs) in April 2026<sup><a href="#s2">2</a></sup> and in May announced a law to raise the national minimum age to 21; a separate bill on municipal supervision is still planned<sup><a href="#s1">1</a></sup></td></tr>
+        <tr><th scope="row"><i class="sw dec"></i>Belgium</th><td>Decriminalised, in force 1 June 2022<sup><a href="#s23">23</a></sup></td><td>Legal</td><td>Employment contracts possible since 1 December 2024<sup><a href="#s24">24</a></sup></td><td>The city: Antwerp certifies each building<sup><a href="#s28">28</a></sup></td><td>Constitutional Court rejected a challenge to the 2024 law in November 2026<sup><a href="#s25">25</a></sup></td></tr>
+        <tr><th scope="row"><i class="sw lic"></i>Germany</th><td>Legal; registration compulsory since 1 July 2017<sup><a href="#s31">31</a></sup></td><td>Legal</td><td>Brothels need a permit and a reliability check<sup><a href="#s31">31</a></sup></td><td>Local authorities register workers; Hamburg also bans street work in set zones<sup><a href="#s37">37</a></sup></td><td>Expert commission proposed in November 2026 penalising buying from unregistered workers, short of a full ban<sup><a href="#s34">34</a></sup></td></tr>
+        <tr><th scope="row"><i class="sw crim"></i>Thailand</th><td>Offence: soliciting in public, fine up to 1,000 baht (about $29); associating in an establishment, up to a month in prison or the same fine, or both<sup><a href="#s38">38</a></sup></td><td>The Act’s offences centre on sellers and establishments; heavier penalties apply where minors are involved<sup><a href="#s38">38</a></sup></td><td>Owning or managing a prostitution establishment: three to 15 years<sup><a href="#s38">38</a></sup></td><td>Bars are licensed as entertainment venues, not as places of sex work<sup><a href="#s42">42</a></sup></td><td>A decriminalisation bill filed in May 2026 was stalled awaiting the prime minister’s endorsement as of October<sup><a href="#s39">39</a>,<a href="#s41">41</a></sup></td></tr>
+        <tr><th scope="row"><i class="sw lic"></i>Mexico (Tijuana)</th><td>Not a federal crime; set by states and cities<sup><a href="#s77">77</a></sup></td><td>Legal</td><td>Trafficking and exploitation are crimes, prosecuted by the state<sup><a href="#s52">52</a></sup></td><td>Tijuana requires a municipal health card and regular medical checks<sup><a href="#s46">46</a></sup></td><td>The city’s own figures show the active register shrinking<sup><a href="#s48">48</a></sup></td></tr>
+        <tr><th scope="row"><i class="sw mix"></i>India</th><td>Not itself an offence in private; soliciting in public is<sup><a href="#s53">53</a></sup></td><td>Not itself an offence</td><td>Brothel-keeping, living on earnings and letting premises are offences<sup><a href="#s53">53</a></sup></td><td>Nobody licenses; police enforce the 1956 Act</td><td>Supreme Court directions of May 2022 told police not to harass or penalise voluntary adult sex workers<sup><a href="#s54">54</a></sup></td></tr>
+        <tr><th scope="row"><i class="sw mix"></i>England and Wales</th><td>Not itself an offence</td><td>Not itself an offence, unless the seller was subjected to force or exploitation<sup><a href="#s65">65</a></sup></td><td>Brothel-keeping, controlling for gain, soliciting and loitering are offences<sup><a href="#s65">65</a></sup></td><td>Nobody: no licensing or zoning system</td><td>A cross-party amendment to criminalise buying was not moved in 2025; no buyer offence passed<sup><a href="#s69">69</a></sup></td></tr>
+        <tr><th scope="row"><i class="sw buy"></i>Northern Ireland</th><td>Not an offence</td><td>Offence since 2015<sup><a href="#s66">66</a></sup></td><td>Offences as elsewhere in the UK</td><td>Nobody</td><td>Scotland’s Parliament rejected a similar buyer offence in February 2026<sup><a href="#s68">68</a></sup></td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section aria-labelledby="uk-h">
+      <h3 id="uk-h" style="margin:0 0 .6rem">The British exception, which is mostly statute</h3>
+      <p>Britain is often described as having almost no law on prostitution. The opposite is closer to the truth. Selling and buying sex between adults in England and Wales is lawful, but the activity is surrounded by offences: persistent loitering or soliciting in a street (Street Offences Act 1959), soliciting someone for sex in a public place, which replaced the old kerb-crawling law (Sexual Offences Act 2003, s.51A), keeping a brothel (Sexual Offences Act 1956, s.33A), causing or controlling prostitution for gain (2003 Act, ss.52–53), and paying for sex with someone who has been subjected to force, threats or deception (s.53A).<sup><a href="#s65">65</a></sup> For the last, the CPS notes, the buyer need have no knowledge of the exploitation.<sup><a href="#s65">65</a></sup> A brothel, on the CPS’s reading of case law, is likely to require more than one person using the premises at once, so one woman working alone from a flat is not running one.<sup><a href="#s65">65</a></sup></p>
+      <p>What Britain lacks is any system of permission. There are no licensed windows and no tolerance zones in law. The nearest thing was Leeds’s “managed approach” in Holbeck, where from 2014 the police and council tolerated street soliciting in a defined area at night. In June 2021 the council decided to end it, after almost seven years.<sup><a href="#s67">67</a></sup> The result is a country with a dense rulebook and no red-light district of the kind this atlas maps.</p>
+    </section>
+
+    <section aria-labelledby="forms-h">
+      <h2 id="forms-h">One trade, five forms and an empty plot</h2>
+      <p>The law decides what a workplace can be seen to be. Where selling sex is licensed, the trade can face the street behind glass. Where it is an offence, it shelters inside a business that is licensed for something else, usually drinking. Where only the premises are illegal, it lives in rented rooms whose owners are themselves breaking the law.</p>
+    </section>
+  </div>
+  <div class="wide" style="margin:-24px auto 54px">
+    <div class="forms">
+      <div class="form">
+        <svg viewBox="0 0 64 64" width="64" aria-hidden="true"><rect x="12" y="6" width="40" height="52" fill="#fff" stroke="#271b21" stroke-width="3"/><rect x="16" y="10" width="32" height="44" fill="none" stroke="#a10f2b" stroke-width="3"/><path d="M32 10v44" stroke="#271b21" stroke-width="2"/></svg>
+        <div><h3>The window</h3><p>A licensed room with a glass door, rented by the shift. Amsterdam, Antwerp and Hamburg. The worker is visible from the street, so the law has to say which streets.</p></div>
+      </div>
+      <div class="form">
+        <svg viewBox="0 0 64 64" width="64" aria-hidden="true"><rect x="6" y="40" width="52" height="8" fill="#271b21"/><path d="M14 48v12M50 48v12" stroke="#271b21" stroke-width="3"/><path d="M20 40l4-22h16l4 22" fill="#fff" stroke="#271b21" stroke-width="3"/><circle cx="32" cy="12" r="5" fill="#a10f2b"/></svg>
+        <div><h3>The bar</h3><p>A venue licensed for drinking and entertainment rather than for sex work. Bangkok’s go-go bar strips at Nana Plaza and Soi Cowboy, and the clubs of Tijuana’s Zona Norte, where the work itself is registered separately.</p></div>
+      </div>
+      <div class="form">
+        <svg viewBox="0 0 64 64" width="64" aria-hidden="true"><path d="M8 58V18l12-10 12 10 12-10 12 10v40z" fill="#fff" stroke="#271b21" stroke-width="3"/><rect x="16" y="26" width="8" height="10" fill="#a10f2b"/><rect x="28" y="26" width="8" height="10" fill="#271b21"/><rect x="40" y="26" width="8" height="10" fill="#a10f2b"/><rect x="16" y="42" width="8" height="10" fill="#271b21"/><rect x="40" y="42" width="8" height="10" fill="#a10f2b"/></svg>
+        <div><h3>The house and the lane</h3><p>Multi-storey buildings of rented rooms, run by madams and landlords. Kolkata’s Sonagachi and Mumbai’s Kamathipura, where brothel-keeping is illegal and the district exists anyway.</p></div>
+      </div>
+      <div class="form">
+        <svg viewBox="0 0 64 64" width="64" aria-hidden="true"><path d="M4 60L24 4M60 60L40 4" stroke="#271b21" stroke-width="3"/><path d="M32 10v8M32 26v8M32 42v8M32 56v4" stroke="#a10f2b" stroke-width="3"/></svg>
+        <div><h3>The street</h3><p>Open-air soliciting, the form most laws are written against. Tijuana’s Callejón Coahuila, about 140 metres long, is the Zona Norte’s open-air strip; one researcher’s fieldwork in 2015–18 put the zone’s street workers at about 400.<sup><a href="#s49">49</a></sup></p></div>
+      </div>
+      <div class="form">
+        <svg viewBox="0 0 64 64" width="64" aria-hidden="true"><rect x="18" y="4" width="28" height="56" rx="4" fill="#fff" stroke="#271b21" stroke-width="3"/><rect x="22" y="12" width="20" height="36" fill="none" stroke="#a10f2b" stroke-width="2.5"/><circle cx="32" cy="54" r="2.5" fill="#271b21"/></svg>
+        <div><h3>The app</h3><p>The district with no street. Regulators now reach it through registration: Antwerp’s window owners must log every renter in an app that only the police vice team can read,<sup><a href="#s28">28</a></sup> and since 1 April 2026 Dutch advertising platforms have had to check the identity of the people they advertise.<sup><a href="#s2">2</a></sup></p></div>
+      </div>
+      <div class="form">
+        <svg viewBox="0 0 64 64" width="64" aria-hidden="true"><rect x="6" y="14" width="52" height="36" fill="#fff" stroke="#271b21" stroke-width="3" stroke-dasharray="6 4"/><path d="M6 14l26 20 26-20" fill="none" stroke="#a10f2b" stroke-width="3"/></svg>
+        <div><h3>And the empty plot</h3><p>Amsterdam spent seven years planning a purpose-built “erotic centre” of about a hundred rooms to take windows out of the old centre. The plan died in June 2026.<sup><a href="#s19">19</a></sup> See De Wallen, below.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="wide" aria-labelledby="dist-h">
+    <div class="wrap" style="padding:0">
+      <h2 id="dist-h">The eight districts, on seven sheets</h2>
+      <p>Bangkok’s two neighbouring districts share a sheet. Each gives the district’s form, the rules that shape it, how many workplaces it has where a count exists, what it costs where reputable sources have said, and who owns the buildings where that is public.</p>
+    </div>
+    <div class="filter" role="group" aria-label="Show districts by form">
+      <button type="button" data-f="all" aria-pressed="true">All eight</button>
+      <button type="button" data-f="window" aria-pressed="false">Windows</button>
+      <button type="button" data-f="bar" aria-pressed="false">Bars</button>
+      <button type="button" data-f="house" aria-pressed="false">Houses and lanes</button>
+    </div>
+
+    <!-- 1 Amsterdam -->
+    <article class="sheet" data-form="window" id="amsterdam" style="--band:var(--lic)">
+      <header><span class="no">1</span><h3>De Wallen</h3><span class="where">Amsterdam, Netherlands · windows · legal and licensed</span></header>
+      <div class="body">
+        <p>The oldest part of Amsterdam is also its best-known red-light district: an area of roughly 250 by 250 metres around the Oude Kerk, laced by two canals, the Oudezijds Voorburgwal and Oudezijds Achterburgwal, and the narrow alleys that run between them.<sup><a href="#s78">78</a></sup> Windows are spread along those canals and lanes with names such as Trompettersteeg, Molensteeg, Bloedstraat and Stoofsteeg.<sup><a href="#s78">78</a></sup></p>
+        <figure class="plan">
+          <svg viewBox="0 0 640 330" role="img" aria-label="Schematic plan of De Wallen: two parallel canals running north to south with cross-alleys, the Oude Kerk to the west, Nieuwmarkt to the north-east and the Zeedijk to the north.">
+            <rect width="640" height="330" fill="#fbf7f5"/>
+            <g fill="#bcd0dc"><rect x="170" y="20" width="22" height="290"/><rect x="390" y="20" width="22" height="290"/></g>
+            <g stroke="#271b21" stroke-width="1.4" fill="none">
+              <path d="M150 20v290M212 20v290M370 20v290M432 20v290"/>
+              <path d="M212 70h158M212 112h158M212 150h158M212 196h158M212 240h158M212 280h158" stroke-dasharray="2 3"/>
+              <path d="M90 20v290"/>
+            </g>
+            <g fill="#a10f2b"><rect x="146" y="40" width="8" height="40"/><rect x="146" y="150" width="8" height="60"/><rect x="208" y="60" width="8" height="90"/><rect x="208" y="200" width="8" height="70"/><rect x="366" y="70" width="8" height="70"/><rect x="366" y="180" width="8" height="90"/><rect x="428" y="110" width="8" height="40"/><rect x="250" y="108" width="36" height="7"/><rect x="290" y="192" width="40" height="7"/><rect x="232" y="236" width="40" height="7"/></g>
+            <g fill="#271b21" font-family="Anybody,sans-serif" font-stretch="80%" font-size="13">
+              <rect x="96" y="120" width="44" height="54" fill="#e2d4d1" stroke="#271b21"/>
+              <text x="118" y="190" text-anchor="middle" font-weight="700">Oude Kerk</text>
+              <text transform="translate(186 305) rotate(-90)" font-size="12">Oudezijds Voorburgwal</text>
+              <text transform="translate(406 305) rotate(-90)" font-size="12">Oudezijds Achterburgwal</text>
+              <text x="291" y="104" text-anchor="middle" font-size="11">steeg</text>
+              <text x="310" y="188" text-anchor="middle" font-size="11">steeg</text>
+              <text x="470" y="44" font-weight="700">Nieuwmarkt ↗</text>
+              <text x="230" y="16" font-weight="700">Zeedijk ↑</text>
+              <text x="40" y="200" transform="rotate(-90 40 200)" font-weight="700">Warmoesstraat</text>
+              <text x="470" y="250" font-size="12">Red bars: window</text>
+              <text x="470" y="266" font-size="12">frontages, placed</text>
+              <text x="470" y="282" font-size="12">for illustration</text>
+            </g>
+          </svg>
+          <figcaption>Schematic, not to scale. North is up. Canal and street names from the area’s description in Wikipedia;<sup><a href="#s78">78</a></sup> the red bars show the pattern of frontages along canals and alleys, not the position of real windows.</figcaption>
+        </figure>
+        <h4 style="font-family:var(--wide);font-stretch:85%;margin:14px 0 4px">The window count depends on who is counting</h4>
+        <figure class="plan" style="border:0;background:none">
+          <svg class="ladder" viewBox="0 0 640 250" role="img" aria-label="Chart of reported Amsterdam window counts. 2007: estimates ranged from 250 to 451 for the district. 2015: 470 windows in the city, of which 126 had closed. 2018: 385 windows in the city, 345 in the Centrum borough. 2023: 249 window spaces in the Red Light District.">
+            <g font-size="13" fill="#271b21">
+              <text x="0" y="34" font-weight="700">2007</text><text x="0" y="50" font-size="11" fill="#56464d">De Wallen, disputed</text>
+              <rect x="150" y="24" width="460" height="18" fill="none" stroke="#cdbfbd"/>
+              <text x="0" y="94" font-weight="700">2015</text><text x="0" y="110" font-size="11" fill="#56464d">whole city</text>
+              <text x="0" y="154" font-weight="700">2018</text><text x="0" y="170" font-size="11" fill="#56464d">whole city / Centrum</text>
+              <text x="0" y="214" font-weight="700">2023</text><text x="0" y="230" font-size="11" fill="#56464d">Red Light District</text>
+            </g>
+            <!-- scale: 0..480 windows -> 150..630 px (1 px per window) -->
+            <g>
+              <rect x="400" y="24" width="201" height="18" fill="#e9c6cd"/>
+              <text x="400" y="60" font-size="11" fill="#56464d">250</text><text x="580" y="60" font-size="11" fill="#56464d">451</text>
+              <text x="160" y="38" font-size="12" fill="#271b21">estimates from 250 to 451</text>
+              <rect x="150" y="84" width="470" height="18" fill="#e9c6cd"/>
+              <rect x="150" y="84" width="344" height="18" fill="#a10f2b"/>
+              <text x="160" y="97" font-size="12" fill="#fff" font-weight="700">344 still open</text><text x="500" y="97" font-size="12">126 closed</text>
+              <rect x="150" y="144" width="385" height="18" fill="#e9c6cd"/>
+              <rect x="150" y="144" width="345" height="18" fill="#a10f2b"/>
+              <text x="160" y="157" font-size="12" fill="#fff" font-weight="700">345 Centrum</text><text x="540" y="157" font-size="12">385 city</text>
+              <rect x="150" y="204" width="249" height="18" fill="#a10f2b"/>
+              <text x="160" y="217" font-size="12" fill="#fff" font-weight="700">249</text>
+            </g>
+          </svg>
+          <figcaption>Each bar is a different count with a different scope, so read them as snapshots rather than a series. Sources: DutchNews 2007; NH Nieuws 2015; Gemeente Amsterdam 2018; NL Times 2023.<sup><a href="#s5">5</a>,<a href="#s9">9</a>,<a href="#s4">4</a>,<a href="#s10">10</a></sup></figcaption>
+        </figure>
+        <p>In 2007, when the city launched its clean-up of the area, known as Project 1012 after the postcode,<sup><a href="#s9">9</a></sup> nobody could agree how many windows there were. DutchNews collected figures from officials and the area’s biggest landlord running from 250 to 451, or about 150 on the mayor’s implied arithmetic; it judged a civil servant’s count of 384 the most likely.<sup><a href="#s5">5</a></sup> By 2015, 126 of 470 windows in the city had closed.<sup><a href="#s9">9</a></sup> The city’s own monitor counted 385 windows on 1 January 2018, 345 of them in the Centrum borough, which includes the Wallen and the Singel area.<sup><a href="#s4">4</a></sup> In December 2023 NL Times put the Red Light District at 249 window spaces.<sup><a href="#s10">10</a></sup> Nationally, window prostitution has shrunk from about 1,500 windows in 2010 to about 1,000 in 2025.<sup><a href="#s22">22</a></sup></p>
+        <dl class="facts">
+          <div><dt>Who owns the buildings</dt><dd>Mostly private operators, with a large public and housing-corporation stake bought to close windows. In 2007 the property owner Charles Geerts, then the area’s best-known landlord, sold property for about €25 million (about $27 million); DutchNews reported the buyer as the housing corporation Het Oosten, and NH Nieuws’s 2024 obituary of Geerts says the city.<sup><a href="#s6">6</a>,<a href="#s7">7</a></sup> In 2009 the city-linked property company NV Stadsgoed bought four buildings from another owner for just over €15 million (about $16 million) and agreed to buy eight more.<sup><a href="#s8">8</a></sup> By 2015 the buying-up was projected to cost the city €108 million (about $116 million) through 2018, to close more than 200 windows.<sup><a href="#s9">9</a></sup> No public source gives the current split between public and private ownership.</dd></div>
+          <div><dt>What it costs</dt><dd>Window rent is the operator’s income; the worker’s comes from clients. NOS reported in 2011 that rent was about €150 (about $161) a shift and a client paid about €50 (about $54), sometimes as little as €30 (about $32).<sup><a href="#s11">11</a></sup> In 2014 the journalist Michelle Goldberg found rents of about €80 (about $86) for a ten-hour shift near the Oude Kerk and about €150 on the busiest streets, with the standard price of €30–50 (about $32–$54) “barely changed in over a decade”.<sup><a href="#s12">12</a></sup> An operator told BNNVARA in January 2025 that he charges €220 (about $235) for a room.<sup><a href="#s13">13</a></sup></dd></div>
+          <div><dt>How it is policed</dt><dd>Guided tours past the windows were banned in the Wallen from January 2020 and across the city from April 2020.<sup><a href="#s14">14</a></sup> In 2023 the city banned smoking cannabis in the street there, closed bars at 02:00 and windows at 03:00 instead of 06:00; a judge in summary proceedings declined to halt the closing times.<sup><a href="#s15">15</a></sup> In February 2024 it let windows stay open until 06:00 again, citing workers’ safety.<sup><a href="#s16">16</a></sup></dd></div>
+          <div><dt>Who may work</dt><dd>Amsterdam’s bylaw allows work in the licensed sector only from age 21, three years above the national minimum.<sup><a href="#s4">4</a></sup> In May 2026 the cabinet said it would legislate to raise the national age to 21 and study a ban on pimping.<sup><a href="#s1">1</a></sup></dd></div>
+        </dl>
+        <h4 style="font-family:var(--wide);font-stretch:85%;margin:20px 0 8px">The fight over moving it</h4>
+        <ol class="tl">
+          <li><b>2019–2020</b> Mayor Femke Halsema presents scenarios for the Wallen; a proposed “prostitution hotel” becomes an erotic centre of about 100 rooms.<sup><a href="#s79">79</a></sup></li>
+          <li><b>February 2023</b> Three shortlisted sites, two in Zuid and one on the NDSM yard in Noord.<sup><a href="#s79">79</a></sup></li>
+          <li><b>March 2023</b> The European Medicines Agency, a neighbour of one Zuid site, objects and says it will take the matter up “at the highest appropriate political and diplomatic level”.<sup><a href="#s17">17</a></sup></li>
+          <li><b>December 2023</b> The city chooses Europaboulevard, near the RAI, with opening projected for 2031, against a petition of more than 22,000 signatures.<sup><a href="#s10">10</a></sup></li>
+          <li><b>August 2025</b> NV Stadsgoed presses for a decision and says at least 100 windows would stay in the Wallen even if the centre were built.<sup><a href="#s21">21</a></sup></li>
+          <li><b>December 2025</b> Halsema postpones the decision until after the March 2026 elections; D66 has withdrawn its support.<sup><a href="#s18">18</a></sup></li>
+          <li><b>3 June 2026</b> The new coalition agreement states: “Het erotisch centrum in Zuid komt er niet” (the erotic centre in Zuid will not happen). It promises to look at small-scale locations instead.<sup><a href="#s19">19</a></sup></li>
+          <li><b>5 June 2026</b> Halsema says the coalition did not dare, or did not want, to take the step; the number of windows stays as it is.<sup><a href="#s20">20</a></sup></li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- 2 Antwerp -->
+    <article class="sheet" data-form="window" id="antwerp" style="--band:var(--dec)">
+      <header><span class="no">2</span><h3>Schipperskwartier</h3><span class="where">Antwerp, Belgium · windows · decriminalised</span></header>
+      <div class="body">
+        <p>Antwerp did by planning ordinance what Amsterdam tried to do by purchase. After residents petitioned the mayor in 1997, the city adopted a prostitution policy plan on 18 March 1999 and, in 2000, a suitability certificate for the buildings.<sup><a href="#s27">27</a></sup> Window work was confined to three streets in the old sailors’ quarter, Verversrui, Schippersstraat and Vingerlingstraat. The zone had to be closable by police at a few points, no new public roads could be built into it, and buildings inside it could have no access to streets outside.<sup><a href="#s27">27</a></sup></p>
+        <figure class="plan">
+          <svg viewBox="0 0 640 220" role="img" aria-label="Schematic of Antwerp's concentration zone: three streets enclosed by a boundary line with a few marked police closure points and a police post.">
+            <rect width="640" height="220" fill="#fbf7f5"/>
+            <rect x="60" y="30" width="520" height="160" fill="#dfe7f3" stroke="#2a5a9c" stroke-width="2.5" stroke-dasharray="10 5"/>
+            <g stroke="#271b21" stroke-width="16" stroke-linecap="butt"><path d="M100 70h440"/><path d="M100 150h440"/><path d="M320 70v80"/></g>
+            <g stroke="#a10f2b" stroke-width="5"><path d="M110 60h420M110 80h420M110 140h420M110 160h420M310 85v50M330 85v50"/></g>
+            <g fill="#2a5a9c"><rect x="52" y="60" width="16" height="20"/><rect x="572" y="60" width="16" height="20"/><rect x="52" y="140" width="16" height="20"/><rect x="572" y="140" width="16" height="20"/></g>
+            <rect x="420" y="96" width="70" height="38" fill="#fff" stroke="#2a5a9c" stroke-width="2"/>
+            <g font-family="Anybody,sans-serif" font-stretch="80%" font-size="13" fill="#271b21">
+              <text x="455" y="113" text-anchor="middle" font-weight="700">police</text><text x="455" y="127" text-anchor="middle" font-weight="700">post</text>
+              <text x="120" y="54" font-weight="700">Street A</text><text x="120" y="182" font-weight="700">Street B</text><text x="338" y="114">link</text>
+              <text x="60" y="20" font-weight="700" fill="#2a5a9c">Zone boundary: closable at a few points (blue)</text>
+              <text x="60" y="212" font-size="12">Red: window frontages. The three streets are Verversrui, Schippersstraat and Vingerlingstraat.</text>
+            </g>
+          </svg>
+          <figcaption>Schematic of the rules in the city ordinance, not a street plan: the real streets’ shapes and the order of their names are not shown.<sup><a href="#s27">27</a></sup> The police vice team has a post in the zone.<sup><a href="#s29">29</a></sup></figcaption>
+        </figure>
+        <dl class="facts">
+          <div><dt>How many windows</dt><dd>“Iets meer dan 300” (just over 300), according to the city’s current guidance.<sup><a href="#s28">28</a></sup> Wikipedia, citing a 2016 study, puts the 1990s figure at about 240 windows spread over 17 streets, and the zone’s total in 2016 at about 280.<sup><a href="#s80">80</a></sup></dd></div>
+          <div><dt>What a room must be</dt><dd>At least 12 square metres. Before the reform the smallest measured barely 5.6.<sup><a href="#s27">27</a></sup> Each building needs a suitability certificate and gets yearly fire and hygiene checks.<sup><a href="#s28">28</a></sup></dd></div>
+          <div><dt>Who owns the buildings</dt><dd>Private owners, under rules on concentration: no single owner may hold more than a quarter of the windows, according to AT5.<sup><a href="#s29">29</a></sup> The best-known building is Villa Tinto, designed by Arne Quinze’s studio for a private developer and opened around 2005, with 51 window rooms over three floors, alarms and en-suite bathrooms.<sup><a href="#s30">30</a>,<a href="#s29">29</a></sup></dd></div>
+          <div><dt>Who may work, and how it is checked</dt><dd>Adults with valid papers. Owners must register each renter in a city app, the worker confirms the rental, and only the police prostitution team sees the data.<sup><a href="#s28">28</a></sup></dd></div>
+          <div><dt>What it costs</dt><dd>Windows are let by day shift or evening-and-night shift.<sup><a href="#s29">29</a></sup> We found no dated rent or client price from a reputable source, so none is given here.</dd></div>
+          <div><dt>The national law</dt><dd>Belgium decriminalised sex work from 1 June 2022, a move the justice minister described as the first in Europe,<sup><a href="#s23">23</a></sup> and allowed employment contracts from 1 December 2024.<sup><a href="#s24">24</a></sup> By April 2025 the labour ministry had received only three applications from would-be employers, AFP reported.<sup><a href="#s26">26</a></sup> On 12 November 2026 the Constitutional Court rejected nine associations’ challenge to the 2024 law.<sup><a href="#s25">25</a></sup></dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <!-- 3 Hamburg -->
+    <article class="sheet" data-form="window" id="hamburg" style="--band:var(--lic)">
+      <header><span class="no">3</span><h3>Herbertstraße</h3><span class="where">St Pauli, Hamburg, Germany · windows · legal, with registration</span></header>
+      <div class="body">
+        <p>Herbertstraße is the inverse of De Wallen: a single street of about 60 metres, off the Reeperbahn, hidden from the public by screens at both ends.<sup><a href="#s35">35</a></sup> The screens went up in 1933, under the Nazis.<sup><a href="#s35">35</a>,<a href="#s36">36</a></sup> The signs on them, which bar entry to men under 18 and to women, came later: Hamburg’s tourist board dates them to 1974, and dpa reported that they were put up at the request of the women working there.<sup><a href="#s35">35</a>,<a href="#s36">36</a></sup> Some accounts conflate the two dates. The street took its present name in July 1922.<sup><a href="#s36">36</a></sup></p>
+        <dl class="facts">
+          <div><dt>How many work there</dt><dd>About 250 people, according to the sex workers’ trade association BesD, quoted by dpa in 2022.<sup><a href="#s36">36</a></sup> We found no dated window count.</dd></div>
+          <div><dt>Where else it may happen</dt><dd>Hamburg’s restricted-zone ordinance of 1980 bans prostitution in public or publicly visible places across several districts, including St Pauli, where the ban applies at set hours, and St Georg, where it applies around the clock. A separate ban on clients making contact has applied in St Georg since 2012, with fines of up to €5,000 (about $5,400).<sup><a href="#s37">37</a></sup></dd></div>
+          <div><dt>The national law</dt><dd>Germany’s Prostitution Act took effect in 2002.<sup><a href="#s81">81</a></sup> Since 1 July 2017 the Prostitute Protection Act has required workers to register with the authorities and attend regular health counselling, and brothels to hold a permit.<sup><a href="#s31">31</a></sup> About 32,500 people were registered at the end of 2025.<sup><a href="#s32">32</a></sup></dd></div>
+          <div><dt>The argument now</dt><dd>An expert commission set up under the 2025 coalition agreement and asked to examine the Nordic model handed 51 proposals to the family minister on 25 November 2026. It stopped short of a ban on buying sex but proposed penalising clients who buy from unregistered workers and raising the minimum age to 21.<sup><a href="#s33">33</a>,<a href="#s34">34</a></sup> Its final report is due by the end of May 2027.<sup><a href="#s33">33</a></sup></dd></div>
+          <div><dt>Who owns the buildings, and prices</dt><dd>We found no reliable published reporting on either.</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <!-- 4 Bangkok -->
+    <article class="sheet" data-form="bar" id="bangkok" style="--band:var(--crim)">
+      <header><span class="no">4</span><h3>Nana Plaza and Soi Cowboy</h3><span class="where">Sukhumvit, Bangkok, Thailand · bars · criminalised, tolerated</span></header>
+      <div class="body">
+        <p>Selling sex is an offence in Thailand. Under the 1996 Prevention and Suppression of Prostitution Act, soliciting “openly and shamelessly” in a public place carries a fine of up to 1,000 baht (about $29), and owning or managing a prostitution establishment three to 15 years in prison.<sup><a href="#s38">38</a></sup> What the city licenses is drinking. The venues are entertainment places under a 1966 law, which sets their zones and closing hours.<sup><a href="#s42">42</a></sup> The licence is for drinking and entertainment, and running a prostitution establishment remains the Act’s most serious offence.</p>
+        <dl class="facts">
+          <div><dt>Nana Plaza</dt><dd>A three-storey, U-shaped building around a courtyard on Sukhumvit Soi 4, originally built as a shopping centre and given over to go-go bars from the 1980s.<sup><a href="#s44">44</a></sup> Ownership is private; we could not confirm reported changes of owner from news sources, so none is named here.</dd></div>
+          <div><dt>Soi Cowboy</dt><dd>A single lane of about 150 metres between Sukhumvit Sois 21 and 23, with “more than 40 bars” in 2025, according to The Nation.<sup><a href="#s43">43</a>,<a href="#s74">74</a></sup> It is named after T.G. “Cowboy” Edwards, a retired US Air Force officer who opened a bar there in 1977.<sup><a href="#s43">43</a></sup> Wikipedia says another bar preceded his in the early 1970s, so accounts of the street’s founding differ.<sup><a href="#s74">74</a></sup></dd></div>
+          <div><dt>How the money moves</dt><dd>In Thai nightlife reporting, the “bar fine” is described as a fee paid to a bar for a hostess to leave early, separate from anything paid to her. In January 2026 Pattaya Mail, writing about Pattaya, reported one Pattaya visitor’s bar fine rising from 400 to 600 baht (about $12 to $18). It gave no Bangkok figures, and we found no reputable report of prices at Nana Plaza or Soi Cowboy.<sup><a href="#s45">45</a></sup></dd></div>
+          <div><dt>Closing hours</dt><dd>In late 2023 the government allowed some venues to stay open until 4am. Bangkok’s governor named three zones, Silom/Patpong, Royal Avenue and New Phetchaburi Road, and Ratchadaphisek;<sup><a href="#s42">42</a></sup> none of the sources we read names Sukhumvit.</dd></div>
+          <div><dt>The argument now</dt><dd>On 28 May 2026 the Empower Foundation, a sex workers’ group, submitted a Sex Service Provider Protection Act to Parliament to repeal the 1996 law.<sup><a href="#s39">39</a></sup> In July a committee meeting classed it as a finance bill, which needs the prime minister’s endorsement before debate;<sup><a href="#s40">40</a></sup> as of October 2026 it had none.<sup><a href="#s41">41</a></sup></dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <!-- 5 Tijuana -->
+    <article class="sheet" data-form="bar" id="tijuana" style="--band:var(--lic)">
+      <header><span class="no">5</span><h3>Zona Norte</h3><span class="where">Tijuana, Mexico · bars, hotels and street · legal, registered</span></header>
+      <div class="body">
+        <p>Tijuana regulates through medicine. Its 2005 municipal regulation, last amended in 2017, is formally a rule for controlling sexually transmitted infections: it bars anyone from the work who lacks the city’s electronic health-control card, requires proof of age and a monthly medical examination.<sup><a href="#s46">46</a></sup> In 2024 the head of the city’s sanitary control told Border Report that testing was required every four months, a different interval from the one in the regulation’s text.<sup><a href="#s48">48</a></sup> The regulation draws no boundary on a map. The “tolerance zone” is a custom, centred on the blocks around Calle Coahuila, a few streets west of Avenida Revolución.<sup><a href="#s51">51</a></sup></p>
+        <dl class="facts">
+          <div><dt>How many are registered</dt><dd>3,175 women had registered by 2014, according to city data obtained by Zeta Tijuana.<sup><a href="#s47">47</a></sup> In April 2024 the city put its register at 27,385, of whom about 13,000 were normally active and 8,400 active at the time.<sup><a href="#s48">48</a></sup> The two counts use different definitions.</dd></div>
+          <div><dt>What the card costs</dt><dd>Zeta reported in 2015 that registration cost 1,641 pesos (about $83) and monthly renewal 328 pesos (about $17), though, Zeta noted, the regulation then in force said the card was free, and that the city collected 5.3 million pesos (about $270,000) in fees in 2012–14.<sup><a href="#s47">47</a></sup></dd></div>
+          <div><dt>What it costs</dt><dd>An ethnographer working in the zone in 2015–18 recorded a drink for a worker at the Hong Kong club costing $9, and 30 minutes at a nearby hotel $18; street workers charged four to five times less than those indoors.<sup><a href="#s49">49</a></sup> A client told KPBS in 2007 that the price was “$20, 25 or 30 dollars for an hour”.<sup><a href="#s50">50</a></sup></dd></div>
+          <div><dt>How it is policed</dt><dd>Municipal inspectors check licences: in June 2025 they visited 78 bars, including Zona Norte venues, and closed one cantina elsewhere in the city for admitting minors; nothing was reported against the Zona Norte venues.<sup><a href="#s82">82</a></sup> Trafficking is prosecuted by the state: in January 2026 the Baja California prosecutor said a man had been ordered to stand trial over the alleged exploitation of three women, one a minor, in Zona Norte bars in 2015–18. He has not been convicted.<sup><a href="#s52">52</a></sup></dd></div>
+          <div><dt>Who owns the buildings</dt><dd>Private owners; we found no reliable reporting on ownership.</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <!-- 6 Sonagachi -->
+    <article class="sheet" data-form="house" id="sonagachi" style="--band:var(--mix)">
+      <header><span class="no">6</span><h3>Sonagachi</h3><span class="where">North Kolkata, India · houses and rooms · lawful in private, brothels illegal</span></header>
+      <div class="body">
+        <p>Sonagachi, a grid of lanes near Sovabazar in north Kolkata, has been called Asia’s largest red-light district, and nobody knows how many people work there. Published estimates run from about 7,000 (Al Jazeera, 2015) to 12,000 (ANI, 2023), with higher figures in older or less careful accounts.<sup><a href="#s55">55</a>,<a href="#s56">56</a></sup> The trade lives in multi-storey houses of rented rooms; we found no reliable count of the buildings.</p>
+        <p>The law makes the buildings themselves the offence. India’s Immoral Traffic (Prevention) Act of 1956 punishes keeping a brothel, living on another person’s earnings, letting premises for the purpose and soliciting in public, and bans the trade within 200 metres of a place of worship or a school; selling sex privately is not in itself listed as an offence.<sup><a href="#s53">53</a></sup> In May 2022 the Supreme Court, using its special powers until Parliament legislates, directed that sex workers are entitled to equal protection of the law and should not be “arrested, penalised, harassed, or victimised” in raids, because “voluntary sex work is not illegal and only running the brothel is unlawful”.<sup><a href="#s54">54</a></sup></p>
+        <dl class="facts">
+          <div><dt>Who owns the buildings</dt><dd>Landlords let rooms to madams (maashi or malkin) or directly to workers. A 2001 study described women bound to a madam until an advance is repaid, others who pay half their earnings to the room provider, and independent workers who rent a room and keep what they earn.<sup><a href="#s58">58</a></sup> A madam quoted in a 2023 study says of the landlord: “He takes money for every girl with rent.”<sup><a href="#s59">59</a></sup></dd></div>
+          <div><dt>What it costs</dt><dd>A madam told a researcher in 2023 that a customer pays 300 rupees (about $3).<sup><a href="#s59">59</a></sup> A 2001 study quoted an activist saying that madams in the city rented rooms to visiting workers for 50 to 100 rupees (about $0.50 to $1).<sup><a href="#s58">58</a></sup></dd></div>
+          <div><dt>Who polices it</dt><dd>Partly the workers themselves. The Durbar Mahila Samanwaya Committee grew out of an HIV-prevention project begun in Sonagachi in 1992, was founded in 1995 and had about 65,000 members by 2012, according to reports cited by Wikipedia.<sup><a href="#s83">83</a></sup> Its self-regulatory boards screen newcomers at 30 sites across West Bengal; their own figures for 2009–23 record 14,845 women brought before them, of whom 380 were under 18 and 121 were there against their will.<sup><a href="#s57">57</a></sup></dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <!-- 7 Kamathipura -->
+    <article class="sheet" data-form="house" id="kamathipura" style="--band:var(--mix)">
+      <header><span class="no">7</span><h3>Kamathipura</h3><span class="where">South Mumbai, India · lanes · shrinking, about to be rebuilt</span></header>
+      <div class="body">
+        <p>Kamathipura, laid out in numbered lanes, was settled in the late 18th century by Telugu-speaking labourers, the Kamathis, who gave it its name.<sup><a href="#s62">62</a></sup> In the early 1990s it held an estimated 45,000 to 50,000 sex workers; recent counts put the number between about 500 and 1,200, confined to a handful of lanes.<sup><a href="#s60">60</a>,<a href="#s61">61</a>,<a href="#s62">62</a></sup></p>
+        <dl class="facts">
+          <div><dt>Who owns the buildings</dt><dd>Many small landowners, most of them holding old rent-controlled “cessed” buildings.<sup><a href="#s62">62</a></sup> The redevelopment plan counts 8,001 occupants.<sup><a href="#s64">64</a></sup> Reports in 2026 gave different building counts, from 734 to more than 1,200, so we give none.<sup><a href="#s62">62</a>,<a href="#s64">64</a></sup></dd></div>
+          <div><dt>The redevelopment</dt><dd>The state housing authority, MHADA, tendered a cluster redevelopment of the roughly 34-acre area in 2025. MHADA approved the developer consortium in April 2026 and the agreement with the developer was signed in September; eligible occupants are to receive 500-square-foot flats.<sup><a href="#s63">63</a>,<a href="#s64">64</a></sup> ThePrint reported that sex workers without documents are not eligible.<sup><a href="#s62">62</a></sup> We could not confirm whether physical work has begun.</dd></div>
+          <div><dt>What it costs</dt><dd>No reputable recent figure exists. The newest we found is from 2012, when two women working on the street told Open magazine they were paid about 20 to 30 rupees (well under $1) a client.<sup><a href="#s84">84</a></sup></dd></div>
+        </dl>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="wide" aria-labelledby="price-h">
+    <div class="wrap" style="padding:0">
+      <h2 id="price-h">The price board, as reported</h2>
+      <p>Every figure below was published by a named outlet or researcher, and most are old. Absence matters as much: for Antwerp, Hamburg and Bangkok’s two districts we found no current price from a source we would rely on.</p>
+    </div>
+    <div class="tscroll" tabindex="0" role="region" aria-label="Price table, scrolls sideways">
+    <table class="prices">
+      <thead><tr><th scope="col">District</th><th scope="col">What</th><th scope="col">Reported price</th><th scope="col">About</th><th scope="col">Year</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">De Wallen</th><td>Window rent, one shift</td><td class="n">€150</td><td class="n">$161</td><td>2011</td><td>NOS<sup><a href="#s11">11</a></sup></td></tr>
+        <tr><th scope="row">De Wallen</th><td>Window rent, ten-hour shift, quiet to busy street</td><td class="n">€80–150</td><td class="n">$86–$161</td><td>2014</td><td>Goldberg, Pulitzer Center<sup><a href="#s12">12</a></sup></td></tr>
+        <tr><th scope="row">De Wallen</th><td>Room rent, one operator</td><td class="n">€220</td><td class="n">$235</td><td>2025</td><td>BNNVARA<sup><a href="#s13">13</a></sup></td></tr>
+        <tr><th scope="row">De Wallen</th><td>Client, standard service</td><td class="n">€30–50</td><td class="n">$32–$54</td><td>2011–14</td><td>NOS; Goldberg<sup><a href="#s11">11</a>,<a href="#s12">12</a></sup></td></tr>
+        <tr><th scope="row">Pattaya (for comparison)</th><td>Bar fine, one bar</td><td class="n">400–600 baht</td><td class="n">$12–$18</td><td>2026</td><td>Pattaya Mail<sup><a href="#s45">45</a></sup></td></tr>
+        <tr><th scope="row">Zona Norte</th><td>Drink bought for a worker, one club</td><td class="n">$9</td><td class="n">$9</td><td>2015–18</td><td>Hernández, Encartes<sup><a href="#s49">49</a></sup></td></tr>
+        <tr><th scope="row">Zona Norte</th><td>30 minutes, one hotel</td><td class="n">$18</td><td class="n">$18</td><td>2015–18</td><td>Hernández, Encartes<sup><a href="#s49">49</a></sup></td></tr>
+        <tr><th scope="row">Zona Norte</th><td>One hour, client’s account</td><td class="n">$20–30</td><td class="n">$20–$30</td><td>2007</td><td>KPBS<sup><a href="#s50">50</a></sup></td></tr>
+        <tr><th scope="row">Zona Norte</th><td>Health card: registration / monthly renewal</td><td class="n">1,641 / 328 pesos</td><td class="n">$83 / $17</td><td>2015</td><td>Zeta Tijuana<sup><a href="#s47">47</a></sup></td></tr>
+        <tr><th scope="row">Sonagachi</th><td>Client, as a madam told a researcher</td><td class="n">₹300</td><td class="n">$3</td><td>2023</td><td>Dutta, NSOU Open Journal<sup><a href="#s59">59</a></sup></td></tr>
+        <tr><th scope="row">Kolkata, generally</th><td>Room let to a visiting worker, an activist’s account</td><td class="n">₹50–100</td><td class="n">$0.50–$1</td><td>2001</td><td>Gangoli<sup><a href="#s58">58</a></sup></td></tr>
+        <tr><th scope="row">Kamathipura</th><td>Client, two street-based workers’ accounts</td><td class="n">₹20–30</td><td class="n">under $1</td><td>2012</td><td>Open magazine<sup><a href="#s84">84</a></sup></td></tr>
+      </tbody>
+      <caption>Dollar figures at ECB rates for 16 December 2026, not adjusted for the rate at the time or for inflation. Tijuana prices were reported in dollars.</caption>
+    </table>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section aria-labelledby="own-h">
+      <h2 id="own-h">Who owns the red-light district</h2>
+      <p>Ownership is the least reported part of the subject and the one that does most to explain it. In Amsterdam, where the windows are licensed, the city could change the district by buying it, and from 2007 it spent heavily doing so, through a housing corporation and its own property company.<sup><a href="#s6">6</a>,<a href="#s8">8</a>,<a href="#s9">9</a></sup> In Antwerp, the city wrote the shape of the market into its rules instead, with a cap on any one owner’s share and a certificate for every building.<sup><a href="#s28">28</a>,<a href="#s29">29</a></sup> In Bangkok the owners are landlords of venues licensed for drinking and entertainment, in a country where running a prostitution establishment carries three to 15 years.<sup><a href="#s38">38</a></sup> In Tijuana the bars are licensed as bars and the workers are registered separately, through the health card.<sup><a href="#s46">46</a></sup> In Kolkata and Mumbai, keeping a brothel and knowingly letting premises for one are offences under the 1956 Act, which is one reason so little about the owners is on the record.<sup><a href="#s53">53</a></sup> In Mumbai that is about to be settled by redevelopment rather than by any court.</p>
+    </section>
+
+    <section aria-labelledby="gap-h" class="gaps">
+      <h2 id="gap-h">What we could not establish</h2>
+      <ul>
+        <li>A current, official window count for De Wallen. The most recent figure we found is from a 2023 news report.</li>
+        <li>Any reliable rent or client price for Antwerp or Hamburg, or for Bangkok’s districts.</li>
+        <li>Who currently owns Nana Plaza, or the buildings of Herbertstraße and the Zona Norte.</li>
+        <li>An agreed head count for Sonagachi. Estimates published since 2015 differ by a factor of two or more.</li>
+        <li>Whether demolition or building work has started in Kamathipura.</li>
+        <li>Whether Thailand’s prime minister has endorsed the decriminalisation bill since October 2026.</li>
+      </ul>
+    </section>
+
+    <section class="sources" aria-labelledby="src-h">
+      <h2 id="src-h">Sources</h2>
+      <ol>
+        <li id="s1"><a href="https://www.rijksoverheid.nl/actueel/nieuws/2026/05/13/kabinet-wil-minimumleeftijd-prostitutie-verhogen-naar-21-jaar-en-onderzoekt-pooierverbod">Kabinet wil minimumleeftijd prostitutie verhogen naar 21 jaar en onderzoekt pooierverbod</a>, Rijksoverheid (Government of the Netherlands), 13 May 2026</li>
+        <li id="s2"><a href="https://hetccv.nl/themas/integraal-veiligheidsbeleid/sekswerkbeleid/achtergrond-sekswerkbeleid/">Achtergrond sekswerkbeleid</a>, Het CCV (Centre for Crime Prevention and Safety)</li>
+        <li id="s3"><a href="https://ojp.gov/ncjrs/virtual-library/abstracts/het-bordeelverbod-opgeheven-prostitutie-2000-2001">Het bordeelverbod opgeheven: prostitutie 2000–2001 (abstract)</a>, US Office of Justice Programs, NCJRS</li>
+        <li id="s4"><a href="https://openresearch.amsterdam/image/2020/1/21/monitor_programma_prostitutie_2018.pdf">Monitor Programma Prostitutie 2018</a>, Gemeente Amsterdam</li>
+        <li id="s5"><a href="https://www.dutchnews.nl/2007/09/confusion_over_red_light_windo/">Confusion over red light window count</a>, DutchNews, 24 September 2007</li>
+        <li id="s6"><a href="https://www.dutchnews.nl/2007/09/sex_industry_boss_sells_red_li/">Sex industry boss sells red light property</a>, DutchNews, 20 September 2007</li>
+        <li id="s7"><a href="https://www.nhnieuws.nl/nieuws/342515/wallenkoning-charles-geerts-81-overleden">Wallenkoning Charles Geerts (81) overleden</a>, NH Nieuws, 8 November 2024</li>
+        <li id="s8"><a href="https://www.nhnieuws.nl/nieuws/7876/nv-stadsgoed-koopt-panden-barazani">NV Stadsgoed koopt panden Barazani</a>, NH Nieuws, 17 July 2009</li>
+        <li id="s9"><a href="https://www.nhnieuws.nl/nieuws/161446/opkopen-bordelen-kost-amsterdam108-miljoen">Opkopen bordelen kost Amsterdam 108 miljoen</a>, NH Nieuws, 19 March 2015</li>
+        <li id="s10"><a href="https://nltimes.nl/2023/12/18/amsterdam-chooses-europaboulevard-controversial-erotic-center-location">Amsterdam chooses Europaboulevard for controversial Erotic Center location</a>, NL Times, 18 December 2023</li>
+        <li id="s11"><a href="https://nos.nl/l/326423">De Amsterdamse Wallen seks-index</a>, NOS, 30 December 2011</li>
+        <li id="s12"><a href="https://pulitzercenter.org/stories/amsterdams-famed-red-light-district-sex-workers-are-struggling">In Amsterdam’s famed red-light district, sex workers are struggling</a>, Michelle Goldberg, Pulitzer Center, 25 June 2014</li>
+        <li id="s13"><a href="https://www.bnnvara.nl/artikelen/raamexploitant-pim-verhuurt-peeskamers-bij-ons-op-de-wallen">Raamexploitant Pim verhuurt peeskamers: ‘Bij ons op de Wallen…’</a>, BNNVARA, 2 January 2025</li>
+        <li id="s14"><a href="https://www.dutchnews.nl/2020/02/amsterdam-bans-all-tours-around-red-light-windows-from-april/">Amsterdam bans all tours around red light windows from April</a>, DutchNews, 14 February 2020</li>
+        <li id="s15"><a href="https://nos.nl/l/2463155">Blowverbod en eerdere sluitingstijden op de Wallen</a>, NOS, 9 February 2023; court ruling reported by <a href="https://nos.nl/l/2472860">NOS, 25 April 2023</a></li>
+        <li id="s16"><a href="https://www.dutchnews.nl/2024/02/red-light-windows-can-open-to-6-am-amsterdam-officials-decide">Red light windows can open to 6 am, Amsterdam officials decide</a>, DutchNews, 21 February 2024</li>
+        <li id="s17"><a href="https://nltimes.nl/2023/03/07/european-medicines-agency-angered-amsterdams-erotic-center-plans">European Medicines Agency angered by Amsterdam’s erotic center plans</a>, NL Times, 7 March 2023</li>
+        <li id="s18"><a href="https://nltimes.nl/2025/12/06/amsterdam-delays-vote-erotic-center-d66-pulls-support">Amsterdam delays vote on erotic center as D66 pulls support</a>, NL Times, 6 December 2025</li>
+        <li id="s19"><a href="https://www.nhnieuws.nl/nieuws/360373/wat-staat-in-coalitieakkoord-amsterdam">Wat staat er in het coalitieakkoord van Amsterdam</a>, NH Nieuws, 3 June 2026</li>
+        <li id="s20"><a href="https://www.at5.nl/artikelen/238542/burgemeester-halsema-sneuvelen-erotisch-centrum-amsterdam">Burgemeester Halsema over sneuvelen erotisch centrum</a>, AT5, 5 June 2026</li>
+        <li id="s21"><a href="https://www.nhnieuws.nl/nieuws/351629/stadsgoed-nv-erotisch-centrum-wallen-2026">Stadsgoed wil besluit over erotisch centrum</a>, NH Nieuws, 21 August 2025</li>
+        <li id="s22"><a href="https://nltimes.nl/2025/07/16/window-brothels-slowly-disappearing-dutch-streets-one-three-closed-15-years">Window brothels slowly disappearing from Dutch streets</a>, NL Times, 16 July 2025; also <a href="https://nos.nl/l/2575211">NOS, 16 July 2025</a></li>
+        <li id="s23"><a href="https://www.belganewsagency.eu/belgium-first-european-country-to-decriminalise-sex-work">Belgium first European country to decriminalise sex work</a>, Belga News Agency</li>
+        <li id="s24"><a href="https://www.brusselstimes.com/belgium/1330298/sex-workers-protected-by-employment-contracts-from-december-tbtb/">Sex workers protected by employment contracts from December</a>, The Brussels Times</li>
+        <li id="s25"><a href="https://nl.const-court.be/press/126/2026.pdf">Persbericht arrest 126/2026</a>, Grondwettelijk Hof (Constitutional Court of Belgium), 12 November 2026</li>
+        <li id="s26"><a href="https://www.digitaljournal.com/world/belgiums-green-light-for-red-light-workers/article">Belgium’s green light for red-light workers</a>, AFP via Digital Journal, 30 April 2025</li>
+        <li id="s27"><a href="https://www.antwerpen.be/assets-proxy/c253c011-0417-41c3-87b8-ae5fdc48bdbd">Stedenbouwkundige verordening en toelichting, prostitutie</a>, Stad Antwerpen</li>
+        <li id="s28"><a href="https://www.antwerpen.be/info/toegelaten-verboden-vormen-sekswerk">Toegelaten en verboden vormen van sekswerk</a>, Stad Antwerpen</li>
+        <li id="s29"><a href="https://www.at5.nl/artikelen/219867/een-erotisch-centrum-hoe-doen-ze-dat-in-antwerpen-op-bezoek-bij-villa-tinto">Een erotisch centrum, hoe doen ze dat in Antwerpen? Op bezoek bij Villa Tinto</a>, AT5, 8 April 2023</li>
+        <li id="s30"><a href="https://www.iconeye.com/?p=2599">Villa Tinto</a>, Icon magazine, August 2005</li>
+        <li id="s31"><a href="https://www.bmbfsfj.bund.de/bmbfsfj/themen/gleichstellung/frauen-vor-gewalt-schuetzen/prostituiertenschutzgesetz/gesetzliche-regelungen-80646">Prostituiertenschutzgesetz: gesetzliche Regelungen</a>, Federal Ministry for Education, Family Affairs, Senior Citizens, Women and Youth (BMBFSFJ)</li>
+        <li id="s32"><a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_301_228.html">Press release on registered prostitutes, 2025</a>, Destatis (Federal Statistical Office), 21 August 2026</li>
+        <li id="s33"><a href="https://www.bmbfsfj.bund.de/bmbfsfj/themen/gleichstellung/frauen-vor-gewalt-schuetzen/prostituiertenschutz-kommission-186940">Prostituiertenschutz-Kommission</a>, BMBFSFJ</li>
+        <li id="s34"><a href="https://www.tagesspiegel.de/politik/dpa-kommission-empfiehlt-strenge-auflagen-fur-sexkauf-16325336.html">Kommission empfiehlt strenge Auflagen für Sexkauf</a>, dpa via Der Tagesspiegel, 25 November 2026</li>
+        <li id="s35"><a href="https://www.hamburg-tourism.de/sehen-erleben/sehenswuerdigkeiten/herbertstrasse/">Herbertstraße</a>, Hamburg Tourismus</li>
+        <li id="s36"><a href="https://www.berliner-zeitung.de/article/sexarbeit-hinter-sichtblenden-die-herbertstrasse-wird-100-272760">Sexarbeit hinter Sichtblenden: die Herbertstraße wird 100</a>, dpa via Berliner Zeitung, 2 October 2022</li>
+        <li id="s37"><a href="https://www.hamburg.de/resource/blob/39392/b62e93379c45b4e564abc4fd2b2a6aad/evaluation-kontaktverbotsvo-data.pdf">Evaluation der Kontaktverbotsverordnung</a>, Freie und Hansestadt Hamburg</li>
+        <li id="s38"><a href="https://ilo-phuket.com/legal-documents/prostitution.html">Prevention and Suppression of Prostitution Act B.E. 2539 (1996), unofficial English translation</a>, ILO-Phuket; Act record at <a href="https://www.refworld.org/legal/legislation/natlegbod/1996/58177">Refworld (UNHCR)</a></li>
+        <li id="s39"><a href="https://www.khaosodenglish.com/news/2026/05/28/draft-bill-seeks-labour-rights-for-sex-workers-in-thailand/">Draft bill seeks labour rights for sex workers in Thailand</a>, Khaosod English, 28 May 2026</li>
+        <li id="s40"><a href="https://www.thaiexaminer.com/thai-news-foreigners/2026/07/11/procedural-move-in-parliament-may-well-stall-the-sex-workers-act-making-prostitution-in-thailand-legal/">Procedural move in parliament may well stall the sex workers act</a>, Thai Examiner, 11 July 2026</li>
+        <li id="s41"><a href="https://www.thaiexaminer.com/thai-news-foreigners/2026/10/02/sex-workers-group-calls-for-enquiry-into-arrest-of-25-pattaya-street-prostitutes-before-us-carrier-visit/">Sex workers group calls for enquiry into arrest of 25 Pattaya street prostitutes</a>, Thai Examiner, 2 October 2026</li>
+        <li id="s42"><a href="https://www.nationthailand.com/thailand/general/40032589">Three Bangkok zones for 4am closing</a>, The Nation, November 2023; see also <a href="https://www.bangkokpost.com/learning/easy/2707763/zones-for-nightspot-4am-closing-time-can-expand">Bangkok Post, 18 December 2023</a></li>
+        <li id="s43"><a href="https://www.nationthailand.com/life/entertainment/40049456">Soi Cowboy feature</a>, The Nation, 1 May 2025</li>
+        <li id="s44"><a href="https://en.wikipedia.org/wiki/Nana_Plaza">Nana Plaza</a>, Wikipedia (layout, history and coordinates)</li>
+        <li id="s45"><a href="https://www.pattayamail.com/news/when-bar-fines-bite-pattaya-bars-face-a-bangkok-comparison-531760">When bar fines bite: Pattaya bars face a Bangkok comparison</a>, Pattaya Mail, January 2026</li>
+        <li id="s46"><a href="https://www.tijuana.gob.mx/normatividad/documentos/Reglamentos/40_20211229154718384_wp.pdf">Reglamento para el Control de Enfermedades de Transmisión Sexual para el Municipio de Tijuana</a>, Ayuntamiento de Tijuana</li>
+        <li id="s47"><a href="https://zetatijuana.com/2015/12/ayuntamiento-explota-a-trabajadoras-sexuales/">Ayuntamiento explota a trabajadoras sexuales</a>, Zeta Tijuana, 26 December 2015</li>
+        <li id="s48"><a href="https://www.yahoo.com/news/number-active-sex-workers-plummets-172629804.html">Number of active sex workers plummets in Tijuana</a>, Border Report (Nexstar), 26 April 2024</li>
+        <li id="s49"><a href="https://encartes.mx/en/?p=35628">Ethnography of sex work in Tijuana’s Zona Norte</a>, Hernández Hernández, Encartes vol. 5 no. 9, 2022</li>
+        <li id="s50"><a href="https://www.kpbs.org/news/2007/11/26/allured-by-tijuana-sex-trade-american-tourists">Allured by Tijuana sex trade, American tourists…</a>, KPBS, 26 November 2007</li>
+        <li id="s51"><a href="https://en.wikipedia.org/wiki/Zona_Norte,_Tijuana">Zona Norte, Tijuana</a>, Wikipedia (boundaries and coordinates)</li>
+        <li id="s52"><a href="https://www.fgebc.gob.mx/boletines/15800-fiscalia-general-del-estado-logra-vinculacion-a-proceso-por-trata-de-personas-en-tijuana">Fiscalía logra vinculación a proceso por trata de personas en Tijuana</a>, Fiscalía General del Estado de Baja California, 13 January 2026</li>
+        <li id="s53"><a href="https://indiacode.nic.in/bitstream/123456789/6818/1/ind93633.pdf">The Immoral Traffic (Prevention) Act, 1956</a>, India Code, Government of India</li>
+        <li id="s54"><a href="https://api.sci.gov.in/supremecourt/2007/37388/37388_2007_5_20_35996_Order_19-May-2022.pdf">Budhadev Karmaskar v State of West Bengal, order of 19 May 2022</a>, Supreme Court of India</li>
+        <li id="s55"><a href="https://www.aljazeera.com/features/2015/7/1/inside-sonagachi-asias-largest-red-light-district">Inside Sonagachi, Asia’s largest red-light district</a>, Al Jazeera, 1 July 2015</li>
+        <li id="s56"><a href="https://theprint.in/india/wb-sex-workers-in-sonagachi-taking-up-other-work-as-well-since-difficulties-persist/1541067">WB: Sex workers in Sonagachi taking up other work as well since difficulties persist</a>, ANI via ThePrint, 27 April 2023</li>
+        <li id="s57"><a href="https://durbar.org/?p=1906">Self Regulatory Board</a>, Durbar Mahila Samanwaya Committee</li>
+        <li id="s58"><a href="http://www.anthrobase.com/Txt/G/Gangoli_G_01.htm">Prostitution as Livelihood</a>, Geetanjali Gangoli, 2001, Anthrobase</li>
+        <li id="s59"><a href="https://www.wbnsou.ac.in/openjournals/Issue/2nd-Issue/July2023/8_Sheuli_Dutta.pdf">Field study of sex workers in Sonagachi</a>, Sheuli Dutta, NSOU-Open Journal, Netaji Subhas Open University, July 2023</li>
+        <li id="s60"><a href="https://www.malaymail.com/news/world/2016/06/28/mumbai-red-light-area-gentrifies-putting-sex-workers-at-greater-risk/1150925">Mumbai red-light area gentrifies, putting sex workers at greater risk</a>, Reuters via Malay Mail, 28 June 2016</li>
+        <li id="s61"><a href="https://www.outlookindia.com/magazine/national/sex-workers-of-gangubai-kamathipura-nowhere-to-go-nowhere-to-live-magazine-184855">Sex Workers Of Kamathipura: Nowhere To Go, Nowhere To Live</a>, Outlook, 2 March 2022</li>
+        <li id="s62"><a href="https://theprint.in/india/families-hopeful-as-kamathipura-finally-on-brink-of-a-makeover-but-sex-workers-have-no-place-in-it/2781225">Families hopeful as Kamathipura finally on brink of a makeover, but sex workers have no place in it</a>, ThePrint, January 2026</li>
+        <li id="s63"><a href="https://www.theweek.in/leisure/society/2026/04/21/beyond-the-stigma-kamathipura-at-a-crossroads-of-reinvention-and-identity.html">Beyond the stigma: Kamathipura at a crossroads of reinvention and identity</a>, The Week, 21 April 2026</li>
+        <li id="s64"><a href="https://www.freepressjournal.in/mumbai/kamathipura-cluster-redevelopment-work-order-in-a-week-8000-families-to-get-500-sq-ft-homes">Kamathipura cluster redevelopment: work order in a week, 8,000 families to get 500 sq ft homes</a>, Free Press Journal, 2026; agreement reported by <a href="https://www.uniindia.com/west-india/housing-maha-kamatipura/183350">UNI, 17 September 2026</a></li>
+        <li id="s65"><a href="https://www.cps.gov.uk/legal-guidance/prostitution-and-exploitation-prostitution">Prostitution and Exploitation of Prostitution: legal guidance</a>, Crown Prosecution Service</li>
+        <li id="s66"><a href="https://www.legislation.gov.uk/nia/2015/2/section/15">Human Trafficking and Exploitation (Criminal Justice and Support for Victims) Act (Northern Ireland) 2015, section 15</a>, legislation.gov.uk</li>
+        <li id="s67"><a href="https://itv.com/news/calendar/2021-06-15/legal-red-light-zone-in-leeds-to-be-scrapped-after-almost-seven-years">Legal red light zone in Leeds to be scrapped after almost seven years</a>, ITV News Calendar, 15 June 2021</li>
+        <li id="s68"><a href="https://www.holyrood.com/news/view,msps-vote-down-bill-ash-regans-prostitution-bill">MSPs vote down Ash Regan’s prostitution bill</a>, Holyrood; bill record at <a href="https://www.parliament.scot/bills-and-laws/bills/prostitution-offences-and-support-scotland-bill">Scottish Parliament</a></li>
+        <li id="s69"><a href="https://bills.parliament.uk/bills/3938/stages/19748/amendments/10020161">Crime and Policing Bill, committee new clause 2 (paying for sex)</a>, UK Parliament</li>
+        <li id="s70"><a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html">Euro foreign exchange reference rates, 16 December 2026</a>, European Central Bank (USD 1.0704, THB 36.383, MXN 21.2630, INR 98.5785 per euro)</li>
+        <li id="s71"><a href="https://en.wikipedia.org/wiki/Oudezijds_Achterburgwal">Oudezijds Achterburgwal</a>, Wikipedia (coordinates)</li>
+        <li id="s72"><a href="https://en.wikipedia.org/wiki/Schipperskwartier">Schipperskwartier</a>, Wikipedia (coordinates)</li>
+        <li id="s73"><a href="https://en.wikipedia.org/wiki/Herbertstra%C3%9Fe">Herbertstraße</a>, Wikipedia (coordinates)</li>
+        <li id="s74"><a href="https://en.wikipedia.org/wiki/Soi_Cowboy">Soi Cowboy</a>, Wikipedia (length, history and coordinates)</li>
+        <li id="s75"><a href="https://en.wikipedia.org/wiki/Sonagachi">Sonagachi</a>, Wikipedia (location; its listed coordinates are wrong, so the position here is approximate)</li>
+        <li id="s76"><a href="https://en.wikipedia.org/wiki/Kamathipura">Kamathipura</a>, Wikipedia (coordinates)</li>
+        <li id="s77"><a href="https://en.wikipedia.org/wiki/Prostitution_in_Mexico">Prostitution in Mexico</a>, Wikipedia</li>
+        <li id="s78"><a href="https://nl.wikipedia.org/wiki/De_Wallen">De Wallen</a>, Wikipedia (Dutch), streets and extent</li>
+        <li id="s79"><a href="https://www.nhnieuws.nl/nieuws/353359/emotionele-buurtavonden-demonstraties-maar-ook-steun-erotisch-centrum-altijd-al-omstreden">Emotionele buurtavonden, demonstraties, maar ook steun: erotisch centrum altijd al omstreden</a>, NH Nieuws, 2025</li>
+        <li id="s80"><a href="https://en.wikipedia.org/wiki/Red-light_districts_in_Belgium">Red-light districts in Belgium</a>, Wikipedia, citing Reinschmidt (2016)</li>
+        <li id="s81"><a href="https://en.wikipedia.org/wiki/Prostitutes_Protection_Act">Prostitutes Protection Act</a>, Wikipedia</li>
+        <li id="s82"><a href="https://puntonorte.info/2025/06/23/clausuran-despecho-cantina-hubo-78-operativos-al-hong-kong-licobar-bosse-y-otros-bares/">Clausuran Despecho Cantina; hubo 78 operativos</a>, Punto Norte, 23 June 2025</li>
+        <li id="s83"><a href="https://en.wikipedia.org/wiki/Durbar_Mahila_Samanwaya_Committee">Durbar Mahila Samanwaya Committee</a>, Wikipedia, citing Mint (2012)</li>
+        <li id="s84"><a href="https://openthemagazine.com/features/india/the-fading-red-light/">The Fading Red Light</a>, Chinki Sinha, Open magazine, 7 September 2012</li>
+      </ol>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wide">
+    <span>Published 17 December 2026 in <a href="/daily/">Daily</a> by Nick Carbone · Researched and designed with Claude</span>
+    <a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20Red%20Windows&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-17-red-windows%2F">Spot an error? Suggest a correction</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.filter button');
+  var sheets=document.querySelectorAll('.sheet');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');
+    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+    sheets.forEach(function(s){s.hidden=!(f==='all'||s.getAttribute('data-form')===f);});
+  });});
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/d3-array@3.2.4/dist/d3-array.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3-geo@3.1.1/dist/d3-geo.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+(function(){
+  if(!window.d3||!d3.geoPath||!window.topojson)return;
+  var P=[
+    {n:"1",name:"De Wallen",lon:4.898,lat:52.373,c:"#2e6b4f"},
+    {n:"2",name:"Schipperskwartier",lon:4.405,lat:51.226,c:"#2a5a9c"},
+    {n:"3",name:"Herbertstraße",lon:9.962,lat:53.548,c:"#2e6b4f"},
+    {n:"4",name:"Nana Plaza and Soi Cowboy",lon:100.557,lat:13.739,c:"#8a5a10"},
+    {n:"5",name:"Zona Norte",lon:-117.046,lat:32.539,c:"#2e6b4f"},
+    {n:"6",name:"Sonagachi",lon:88.36,lat:22.60,c:"#5d4e7a"},
+    {n:"7",name:"Kamathipura",lon:72.82,lat:18.97,c:"#5d4e7a"}
+  ];
+  var NS="http://www.w3.org/2000/svg";
+  function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+  function draw(id,W,H,proj,pts,labels,land,borders){
+    var box=document.getElementById(id);
+    var svg=el('svg',{viewBox:'0 0 '+W+' '+H,role:'img'});
+    var path=d3.geoPath(proj);
+    el('rect',{width:W,height:H,fill:'#e3d6d3'},svg);
+    el('path',{d:path(land),fill:'#f8f3f1',stroke:'#9c8a88','stroke-width':.6},svg);
+    el('path',{d:path(borders),fill:'none',stroke:'#b9a7a5','stroke-width':.5},svg);
+    pts.forEach(function(p){
+      var xy=proj([p.lon,p.lat]);
+      el('circle',{cx:xy[0],cy:xy[1],r:9,fill:p.c,stroke:'#271b21','stroke-width':1.5,'class':'pin'},svg);
+      var t=el('text',{x:xy[0],y:xy[1]+4,'text-anchor':'middle','font-size':11,'font-weight':700,fill:'#fff','font-family':'Anybody,sans-serif'},svg);t.textContent=p.n;
+      if(labels){var l=el('text',{x:xy[0]+(p.dx||13),y:xy[1]+(p.dy||4),'font-size':labels,'font-weight':700,fill:'#271b21','font-family':'Anybody,sans-serif','font-stretch':'80%','text-anchor':p.anchor||'start'},svg);l.textContent=p.name;}
+    });
+    box.appendChild(svg);
+  }
+  fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json').then(function(r){return r.json();}).then(function(w){
+    var land=topojson.feature(w,w.objects.land);
+    var borders=topojson.mesh(w,w.objects.countries,function(a,b){return a!==b;});
+    var W=760,H=380;
+    var wp=d3.geoEqualEarth().rotate([-10,0]).fitExtent([[8,8],[W-8,H-8]],{type:"Sphere"});
+    var world=[
+      {n:"1–3",name:"",lon:6.5,lat:52.4,c:"#2e6b4f"},
+      P[3],P[4],P[5],P[6]
+    ];
+    draw('worldmap',W,H,wp,world,0,land,borders);
+    var E=[P[0],P[1],P[2]];
+    E[0].dx=-13;E[0].anchor='end';E[0].dy=-6;
+    E[1].dx=-13;E[1].anchor='end';E[1].dy=12;
+    E[2].dx=-13;E[2].anchor='end';E[2].dy=-12;
+    var ep=d3.geoMercator().fitExtent([[20,20],[400,380]],{type:"MultiPoint",coordinates:[[2.6,50.4],[11.4,54.8]]});
+    draw('euromap',420,400,ep,E,14,land,borders);
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>

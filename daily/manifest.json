@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 61,
+      "slug": "2026-12-17-red-windows",
+      "date": "2026-12-17",
+      "title": "Red Windows",
+      "dek": "How eight of the world’s best-known red-light districts are zoned, signed, priced, policed and owned, and why the same trade looks like a window in one city, a bar in another and a rented room in a third.",
+      "kind": "Comparative atlas",
+      "readingMinutes": 22,
+      "design": "Anybody (condensed to wide), Crimson Pro; aubergine night, neon-tube red, old pink plaster, five zoning-hatch inks; canal-house facade hero, legal-model matrix, district plan sheets.",
+      "source": "queue",
+      "brief": "Red Windows\nThe world's red-light districts as urban form. How the trade gets zoned, signposted, priced, and policed — and how the same trade looks completely different as a window, a street, a bar, a brothel, and an app. Take Amsterdam's De Wallen, Antwerp's Schipperskwartier, Hamburg's Herbertstraße, Bangkok's Nana and Soi Cowboy, Tijuana's Zona Norte, Kolkata's Sonagachi and Mumbai's Kamathipura.\nMust include: the legal models side by side (Netherlands and Germany's window systems against the UK's near-absence of statute), the going rate dated and sourced, who owns the buildings, and the current fight over De Wallen's redevelopment.\nLook: a street plan with window counts, plus a price board\nAvoid: general \"oldest profession\" history; keep it to how the place works now",
+      "factcheck": {
+        "claims": 170,
+        "fixed": 34
+      },
+      "corrections": []
+    },
+    {
       "no": 60,
       "slug": "2026-12-16-the-bar-cart-supply-chain",
       "date": "2026-12-16",

@@ -24,12 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-Red Windows
-The world's red-light districts as urban form. How the trade gets zoned, signposted, priced, and policed — and how the same trade looks completely different as a window, a street, a bar, a brothel, and an app. Take Amsterdam's De Wallen, Antwerp's Schipperskwartier, Hamburg's Herbertstraße, Bangkok's Nana and Soi Cowboy, Tijuana's Zona Norte, Kolkata's Sonagachi and Mumbai's Kamathipura.
-Must include: the legal models side by side (Netherlands and Germany's window systems against the UK's near-absence of statute), the going rate dated and sourced, who owns the buildings, and the current fight over De Wallen's redevelopment.
-Look: a street plan with window counts, plus a price board
-Avoid: general "oldest profession" history; keep it to how the place works now
-
 The World's Everyday Payment Systems
 New territory: financial infrastructure, consumer technology, social behavior
 The question: Why do some countries rely on cards, others on instant bank transfers, and others on mobile wallets or cash?
