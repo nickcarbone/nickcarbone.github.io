@@ -1,7 +1,17 @@
 {
-  "generated": "2026-12-17T23:41:51.779Z",
-  "count": 111,
+  "generated": "2026-12-18T05:39:39.613Z",
+  "count": 112,
   "pages": [
+    {
+      "slug": "delivery",
+      "url": "https://nickcarbone.github.io/delivery/",
+      "title": "Valvonestone Delivery Service",
+      "description": "",
+      "updated": "2026-12-18T03:30:25Z",
+      "created": "2026-12-18T00:35:07Z",
+      "category": "Unsorted",
+      "tags": []
+    },
     {
       "slug": "outliers-tv",
       "url": "https://nickcarbone.github.io/outliers-tv/",
@@ -485,7 +495,7 @@
       "url": "https://nickcarbone.github.io/evening-edition/",
       "title": "Evening Edition",
       "description": "",
-      "updated": "2026-12-17T21:30:50Z",
+      "updated": "2026-12-18T01:00:07Z",
       "created": "2026-10-20T14:56:45Z",
       "category": "Live",
       "tags": [
@@ -893,7 +903,7 @@
       "url": "https://nickcarbone.github.io/scoop-tracker/",
       "title": "Scoop Tracker",
       "description": "",
-      "updated": "2026-12-17T23:18:04Z",
+      "updated": "2026-12-18T03:19:36Z",
       "created": "2026-07-10T01:19:16Z",
       "category": "Live",
       "tags": [
