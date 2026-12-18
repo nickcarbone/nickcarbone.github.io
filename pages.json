@@ -1,7 +1,17 @@
 {
-  "generated": "2026-12-18T18:13:17.888Z",
-  "count": 112,
+  "generated": "2026-12-18T22:13:49.644Z",
+  "count": 113,
   "pages": [
+    {
+      "slug": "after-hours",
+      "url": "https://nickcarbone.github.io/after-hours/",
+      "title": "After Hours",
+      "description": "",
+      "updated": "2026-12-18T20:43:53Z",
+      "created": "2026-12-18T19:50:08Z",
+      "category": "Unsorted",
+      "tags": []
+    },
     {
       "slug": "delivery",
       "url": "https://nickcarbone.github.io/delivery/",
@@ -495,7 +505,7 @@
       "url": "https://nickcarbone.github.io/evening-edition/",
       "title": "Evening Edition",
       "description": "",
-      "updated": "2026-12-18T14:24:42Z",
+      "updated": "2026-12-18T19:16:24Z",
       "created": "2026-10-20T14:56:45Z",
       "category": "Live",
       "tags": [
