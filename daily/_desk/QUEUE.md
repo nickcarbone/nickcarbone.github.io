@@ -24,15 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The World's Everyday Payment Systems
-New territory: financial infrastructure, consumer technology, social behavior
-The question: Why do some countries rely on cards, others on instant bank transfers, and others on mobile wallets or cash?
-Study the systems people actually use to pay for daily life, not financial products or investment strategies.
-Include: Card networks, instant payment rails, QR payments, mobile wallets, cash usage, merchant acceptance, settlement, and the role of regulation. Compare a dozen countries with genuinely different payment ecosystems.
-Interactive element: A country comparison tool with filters for person-to-person transfers, small merchants, transit payments, international visitors, and cash dependence.
-Finish line: 12 country profiles and a comparison matrix that explains the underlying systems, not just which apps are popular.
-Avoid: re-telling the M-Pesa and hawala pages, the super-apps in One Tap Nation, and the mobile-money ground in Telecom's Most Unusual Experiments; link to them instead.
-
 Extraordinary Seasonal Experiences Around the World.
 Create an interactive HTML field guide to discover 20–25 unusual, highly localized traditions and experiences that exist only during specific weeks or months each year, using the Osmize of the Carso in Italy as a benchmark. Look beyond conventional festivals: temporary taverns, harvest gatherings, seasonal markets, mountain refuges, village rituals, sporting spectacles and unique local customs. For each, explain its history, cultural significance, location, exact seasonal window, duration and what visitors can actually experience. Prioritize authentic, lesser-known traditions that are difficult or impossible to experience outside their designated season. Cover all continents and spread discoveries throughout the calendar year. Include an interactive world map, month-by-month calendar and individual profiles, clearly distinguishing confirmed dates from approximate seasonal windows.
 Avoid: sporting spectacles already in No. 28 The Home Crowd.

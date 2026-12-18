@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 62,
+      "slug": "2026-12-18-tap-scan-send-count",
+      "date": "2026-12-18",
+      "title": "Tap, Scan, Send, Count",
+      "dek": "How people in twelve countries pay for ordinary things, who built the systems underneath, who pays the fees, and why a coffee is a QR code in São Paulo, a debit card in Stockholm and, quite often, a coin in Berlin.",
+      "kind": "Comparison guide",
+      "readingMinutes": 26,
+      "design": "Instrument Serif, Newsreader, Overpass Mono, VT323; terminal-housing grey-green, LCD green, four verb inks; card-terminal keypad hero, filterable matrix, torn receipt-slip country profiles.",
+      "source": "queue",
+      "brief": "The World's Everyday Payment Systems\nNew territory: financial infrastructure, consumer technology, social behavior\nThe question: Why do some countries rely on cards, others on instant bank transfers, and others on mobile wallets or cash?\nStudy the systems people actually use to pay for daily life, not financial products or investment strategies.\nInclude: Card networks, instant payment rails, QR payments, mobile wallets, cash usage, merchant acceptance, settlement, and the role of regulation. Compare a dozen countries with genuinely different payment ecosystems.\nInteractive element: A country comparison tool with filters for person-to-person transfers, small merchants, transit payments, international visitors, and cash dependence.\nFinish line: 12 country profiles and a comparison matrix that explains the underlying systems, not just which apps are popular.\nAvoid: re-telling the M-Pesa and hawala pages, the super-apps in One Tap Nation, and the mobile-money ground in Telecom's Most Unusual Experiments; link to them instead.",
+      "factcheck": {
+        "claims": 230,
+        "fixed": 27
+      },
+      "corrections": []
+    },
+    {
       "no": 61,
       "slug": "2026-12-17-red-windows",
       "date": "2026-12-17",

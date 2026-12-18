@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tap, Scan, Send, Count · Daily</title>
+<meta name="description" content="How people in twelve countries pay for ordinary things, who built the systems underneath, who pays the fees, and why a coffee is a QR code in São Paulo, a debit card in Stockholm and, quite often, a coin in Berlin.">
+<meta property="og:title" content="Tap, Scan, Send, Count">
+<meta property="og:description" content="How people in twelve countries pay for ordinary things, who built the systems underneath, who pays the fees, and why a coffee is a QR code in São Paulo, a debit card in Stockholm and, quite often, a coin in Berlin.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-18-tap-scan-send-count/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-18-tap-scan-send-count/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Overpass+Mono:wght@400;600&family=VT323&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#e4e8e3;   /* terminal-housing grey-green */
+  --paper:#fcfcf9;    /* receipt roll */
+  --ink:#1c2023;
+  --ink2:#4a5157;
+  --rule:#bfc6c1;
+  --housing:#2c3236;
+  --lcd:#b7c49d; --lcdink:#24301b;
+  --tap:#33459b;  --scan:#0b6b5f; --send:#962a57; --count:#6b5c0e;
+  --tap-l:#dfe3f3; --scan-l:#d7ece8; --send-l:#f2dfe7; --count-l:#ece6c8;
+  --serif:"Newsreader",Georgia,serif;
+  --disp:"Instrument Serif",Georgia,serif;
+  --mono:"Overpass Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:12px}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--serif);font-size:19px;line-height:1.62}
+a{color:var(--tap);text-underline-offset:2px}
+a:focus-visible,button:focus-visible,.matrix-wrap:focus-visible{outline:3px solid var(--send);outline-offset:2px}
+h1,h2,h3{font-weight:400;margin:0}
+h2{font-family:var(--disp);font-size:clamp(2rem,5.4vw,3rem);line-height:1.05;margin:0 0 .8rem}
+h3{font-family:var(--disp);font-size:1.6rem;line-height:1.1}
+p{margin:0 0 1rem}
+sup.ref{font-family:var(--mono);font-size:.62em;line-height:0;letter-spacing:-.02em;white-space:normal}
+sup.ref a{text-decoration:none;color:var(--ink2);display:inline-block;padding:0 1px}
+sup.ref a:hover{color:var(--send)}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.wide{max-width:1140px;margin:0 auto;padding:0 20px}
+.v-tap{color:var(--tap)} .v-scan{color:var(--scan)} .v-send{color:var(--send)} .v-count{color:var(--count)}
+b.v-tap,b.v-scan,b.v-send,b.v-count{font-weight:600}
+
+.strip{background:var(--housing);color:#e9ece8;font-family:var(--mono);font-size:15px}
+.strip-in{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 16px}
+.strip a{color:#fff;text-decoration:none;min-height:40px;display:inline-flex;align-items:center;font-weight:600}
+
+.hero{padding:40px 0 48px;border-bottom:1px solid var(--rule)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center}
+.kicker{font-family:var(--mono);font-size:15px;color:var(--ink2);margin-bottom:.4rem}
+.hero h1{font-family:var(--disp);font-size:clamp(3.4rem,9.5vw,7.4rem);line-height:.9;letter-spacing:-.01em;margin:0 0 1.2rem}
+.dek{font-size:1.28rem;line-height:1.45;max-width:36ch}
+.byline{font-family:var(--mono);font-size:15px;color:var(--ink2)}
+.terminal{background:var(--housing);border-radius:26px 26px 34px 34px;padding:16px 18px 22px;max-width:360px;width:100%;justify-self:center;box-shadow:inset 0 -6px 0 rgba(0,0,0,.25)}
+.term-top{display:flex;justify-content:center;margin-bottom:12px}
+.slot{display:block;width:62%;height:7px;border-radius:4px;background:#14181a}
+.lcd{background:var(--lcd);color:var(--lcdink);font-family:"VT323",var(--mono);border-radius:6px;padding:10px 12px;min-height:76px;display:flex;flex-direction:column;justify-content:center;box-shadow:inset 0 2px 6px rgba(0,0,0,.35);margin-bottom:16px}
+.lcd span{display:block;font-size:26px;line-height:1.05;letter-spacing:.04em;white-space:nowrap;overflow:hidden}
+.lcd .lcd-l2{font-size:22px;opacity:.85}
+.keypad{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.keypad a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:54px;border-radius:9px;background:#4a5257;color:#f1f3ef;text-decoration:none;font-family:var(--mono);font-weight:600;font-size:18px;line-height:1.1;box-shadow:0 3px 0 #171b1d}
+.keypad a small{font-family:var(--serif);font-weight:400;font-size:12.5px;opacity:.85;margin-top:2px}
+.keypad a:hover,.keypad a:focus-visible{background:#5d676d}
+.keypad a:active{transform:translateY(2px);box-shadow:0 1px 0 #171b1d}
+
+.prose{padding-top:8px}
+.lede{font-size:1.2rem}
+.lede::first-line{font-variant:small-caps;letter-spacing:.02em}
+article>.wrap.prose{padding-top:44px}
+.aside-note{border-left:3px solid var(--rule);padding-left:14px;color:var(--ink2);font-size:.95rem}
+.money-note{font-size:.92rem;color:var(--ink2);background:var(--paper);padding:12px 14px;border:1px dashed var(--rule)}
+
+section.rails,section.compare,section.mapsec,section.profiles,section.why,section.gaps{padding:52px 0 8px}
+.rail-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:10px}
+.rail{margin:0;background:var(--paper);padding:16px 18px 18px;border-top:6px solid}
+.rail-tap{border-color:var(--tap)} .rail-scan{border-color:var(--scan)} .rail-send{border-color:var(--send)} .rail-count{border-color:var(--count)}
+.rail svg{width:100%;height:auto;display:block;margin-bottom:10px}
+.rail .nodes rect{fill:#fff;stroke:var(--ink);stroke-width:1.2}
+.rail .nodes rect.hub{fill:var(--ground)}
+.rail .nodes text{font-family:var(--serif);font-size:12.5px;text-anchor:middle;fill:var(--ink)}
+.rail .flows path{fill:none;stroke-width:2.2;stroke-dasharray:5 4}
+.rail-tap .flows path{stroke:var(--tap)} .rail-scan .flows path{stroke:var(--scan)} .rail-send .flows path{stroke:var(--send)} .rail-count .flows path{stroke:var(--count)}
+.rail text.lbl{font-family:var(--mono);font-size:10.5px;text-anchor:middle;fill:var(--ink2)}
+.rail figcaption{font-size:1rem;line-height:1.55}
+
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}
+.tabs button{font-family:var(--mono);font-size:15px;min-height:44px;padding:8px 14px;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink);border-radius:2px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.matrix-wrap{overflow-x:auto;background:var(--paper);border:1px solid var(--rule)}
+.matrix{border-collapse:collapse;width:100%;min-width:980px;font-size:15.5px;line-height:1.4}
+.matrix th,.matrix td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px dotted var(--rule)}
+.matrix thead th{font-family:var(--mono);font-size:13.5px;font-weight:600;border-bottom:2px solid var(--ink);background:var(--paper);position:sticky;top:0}
+.matrix tbody th{font-family:var(--disp);font-weight:400;font-size:1.25rem;white-space:nowrap}
+.matrix tbody th a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule);display:inline-flex;align-items:center;min-height:40px}
+.matrix td:first-of-type{white-space:normal;min-width:150px}
+i.v{font-style:normal;font-family:var(--mono);font-size:12.5px;font-weight:600;padding:1px 6px;border-radius:2px;margin-right:4px;display:inline-block}
+i.v-tap{background:var(--tap-l)} i.v-scan{background:var(--scan-l)} i.v-send{background:var(--send-l)} i.v-count{background:var(--count-l)}
+.grouped[hidden]{display:none}
+.grouped{background:var(--paper);border:1px solid var(--rule);padding:6px 18px 12px}
+.grp h3{font-family:var(--mono);font-size:15px;font-weight:600;margin:16px 0 6px;padding-bottom:4px;border-bottom:2px solid var(--ink)}
+.grp ul{list-style:none;margin:0;padding:0}
+.grp li{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:7px 0;border-bottom:1px dotted var(--rule);font-size:16px;line-height:1.45}
+.grp li a{font-family:var(--disp);font-size:1.2rem;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;min-height:40px}
+
+.map-grid{display:grid;grid-template-columns:1fr 220px;gap:24px;align-items:start}
+.mapfig{margin:0;background:var(--paper);border:1px solid var(--rule);padding:10px}
+.map{width:100%;aspect-ratio:1.9/1;min-height:180px}
+.map svg{width:100%;height:100%;display:block}
+.mapfig figcaption{font-size:13.5px;color:var(--ink2);font-family:var(--mono);margin-top:6px}
+.maplist h3{font-family:var(--mono);font-size:15px;font-weight:600;margin:10px 0 2px}
+.maplist ul{margin:0 0 6px;padding-left:18px;font-size:16px}
+.maplist li a{display:inline-flex;align-items:center;min-height:40px}
+
+.slip{max-width:760px;margin:34px auto 0;background:var(--paper);padding:0 0 10px;position:relative;box-shadow:0 1px 0 var(--rule)}
+.slip::after{content:"";position:absolute;left:0;right:0;bottom:-9px;height:10px;background:linear-gradient(-45deg,transparent 6px,var(--paper) 0) 0 0/12px 12px repeat-x,linear-gradient(45deg,transparent 6px,var(--paper) 0) 0 0/12px 12px repeat-x}
+.slip-head{padding:18px 22px 14px;border-top:8px solid;border-bottom:1px dashed var(--rule)}
+.s-tap .slip-head{border-top-color:var(--tap)} .s-scan .slip-head{border-top-color:var(--scan)} .s-send .slip-head{border-top-color:var(--send)} .s-count .slip-head{border-top-color:var(--count)}
+.slip-verb{font-family:var(--mono);font-size:14px;font-weight:600;margin:0}
+.s-tap .slip-verb{color:var(--tap)} .s-scan .slip-verb{color:var(--scan)} .s-send .slip-verb{color:var(--send)} .s-count .slip-verb{color:var(--count)}
+.slip h3{font-size:clamp(2.2rem,6vw,3rem);line-height:1}
+.slip-def{margin:.4rem 0 0;font-style:italic;color:var(--ink2)}
+.slip dl{margin:0}
+.slip-rails{padding:12px 22px;font-family:var(--mono);font-size:14.5px;line-height:1.45;border-bottom:1px dashed var(--rule)}
+.slip-rails div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:4px 0}
+.slip-rails dt{font-weight:600}
+.slip-rails dd{margin:0;color:var(--ink2)}
+.slip-body{padding:16px 22px 4px}
+.slip-qs{padding:4px 22px 10px}
+.slip-qs div{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:9px 0;border-top:1px dotted var(--rule);font-size:16.5px;line-height:1.5}
+.slip-qs dt{font-family:var(--mono);font-size:14px;font-weight:600;padding-top:2px}
+.slip-qs dd{margin:0}
+
+.why h3{margin:1.4rem 0 .4rem}
+.gaps ul{padding-left:20px} .gaps li{margin-bottom:.5rem}
+.sources{padding:52px 0 30px}
+.src-note{font-size:15px;color:var(--ink2)}
+.src-list{font-size:15px;line-height:1.5;padding-left:2.4em;overflow-wrap:anywhere}
+.src-list li{margin-bottom:.4rem}
+.src-list li:target{background:#fff6b8}
+.src-list .pub{color:var(--ink2)}
+.foot{background:var(--housing);color:#e9ece8;padding:26px 0 34px;font-size:16px}
+.foot a{color:#fff;display:inline-block;padding:8px 0}
+
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .rail-grid{grid-template-columns:1fr}
+  .map-grid{grid-template-columns:1fr}
+  .maplist{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+}
+@media (max-width:560px){
+  body{font-size:17.5px}
+  .wrap,.wide{padding:0 16px}
+  .slip-rails div,.slip-qs div,.grp li{grid-template-columns:1fr;gap:2px}
+  .slip-head,.slip-rails,.slip-body,.slip-qs{padding-left:16px;padding-right:16px}
+  .lcd span{font-size:23px} .lcd .lcd-l2{font-size:20px}
+  .strip{font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important} html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="strip">
+  <div class="wide strip-in">
+    <a href="/daily/">← Daily</a>
+    <span>No. 062 · Friday 18 December 2026</span>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="h1">
+  <div class="wide hero-grid">
+    <div class="hero-text">
+      <p class="kicker">A comparison of twelve payment systems</p>
+      <h1 id="h1">Tap, Scan, Send, Count</h1>
+      <p class="dek">How people in twelve countries pay for ordinary things, who built the systems underneath, who pays the fees, and why a coffee is a QR code in São Paulo, a debit card in Stockholm and, quite often, a coin in Berlin.</p>
+      <p class="byline">Published 18 December 2026 · About 26 minutes</p>
+    </div>
+    <div class="terminal" aria-label="Choose a country">
+      <div class="term-top" aria-hidden="true"><span class="slot"></span></div>
+      <div class="lcd" id="lcd" aria-live="polite"><span class="lcd-l1" id="lcd1">TAP SCAN SEND COUNT</span><span class="lcd-l2" id="lcd2">PICK A COUNTRY KEY</span></div>
+      <nav class="keypad" aria-label="Jump to a country profile">
+        <a href="#br" data-lcd="BR|PIX: SEND OR SCAN">BR<small>Brazil</small></a>
+        <a href="#in" data-lcd="IN|UPI: SCAN A QR">IN<small>India</small></a>
+        <a href="#th" data-lcd="TH|PROMPTPAY QR">TH<small>Thailand</small></a>
+        <a href="#cn" data-lcd="CN|WALLET QR CODE">CN<small>China</small></a>
+        <a href="#se" data-lcd="SE|TAP A DEBIT CARD">SE<small>Sweden</small></a>
+        <a href="#nl" data-lcd="NL|TAP A DEBIT CARD">NL<small>Netherlands</small></a>
+        <a href="#gb" data-lcd="GB|CONTACTLESS DEBIT">GB<small>UK</small></a>
+        <a href="#us" data-lcd="US|CREDIT OR DEBIT">US<small>US</small></a>
+        <a href="#kr" data-lcd="KR|CREDIT CARD">KR<small>S. Korea</small></a>
+        <a href="#jp" data-lcd="JP|CASH, IC CARD, CODE">JP<small>Japan</small></a>
+        <a href="#de" data-lcd="DE|CASH OR GIROCARD">DE<small>Germany</small></a>
+        <a href="#ng" data-lcd="NG|TRANSFER OR POS">NG<small>Nigeria</small></a>
+      </nav>
+    </div>
+  </div>
+</section>
+
+<main>
+<article>
+<div class="wrap prose">
+  <p class="lede">Buy a coffee in São Paulo and you will most likely pay with Pix, a transfer from your bank account to the café's that clears in seconds on a system the Brazilian central bank built, owns and made compulsory for big banks. In Stockholm you will tap a debit card; only 5% of Swedes paid cash for their last purchase in a shop in 2025.<sup class="ref">[<a href="#src-1">1</a>]</sup> In Seoul the default is a credit card, a habit that took off after a tax break introduced in 1999.<sup class="ref">[<a href="#src-2">2</a>,<a href="#src-3">3</a>]</sup> In Germany cash was still 45% of all payments in 2025.<sup class="ref">[<a href="#src-4">4</a>]</sup></p>
+  <p>Each habit sits on plumbing that most people never see: who owns the rails, who sets the fees and who pays them, what the tax office rewards, and what the law says a shop may refuse. This guide compares twelve countries whose systems differ at that level. It uses four verbs as shorthand. <b class="v-tap">Tap</b> is a card payment, whether plastic or a phone imitating one. <b class="v-scan">Scan</b> is a QR code at the till. <b class="v-send">Send</b> is an instant transfer from one bank account to another. <b class="v-count">Count</b> is cash. Every country here uses all four; what differs is the mix and the reasons for it.</p>
+  <p class="aside-note">Some ground is covered elsewhere on this site and is not repeated: Kenya's M-Pesa in <a href="/m-pesa/">Dial *334#</a>, informal value transfer in <a href="/hawala/">The Money That Never Moves</a>, the super-apps in <a href="/one-tap-nation/">One Tap Nation</a>, and mobile-operator money in <a href="/daily/2026-11-28-telecoms-most-unusual-experiments/">Telecom's Most Unusual Experiments</a>.</p>
+  <p class="money-note"><b>On money:</b> sums in other currencies carry an approximate US dollar figure, converted at the European Central Bank's euro reference rates of 17 December 2026, crossed through the euro.<sup class="ref">[<a href="#src-5">5</a>,<a href="#src-6">6</a>]</sup> Older sums are not adjusted for the exchange rate at the time or for inflation. The ECB does not publish a naira rate, so Nigerian sums are described without figures.</p>
+</div>
+
+<section class="rails" aria-labelledby="rails-h">
+  <div class="wrap prose">
+    <h2 id="rails-h">Four ways money moves</h2>
+    <p>The verbs describe what a customer does. Underneath, each one is a different arrangement of banks, networks and rules.</p>
+  </div>
+  <div class="wide rail-grid">
+    <figure class="rail rail-tap">
+      <svg viewBox="0 0 320 150" role="img" aria-labelledby="t-tap"><title id="t-tap">Four-party card model: cardholder, issuer, scheme, acquirer, merchant</title>
+        <g class="nodes">
+          <rect x="6" y="20" width="88" height="34" rx="3"/><text x="50" y="42">Cardholder</text>
+          <rect x="226" y="20" width="88" height="34" rx="3"/><text x="270" y="42">Merchant</text>
+          <rect x="6" y="100" width="88" height="34" rx="3"/><text x="50" y="122">Issuer</text>
+          <rect x="226" y="100" width="88" height="34" rx="3"/><text x="270" y="122">Acquirer</text>
+          <rect x="120" y="100" width="80" height="34" rx="17" class="hub"/><text x="160" y="122">Scheme</text>
+        </g>
+        <g class="flows"><path d="M94 37 H226"/><path d="M50 54 V100"/><path d="M270 54 V100"/><path d="M94 117 H120"/><path d="M200 117 H226"/></g>
+        <text x="160" y="31" class="lbl">tap</text><text x="160" y="94" class="lbl">interchange: acquirer → issuer</text>
+      </svg>
+      <figcaption><b class="v-tap">Tap.</b> A card payment normally involves four parties: the cardholder, the bank that issued the card, the merchant and the merchant's payment provider, the acquirer. The acquirer pays the issuer an interchange fee on each payment, set by the card network, and passes it on to the shop in its own fee. In a three-party scheme such as American Express the network is issuer and acquirer at once, and there is no interchange.<sup class="ref">[<a href="#src-7">7</a>]</sup> Interchange is where governments intervene: the EU caps it at 0.2% for consumer debit and 0.3% for credit,<sup class="ref">[<a href="#src-8">8</a>]</sup> the US caps debit fees for large banks,<sup class="ref">[<a href="#src-9">9</a>]</sup> and South Korea sets lower card fees for small merchants.<sup class="ref">[<a href="#src-10">10</a>]</sup></figcaption>
+    </figure>
+    <figure class="rail rail-send">
+      <svg viewBox="0 0 320 150" role="img" aria-labelledby="t-send"><title id="t-send">Instant account-to-account transfer through a central switch</title>
+        <g class="nodes">
+          <rect x="6" y="20" width="88" height="34" rx="3"/><text x="50" y="42">Payer</text>
+          <rect x="226" y="20" width="88" height="34" rx="3"/><text x="270" y="42">Payee</text>
+          <rect x="6" y="100" width="88" height="34" rx="3"/><text x="50" y="122">Payer's bank</text>
+          <rect x="226" y="100" width="88" height="34" rx="3"/><text x="270" y="122">Payee's bank</text>
+          <rect x="112" y="100" width="96" height="34" rx="17" class="hub"/><text x="160" y="122">Instant switch</text>
+        </g>
+        <g class="flows"><path d="M50 54 V100"/><path d="M270 100 V54"/><path d="M94 117 H112"/><path d="M208 117 H226"/></g>
+        <text x="160" y="41" class="lbl">phone · ID · alias</text><text x="160" y="94" class="lbl">seconds, 24/7</text>
+      </svg>
+      <figcaption><b class="v-send">Send.</b> An instant or "fast" payment system moves money directly between accounts, usually in seconds and at any hour, often addressed by a phone number or other alias in place of an account number. The Bank for International Settlements counts such systems in more than 100 jurisdictions. Its 2024 study found that adoption grows faster where the public sector owns the system, where non-banks can join, and with each extra use case or cross-border link.<sup class="ref">[<a href="#src-11">11</a>,<a href="#src-12">12</a>]</sup> The EU now requires banks in the euro area to send and receive instant euro transfers at no more than the price of an ordinary transfer.<sup class="ref">[<a href="#src-13">13</a>]</sup></figcaption>
+    </figure>
+    <figure class="rail rail-scan">
+      <svg viewBox="0 0 320 150" role="img" aria-labelledby="t-scan"><title id="t-scan">A QR code at the till triggers a payment on an underlying rail</title>
+        <g class="nodes">
+          <rect x="6" y="20" width="88" height="34" rx="3"/><text x="50" y="42">Phone app</text>
+          <rect x="226" y="20" width="88" height="34" rx="3"/><text x="270" y="42">QR at till</text>
+          <rect x="70" y="100" width="180" height="34" rx="17" class="hub"/><text x="160" y="122">Rail: Pix · UPI · wallet</text>
+        </g>
+        <g class="flows"><path d="M226 37 H94"/><path d="M50 54 L110 100"/><path d="M270 54 L210 100"/></g>
+        <text x="160" y="31" class="lbl">scan</text>
+      </svg>
+      <figcaption><b class="v-scan">Scan.</b> A QR code is a front end. The printed square tells the customer's app who to pay; the money then moves on a rail behind it, either an instant bank transfer (Pix, UPI, PromptPay) or a transfer between wallet balances and bank accounts that, in China, must clear through a state-sponsored platform.<sup class="ref">[<a href="#src-14">14</a>]</sup> Countries that standardised one code early, as Thailand did in 2017 with its banks and the international card networks, let one sticker serve every app.<sup class="ref">[<a href="#src-15">15</a>]</sup></figcaption>
+    </figure>
+    <figure class="rail rail-count">
+      <svg viewBox="0 0 320 150" role="img" aria-labelledby="t-count"><title id="t-count">Cash: central bank to commercial banks to people</title>
+        <g class="nodes">
+          <rect x="116" y="10" width="88" height="34" rx="17" class="hub"/><text x="160" y="32">Central bank</text>
+          <rect x="116" y="58" width="88" height="34" rx="3"/><text x="160" y="80">Banks, ATMs</text>
+          <rect x="6" y="106" width="88" height="34" rx="3"/><text x="50" y="128">Customer</text>
+          <rect x="226" y="106" width="88" height="34" rx="3"/><text x="270" y="128">Shop</text>
+        </g>
+        <g class="flows"><path d="M160 44 V58"/><path d="M130 92 L70 106"/><path d="M94 123 H226"/><path d="M250 106 L190 92"/></g>
+        <text x="160" y="118" class="lbl">count</text>
+      </svg>
+      <figcaption><b class="v-count">Count.</b> Cash needs no network and no account, and central banks still defend it. Japan's banknotes in circulation have been worth about 20% of GDP since the mid-1990s; Sweden's are worth 0.9%.<sup class="ref">[<a href="#src-16">16</a>]</sup> China, the Netherlands and several American cities have rules on whether a shop may refuse notes and coins, and Sweden is considering one.<sup class="ref">[<a href="#src-17">17</a>,<a href="#src-18">18</a>,<a href="#src-19">19</a>,<a href="#src-20">20</a>]</sup></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="compare" aria-labelledby="cmp-h">
+  <div class="wrap prose">
+    <h2 id="cmp-h">The comparison</h2>
+    <p>Choose a question to see how the twelve countries answer it. The groupings are this guide's own shorthand, built from the sources in each profile below. Cash figures come from different surveys with different measures (share of in-store payments, of all payments, of the last purchase, by number or by value), so they show direction and rough scale and should not be ranked against each other closely. Japan and Germany sit under "count" because cash plays a far larger part in daily life there than in the other ten, by banknotes in circulation (Japan) or share of payments (Germany).</p>
+  </div>
+  <div class="wide">
+    <div class="tabs" role="toolbar" aria-label="Choose a question" hidden>
+      <button type="button" data-col="all" aria-pressed="true">Everything</button>
+      <button type="button" data-col="p2p" aria-pressed="false">Paying a friend</button>
+      <button type="button" data-col="shop" aria-pressed="false">Small shops</button>
+      <button type="button" data-col="transit" aria-pressed="false">Getting on a train</button>
+      <button type="button" data-col="visit" aria-pressed="false">Visitors</button>
+      <button type="button" data-col="cash" aria-pressed="false">Cash</button>
+    </div>
+    <div class="grouped" id="grouped" aria-live="polite"></div>
+    <div class="matrix-wrap" tabindex="0" role="region" aria-label="Comparison matrix, scrolls sideways">
+    <table class="matrix" id="matrix">
+      <thead><tr><th scope="col">Country</th><th scope="col">Everyday default</th><th scope="col" data-col="p2p">Paying a friend</th><th scope="col" data-col="shop">Small shops</th><th scope="col" data-col="transit">Getting on a train</th><th scope="col" data-col="visit">Visitors</th><th scope="col" data-col="cash">Cash</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><a href="#br">Brazil</a></th><td><i class="v v-send">Send</i> Pix, often by QR</td>
+          <td data-col="p2p" data-g="Instant rail, by alias">Pix to a key: phone, tax ID, email or random key</td>
+          <td data-col="shop" data-g="QR on a public instant rail">Pix QR; free for individuals, banks may charge businesses</td>
+          <td data-col="transit" data-g="Bank card or phone tap">São Paulo Metrô gates take cards and phones; Line 1 ticket machines take Pix</td>
+          <td data-col="visit" data-g="Cards; QR links growing">Cards on the Metrô; a UnionPay pilot lets Chinese apps scan Pix</td>
+          <td data-col="cash" data-g="25–50%">40.5% of everyday payments (2023, central bank survey)</td></tr>
+        <tr><th scope="row"><a href="#in">India</a></th><td><i class="v v-scan">Scan</i> UPI QR codes</td>
+          <td data-col="p2p" data-g="Instant rail, by alias">UPI ID, account and branch code, or QR</td>
+          <td data-col="shop" data-g="QR on a public instant rail">UPI QR; no merchant fee by law since 2020</td>
+          <td data-col="transit" data-g="QR ticket or app">Delhi Metro sells QR tickets and takes UPI at every counter</td>
+          <td data-col="visit" data-g="Local app or wallet needed">UPI One World prepaid wallet, opened with a passport</td>
+          <td data-col="cash" data-g="No comparable figure">No survey share found; notes in circulation still rising</td></tr>
+        <tr><th scope="row"><a href="#th">Thailand</a></th><td><i class="v v-scan">Scan</i> PromptPay via Thai QR</td>
+          <td data-col="p2p" data-g="Instant rail, by alias">PromptPay to a phone number or national ID</td>
+          <td data-col="shop" data-g="QR on a public instant rail">One standard Thai QR for every app</td>
+          <td data-col="transit" data-g="Bank card or phone tap">Bangkok MRT Blue and Purple lines take contactless bank cards</td>
+          <td data-col="visit" data-g="Cards; QR links growing">Visitors from nine places can scan Thai QR with home apps</td>
+          <td data-col="cash" data-g="Over 50%">54% of point-of-sale value (2023)</td></tr>
+        <tr><th scope="row"><a href="#cn">China</a></th><td><i class="v v-scan">Scan</i> Alipay and WeChat Pay codes</td>
+          <td data-col="p2p" data-g="Wallet or app">Inside the two big wallets</td>
+          <td data-col="shop" data-g="QR through wallets">Wallet QR codes, cleared via NetsUnion</td>
+          <td data-col="transit" data-g="QR ticket or app">Beijing subway: QR, UnionPay and, since 2024, Visa and Mastercard taps</td>
+          <td data-col="visit" data-g="Local app or wallet needed">Link a foreign card to Alipay or WeChat Pay</td>
+          <td data-col="cash" data-g="No comparable figure">Refusing cash is banned; no survey share found</td></tr>
+        <tr><th scope="row"><a href="#se">Sweden</a></th><td><i class="v v-tap">Tap</i> debit card</td>
+          <td data-col="p2p" data-g="Instant rail, by alias">Swish, by phone number</td>
+          <td data-col="shop" data-g="Cards">Cards; about 70% of small businesses say they take cash</td>
+          <td data-col="transit" data-g="Bank card or phone tap">Stockholm SL takes contactless cards and phones</td>
+          <td data-col="visit" data-g="Cards work almost everywhere">Cards almost everywhere; cash is the harder thing to spend</td>
+          <td data-col="cash" data-g="Under 10%">5% of last in-store purchases (2025)</td></tr>
+        <tr><th scope="row"><a href="#nl">Netherlands</a></th><td><i class="v v-tap">Tap</i> debit card or phone</td>
+          <td data-col="p2p" data-g="Payment request">Tikkie and bank payment requests</td>
+          <td data-col="shop" data-g="Cards">Debit cards; 4% of outlets show a card-only sticker</td>
+          <td data-col="transit" data-g="Bank card or phone tap">OVpay: check in with a bank card on all public transport</td>
+          <td data-col="visit" data-g="Cards work almost everywhere">Since the 2023 debit-card change, more foreign cards work</td>
+          <td data-col="cash" data-g="10–25%">17% of in-store payments by number (2025)</td></tr>
+        <tr><th scope="row"><a href="#gb">United Kingdom</a></th><td><i class="v v-tap">Tap</i> contactless debit</td>
+          <td data-col="p2p" data-g="Instant rail, by account number">Faster Payments, by sort code and account number</td>
+          <td data-col="shop" data-g="Cards">Cards; interchange capped at 0.2% and 0.3%</td>
+          <td data-col="transit" data-g="Bank card or phone tap">London: tap a bank card, buses since 2012</td>
+          <td data-col="visit" data-g="Cards work almost everywhere">Cards from more than 180 countries used on TfL</td>
+          <td data-col="cash" data-g="Under 10%">8% of all payments (2025)</td></tr>
+        <tr><th scope="row"><a href="#us">United States</a></th><td><i class="v v-tap">Tap</i> credit and debit cards</td>
+          <td data-col="p2p" data-g="Wallet or app">Zelle between banks; Venmo and others</td>
+          <td data-col="shop" data-g="Cards">Cards; debit fees capped for big banks, credit not</td>
+          <td data-col="transit" data-g="Bank card or phone tap">New York: OMNY tap-to-pay since 2019</td>
+          <td data-col="visit" data-g="Cards work almost everywhere">Cards are about three-quarters of non-cash payments</td>
+          <td data-col="cash" data-g="10–25%">14% of consumer payments (2025)</td></tr>
+        <tr><th scope="row"><a href="#kr">South Korea</a></th><td><i class="v v-tap">Tap</i> credit card</td>
+          <td data-col="p2p" data-g="Wallet or app">Simple-remittance apps such as Toss and Kakao Pay</td>
+          <td data-col="shop" data-g="Cards">Cards, at state-set low fees for small merchants</td>
+          <td data-col="transit" data-g="Transit card or linked card">T-money or a domestic card with a transit chip</td>
+          <td data-col="visit" data-g="Local app or wallet needed">Foreign cards fail on most transit gates and Korean shopping sites</td>
+          <td data-col="cash" data-g="10–25%">15.9% of payments (2024)</td></tr>
+        <tr><th scope="row"><a href="#jp">Japan</a></th><td><i class="v v-count">Count</i> cash, cards, IC cards, codes</td>
+          <td data-col="p2p" data-g="Wallet or app">Bank transfer, or PayPay</td>
+          <td data-col="shop" data-g="Cash and cards">About 70% of shops took cashless in 2021; fees near 3% put some off</td>
+          <td data-col="transit" data-g="Transit card or linked card">Suica, PASMO and other IC cards</td>
+          <td data-col="visit" data-g="Carry some cash">Card trouble was a common complaint, often in restaurants</td>
+          <td data-col="cash" data-g="No comparable figure">Banknotes about 20% of GDP; cashless 42.8% of spending (2024)</td></tr>
+        <tr><th scope="row"><a href="#de">Germany</a></th><td><i class="v v-count">Count</i> cash, then girocard</td>
+          <td data-col="p2p" data-g="Bank transfer or wallet">Bank transfer, PayPal, Wero</td>
+          <td data-col="shop" data-g="Cash and cards">Cash nearly everywhere; girocard the cheapest card</td>
+          <td data-col="transit" data-g="Pass or app">Deutschlandticket monthly pass on chipcard or phone</td>
+          <td data-col="visit" data-g="Carry some cash">Half of Germans have recently met cash-only tills</td>
+          <td data-col="cash" data-g="25–50%">45% of payments by number (2025)</td></tr>
+        <tr><th scope="row"><a href="#ng">Nigeria</a></th><td><i class="v v-send">Send</i> bank transfer, POS agents</td>
+          <td data-col="p2p" data-g="Instant rail, by account number">NIP transfer to an account number</td>
+          <td data-col="shop" data-g="Transfer or POS terminal">Transfer to the shop's account, or a POS terminal</td>
+          <td data-col="transit" data-g="Transit card or linked card">Lagos: Cowry card on buses, ferries and the Blue Line</td>
+          <td data-col="visit" data-g="Cards; QR links growing">A 2025 central-bank order tells banks to accept foreign cards</td>
+          <td data-col="cash" data-g="No comparable figure">Strict withdrawal limits; no survey share found</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section class="mapsec" aria-labelledby="map-h">
+  <div class="wrap prose">
+    <h2 id="map-h">Where the twelve sit</h2>
+    <p>Each country is shaded by the verb this guide uses as its shorthand for the everyday default. It is a simplification: every one of them uses all four.</p>
+  </div>
+  <div class="wide map-grid">
+    <figure class="mapfig">
+      <div id="map" class="map" role="img" aria-label="World map shading the twelve countries by their everyday default payment"></div>
+      <figcaption>Country shapes: Natural Earth (public domain) via world-atlas. Shading is this guide's classification.</figcaption>
+    </figure>
+    <div class="maplist">
+      <div><h3 class="v-tap">Tap</h3><ul><li><a href="#se">Sweden</a></li><li><a href="#nl">Netherlands</a></li><li><a href="#gb">United Kingdom</a></li><li><a href="#us">United States</a></li><li><a href="#kr">South Korea</a></li></ul></div>
+      <div><h3 class="v-scan">Scan</h3><ul><li><a href="#in">India</a></li><li><a href="#th">Thailand</a></li><li><a href="#cn">China</a></li></ul></div>
+      <div><h3 class="v-send">Send</h3><ul><li><a href="#br">Brazil</a></li><li><a href="#ng">Nigeria</a></li></ul></div>
+      <div><h3 class="v-count">Count</h3><ul><li><a href="#jp">Japan</a></li><li><a href="#de">Germany</a></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="profiles" aria-labelledby="prof-h">
+  <div class="wrap prose"><h2 id="prof-h">Twelve countries</h2>
+  <p>Each profile starts with the rails, then explains how they came to dominate, then answers the five questions from the comparison.</p></div>
+
+  <!-- BRAZIL -->
+  <article class="slip s-send" id="br">
+    <header class="slip-head"><p class="slip-verb">Send</p><h3>Brazil</h3><p class="slip-def">Pix, the central bank's instant transfer, often started by scanning a QR code</p></header>
+    <dl class="slip-rails">
+      <div><dt>Pix</dt><dd>Instant transfers · built and run by the Banco Central do Brasil · since November 2020<sup class="ref">[<a href="#src-21">21</a>,<a href="#src-22">22</a>]</sup></dd></div>
+      <div><dt>Cards</dt><dd>Visa, Mastercard and Brazil's Elo, all accepted at São Paulo Metrô gates<sup class="ref">[<a href="#src-23">23</a>]</sup></dd></div>
+    </dl>
+    <div class="slip-body">
+      <p>Brazil's central bank designed a retail payment system itself, runs it and made it compulsory. Every institution with more than 500,000 active accounts, about 30 of them holding more than 90% of transactional accounts, had to offer Pix from the start.<sup class="ref">[<a href="#src-22">22</a>]</sup> Transfers between individuals are free; banks may charge businesses a fixed or percentage fee to send and receive.<sup class="ref">[<a href="#src-24">24</a>]</sup> A little over a year after launch, 67% of Brazilian adults had signed up.<sup class="ref">[<a href="#src-25">25</a>]</sup></p>
+      <p>In 2025 Pix carried almost 80 billion transactions worth more than R$35 trillion (about $6.1 trillion).<sup class="ref">[<a href="#src-21">21</a>,<a href="#src-26">26</a>]</sup> In the second half of that year it accounted for 54.7% of all payment transactions in Brazil against 30.4% for cards, but only 28.6% of the value, which is the signature of a system used for small, frequent payments.<sup class="ref">[<a href="#src-27">27</a>]</sup> The median person-to-person Pix in 2025 was R$50 (about $9) and the median payment to a business R$25 (about $4).<sup class="ref">[<a href="#src-28">28</a>]</sup> At launch 85% of transactions were between people; by 2025, 43% went from people to businesses.<sup class="ref">[<a href="#src-26">26</a>]</sup> By October 2026 it had 154 million individual users, 89% of adults.<sup class="ref">[<a href="#src-28">28</a>]</sup></p>
+      <p>Speed brought its own crime problem. From October 2021, transfers by individuals between 8pm and 6am have been limited to R$1,000 (about $175) by default, a measure the central bank aimed at fraud, kidnappings and night-time robberies.<sup class="ref">[<a href="#src-29">29</a>]</sup> Pix also became a trade dispute. In July 2025 the US Trade Representative opened a Section 301 investigation into Brazil that listed "electronic payment services" among six areas and referred to Brazil "advantaging its government-developed electronic payment services".<sup class="ref">[<a href="#src-30">30</a>,<a href="#src-31">31</a>]</sup> In June 2026 USTR found that Brazil had disadvantaged US payment companies in favour of "its national champion", and in July a 25% tariff on some Brazilian goods followed.<sup class="ref">[<a href="#src-32">32</a>,<a href="#src-33">33</a>]</sup> The USTR texts do not name Pix; analysts including the Peterson Institute read them as aimed at it.<sup class="ref">[<a href="#src-34">34</a>]</sup></p>
+    </div>
+    <dl class="slip-qs">
+      <div><dt>Paying a friend</dt><dd>Pix to a "key". In 2025 about half of all keys were random codes, with phone numbers, CPF tax numbers and email addresses making up most of the rest.<sup class="ref">[<a href="#src-21">21</a>]</sup></dd></div>
+      <div><dt>Small shops</dt><dd>A Pix QR code at the till. Contactless Pix and Pix Automático, for recurring bills, were added in 2025.<sup class="ref">[<a href="#src-21">21</a>]</sup></dd></div>
+      <div><dt>Getting on a train</dt><dd>São Paulo Metrô took bank cards and phones at every gate on Lines 1, 2, 3 and 15 from September 2026; ticket machines on Line 1 began taking Pix in October 2026.<sup class="ref">[<a href="#src-23">23</a>,<a href="#src-35">35</a>]</sup></dd></div>
+      <div><dt>Visitors</dt><dd>Pix runs between accounts at authorised Brazilian institutions.<sup class="ref">[<a href="#src-21">21</a>]</sup> In August 2026 UnionPay began a pilot that lets Chinese visitors scan Pix codes with Chinese apps.<sup class="ref">[<a href="#src-36">36</a>]</sup></dd></div>
+      <div><dt>Cash</dt><dd>40.5% of everyday payments in 2023, down from 76.6% in 2019, according to the central bank's survey.<sup class="ref">[<a href="#src-21">21</a>]</sup></dd></div>
+    </dl>
+  </article>
+
+  <!-- INDIA -->
+  <article class="slip s-scan" id="in">
+    <header class="slip-head"><p class="slip-verb">Scan</p><h3>India</h3><p class="slip-def">UPI, an instant bank-transfer network that most people reach by scanning a printed QR code</p></header>
+    <dl class="slip-rails">
+      <div><dt>UPI</dt><dd>Unified Payments Interface · National Payments Corporation of India · launched 11 April 2016<sup class="ref">[<a href="#src-37">37</a>]</sup></dd></div>
+      <div><dt>RuPay</dt><dd>Domestic card scheme; RuPay debit shares UPI's zero merchant fee<sup class="ref">[<a href="#src-38">38</a>]</sup></dd></div>
+    </dl>
+    <div class="slip-body">
+      <p>Three decisions made UPI. It was launched in April 2016 by the then Reserve Bank governor Raghuram Rajan, with 29 banks eligible.<sup class="ref">[<a href="#src-37">37</a>]</sup> Seven months later, on 8 November 2016, the government withdrew ₹500 and ₹1,000 notes, about 86% of the currency in circulation; 99.3% of the withdrawn notes eventually came back to the central bank.<sup class="ref">[<a href="#src-39">39</a>]</sup> And from 1 January 2020 the merchant discount rate on UPI, UPI QR codes and RuPay debit cards was set at zero, while businesses with turnover of Rs 50 crore (about $5.4 million) or more were required to offer them or pay Rs 5,000 (about $54) a day.<sup class="ref">[<a href="#src-38">38</a>]</sup> With no fee to the shopkeeper, a laminated QR code costs a stall nothing to display.</p>
+      <p>A BIS study put India's fast-payment volume in 2022 at 48.6 billion transactions, against 8.7 billion in Brazil.<sup class="ref">[<a href="#src-11">11</a>]</sup> In November 2026 UPI handled 24.72 billion transactions worth Rs 31.13 lakh crore (about $337 billion), an average of 824 million a day.<sup class="ref">[<a href="#src-40">40</a>,<a href="#src-41">41</a>]</sup> The Reserve Bank reports UPI was 86.7% of the number of payments in the first half of 2026 but only 9.6% of their value.<sup class="ref">[<a href="#src-42">42</a>]</sup></p>
+      <p>Cash has not gone away. The value of banknotes in circulation rose 11.9% in 2025-26, and the Reserve Bank's own survey found a "continued strong preference for usage of cash".<sup class="ref">[<a href="#src-43">43</a>]</sup> The World Bank's 2025 Findex found 89% of adults had an account, but only 48.5% had made or received a digital payment.<sup class="ref">[<a href="#src-44">44</a>]</sup></p>
+    </div>
+    <dl class="slip-qs">
+      <div><dt>Paying a friend</dt><dd>To a UPI ID such as name@bank, an account number and branch code, or a QR code; the standard limit is ₹1 lakh (about $1,080) a transaction.<sup class="ref">[<a href="#src-45">45</a>]</sup></dd></div>
+      <div><dt>Small shops</dt><dd>A UPI QR code, with no merchant fee.<sup class="ref">[<a href="#src-38">38</a>]</sup></dd></div>
+      <div><dt>Getting on a train</dt><dd>Delhi Metro extended UPI to ticket counters and machines across its network in August 2023.<sup class="ref">[<a href="#src-46">46</a>]</sup> Its QR tickets sold more than 74 lakh (7.4 million) in their first month, and token use fell by about 32%.<sup class="ref">[<a href="#src-47">47</a>]</sup> Open-loop RuPay transit cards followed in May 2026.<sup class="ref">[<a href="#src-48">48</a>]</sup></dd></div>
+      <div><dt>Visitors</dt><dd>UPI One World, a prepaid UPI wallet opened with a passport and visa, has been open to inbound travellers from most countries since July 2024.<sup class="ref">[<a href="#src-49">49</a>]</sup></dd></div>
+      <div><dt>Cash</dt><dd>No survey share of payments was found; banknotes in circulation grew 11.9% by value in 2025-26.<sup class="ref">[<a href="#src-43">43</a>]</sup></dd></div>
+    </dl>
+  </article>
+
+  <!-- THAILAND -->
+  <article class="slip s-scan" id="th">
+    <header class="slip-head"><p class="slip-verb">Scan</p><h3>Thailand</h3><p class="slip-def">PromptPay transfers, triggered by one national QR standard</p></header>
+    <dl class="slip-rails">
+      <div><dt>PromptPay</dt><dd>Instant transfers to a phone number or ID · operated by National ITMX · launched January 2017<sup class="ref">[<a href="#src-50">50</a>,<a href="#src-51">51</a>]</sup></dd></div>
+      <div><dt>Thai QR</dt><dd>Common QR standard agreed in August 2017 by the Bank of Thailand, banks and the international card networks<sup class="ref">[<a href="#src-15">15</a>]</sup></dd></div>
+      <div><dt>TPN</dt><dd>Thai Payment Network, a domestic debit switch, live since February 2016<sup class="ref">[<a href="#src-52">52</a>]</sup></dd></div>
+    </dl>
+    <div class="slip-body">
+      <p>PromptPay links a bank account to a mobile number or national ID number. The Bank of Thailand dates it to 2016, when registration opened; the formal launch was set for 26 January 2017.<sup class="ref">[<a href="#src-53">53</a>,<a href="#src-50">50</a>]</sup> Its original fees were zero up to THB 5,000 (about $147) and THB 2 to 10 (under 30 US cents) above that; since 2018 most banks have waived fees on digital payments altogether.<sup class="ref">[<a href="#src-53">53</a>]</sup></p>
+      <p>The ID link made PromptPay the state's paying-out channel. When the government began a 10,000-baht (about $294) handout to 14.5 million welfare-card holders and disabled people in September 2024, the money went through PromptPay accounts tied to national ID numbers.<sup class="ref">[<a href="#src-54">54</a>]</sup> In May 2026 the system handled 2.38 billion transactions worth THB 4.45 trillion (about $131 billion) and had 82.91 million registrations.<sup class="ref">[<a href="#src-51">51</a>]</sup> The Bank of Thailand counts 651 digital payments per person in 2024 and says 95% of PromptPay transactions are under THB 5,000, averaging THB 480 (about $14).<sup class="ref">[<a href="#src-55">55</a>]</sup> The BIS put Thailand at 35 fast payments per person per month, against 27 in Brazil and 21 in South Korea.<sup class="ref">[<a href="#src-11">11</a>]</sup></p>
+      <p>The single Thai QR format, announced jointly in 2017 by the central bank, Visa, Mastercard, UnionPay, JCB, American Express, the bankers' association, National ITMX and TPN, means one code at a stall can be read by any participating app.<sup class="ref">[<a href="#src-15">15</a>]</sup></p>
+    </div>
+    <dl class="slip-qs">
+      <div><dt>Paying a friend</dt><dd>PromptPay to their phone number or ID number.<sup class="ref">[<a href="#src-53">53</a>]</sup></dd></div>
+      <div><dt>Small shops</dt><dd>A Thai QR code. No official merchant fee schedule was found; the central bank says fees should not burden small merchants.<sup class="ref">[<a href="#src-55">55</a>]</sup></dd></div>
+      <div><dt>Getting on a train</dt><dd>Bangkok's MRT Blue and Purple lines take contactless Visa, Mastercard and UnionPay cards; the old MRT cards stopped working at the gates on 1 June 2026.<sup class="ref">[<a href="#src-56">56</a>]</sup></dd></div>
+      <div><dt>Visitors</dt><dd>People from Cambodia, Malaysia, Vietnam, Singapore, Indonesia, Hong Kong, Laos, South Korea and China can scan Thai QR codes with their home apps; the China link opened on 30 October 2025.<sup class="ref">[<a href="#src-57">57</a>,<a href="#src-58">58</a>]</sup> In May 2026 inbound QR payments were worth THB 1.51 billion (about $44 million), more than 60% of it from Chinese visitors.<sup class="ref">[<a href="#src-51">51</a>]</sup></dd></div>
+      <div><dt>Cash</dt><dd>54% of point-of-sale value in 2023, down from 63% in 2021.<sup class="ref">[<a href="#src-55">55</a>]</sup></dd></div>
+    </dl>
+  </article>
+
+  <!-- CHINA -->
+  <article class="slip s-scan" id="cn">
+    <header class="slip-head"><p class="slip-verb">Scan</p><h3>China</h3><p class="slip-def">QR codes in two private wallets, cleared through state-sponsored plumbing</p></header>
+    <dl class="slip-rails">
+      <div><dt>Wallets</dt><dd>Alipay and WeChat Pay (Tenpay); the apps themselves are profiled in <a href="/one-tap-nation/">One Tap Nation</a></dd></div>
+      <div><dt>NetsUnion</dt><dd>Clearing platform for non-bank online payments · approved August 2017 · mandatory from 30 June 2018<sup class="ref">[<a href="#src-14">14</a>]</sup></dd></div>
+      <div><dt>UnionPay</dt><dd>Bank-card network set up in 2002 under the State Council and People's Bank of China<sup class="ref">[<a href="#src-59">59</a>]</sup></dd></div>
+    </dl>
+    <div class="slip-body">
+      <p>China's card era was built around a single domestic network. UnionPay was set up in March 2002, and yuan card payments had to clear through it; foreign networks could not process domestic transactions. A 2012 World Trade Organization ruling found some of those rules discriminatory, and in 2013 the State Council said clearing would open to foreign competition.<sup class="ref">[<a href="#src-59">59</a>]</sup></p>
+      <p>The wallets then outgrew the cards, and the state built a second piece of plumbing for them. NetsUnion, approved in August 2017, has 45 shareholders: institutions affiliated with the People's Bank and the foreign-exchange regulator hold 37% between them, and Alipay and Tenpay hold 9.61% each. The central bank required all internet payments by payment institutions that involve bank accounts to pass through it from 30 June 2018.<sup class="ref">[<a href="#src-14">14</a>]</sup> In the first quarter of 2025 alone, NetsUnion processed 249.6 billion transactions worth RMB139.3 trillion (about $20.8 trillion); UnionPay's interbank system handled 84.4 billion.<sup class="ref">[<a href="#src-60">60</a>]</sup></p>
+      <p>Fees have been pushed down by regulators. Twelve measures announced in 2021 were expected to save businesses about RMB24 billion (about $3.6 billion) a year, more than RMB16 billion ($2.4 billion) of it for small firms and sole traders.<sup class="ref">[<a href="#src-61">61</a>]</sup> When new rules in 2021 threatened to stop traders using free personal QR codes for business, the payments association softened them in February 2022 after complaints about costs.<sup class="ref">[<a href="#src-62">62</a>]</sup> The People's Bank has also defended notes and coins: a 2018 announcement forbids any organisation or person to refuse renminbi cash where the law does not require another method, and in 2020 it promised to punish refusals, citing the difficulty they cause elderly people.<sup class="ref">[<a href="#src-17">17</a>,<a href="#src-63">63</a>]</sup></p>
+    </div>
+    <dl class="slip-qs">
+      <div><dt>Paying a friend</dt><dd>Within the two big wallets (see <a href="/one-tap-nation/">One Tap Nation</a>).</dd></div>
+      <div><dt>Small shops</dt><dd>Wallet QR codes; 79.6% of adults reported paying a merchant digitally in 2024.<sup class="ref">[<a href="#src-44">44</a>]</sup></dd></div>
+      <div><dt>Getting on a train</dt><dd>Beijing's subway took Visa and Mastercard taps at every gate from 13 September 2024, on top of UnionPay cards and QR codes.<sup class="ref">[<a href="#src-64">64</a>]</sup></dd></div>
+      <div><dt>Visitors</dt><dd>A State Council guideline of March 2024 told big shopping districts, tourist sites, hotels and hospitals to accept mobile, card and cash payments. The central bank said it would have wallet providers raise visitors' limits from $1,000 to $5,000 a transaction and from $10,000 to $50,000 a year.<sup class="ref">[<a href="#src-65">65</a>,<a href="#src-66">66</a>]</sup> Foreign Visa and Mastercard cards can be linked to both wallets.<sup class="ref">[<a href="#src-67">67</a>]</sup> More than 10 million inbound visitors were active mobile-payment users in the first half of 2025.<sup class="ref">[<a href="#src-68">68</a>]</sup></dd></div>
+      <div><dt>Cash</dt><dd>Refusing it is prohibited.<sup class="ref">[<a href="#src-17">17</a>]</sup> No survey share of payments was found.</dd></div>
+    </dl>
+  </article>
+
+  <!-- SWEDEN -->
+  <article class="slip s-tap" id="se">
+    <header class="slip-head"><p class="slip-verb">Tap</p><h3>Sweden</h3><p class="slip-def">Debit cards in shops, Swish between people, and very little cash</p></header>
+    <dl class="slip-rails">
+      <div><dt>Cards</dt><dd>About 92% of last in-store purchases in 2025<sup class="ref">[<a href="#src-1">1</a>]</sup></dd></div>
+      <div><dt>Swish</dt><dd>Phone-number transfers · built by Swedish banks with the clearing house Bankgirot · 2012 · owned by Getswish AB<sup class="ref">[<a href="#src-69">69</a>,<a href="#src-70">70</a>]</sup></dd></div>
+      <div><dt>RIX-INST</dt><dd>The Riksbank's instant settlement system, which has settled all Swish payments since March 2024<sup class="ref">[<a href="#src-70">70</a>]</sup></dd></div>
+    </dl>
+    <div class="slip-body">
+      <p>Sweden is the reference point for a nearly cashless country. In the Riksbank's 2025 survey, 5% of people paid cash for their last purchase in a shop, against 10% in 2023 and about 40% fifteen years earlier; physical debit cards accounted for 61%.<sup class="ref">[<a href="#src-1">1</a>]</sup> The Riksbank says Sweden and Norway have the lowest cash in circulation relative to GDP in the world.<sup class="ref">[<a href="#src-71">71</a>]</sup></p>
+      <p>Swish is the main way to pay other people. The banks built it in 2012 with Bankgirot, and it passed 8 million users in June 2022, 77% of the population.<sup class="ref">[<a href="#src-69">69</a>,<a href="#src-72">72</a>]</sup> Since 2024 its payments settle in central-bank money, in real time, on the Riksbank's RIX-INST.<sup class="ref">[<a href="#src-70">70</a>]</sup> In 2025, 91% of Swedes had used Swish in the previous month, but only 2% named it as the way they paid for their last purchase in a shop; it is mostly used away from the shop counter.<sup class="ref">[<a href="#src-1">1</a>]</sup></p>
+      <p>The state has spent the past few years trying to keep cash usable. Banks with more than SEK 70 billion (about $6.6 billion) in public deposits must provide cash withdrawal and deposit services, and in 2025, 99.7% of the population lived within 25 km of a withdrawal point.<sup class="ref">[<a href="#src-73">73</a>,<a href="#src-18">18</a>]</sup> The Riksbank backed a proposed duty on sellers of essential goods to accept cash in May 2025, and in December 2025 the government sent out a proposal that would oblige grocery shops and pharmacies to take it.<sup class="ref">[<a href="#src-74">74</a>,<a href="#src-18">18</a>]</sup></p>
+    </div>
+    <dl class="slip-qs">
+      <div><dt>Paying a friend</dt><dd>Swish, to a phone number.<sup class="ref">[<a href="#src-69">69</a>]</sup></dd></div>
+      <div><dt>Small shops</dt><dd>Cards, and Swish for some sellers; Nordea quoted a standard Swish fee for businesses of SEK 2 (about 19 cents) a payment in 2019.<sup class="ref">[<a href="#src-69">69</a>]</sup> About 70% of small businesses say they accept cash.<sup class="ref">[<a href="#src-71">71</a>]</sup></dd></div>
+      <div><dt>Getting on a train</dt><dd>Stockholm's SL has taken contactless cards and phone wallets for single tickets on the metro and buses since 2 February 2021.<sup class="ref">[<a href="#src-75">75</a>]</sup></dd></div>
+      <div><dt>Visitors</dt><dd>Cards work almost everywhere; 98% of Swedes had used some form of card in the past month.<sup class="ref">[<a href="#src-1">1</a>]</sup></dd></div>
+      <div><dt>Cash</dt><dd>5% of last in-store purchases in 2025.<sup class="ref">[<a href="#src-1">1</a>]</sup></dd></div>
+    </dl>
+  </article>
+
+  <!-- NETHERLANDS -->
+  <article class="slip s-tap" id="nl">
+    <header class="slip-head"><p class="slip-verb">Tap</p><h3>Netherlands</h3><p class="slip-def">Debit cards and phones at the till, iDEAL online, Tikkie between friends</p></header>
+    <dl class="slip-rails">
+      <div><dt>Debit cards</dt><dd>Maestro and V PAY replaced by Debit Mastercard and Visa Debit from 2023<sup class="ref">[<a href="#src-76">76</a>]</sup></dd></div>
+      <div><dt>iDEAL</dt><dd>Online bank payments · rebranding as "iDEAL | Wero" from early 2026 and moving to the Wero platform<sup class="ref">[<a href="#src-77">77</a>]</sup></dd></div>
+      <div><dt>Tikkie</dt><dd>Payment-request links · since 2016<sup class="ref">[<a href="#src-78">78</a>]</sup></dd></div>
+    </dl>
+    <div class="slip-body">
+      <p>The Dutch pay at the till with debit cards, a habit the language records: "pinnen", to pay by PIN card. Cash was 17% of point-of-sale payments by number in 2025 and cards 83%; payments by phone or smartwatch had reached 39%. That year there were 7.1 billion till payments worth €185 billion (about $198 billion).<sup class="ref">[<a href="#src-79">79</a>]</sup> In the European Central Bank's 2024 survey the Netherlands had the lowest cash share in the euro area, 22% of transactions against a euro-area average of 52%.<sup class="ref">[<a href="#src-80">80</a>]</sup></p>
+      <p>Until 2023 Dutch debit cards ran on Maestro and V PAY. Banks then replaced them with Debit Mastercard and Visa Debit, and all Dutch terminals were updated to recognise the new cards, which the Dutch Payments Association says lets more foreigners pay with their debit cards. Under the networks' honour-all-cards rules, a shop that accepts one card of a brand must take all of that brand's cards, credit included, though EU law lets merchants limit themselves to European debit cards.<sup class="ref">[<a href="#src-76">76</a>]</sup></p>
+      <p>Between people the Dutch send payment requests. Tikkie sent just over 170 million in 2025, worth €8.5 billion (about $9.1 billion), averaging €50.03 (about $54).<sup class="ref">[<a href="#src-78">78</a>]</sup> In the ECB survey, 79% of Dutch respondents preferred mobile or online methods for paying other people.<sup class="ref">[<a href="#src-80">80</a>]</sup></p>
+    </div>
+    <dl class="slip-qs">
+      <div><dt>Paying a friend</dt><dd>A Tikkie or bank payment request.<sup class="ref">[<a href="#src-78">78</a>]</sup></dd></div>
+      <div><dt>Small shops</dt><dd>Debit cards. In 2025, 96% of outlets visited by the central bank accepted cash and 4% showed a card-only sticker, rising to about 9% in cities of more than 175,000 people.<sup class="ref">[<a href="#src-19">19</a>]</sup></dd></div>
+      <div><dt>Getting on a train</dt><dd>Since June 2023 passengers can check in and out on all Dutch public transport with a bank card or phone (OVpay); in December 2024 bank cards were 41% of the contactless cards used.<sup class="ref">[<a href="#src-81">81</a>]</sup></dd></div>
+      <div><dt>Visitors</dt><dd>The switch to Debit Mastercard and Visa Debit was made partly so foreign debit cards would work.<sup class="ref">[<a href="#src-76">76</a>]</sup></dd></div>
+      <div><dt>Cash</dt><dd>17% of point-of-sale payments in 2025.<sup class="ref">[<a href="#src-79">79</a>]</sup> A statutory duty to accept cash for payments under €3,000 (about $3,200) has been adopted and takes effect once its exceptions are set.<sup class="ref">[<a href="#src-19">19</a>]</sup></dd></div>
+    </dl>
+  </article>
+
+  <!-- UK -->
+  <article class="slip s-tap" id="gb">
+    <header class="slip-head"><p class="slip-verb">Tap</p><h3>United Kingdom</h3><p class="slip-def">Contactless debit cards in shops and instant bank transfers between people</p></header>
+    <dl class="slip-rails">
+      <div><dt>Debit cards</dt><dd>54% of all payments in 2025<sup class="ref">[<a href="#src-82">82</a>]</sup></dd></div>
+      <div><dt>Faster Payments</dt><dd>Instant bank transfers · run by Pay.UK · 5.5 billion payments in 2025<sup class="ref">[<a href="#src-83">83</a>]</sup></dd></div>
+      <div><dt>Bacs</dt><dd>Direct debits and salaries · 6.9 billion payments in 2025<sup class="ref">[<a href="#src-83">83</a>]</sup></dd></div>
+    </dl>
+    <div class="slip-body">
+      <p>Britain taps. Of 49.7 billion payments in 2025, 19.2 billion, 39%, were contactless, and debit cards made up 54% of all payments. Cash fell to 3.9 billion payments, 8% of the total, and UK Finance expects it to reach about 4% by 2035.<sup class="ref">[<a href="#src-82">82</a>]</sup> The limit for a single contactless payment has risen in steps: £30 to £45 (about $38 to $57) in April 2020, then £100 (about $128) from 15 October 2021.<sup class="ref">[<a href="#src-84">84</a>]</sup> Since 19 March 2026 banks with strong fraud controls may set their own limits; none of the 17 firms that answered MoneySavingExpert, including the big high-street banks, raised theirs at launch.<sup class="ref">[<a href="#src-85">85</a>,<a href="#src-86">86</a>]</sup></p>
+      <p>Bank transfers by sort code and account number are instant for most people, through Faster Payments, which handled 5.5 billion payments worth £4.84 trillion (about $6.2 trillion) in 2025.<sup class="ref">[<a href="#src-83">83</a>]</sup> Because they are instant and final, the regulator made the six largest banking groups check the payee's name before money moves, a service called Confirmation of Payee, by March 2020; about 400 more firms had to follow by October 2024.<sup class="ref">[<a href="#src-87">87</a>]</sup> A 2017 order from the Competition and Markets Authority required the nine largest banks to open up customer data through secure protocols, the origin of open banking.<sup class="ref">[<a href="#src-88">88</a>]</sup><sup class="ref">[<a href="#src-89">89</a>]</sup></p>
+      <p>Card fees are capped. The EU's 0.2% and 0.3% interchange caps were kept in UK law after Brexit, but Visa and Mastercard raised the fees on online purchases between the UK and the European Economic Area to 1.15% and 1.5%, which the Payment Systems Regulator estimates costs UK businesses £150 million to £200 million (about $190 million to $260 million) a year.<sup class="ref">[<a href="#src-90">90</a>,<a href="#src-91">91</a>]</sup> In January 2026 the High Court upheld the regulator's power to cap them.<sup class="ref">[<a href="#src-92">92</a>]</sup></p>
+    </div>
+    <dl class="slip-qs">
+      <div><dt>Paying a friend</dt><dd>A bank transfer by sort code and account number, checked by Confirmation of Payee.<sup class="ref">[<a href="#src-87">87</a>]</sup></dd></div>
+      <div><dt>Small shops</dt><dd>Contactless cards and phones.<sup class="ref">[<a href="#src-82">82</a>]</sup></dd></div>
+      <div><dt>Getting on a train</dt><dd>Transport for London took contactless bank cards on buses from December 2012 and across its wider network from September 2014; about 70% of pay-as-you-go bus journeys were contactless in 2022.<sup class="ref">[<a href="#src-93">93</a>]</sup></dd></div>
+      <div><dt>Visitors</dt><dd>Cards issued in more than 180 countries have been used on TfL.<sup class="ref">[<a href="#src-93">93</a>]</sup></dd></div>
+      <div><dt>Cash</dt><dd>8% of payments in 2025.<sup class="ref">[<a href="#src-82">82</a>]</sup> Since 18 September 2024 the Financial Conduct Authority has required 14 designated banks and building societies to assess and fill gaps in local cash access.<sup class="ref">[<a href="#src-94">94</a>,<a href="#src-95">95</a>]</sup></dd></div>
+    </dl>
+  </article>
+
+  <!-- US -->
+  <article class="slip s-tap" id="us">
+    <header class="slip-head"><p class="slip-verb">Tap</p><h3>United States</h3><p class="slip-def">Cards, increasingly credit cards, with instant transfers arriving late</p></header>
+    <dl class="slip-rails">
+      <div><dt>Cards</dt><dd>More than three-quarters of non-cash payments by number<sup class="ref">[<a href="#src-96">96</a>]</sup></dd></div>
+      <div><dt>Zelle</dt><dd>Bank-to-bank transfers · Early Warning Services · 2017<sup class="ref">[<a href="#src-97">97</a>]</sup></dd></div>
+      <div><dt>RTP, FedNow</dt><dd>Instant interbank rails · The Clearing House, 2017; Federal Reserve, July 2023<sup class="ref">[<a href="#src-98">98</a>,<a href="#src-99">99</a>]</sup></dd></div>
+    </dl>
+    <div class="slip-body">
+      <p>Americans pay with cards, and more of them with credit cards every year. In the Federal Reserve's payment diary, cash fell from 33% of consumer payments in 2015 to 14% in 2025, while credit cards rose from 18% to 34% and debit cards from 29% to 31%.<sup class="ref">[<a href="#src-100">100</a>]</sup> In 2025, 38% of consumers said they preferred credit cards for in-person payments, up from 24% in 2016.<sup class="ref">[<a href="#src-101">101</a>]</sup> In 2024, for the first time in almost a decade, credit card payments grew faster than debit.<sup class="ref">[<a href="#src-96">96</a>]</sup></p>
+      <p>Regulation helps explain the split. Since 2011 the Durbin amendment's Regulation II has capped the debit interchange of banks with $10 billion or more in assets at 21 cents plus 0.05% of the payment, plus a cent for fraud prevention; credit cards have no cap. In October 2026 the Eighth Circuit Court of Appeals upheld a ruling that the Fed had set the cap too high. The ruling takes effect only when the court issues its mandate, and as of the latest reports the cap remained in force while further appeals were possible.<sup class="ref">[<a href="#src-9">9</a>,<a href="#src-102">102</a>]</sup></p>
+      <p>Instant payments came late. The Clearing House's RTP network opened in 2017 and the Fed's own FedNow in July 2023.<sup class="ref">[<a href="#src-98">98</a>,<a href="#src-99">99</a>]</sup> Between people, Zelle, run by Early Warning Services, moved more than $1.2 trillion in 4.2 billion transactions in 2025.<sup class="ref">[<a href="#src-103">103</a>]</sup> Several jurisdictions went the other way on cash, requiring shops to accept it: Philadelphia and New Jersey in 2019, New York City in 2020, and Massachusetts since 1978.<sup class="ref">[<a href="#src-104">104</a>,<a href="#src-105">105</a>,<a href="#src-106">106</a>,<a href="#src-20">20</a>]</sup></p>
+    </div>
+    <dl class="slip-qs">
+      <div><dt>Paying a friend</dt><dd>Zelle between bank accounts, or wallet apps such as Venmo.<sup class="ref">[<a href="#src-103">103</a>]</sup></dd></div>
+      <div><dt>Small shops</dt><dd>Cards; the merchant pays interchange, capped only for debit cards from large banks.<sup class="ref">[<a href="#src-9">9</a>]</sup></dd></div>
+      <div><dt>Getting on a train</dt><dd>New York's OMNY tap-to-pay system arrived in 2019; MetroCard sales ended on 31 December 2025, though the cards were still accepted in July 2026.<sup class="ref">[<a href="#src-107">107</a>,<a href="#src-108">108</a>]</sup></dd></div>
+      <div><dt>Visitors</dt><dd>Cards dominate; Americans made 11 payments a month by phone in 2024, up from 4 in 2018.<sup class="ref">[<a href="#src-109">109</a>]</sup></dd></div>
+      <div><dt>Cash</dt><dd>14% of consumer payments in 2025; 76% of people carried some.<sup class="ref">[<a href="#src-101">101</a>,<a href="#src-100">100</a>]</sup></dd></div>
+    </dl>
+  </article>
+
+  <!-- KOREA -->
+  <article class="slip s-tap" id="kr">
+    <header class="slip-head"><p class="slip-verb">Tap</p><h3>South Korea</h3><p class="slip-def">Credit cards, pushed by a quarter-century of tax policy</p></header>
+    <dl class="slip-rails">
+      <div><dt>Credit cards</dt><dd>46.2% of payments in 2024<sup class="ref">[<a href="#src-2">2</a>]</sup></dd></div>
+      <div><dt>Simple pay</dt><dd>Kakao Pay, Naver Pay, Samsung Pay and others; 30.7 million payments a day in 2024<sup class="ref">[<a href="#src-110">110</a>]</sup></dd></div>
+      <div><dt>T-money</dt><dd>Transit card · July 2004<sup class="ref">[<a href="#src-111">111</a>]</sup></dd></div>
+    </dl>
+    <div class="slip-body">
+      <p>South Korea is a credit-card country by design. In 1999 the government gave wage earners an income-tax deduction for credit-card spending, and in 2005 it added a cash-receipt system that brought cash sales into the tax net too. The KDI School's account of the policy describes it as a way to bring the underground economy into view; card spending rose from 0.24% of private consumption in 1998 to 40.34% in 2000 and passed 60% by 2002.<sup class="ref">[<a href="#src-3">3</a>]</sup></p>
+      <p>In the Bank of Korea's 2024 survey, credit cards made up 46.2% of payments, debit cards 16.4%, cash 15.9% and mobile cards 12.9%.<sup class="ref">[<a href="#src-2">2</a>]</sup> Cash had been 41.3% in 2013.<sup class="ref">[<a href="#src-112">112</a>]</sup> Simple-payment services averaged 30.72 million transactions a day in 2024, half of them through fintech companies such as Kakao Pay and Naver Pay and about a quarter through phone makers' wallets.<sup class="ref">[<a href="#src-110">110</a>]</sup></p>
+      <p>Card fees for small shops are set by the state. From 14 February 2026, merchants with annual sales up to ₩300 million (about $223,000) pay 0.4% on credit cards and 0.15% on debit cards, rising in bands to 1.45% and 1.15% for sales of ₩1 billion to ₩3 billion; about 95.7% of card-accepting merchants qualify.<sup class="ref">[<a href="#src-10">10</a>]</sup></p>
+    </div>
+    <dl class="slip-qs">
+      <div><dt>Paying a friend</dt><dd>Simple-remittance apps; they averaged 7.21 million transfers a day in 2024, with growth credited partly to Toss, Naver Pay and Kakao Pay.<sup class="ref">[<a href="#src-110">110</a>]</sup></dd></div>
+      <div><dt>Small shops</dt><dd>Cards, at the preferential rates above.<sup class="ref">[<a href="#src-10">10</a>]</sup></dd></div>
+      <div><dt>Getting on a train</dt><dd>T-money or a domestic card with a transit function; a government smart-city fact sheet says the share of fares paid by card rose from 68% to 99% after fares were integrated.<sup class="ref">[<a href="#src-111">111</a>,<a href="#src-113">113</a>]</sup></dd></div>
+      <div><dt>Visitors</dt><dd>Foreign cards do not work with the domestic transit system; Seoul plans card readers on buses in 2026, on subway lines 1 to 8 by 2027 and everywhere by 2030.<sup class="ref">[<a href="#src-114">114</a>]</sup> Most shopping sites ask for a Korean mobile number, and the Bank of Korea found only 3–4% of domestic online merchants accept overseas cards.<sup class="ref">[<a href="#src-115">115</a>]</sup></dd></div>
+      <div><dt>Cash</dt><dd>15.9% of payments in 2024.<sup class="ref">[<a href="#src-2">2</a>,<a href="#src-112">112</a>]</sup></dd></div>
+    </dl>
+  </article>
+
+  <!-- JAPAN -->
+  <article class="slip s-count" id="jp">
+    <header class="slip-head"><p class="slip-verb">Count</p><h3>Japan</h3><p class="slip-def">A country that uses everything: cash, credit cards, transit IC cards and QR codes</p></header>
+    <dl class="slip-rails">
+      <div><dt>Zengin</dt><dd>Interbank transfer system · since 1973 · open 24 hours since October 2018<sup class="ref">[<a href="#src-16">16</a>,<a href="#src-116">116</a>]</sup></dd></div>
+      <div><dt>IC cards</dt><dd>Suica (JR East, 2001) and nine other interoperable transit cards<sup class="ref">[<a href="#src-117">117</a>,<a href="#src-118">118</a>]</sup></dd></div>
+      <div><dt>PayPay</dt><dd>QR-code payments · 75 million registered users in August 2026<sup class="ref">[<a href="#src-119">119</a>]</sup></dd></div>
+    </dl>
+    <div class="slip-body">
+      <p>Japan's banknotes in circulation have been worth about 20% of GDP since the mid-1990s, against roughly 10% historically and 0.9% in Sweden.<sup class="ref">[<a href="#src-16">16</a>]</sup> The stock has started to shrink: notes in circulation fell for a third year in 2025, to about ¥120.6 trillion (about $748 billion).<sup class="ref">[<a href="#src-120">120</a>]</sup> The trade ministry set a target of 40% cashless spending by 2025 and 80% in the long run, and announced in March 2025 that the 2024 ratio was 42.8% (¥141.0 trillion, about $875 billion); credit cards made up 82.9% of the cashless total and QR-code payments 9.6%.<sup class="ref">[<a href="#src-121">121</a>]</sup> In March 2026 it reported 58.0% for 2025, on a new domestic measure that it says runs 8 to 9 points above the old one, so the two figures cannot be compared directly.<sup class="ref">[<a href="#src-122">122</a>]</sup></p>
+      <p>Japan had contactless payment early. Suica launched on 18 November 2001, added shopping in 2004 and went onto phones in 2006.<sup class="ref">[<a href="#src-117">117</a>]</sup> Ten major transit IC cards became mutually usable in 2013; by 2025 about 2.2 million shops accepted Suica and 120 million cards had been issued.<sup class="ref">[<a href="#src-118">118</a>]</sup> QR payments arrived later and quickly. PayPay handled 8.88 billion payments in 2025, more than 20% of Japan's 43.5 billion cashless transactions.<sup class="ref">[<a href="#src-119">119</a>]</sup></p>
+      <p>Small shops have been slow to follow because of cost. In a 2021 trade ministry survey of 1,189 merchants, about 70% accepted cashless payment, falling to 64.9% among shops with sales under ¥10 million (about $62,000); most paid card fees in the 3% range, and more than 80% said they would accept fees of 2% at most.<sup class="ref">[<a href="#src-123">123</a>]</sup></p>
+    </div>
+    <dl class="slip-qs">
+      <div><dt>Paying a friend</dt><dd>A bank transfer, or PayPay, which carried about 98% of QR-app person-to-person transfers in 2025.<sup class="ref">[<a href="#src-119">119</a>]</sup></dd></div>
+      <div><dt>Small shops</dt><dd>Cash, cards and QR codes; fees around 3% are the main reason some shops stay cash-only.<sup class="ref">[<a href="#src-123">123</a>]</sup></dd></div>
+      <div><dt>Getting on a train</dt><dd>Suica, PASMO and the other IC cards, on a card or phone.<sup class="ref">[<a href="#src-118">118</a>]</sup></dd></div>
+      <div><dt>Visitors</dt><dd>Welcome Suica has been sold to visitors since 2019.<sup class="ref">[<a href="#src-118">118</a>]</sup> In a 2025–26 tourism agency survey, trouble using cards was among the most-cited problems, at 10.7%, and restaurants accounted for 32% of those cases.<sup class="ref">[<a href="#src-124">124</a>]</sup></dd></div>
+      <div><dt>Cash</dt><dd>The official measure counts cashless spending, not cash, so there is no direct cash share; banknotes are about 20% of GDP.<sup class="ref">[<a href="#src-16">16</a>,<a href="#src-122">122</a>]</sup></dd></div>
+    </dl>
+  </article>
+
+  <!-- GERMANY -->
+  <article class="slip s-count" id="de">
+    <header class="slip-head"><p class="slip-verb">Count</p><h3>Germany</h3><p class="slip-def">Cash for almost half of payments, girocard for most of the rest</p></header>
+    <dl class="slip-rails">
+      <div><dt>girocard</dt><dd>Domestic debit scheme · 8.3 billion transactions in 2025 · about 100 million cards<sup class="ref">[<a href="#src-125">125</a>]</sup></dd></div>
+      <div><dt>Wero</dt><dd>European Payments Initiative wallet · launched in Germany on 2 July 2024; EPI reports 57 million users across its markets<sup class="ref">[<a href="#src-126">126</a>,<a href="#src-127">127</a>]</sup></dd></div>
+      <div><dt>PayPal</dt><dd>35 million active accounts in Germany<sup class="ref">[<a href="#src-128">128</a>]</sup></dd></div>
+    </dl>
+    <div class="slip-body">
+      <p>In the Bundesbank's 2025 study, cash was 45% of payments by number, six points lower than in 2023, and 23% by value.<sup class="ref">[<a href="#src-4">4</a>]</sup> In 2021 it had been 58%.<sup class="ref">[<a href="#src-129">129</a>]</sup> Card use has grown through girocard, the banks' domestic debit scheme: about 8.3 billion transactions in 2025, worth about €308 billion (about $330 billion), with an average payment of €37.25 (about $40); by December 2025, 88.5% of girocard payments were contactless.<sup class="ref">[<a href="#src-125">125</a>]</sup></p>
+      <p>For shops the arithmetic is closer than it looks. A Bundesbank study of retailers' costs found that cash was the cheapest method per payment, at about 43 euro cents (about 46 US cents) a transaction, while girocard was the cheapest relative to sales, at just under 1% of turnover; Visa and Mastercard cost more.<sup class="ref">[<a href="#src-130">130</a>]</sup> Cash is still almost universally accepted: in 2025 test purchases, 99.4% of outlets took it, though public authorities refused it in 8 of 30 cases.<sup class="ref">[<a href="#src-131">131</a>]</sup></p>
+      <p>The complaint now runs the other way. In a 2025 Bundesbank panel, 51% said that in recent months they had wanted to pay by card or phone and could only pay cash, about 73% backed a legal duty for shops to offer a cashless option, and the government's coalition agreement plans one.<sup class="ref">[<a href="#src-132">132</a>]</sup></p>
+    </div>
+    <dl class="slip-qs">
+      <div><dt>Paying a friend</dt><dd>Bank transfer, PayPal or Wero, which sends money by phone number or email within 10 seconds.<sup class="ref">[<a href="#src-126">126</a>,<a href="#src-128">128</a>]</sup></dd></div>
+      <div><dt>Small shops</dt><dd>Cash and girocard; card or phone payment was possible for 80% of in-person payments in 2023.<sup class="ref">[<a href="#src-129">129</a>]</sup></dd></div>
+      <div><dt>Getting on a train</dt><dd>The Deutschlandticket, a monthly pass sold as a chipcard or phone ticket, launched in May 2023 at €49 (about $52), cost €63 (about $67) in 2026 and rises to €66.80 (about $72) from January 2027.<sup class="ref">[<a href="#src-133">133</a>]</sup></dd></div>
+      <div><dt>Visitors</dt><dd>Carry some cash; half of Germans themselves have recently met tills that took only cash.<sup class="ref">[<a href="#src-132">132</a>]</sup></dd></div>
+      <div><dt>Cash</dt><dd>45% of payments by number in 2025.<sup class="ref">[<a href="#src-4">4</a>]</sup></dd></div>
+    </dl>
+  </article>
+
+  <!-- NIGERIA -->
+  <article class="slip s-send" id="ng">
+    <header class="slip-head"><p class="slip-verb">Send</p><h3>Nigeria</h3><p class="slip-def">Instant transfers to an account number, and a street-corner network of POS agents</p></header>
+    <dl class="slip-rails">
+      <div><dt>NIP</dt><dd>NIBSS Instant Payment · Nigeria Inter-Bank Settlement System · since 2011<sup class="ref">[<a href="#src-134">134</a>]</sup></dd></div>
+      <div><dt>POS</dt><dd>Card terminals, many run by agents who also pay out cash · 2.92 billion transactions in the first quarter of 2026<sup class="ref">[<a href="#src-135">135</a>]</sup></dd></div>
+      <div><dt>Verve, NQR, eNaira</dt><dd>Domestic card scheme; national QR (March 2021); central-bank digital currency (October 2021)<sup class="ref">[<a href="#src-136">136</a>,<a href="#src-137">137</a>,<a href="#src-138">138</a>]</sup></dd></div>
+    </dl>
+    <div class="slip-body">
+      <p>Nigeria's everyday payment is a bank transfer: the customer asks for an account number and sends money on NIP, which has moved funds between banks in real time since 2011.<sup class="ref">[<a href="#src-134">134</a>]</sup> The value moved on it rose 78% in 2024.<sup class="ref">[<a href="#src-139">139</a>]</sup> A 2026 report for AfricaNenda and the World Bank rated NIP Africa's only "mature" instant payment system.<sup class="ref">[<a href="#src-140">140</a>]</sup> Published counts of its transactions disagree (one outlet reports 11.2 billion for 2024, another 5.6 billion), so this guide does not give one.<sup class="ref">[<a href="#src-140">140</a>,<a href="#src-134">134</a>]</sup></p>
+      <p>The 2023 banknote redesign showed what happens when cash disappears faster than people are ready for. New notes were scarce, there were chaotic scenes at banks, ATMs were burned and digital networks were overwhelmed. On 3 March 2023 the Supreme Court, in a case brought by 16 states, ruled that old ₦200, ₦500 and ₦1,000 notes would remain legal tender until the end of 2023; in November it extended that until further notice.<sup class="ref">[<a href="#src-141">141</a>,<a href="#src-142">142</a>]</sup> The eNaira, launched in October 2021 as Africa's first central-bank digital currency, has no reliable current usage figure that this guide could find.<sup class="ref">[<a href="#src-138">138</a>]</sup></p>
+      <p>Between the bank network and cash sits the POS agent, a small trader with a card terminal who also pays out cash. The central bank's October 2025 framework set daily caps per agent and per customer and required agent devices to be geo-fenced to registered locations.<sup class="ref">[<a href="#src-143">143</a>]</sup> From January 2026, weekly cash withdrawals above set limits carry a 3% fee for individuals and 5% for companies.<sup class="ref">[<a href="#src-144">144</a>]</sup></p>
+    </div>
+    <dl class="slip-qs">
+      <div><dt>Paying a friend</dt><dd>An NIP transfer to an account number.<sup class="ref">[<a href="#src-134">134</a>]</sup></dd></div>
+      <div><dt>Small shops</dt><dd>A transfer to the shop's account, or a POS terminal.<sup class="ref">[<a href="#src-135">135</a>]</sup></dd></div>
+      <div><dt>Getting on a train</dt><dd>In Lagos, the Cowry card, run by Touch and Pay Technologies, works on buses, ferries and the Blue Line; bank contactless cards were not accepted as of January 2023.<sup class="ref">[<a href="#src-145">145</a>]</sup></dd></div>
+      <div><dt>Visitors</dt><dd>A central-bank circular of December 2025 orders banks and acquirers to process foreign cards at ATMs, terminals and online, showing the official exchange rate and all charges first.<sup class="ref">[<a href="#src-146">146</a>]</sup></dd></div>
+      <div><dt>Cash</dt><dd>Limited by withdrawal caps and fees; no survey share was found.<sup class="ref">[<a href="#src-144">144</a>]</sup> 63.3% of adults had an account in 2024, up from 45.3% in 2021.<sup class="ref">[<a href="#src-44">44</a>]</sup></dd></div>
+    </dl>
+  </article>
+</section>
+
+<section class="why" aria-labelledby="why-h">
+  <div class="wrap prose">
+    <h2 id="why-h">What decides the mix</h2>
+    <h3>Who built the rail</h3>
+    <p>Brazil, India and Thailand each have one national instant rail that the authorities required, subsidised or designated: Pix, designed and run by Brazil's central bank; UPI, run by the National Payments Corporation of India and made fee-free for merchants by law; and PromptPay, which the Bank of Thailand designates as systemically important.<sup class="ref">[<a href="#src-38">38</a>]</sup> The BIS found that public-sector ownership is associated with faster adoption of fast-payment systems, along with letting non-banks join.<sup class="ref">[<a href="#src-11">11</a>,<a href="#src-55">55</a>]</sup> Where banks built the rail themselves, as with Swish in Sweden and Zelle in the United States, it became the standard way to pay people, while cards kept the till.<sup class="ref">[<a href="#src-1">1</a>,<a href="#src-103">103</a>]</sup></p>
+    <h3>Who pays the fee</h3>
+    <p>Merchant fees decide what shops promote. India set the fee on UPI at zero by law.<sup class="ref">[<a href="#src-38">38</a>]</sup> Brazil made Pix free between individuals.<sup class="ref">[<a href="#src-24">24</a>]</sup> The EU and UK cap card interchange, the US caps it only for debit cards from large banks, and South Korea sets fees by merchant size.<sup class="ref">[<a href="#src-8">8</a>,<a href="#src-90">90</a>,<a href="#src-9">9</a>,<a href="#src-10">10</a>]</sup> In Japan, card fees around 3% are the reason small shops give most for staying with cash.<sup class="ref">[<a href="#src-123">123</a>]</sup> In Germany, cash is still the cheapest method per payment for retailers.<sup class="ref">[<a href="#src-130">130</a>]</sup></p>
+    <h3>What the state rewards or forbids</h3>
+    <p>South Korea's 1999 tax deduction for card spending was followed by a rise in card spending from under 1% of private consumption to more than 60% in four years, a rise the KDI School credits to the policy.<sup class="ref">[<a href="#src-3">3</a>]</sup> India's 2016 note withdrawal and Nigeria's 2023 redesign both pushed people abruptly towards digital payment, at a cost borne by those who relied on cash.<sup class="ref">[<a href="#src-39">39</a>,<a href="#src-141">141</a>]</sup> Going the other way, China forbids refusing cash, Sweden obliges big banks to supply it, the Netherlands has adopted a duty to accept it, and the UK requires banks to fill gaps in local cash access.<sup class="ref">[<a href="#src-17">17</a>,<a href="#src-73">73</a>,<a href="#src-19">19</a>,<a href="#src-94">94</a>]</sup> The EU's 2023 legal-tender proposal would require member states to ensure cash is widely accepted.<sup class="ref">[<a href="#src-147">147</a>]</sup></p>
+    <h3>Whether the train takes your card</h3>
+    <p>Transit is where many people first change habits, and where visitors find out how open a system is. London's contactless buses in 2012, New York's OMNY, the Dutch OVpay and Bangkok's MRT all accept a bank card from anywhere.<sup class="ref">[<a href="#src-93">93</a>,<a href="#src-107">107</a>,<a href="#src-81">81</a>,<a href="#src-56">56</a>]</sup> Seoul and Japan built excellent closed transit cards early, and Seoul now plans to spend at least ₩50 billion (about $37 million) on letting foreign cards through the gates by 2030.<sup class="ref">[<a href="#src-114">114</a>,<a href="#src-118">118</a>]</sup></p>
+  </div>
+</section>
+
+<section class="gaps" aria-labelledby="gaps-h">
+  <div class="wrap prose">
+    <h2 id="gaps-h">What we could not pin down</h2>
+    <ul>
+      <li>A comparable cash share of payments for India, China, Japan or Nigeria. Their central banks publish currency and cashless statistics, but we found no survey of how people pay that matches the European or American diaries.</li>
+      <li>The number of NIP transfers in 2024: two Nigerian outlets give 11.2 billion and 5.6 billion. Neither figure is used.</li>
+      <li>Merchant fees on Pix and on Thai QR payments. Banks set them; no central schedule was found.</li>
+      <li>Current Swish user numbers. The latest figure found is from 2022.</li>
+      <li>Whether foreigners without a Brazilian tax number can use Pix through any route other than the UnionPay pilot.</li>
+      <li>Current use of Nigeria's eNaira.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sources" id="sources" aria-labelledby="src-h">
+  <div class="wrap">
+    <h2 id="src-h">Sources</h2>
+    <p class="src-note">All pages consulted 18 December 2026. Exchange rates: ECB euro reference rates of 17 December 2026 (USD 1.0711, BRL 6.1274, INR 98.8640, THB 36.455, CNY 7.1818, JPY 172.65, KRW 1440.18, SEK 11.3355, GBP 0.83848 per euro).</p>
+    <ol class="src-list">
+      <li id="src-1"><a href="https://www.riksbank.se/en-gb/payments--cash/payments-in-sweden/payments-report-2026/developments-in-the-payments-market/payment-habits-in-sweden/">Payments Report 2026: Payment habits in Sweden</a>. <span class="pub">Sveriges Riksbank</span></li>
+      <li id="src-2"><a href="https://www.koreaherald.com/article/10488175">Over 40 percent of payments made via credit card</a>. <span class="pub">The Korea Herald</span></li>
+      <li id="src-3"><a href="https://kdevelopedia.org/k-db-originals/taxation-policy-for-legalizing-the-underground-economy">Taxation policy for legalizing the underground economy</a>. <span class="pub">K-Developedia (KDI School)</span></li>
+      <li id="src-4"><a href="https://www.bundesbank.de/en/press/press-releases/payment-behaviour-in-germany-in-2025-964738">Payment behaviour in Germany in 2025</a>. <span class="pub">Deutsche Bundesbank</span></li>
+      <li id="src-5"><a href="https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml">Euro foreign exchange reference rates, 17 December 2026</a>. <span class="pub">European Central Bank</span></li>
+      <li id="src-6"><a href="https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf">Euro foreign exchange reference rates (daily table)</a>. <span class="pub">European Central Bank</span></li>
+      <li id="src-7"><a href="https://www.rba.gov.au/payments-and-infrastructure/review-of-retail-payments-regulation/backgrounders/backgrounder-on-interchange-and-scheme-fees.html">Backgrounder on interchange and scheme fees</a>. <span class="pub">Reserve Bank of Australia</span></li>
+      <li id="src-8"><a href="https://eur-lex.europa.eu/EN/legal-content/summary/fees-for-card-based-payments.html">Fees for card-based payments (summary of Regulation (EU) 2015/751)</a>. <span class="pub">EUR-Lex</span></li>
+      <li id="src-9"><a href="https://www.venable.com/insights/publications/2026/11/eighth-circuit-vacates-federal-reserves-debit-card">Eighth Circuit vacates Federal Reserve&#x27;s debit card interchange fee cap</a>. <span class="pub">Venable LLP</span></li>
+      <li id="src-10"><a href="https://view.asiae.co.kr/en/article/2026021210441366173">Preferential card fee rates for small merchants from 14 February 2026</a>. <span class="pub">Asia Economy</span></li>
+      <li id="src-11"><a href="https://www.bis.org/publ/qtrpdf/r_qt2403c.htm">Fast payments: design and adoption (BIS Quarterly Review, March 2024)</a>. <span class="pub">Bank for International Settlements</span></li>
+      <li id="src-12"><a href="https://www.bis.org/publ/bppdf/bispap152.htm">Faster digital payments: global and regional perspectives (BIS Papers No. 152)</a>. <span class="pub">Bank for International Settlements</span></li>
+      <li id="src-13"><a href="https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html">Instant Payments Regulation</a>. <span class="pub">European Central Bank</span></li>
+      <li id="src-14"><a href="https://www.yicaiglobal.com/news/china-unveils-national-online-payment-clearing-platform">China unveils national online payment clearing platform</a>. <span class="pub">Yicai Global</span></li>
+      <li id="src-15"><a href="https://www.bot.or.th/content/dam/bot/documents/en/news-and-media/news-pdf/2017/n4160e.pdf">Press release No. 41/2017: standardised Thai QR code</a>. <span class="pub">Bank of Thailand</span></li>
+      <li id="src-16"><a href="https://www.boj.or.jp/en/about/press/koen_2025/ko250607a.htm">Speech by Deputy Governor Uchida, 7 June 2025</a>. <span class="pub">Bank of Japan</span></li>
+      <li id="src-17"><a href="https://camlmac.pbc.gov.cn/en/3688241/3688663/3688669/2025092319420195711/index.html">Announcement on cracking down on refusing to accept RMB cash (No. 10 [2018])</a>. <span class="pub">People&#x27;s Bank of China</span></li>
+      <li id="src-18"><a href="https://www.riksbank.se/en-gb/payments--cash/payments-in-sweden/payments-report-2026/how-safe-efficient-and-accessible-are-payments/continued-challenges-for-cash-/">Payments Report 2026: Continued challenges for cash</a>. <span class="pub">Sveriges Riksbank</span></li>
+      <li id="src-19"><a href="https://www.dnb.nl/algemeen-nieuws/nieuws-2026/acceptatie-contant-geld-blijft-op-peil">Acceptatie contant geld blijft op peil</a>. <span class="pub">De Nederlandsche Bank</span></li>
+      <li id="src-20"><a href="https://www.npr.org/2020/02/06/803003343/some-businesses-are-going-cashless-but-cities-are-pushing-back">Some businesses are going cashless, but cities are pushing back</a>. <span class="pub">NPR</span></li>
+      <li id="src-21"><a href="https://www.bcb.gov.br/content/estabilidadefinanceira/pix/relatorio_de_gestao_pix/relatorio_gestao_pix_2026.pdf">Relatório de Gestão do Pix 2026</a>. <span class="pub">Banco Central do Brasil</span></li>
+      <li id="src-22"><a href="https://tecnoblog.net/noticias/pagamentos-instantaneos-pix-banco-central-obrigatorio-instituicoes-500-mil-contas/">PIX vai ser obrigatório para bancos com mais de 500 mil contas</a>. <span class="pub">Tecnoblog</span></li>
+      <li id="src-23"><a href="https://www.gazetasp.com.br/mobilidade/metro-de-sao-paulo-libera-pagamento-por-aproximacao-com-celular-e-cartao-em-todas-as-catracas/">Metrô de São Paulo libera pagamento por aproximação com celular e cartão em todas as catracas</a>. <span class="pub">Gazeta SP</span></li>
+      <li id="src-24"><a href="https://istoedinheiro.com.br/pix-pago-entenda-as-regras-do-banco-central">Pix pago? Entenda as regras do Banco Central</a>. <span class="pub">IstoÉ Dinheiro</span></li>
+      <li id="src-25"><a href="https://www.bis.org/publ/bisbull52.htm">Lessons from Brazil&#x27;s Pix (BIS Bulletin No. 52)</a>. <span class="pub">Bank for International Settlements</span></li>
+      <li id="src-26"><a href="https://www.band.com.br/economia/noticias/volume-de-transacoes-via-pix-aumentou-257-em-2025-ante-2024-mostra-bc-202608101109">Volume de transações via Pix aumentou 25,7% em 2025 ante 2024, mostra BC</a>. <span class="pub">Band</span></li>
+      <li id="src-27"><a href="https://www.band.com.br/economia/noticias/pix-lidera-pagamentos-no-brasil-com-547-das-transacoes-diz-banco-central-202604081055">Pix lidera pagamentos no Brasil com 54,7% das transações, diz Banco Central</a>. <span class="pub">Band</span></li>
+      <li id="src-28"><a href="https://agenciagov.ebc.com.br/noticias/202611/pix-celebra-6-anos-como-motor-de-inclusao-e-eficiencia-financeira-em-todo-o-brasil">Pix celebra 6 anos como motor de inclusão e eficiência financeira em todo o Brasil</a>. <span class="pub">Agência Gov</span></li>
+      <li id="src-29"><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2021-10/operacoes-do-pix-noite-terao-limite-de-r-1-mil-partir-de-hoje">Operações do Pix à noite terão limite de R$ 1 mil a partir de hoje</a>. <span class="pub">Agência Brasil</span></li>
+      <li id="src-30"><a href="https://ustr.gov/about/policy-offices/press-office/press-releases/2025/july/ustr-announces-initiation-section-301-investigation-brazils-unfair-trading-practices">USTR announces initiation of Section 301 investigation of Brazil&#x27;s unfair trading practices</a>. <span class="pub">Office of the United States Trade Representative</span></li>
+      <li id="src-31"><a href="https://public-inspection.federalregister.gov/2025-13498.pdf">Initiation of Section 301 investigation: Brazil (public inspection document 2025-13498)</a>. <span class="pub">Federal Register</span></li>
+      <li id="src-32"><a href="https://ustr.gov/about/policy-offices/press-office/press-releases/2026/june/ustr-section-301-determination-brazils-unreasonable-acts-policies-and-practices">USTR Section 301 determination on Brazil&#x27;s unreasonable acts, policies and practices</a>. <span class="pub">Office of the United States Trade Representative</span></li>
+      <li id="src-33"><a href="https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-section-301-action-brazils-unreasonable-acts-policies-and-practices">USTR Section 301 action on Brazil&#x27;s unreasonable acts, policies and practices</a>. <span class="pub">Office of the United States Trade Representative</span></li>
+      <li id="src-34"><a href="https://www.piie.com/blogs/realtime-economics/2026/latest-us-squeeze-brazil-jeopardizes-its-financial-autonomy">Latest US squeeze on Brazil jeopardizes its financial autonomy</a>. <span class="pub">Peterson Institute for International Economics</span></li>
+      <li id="src-35"><a href="https://diariodotransporte.com.br/2026/10/21/metro-de-sao-paulo-tera-pagamento-por-pix-em-todas-as-maquinas-de-bilhetes-da-linha-1-azul-a-partir-desta-quinta-feira-22/">Metrô de São Paulo terá pagamento por Pix em todas as máquinas de bilhetes da Linha 1-Azul</a>. <span class="pub">Diário do Transporte</span></li>
+      <li id="src-36"><a href="https://www.nsctotal.com.br/economia/pix-aceita-pagamentos-turistas-chineses-unionpay">Pix aceita pagamentos de turistas chineses via UnionPay</a>. <span class="pub">NSC Total</span></li>
+      <li id="src-37"><a href="https://www.business-standard.com/article/pti-stories/npci-launches-next-gen-online-payments-solution-116041100939_1.html">NPCI launches next-gen online payments solution</a>. <span class="pub">Business Standard (PTI)</span></li>
+      <li id="src-38"><a href="https://business-standard.com/amp/article/news-ani/no-mdr-charge-on-payment-via-rupay-debit-card-upi-upi-qr-code-from-jan-1-119123100145_1.html">No MDR charge on payment via RuPay debit card, UPI, UPI QR code from Jan 1</a>. <span class="pub">Business Standard (ANI)</span></li>
+      <li id="src-39"><a href="https://www.aljazeera.com/amp/economy/2018/8/30/indias-banknote-recall-failed-to-uncover-black-money">India&#x27;s banknote recall failed to uncover &#x27;black money&#x27;</a>. <span class="pub">Al Jazeera</span></li>
+      <li id="src-40"><a href="https://ddindia.co.in/2026/12/upi-transactions-ease-from-festive-high-to-rs-31-13-lakh-crore-in-november/">UPI transactions ease from festive high to Rs 31.13 lakh crore in November</a>. <span class="pub">DD India (PTI)</span></li>
+      <li id="src-41"><a href="https://inc42.com/buzz/upi-transactions-fall-2-9-mom-to-24-72-bn-in-november/">UPI transactions fall 2.9% MoM to 24.72 bn in November</a>. <span class="pub">Inc42</span></li>
+      <li id="src-42"><a href="https://newsonair.gov.in/upi-continues-to-dominate-indias-digital-payment-ecosystem-rbi/">UPI continues to dominate India&#x27;s digital payment ecosystem: RBI</a>. <span class="pub">All India Radio News</span></li>
+      <li id="src-43"><a href="https://rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1468">Annual Report 2025-26, Chapter VIII: Currency Management</a>. <span class="pub">Reserve Bank of India</span></li>
+      <li id="src-44"><a href="https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf">The Little Data Book on Financial Inclusion 2025 (Global Findex)</a>. <span class="pub">World Bank</span></li>
+      <li id="src-45"><a href="https://npci.org.in/what-we-do/UPI/faqs">UPI FAQs</a>. <span class="pub">National Payments Corporation of India</span></li>
+      <li id="src-46"><a href="https://telanganatoday.com/delhi-metro-extends-upi-payment-facility-across-entire-network">Delhi Metro extends UPI payment facility across entire network</a>. <span class="pub">Telangana Today</span></li>
+      <li id="src-47"><a href="https://www.dailypioneer.com/news/queues-to-qr-codes-indias-daily-commute-is-becoming-a-digital-experience">Queues to QR codes: India&#x27;s daily commute is becoming a digital experience</a>. <span class="pub">The Pioneer</span></li>
+      <li id="src-48"><a href="https://www.thestatesman.com/cities/delhi-metro-partners-with-airtel-payments-bank-to-launch-co-branded-rupay-on-the-go-ncmc-cards-1503592259.html">Delhi Metro partners with Airtel Payments Bank to launch co-branded RuPay On-The-Go NCMC cards</a>. <span class="pub">The Statesman</span></li>
+      <li id="src-49"><a href="https://www.aap.com.au/aapreleases/cision20240723ae67416">NPCI extends UPI One World to all inbound international travellers (NPCI release)</a>. <span class="pub">AAP Releases / Cision</span></li>
+      <li id="src-50"><a href="https://www.nationthailand.com/business/30304945">PromptPay launch (article of 25 January 2017)</a>. <span class="pub">The Nation (Thailand)</span></li>
+      <li id="src-51"><a href="https://nationthailand.com/business/tech/40067858">PromptPay transactions in May 2026 (NITMX data)</a>. <span class="pub">The Nation (Thailand)</span></li>
+      <li id="src-52"><a href="https://www.finextra.com/pressarticle/63290/thai-payment-network-goes-live">Thai Payment Network goes live</a>. <span class="pub">Finextra</span></li>
+      <li id="src-53"><a href="https://www.bot.or.th/en/financial-innovation/digital-finance/digital-payment/promptpay.html">PromptPay</a>. <span class="pub">Bank of Thailand</span></li>
+      <li id="src-54"><a href="https://www.khaosodenglish.com/politics/2024/09/25/thai-government-begins-10000-baht-handout-bypasses-digital-wallet/">Thai government begins 10,000 baht handout, bypasses digital wallet</a>. <span class="pub">Khaosod English</span></li>
+      <li id="src-55"><a href="https://www.bot.or.th/content/dam/bot/documents/en/our-roles/payment-systems/directional-paper/Payment%20Directional%20Paper%20_%20ENG_26May2026.pdf">Payment Directional Paper (May 2026)</a>. <span class="pub">Bank of Thailand</span></li>
+      <li id="src-56"><a href="https://www.nationthailand.com/news/policy/40064833">MRT Blue and Purple lines: EMV contactless and old cards (8 April 2026)</a>. <span class="pub">The Nation (Thailand)</span></li>
+      <li id="src-57"><a href="https://www.bot.or.th/en/financial-innovation/digital-finance/digital-payment/cross-border-payment.html">Cross-border QR payment linkages</a>. <span class="pub">Bank of Thailand</span></li>
+      <li id="src-58"><a href="https://www.bot.or.th/en/news-and-media/news/news-20251030.html">Press release No. 39/2025: Thailand–China QR payment linkage</a>. <span class="pub">Bank of Thailand</span></li>
+      <li id="src-59"><a href="https://english.ckgsb.edu.cn/knowledge/article/wholl-win-visa-and-mastercard-versus-unionpay/">Who&#x27;ll win: Visa and MasterCard versus UnionPay</a>. <span class="pub">CKGSB Knowledge</span></li>
+      <li id="src-60"><a href="https://www.pbc.gov.cn/en/3688110/3688259/3689026/3706133/2025/2025120416492544012/2025120416492584878.pdf">Payment System Report (Q1 2025)</a>. <span class="pub">People&#x27;s Bank of China</span></li>
+      <li id="src-61"><a href="https://camlmac.pbc.gov.cn/en/3688241/3688663/3688678/2025080817521919456/index.html">Measures to further reduce payment fees</a>. <span class="pub">People&#x27;s Bank of China</span></li>
+      <li id="src-62"><a href="https://www.caixinglobal.com/2022-02-23/china-loosens-new-mobile-payment-rules-to-put-small-businesses-at-ease-101845958.html">China loosens new mobile payment rules to put small businesses at ease</a>. <span class="pub">Caixin Global</span></li>
+      <li id="src-63"><a href="https://govt.chinadaily.com.cn/s/202012/16/WS5fd9b122498eaba5051bdb8a/pboc-to-punish-those-who-refuse-cash-in-transactions.html">PBOC to punish those who refuse cash in transactions</a>. <span class="pub">China Daily</span></li>
+      <li id="src-64"><a href="https://english.beijing.gov.cn/livinginbeijing/transportation/beijingsubway/202409/t20240914_3891497.html">Beijing subway accepts Visa and Mastercard contactless at all gates</a>. <span class="pub">Beijing Municipal Government</span></li>
+      <li id="src-65"><a href="https://english.www.gov.cn/policies/latestreleases/202403/08/content_WS65eaad91c6d0868f4e8e4d52.html">China issues guideline to optimize payment services</a>. <span class="pub">The State Council of the People&#x27;s Republic of China</span></li>
+      <li id="src-66"><a href="https://camlmac.pbc.gov.cn/en/3688241/3688663/3688666/2025080817504215799/index.html">SCIO policy briefing on optimising payment services</a>. <span class="pub">People&#x27;s Bank of China</span></li>
+      <li id="src-67"><a href="https://en.people.cn/n3/2024/1218/c90000-20255193.html">Foreign visitors&#x27; mobile payments in China (18 December 2024)</a>. <span class="pub">People&#x27;s Daily Online (Xinhua)</span></li>
+      <li id="src-68"><a href="https://en.people.cn/n3/2025/1021/c90000-20380021.html">Digital payment more popular among visitors</a>. <span class="pub">People&#x27;s Daily Online (China Daily)</span></li>
+      <li id="src-69"><a href="https://www.nordea.com/en/news/the-benefits-of-swish-for-businesses-in-sweden">The benefits of Swish for businesses in Sweden</a>. <span class="pub">Nordea</span></li>
+      <li id="src-70"><a href="https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/notices/2024/swish-payments-moved-from-bankgirots-payment-system-to-the-riksbanks/">Swish payments moved from Bankgirot&#x27;s payment system to the Riksbank&#x27;s</a>. <span class="pub">Sveriges Riksbank</span></li>
+      <li id="src-71"><a href="https://www.riksbank.se/en-gb/payments--cash/payments-in-sweden/payments-report-2025/trends-on-the-payments-market/the-swedish-payments-market-is-almost-entirely-digital/">Payments Report 2025: The Swedish payments market is almost entirely digital</a>. <span class="pub">Sveriges Riksbank</span></li>
+      <li id="src-72"><a href="https://www.m3.se/article/1859775/swish-passerar-8-miljoner-anvandare.html">Swish passerar 8 miljoner användare</a>. <span class="pub">M3</span></li>
+      <li id="src-73"><a href="https://www.riksbank.se/en-gb/payments--cash/notes--coins/obligation-for-major-banks-to-provide-certain-cash-services/">Obligation for major banks to provide certain cash services</a>. <span class="pub">Sveriges Riksbank</span></li>
+      <li id="src-74"><a href="https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2025/introduce-obligation-to-accept-cash-and-strengthen-banks-responsibility-for-cash/">Introduce obligation to accept cash and strengthen banks&#x27; responsibility for cash</a>. <span class="pub">Sveriges Riksbank</span></li>
+      <li id="src-75"><a href="https://www.m3.se/article/1858271/sl-infor-kontaktlosa-kortbetalningar.html">SL inför kontaktlösa kortbetalningar</a>. <span class="pub">M3</span></li>
+      <li id="src-76"><a href="https://www.betaalvereniging.nl/en/?p=2469">New debit cards</a>. <span class="pub">Betaalvereniging Nederland (Dutch Payments Association)</span></li>
+      <li id="src-77"><a href="https://ideal.nl/en/ideal-vanaf-2026-stapsgewijs-over-naar-wero">iDEAL to phase into Wero starting in 2026</a>. <span class="pub">iDEAL</span></li>
+      <li id="src-78"><a href="https://www.hartvannederland.nl/advies-en-tips/kopen-besparen/artikelen/nog-nooit-zoveel-tikkies-verstuurd-als-in-2025">Nog nooit zoveel Tikkies verstuurd als in 2025</a>. <span class="pub">Hart van Nederland</span></li>
+      <li id="src-79"><a href="https://www.dnb.nl/algemeen-nieuws/achtergrond-2026/75-plussers-betalen-steeds-vaker-met-pinpas/">75-plussers betalen steeds vaker met pinpas</a>. <span class="pub">De Nederlandsche Bank</span></li>
+      <li id="src-80"><a href="https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.space2024~19d46f0f17.en.html">Study on the payment attitudes of consumers in the euro area (SPACE) – 2024</a>. <span class="pub">European Central Bank</span></li>
+      <li id="src-81"><a href="https://www.betaalvereniging.nl/en/knowledge-base/card-payments/ovpay-in-public-transport/">OVpay in public transport</a>. <span class="pub">Betaalvereniging Nederland (Dutch Payments Association)</span></li>
+      <li id="src-82"><a href="https://www.ukfinance.org.uk/system/files/2026-08/PaymentMarketsReport_2026Summary.pdf">UK Payment Markets Report 2026: summary</a>. <span class="pub">UK Finance</span></li>
+      <li id="src-83"><a href="https://www.wearepay.uk/wp-content/uploads/2026/02/Annual-Statistics-2025-v1.3.pdf">Annual statistics 2025</a>. <span class="pub">Pay.UK</span></li>
+      <li id="src-84"><a href="https://www.ukfinance.org.uk/press/press-releases/contactless-limit-increase-100-15-october">Contactless limit increase to £100 on 15 October</a>. <span class="pub">UK Finance</span></li>
+      <li id="src-85"><a href="https://www.fca.org.uk/news/press-releases/greater-flexibility-be-given-setting-future-contactless-limits">Greater flexibility to be given in setting future contactless limits</a>. <span class="pub">Financial Conduct Authority</span></li>
+      <li id="src-86"><a href="https://blog.moneysavingexpert.com/news/2026/03/contactless-card-payment-limit">Contactless card payment limit: what banks did</a>. <span class="pub">MoneySavingExpert</span></li>
+      <li id="src-87"><a href="https://www.psr.org.uk/our-work/app-scams/confirmation-of-payee/">Confirmation of Payee</a>. <span class="pub">Payment Systems Regulator</span></li>
+      <li id="src-88"><a href="https://www.openbanking.org.uk/news/open-banking-begins-managed-roll/">Open Banking begins managed roll-out</a>. <span class="pub">Open Banking Limited</span></li>
+      <li id="src-89"><a href="https://www.gov.uk/government/news/millions-of-customers-benefit-as-open-banking-reaches-milestone">Millions of customers benefit as open banking reaches milestone</a>. <span class="pub">Competition and Markets Authority (GOV.UK)</span></li>
+      <li id="src-90"><a href="https://www.psr.org.uk/our-work/card-payments/the-ifr/">The Interchange Fee Regulation</a>. <span class="pub">Payment Systems Regulator</span></li>
+      <li id="src-91"><a href="https://www.psr.org.uk/our-work/market-reviews/market-review-into-cross-border-interchange-fees/">Market review into cross-border interchange fees</a>. <span class="pub">Payment Systems Regulator</span></li>
+      <li id="src-92"><a href="https://www.psr.org.uk/news-and-updates/latest-news/news/high-court-backs-psr-s-powers-to-cap-cross-border-card-fees/">High Court backs PSR&#x27;s powers to cap cross-border card fees</a>. <span class="pub">Payment Systems Regulator</span></li>
+      <li id="src-93"><a href="https://tfl.gov.uk/info-for/media/press-releases/2022/december/tfl-celebrates-a-decade-of-contactless-payment-on-london-s-buses">TfL celebrates a decade of contactless payment on London&#x27;s buses</a>. <span class="pub">Transport for London</span></li>
+      <li id="src-94"><a href="https://www.fca.org.uk/firms/access-to-cash">Access to cash</a>. <span class="pub">Financial Conduct Authority</span></li>
+      <li id="src-95"><a href="https://www.fca.org.uk/news/press-releases/fca-confirms-plan-protect-access-cash-consumers-and-small-businesses">FCA confirms plan to protect access to cash for consumers and small businesses</a>. <span class="pub">Financial Conduct Authority</span></li>
+      <li id="src-96"><a href="https://www.federalreserve.gov/newsevents/pressreleases/other20260701a.htm">Federal Reserve Payments Study (press release, 1 July 2026)</a>. <span class="pub">Board of Governors of the Federal Reserve System</span></li>
+      <li id="src-97"><a href="https://www.zelle.com/data-center">Zelle fast facts</a>. <span class="pub">Zelle (Early Warning Services)</span></li>
+      <li id="src-98"><a href="https://www.theclearinghouse.org/payment-systems/Articles/2026/05/RTP-Network-Marks-May-Day-with-Record-Breaking-Volume-and-Value">RTP network marks May Day with record-breaking volume and value</a>. <span class="pub">The Clearing House</span></li>
+      <li id="src-99"><a href="https://www.federalreserve.gov/newsevents/pressreleases/other20230720a.htm">Federal Reserve announces FedNow Service now live</a>. <span class="pub">Board of Governors of the Federal Reserve System</span></li>
+      <li id="src-100"><a href="https://www.pewresearch.org/short-reads/2026/09/30/from-cash-to-credit-how-americans-payment-methods-have-changed-in-the-past-decade/">From cash to credit: how Americans&#x27; payment methods have changed in the past decade</a>. <span class="pub">Pew Research Center</span></li>
+      <li id="src-101"><a href="https://frbservices.org/news/press-releases/051126-findings-2026-diary-consumer-payment-choice">Findings from the 2026 Diary of Consumer Payment Choice</a>. <span class="pub">Federal Reserve Financial Services</span></li>
+      <li id="src-102"><a href="https://www.consumerfinancemonitor.com/2026/10/28/eighth-circuit-invalidates-federal-reserves-21-cent-debit-card-interchange-fee-cap-holding-that-the-durbin-amendment-requires-a-transaction-specific-cost-analysis/">Eighth Circuit invalidates Federal Reserve&#x27;s 21-cent debit card interchange fee cap</a>. <span class="pub">Consumer Finance Monitor (Ballard Spahr)</span></li>
+      <li id="src-103"><a href="https://www.zelle.com/press-releases/zelle-posts-20-growth-12-trillion-sent-far-outpacing-consumer-spending-and-cementing">Zelle posts 20% growth, $1.2 trillion sent</a>. <span class="pub">Zelle (Early Warning Services)</span></li>
+      <li id="src-104"><a href="https://fortune.com/2019/03/07/philadelphia-cashless-cash-ban-law-credit-card-debit/">Philadelphia bans cashless stores</a>. <span class="pub">Fortune</span></li>
+      <li id="src-105"><a href="https://wnyc.org/story/new-jersey-bans-cashless-retailers/">New Jersey bans cashless retailers</a>. <span class="pub">WNYC</span></li>
+      <li id="src-106"><a href="https://www.dwt.com/blogs/financial-services-law-advisor/2020/02/new-york-city-cashless-ban">New York City bans cashless businesses</a>. <span class="pub">Davis Wright Tremaine</span></li>
+      <li id="src-107"><a href="https://abc7ny.com/post/new-york-subway-ends-metrocard-era-switches-fully-tap-go-fares/18327933/">New York subway ends its MetroCard era, switches fully to tap-and-go fares</a>. <span class="pub">ABC7 New York (Associated Press)</span></li>
+      <li id="src-108"><a href="https://www.amny.com/news/mta-still-accepts-metrocards-omny-coin/">MTA still accepts MetroCards</a>. <span class="pub">amNY</span></li>
+      <li id="src-109"><a href="https://www.frbservices.org/news/research/2025-findings-from-the-diary-of-consumer-payment-choice.html">2025 Findings from the Diary of Consumer Payment Choice</a>. <span class="pub">Federal Reserve Financial Services</span></li>
+      <li id="src-110"><a href="https://www.asiae.co.kr/en/article/2025032010211433990">Simple payment and remittance use in 2024 (Bank of Korea data)</a>. <span class="pub">Asia Economy</span></li>
+      <li id="src-111"><a href="https://keia.org/the-peninsula/building-the-seoul-metro-system-part-2-plastic">Building the Seoul metro system, part 2: plastic</a>. <span class="pub">Korea Economic Institute of America</span></li>
+      <li id="src-112"><a href="https://www.koreatimes.co.kr/amp/economy/policy/20250516/cash-payment-rate-falls-below-20-for-1st-time">Cash payment rate falls below 20% for first time</a>. <span class="pub">The Korea Times</span></li>
+      <li id="src-113"><a href="https://smartcity.go.kr/wp-content/uploads/2024/09/EN12.Automated-Fare-Collection-System.pdf">Automated fare collection system (fact sheet)</a>. <span class="pub">Smart City Korea</span></li>
+      <li id="src-114"><a href="https://www.koreatimes.co.kr/amp/southkorea/society/20251017/seoul-to-allow-use-of-foreign-credit-cards-on-buses-subway-by-2030">Seoul to allow use of foreign credit cards on buses, subway by 2030</a>. <span class="pub">The Korea Times</span></li>
+      <li id="src-115"><a href="https://www.koreatimes.co.kr/amp/economy/20250728/e-commerce-platforms-should-drop-korea-registered-phone-requirements-for-overseas-buyers-bok">E-commerce platforms should drop Korea-registered phone requirements for overseas buyers: BOK</a>. <span class="pub">The Korea Times</span></li>
+      <li id="src-116"><a href="https://www.boj.or.jp/en/research/brp/psr/psr190426.htm">Payment and Settlement Systems Report (April 2019)</a>. <span class="pub">Bank of Japan</span></li>
+      <li id="src-117"><a href="https://www.jreast.co.jp/en/company/about/history/2000/">Company history, 2000s</a>. <span class="pub">JR East</span></li>
+      <li id="src-118"><a href="https://www.nippon.com/en/japan-data/h02630/">Suica in numbers (Japan Data)</a>. <span class="pub">Nippon.com</span></li>
+      <li id="src-119"><a href="https://about.paypay.ne.jp/en/pr/20260810/01/">PayPay press release, 10 August 2026</a>. <span class="pub">PayPay Corporation</span></li>
+      <li id="src-120"><a href="https://www.nippon.com/en/news/yjj2025123000679">Banknotes in circulation fall for third year</a>. <span class="pub">Nippon.com (Jiji Press)</span></li>
+      <li id="src-121"><a href="https://www.meti.go.jp/english/press/2025/0331_001.html">Cashless payment ratio in 2024</a>. <span class="pub">Ministry of Economy, Trade and Industry (Japan)</span></li>
+      <li id="src-122"><a href="https://www.meti.go.jp/english/press/2026/0331_005.html">Cashless payment ratio in 2025</a>. <span class="pub">Ministry of Economy, Trade and Industry (Japan)</span></li>
+      <li id="src-123"><a href="https://www.meti.go.jp/policy/mono_info_service/cashless/cashless_sub/questionnaire_result.pdf">Merchant questionnaire on cashless payments (results)</a>. <span class="pub">Ministry of Economy, Trade and Industry (Japan)</span></li>
+      <li id="src-124"><a href="https://www.mlit.go.jp/kankocho/news08_00039.html">Survey of inconveniences faced by foreign visitors (2025–26)</a>. <span class="pub">Japan Tourism Agency</span></li>
+      <li id="src-125"><a href="https://www.girocard.eu/wp-content/uploads/Press-release_girocard-Annual-figures-2025.pdf">girocard annual figures 2025 (press release)</a>. <span class="pub">EURO Kartensysteme / girocard</span></li>
+      <li id="src-126"><a href="https://wero-wallet.eu/nl-en/news/wero-launch-germany">EPI launches Wero in Germany</a>. <span class="pub">European Payments Initiative / Wero</span></li>
+      <li id="src-127"><a href="https://epicompany.eu/key-figures/">Key figures</a>. <span class="pub">European Payments Initiative</span></li>
+      <li id="src-128"><a href="https://heise.de/-11178758">PayPal in retail: 7.6 million registered users in Germany</a>. <span class="pub">heise online</span></li>
+      <li id="src-129"><a href="https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2023-934828">Zahlungsverhalten in Deutschland 2023</a>. <span class="pub">Deutsche Bundesbank</span></li>
+      <li id="src-130"><a href="https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungen-mit-bargeld-und-girocard-fuer-einzelhandel-am-guenstigsten-972330">Zahlungen mit Bargeld und Girocard für Einzelhandel am günstigsten</a>. <span class="pub">Deutsche Bundesbank</span></li>
+      <li id="src-131"><a href="https://www.bundesbank.de/de/aufgaben/themen/bundesbank-studie-wie-steht-es-um-die-akzeptanz-von-bargeld-in-deutschland--973514">Wie steht es um die Akzeptanz von Bargeld in Deutschland?</a>. <span class="pub">Deutsche Bundesbank</span></li>
+      <li id="src-132"><a href="https://www.bundesbank.de/de/aufgaben/themen/deutliche-mehrheit-befuerwortet-annahmepflicht-fuer-bargeldlose-zahlungsmittel-966536">Deutliche Mehrheit befürwortet Annahmepflicht für bargeldlose Zahlungsmittel</a>. <span class="pub">Deutsche Bundesbank</span></li>
+      <li id="src-133"><a href="https://www.adac.de/news/deutschlandticket/">Deutschlandticket im Nahverkehr</a>. <span class="pub">ADAC</span></li>
+      <li id="src-134"><a href="https://leadership.ng/14-years-on-instant-payment-transforms-lives-businesses-in-northern-nigeria">14 years on, instant payment transforms lives, businesses in northern Nigeria</a>. <span class="pub">Leadership</span></li>
+      <li id="src-135"><a href="https://allafrica.com/stories/202608280177.html">Electronic payments in Q1 2026 (CBN statistical bulletin)</a>. <span class="pub">AllAfrica (Vanguard)</span></li>
+      <li id="src-136"><a href="https://techcabal.com/2025/12/01/verve-hits-100-million-card-issuance/">Verve hits 100 million card issuance</a>. <span class="pub">TechCabal</span></li>
+      <li id="src-137"><a href="https://nairametrics.com/2021/03/16/nqr-code-payment-system-launches-in-nigeria">NQR code payment system launches in Nigeria</a>. <span class="pub">Nairametrics</span></li>
+      <li id="src-138"><a href="https://www.aljazeera.com/economy/2021/10/25/nigeria-becomes-first-african-nation-to-roll-out-digital-money">Nigeria becomes first African nation to roll out digital money</a>. <span class="pub">Al Jazeera</span></li>
+      <li id="src-139"><a href="https://www.thecable.ng/nibss-e-payment-transactions-rose-to-n1-quadrillion-in-2024-up-by-n469trn">NIBSS e-payment transactions rose to N1 quadrillion in 2024</a>. <span class="pub">TheCable</span></li>
+      <li id="src-140"><a href="https://brandspurng.com/2026/11/20/nibss-retains-africas-only-mature-instant-payment-status-as-nigerias-digital-transactions-hit-%E2%82%A61-07-quadrillion/">NIBSS retains Africa&#x27;s only mature instant payment status</a>. <span class="pub">Brandspur</span></li>
+      <li id="src-141"><a href="https://www.cnbcafrica.com/2023/nigerian-court-extends-use-of-old-banknotes-to-december-31-amid-cash-shortage/">Nigerian court extends use of old banknotes to December 31 amid cash shortage (Reuters)</a>. <span class="pub">CNBC Africa</span></li>
+      <li id="src-142"><a href="https://nairametrics.com/2023/11/29/old-naira-notes-to-remain-legal-tender-until-further-notice-supreme-court-rules/">Old naira notes to remain legal tender until further notice, Supreme Court rules</a>. <span class="pub">Nairametrics</span></li>
+      <li id="src-143"><a href="https://www.icirnigeria.org/?p=263426">CBN agent banking framework (October 2025)</a>. <span class="pub">International Centre for Investigative Reporting</span></li>
+      <li id="src-144"><a href="https://nairametrics.com/2025/12/03/cbn-revises-cash-withdrawal-rules-effective-january-2026-ends-special-authorisation/">CBN revises cash withdrawal rules effective January 2026</a>. <span class="pub">Nairametrics</span></li>
+      <li id="src-145"><a href="https://technext.ng/2023/01/25/taps-cowry-cards-new-lagos-blue-rail-line/">TAP&#x27;s Cowry cards and the new Lagos Blue Line</a>. <span class="pub">Technext</span></li>
+      <li id="src-146"><a href="https://guardian.ng/business-services/cbn-orders-banks-to-enable-seamless-use-of-foreign-cards-nationwide/">CBN orders banks to enable seamless use of foreign cards nationwide</a>. <span class="pub">The Guardian (Nigeria)</span></li>
+      <li id="src-147"><a href="https://ireland.representation.ec.europa.eu/news-and-events/news/single-currency-package-new-proposals-support-use-cash-and-propose-framework-digital-euro-2023-06-28_en">Single currency package: new proposals to support the use of cash and propose a framework for a digital euro</a>. <span class="pub">European Commission</span></li>
+    </ol>
+  </div>
+</section>
+</article>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Published 18 December 2026 in <a href="/daily/">Daily</a> by Nick Carbone · Researched and designed with Claude</p>
+    <p><a href="/daily/">More from Daily</a> · <a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20Tap%2C%20Scan%2C%20Send%2C%20Count&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-18-tap-scan-send-count%2F">Spot an error? Suggest a correction</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // LCD reacts to keypad
+  var l1=document.getElementById('lcd1'), l2=document.getElementById('lcd2');
+  var d1=l1.textContent, d2=l2.textContent;
+  document.querySelectorAll('.keypad a').forEach(function(a){
+    var p=a.getAttribute('data-lcd').split('|');
+    function on(){l1.textContent=p[0]+' '+a.querySelector('small').textContent.toUpperCase();l2.textContent=p[1];}
+    function off(){l1.textContent=d1;l2.textContent=d2;}
+    a.addEventListener('mouseenter',on);a.addEventListener('focus',on);
+    a.addEventListener('mouseleave',off);a.addEventListener('blur',off);
+  });
+  // Comparison tabs
+  var tabs=document.querySelector('.tabs'), grouped=document.getElementById('grouped'), wrap=document.querySelector('.matrix-wrap');
+  if(tabs){
+    tabs.hidden=false; grouped.hidden=true;
+    var rows=[].slice.call(document.querySelectorAll('#matrix tbody tr'));
+    tabs.addEventListener('click',function(e){
+      var b=e.target.closest('button'); if(!b) return;
+      tabs.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+      var col=b.getAttribute('data-col');
+      if(col==='all'){grouped.hidden=true;wrap.hidden=false;return;}
+      var groups={}, orderG=[];
+      rows.forEach(function(r){
+        var td=r.querySelector('td[data-col="'+col+'"]'); var g=td.getAttribute('data-g');
+        if(!groups[g]){groups[g]=[];orderG.push(g);}
+        groups[g].push({a:r.querySelector('th a'),t:td.textContent});
+      });
+      var cashOrder=['Under 10%','10–25%','25–50%','Over 50%','No comparable figure'];
+      if(col==='cash') orderG.sort(function(a,b){return cashOrder.indexOf(a)-cashOrder.indexOf(b);});
+      grouped.innerHTML='';
+      orderG.forEach(function(g){
+        var d=document.createElement('div');d.className='grp';
+        var h=document.createElement('h3');h.textContent=g+' ('+groups[g].length+')';d.appendChild(h);
+        var ul=document.createElement('ul');
+        groups[g].forEach(function(it){var li=document.createElement('li');var a=it.a.cloneNode(true);var s=document.createElement('span');s.textContent=it.t;li.appendChild(a);li.appendChild(s);ul.appendChild(li);});
+        d.appendChild(ul);grouped.appendChild(d);
+      });
+      grouped.hidden=false;wrap.hidden=true;
+    });
+  }
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+(function(){
+  var el=document.getElementById('map'); if(!el||!window.d3||!window.topojson) return;
+  var fam={'752':'tap','528':'tap','826':'tap','840':'tap','410':'tap','356':'scan','764':'scan','156':'scan','076':'send','566':'send','392':'count','276':'count'};
+  var col={tap:'#33459b',scan:'#0b6b5f',send:'#962a57',count:'#6b5c0e'};
+  var names={'752':'Sweden','528':'Netherlands','826':'United Kingdom','840':'United States','410':'South Korea','356':'India','764':'Thailand','156':'China','076':'Brazil','566':'Nigeria','392':'Japan','276':'Germany'};
+  var hash={'752':'se','528':'nl','826':'gb','840':'us','410':'kr','356':'in','764':'th','156':'cn','076':'br','566':'ng','392':'jp','276':'de'};
+  fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then(function(r){return r.json();}).then(function(w){
+    var W=960,H=500;
+    var land=topojson.feature(w,w.objects.countries).features.filter(function(f){return f.properties.name!=='Antarctica';});
+    var proj=d3.geoNaturalEarth1().fitExtent([[4,4],[W-4,H-4]],{type:'FeatureCollection',features:land});
+    var path=d3.geoPath(proj);
+    var svg=d3.select(el).append('svg').attr('viewBox','0 0 '+W+' '+H).attr('aria-hidden','true');
+    svg.append('path').attr('d',path(d3.geoGraticule10())).attr('fill','none').attr('stroke','#d5dad6').attr('stroke-width',.6);
+    var g=svg.append('g');
+    land.forEach(function(f){
+      var id=String(f.id), k=fam[id];
+      var p=g.append('path').attr('d',path(f)).attr('fill',k?col[k]:'#dfe3de').attr('stroke','#fcfcf9').attr('stroke-width',.6).attr('class',k?'hit':null);
+      if(k){p.append('title').text(names[id]);}
+    });
+    land.forEach(function(f){
+      var id=String(f.id); if(!fam[id]) return;
+      var c=path.centroid(f); if(id==='840'){c=proj([-98,39]);} if(id==='528'){c=proj([5.3,52.2]);}
+      var off={'528':[0,-11,'middle',1],'826':[-9,5,'end',0],'410':[8,5,'start',1],'276':[4,10,'start',0]}[id]||[0,5,'middle',0];
+      var a=svg.append('a').attr('href','#'+hash[id]);
+      if(off[3]) a.append('circle').attr('cx',c[0]).attr('cy',c[1]).attr('r',4).attr('fill','#1c2023').attr('stroke','#fff').attr('stroke-width',1.2);
+      a.append('text').attr('x',c[0]+off[0]).attr('y',c[1]+off[1]).attr('text-anchor',off[2])
+        .attr('font-family','Overpass Mono, monospace').attr('font-size',15).attr('font-weight',600).attr('fill','#fff').attr('stroke','#1c2023').attr('stroke-width',3).attr('paint-order','stroke').text(hash[id].toUpperCase());
+    });
+    el.setAttribute('data-ok','1');
+  }).catch(function(){el.textContent='The map could not load; the list beside it gives the same grouping.';});
+})();
+</script>
+</body>
+</html>
