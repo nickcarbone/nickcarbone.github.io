@@ -15,7 +15,12 @@
         "claims": 190,
         "fixed": 58
       },
-      "corrections": []
+      "corrections": [
+        {
+          "date": "2026-12-19",
+          "note": "Osmize entry: 1784 decree date and wording re-sourced to Austria's agriculture ministry (BMLUK); unconfirmed quotes attributed to an offline Lower Austrian archive page removed."
+        }
+      ]
     },
     {
       "no": 62,
