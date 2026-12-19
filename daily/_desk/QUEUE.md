@@ -24,10 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-Extraordinary Seasonal Experiences Around the World.
-Create an interactive HTML field guide to discover 20–25 unusual, highly localized traditions and experiences that exist only during specific weeks or months each year, using the Osmize of the Carso in Italy as a benchmark. Look beyond conventional festivals: temporary taverns, harvest gatherings, seasonal markets, mountain refuges, village rituals, sporting spectacles and unique local customs. For each, explain its history, cultural significance, location, exact seasonal window, duration and what visitors can actually experience. Prioritize authentic, lesser-known traditions that are difficult or impossible to experience outside their designated season. Cover all continents and spread discoveries throughout the calendar year. Include an interactive world map, month-by-month calendar and individual profiles, clearly distinguishing confirmed dates from approximate seasonal windows.
-Avoid: sporting spectacles already in No. 28 The Home Crowd.
-
 The Decision-Making Under Uncertainty Lab
 New territory: cognitive science, statistics, behavioral economics
 The question: Why do intelligent people make bad decisions when information is incomplete, and how can a better process improve the outcome?
