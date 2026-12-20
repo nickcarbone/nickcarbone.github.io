@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Uncertainty Lab · Daily</title>
+<meta name="description" content="A working lab for reasoning with incomplete information: eight scenarios to update your estimates in, a calibration test that scores your confidence, and a decision worksheet to reuse.">
+<meta property="og:title" content="The Uncertainty Lab">
+<meta property="og:description" content="A working lab for reasoning with incomplete information: eight scenarios to update your estimates in, a calibration test that scores your confidence, and a decision worksheet to reuse.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-20-the-uncertainty-lab/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-20-the-uncertainty-lab/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400&family=Gelasio:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;600&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+ --pad:#eef2e2; --pad2:#e2e9cf; --sheet:#f7f9ef; --grid:#d3dfbf; --grid2:#bccca1;
+ --ink:#23271f; --ink2:#4c5444; --red:#a8241c; --blue:#1d4a8f; --margin:#c96a5f;
+ --disp:"Bodoni Moda",Didot,Georgia,serif; --body:"Gelasio",Georgia,serif; --mono:"IBM Plex Mono",Consolas,monospace; --hand:"Kalam","Comic Sans MS",cursive;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);font-family:var(--body);font-size:18.5px;line-height:1.62;background:var(--pad);
+ background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px}
+a{color:var(--blue);text-underline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+h1,h2,h3{font-family:var(--disp);font-weight:400;margin:0}
+h2{font-size:clamp(2rem,5.4vw,3rem);line-height:1.04;margin:0 0 .5rem}
+h3{font-size:1.45rem;line-height:1.15;margin:1.4rem 0 .4rem}
+p{margin:0 0 1rem}
+sup.ref{font-family:var(--mono);font-size:.62em;line-height:0}
+sup.ref a{text-decoration:none;color:var(--red);padding:0 1px}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.wide{max-width:1120px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono)}
+.small{font-size:16px;color:var(--ink2)}
+.label{font-family:var(--mono);font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+
+/* strip */
+.strip{background:var(--ink);color:var(--pad);font-family:var(--mono);font-size:16px}
+.strip-in{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0 16px}
+.strip a{color:var(--pad);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+
+/* sheet = computation pad page */
+.sheet{background:var(--sheet);border:1px solid var(--grid2);box-shadow:0 1px 0 rgba(35,39,31,.12),0 6px 18px -10px rgba(35,39,31,.25);position:relative;
+ background-image:linear-gradient(rgba(188,204,161,.45) 1px,transparent 1px),linear-gradient(90deg,rgba(188,204,161,.45) 1px,transparent 1px);background-size:18px 18px}
+.titleblock{display:grid;grid-template-columns:1fr auto auto;border-bottom:2px solid var(--ink);font-family:var(--mono);font-size:13px;text-transform:uppercase;letter-spacing:.06em;background:var(--sheet)}
+.titleblock div{padding:6px 10px;border-right:1px solid var(--ink)}
+.titleblock div:last-child{border-right:0}
+.titleblock b{display:block;font-weight:600;font-size:16px;letter-spacing:.02em;text-transform:none;color:var(--ink)}
+
+/* hero */
+.hero{padding:34px 0 40px}
+.hero .sheet{padding:0}
+.hero-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;padding:26px 28px 30px;align-items:center}
+.hero h1{font-size:clamp(3.1rem,9vw,6.4rem);line-height:.9;letter-spacing:-.01em;margin:0 0 1rem}
+.hero h1 em{font-style:italic;color:var(--red)}
+.dek{font-size:1.22rem;line-height:1.48;max-width:36ch;margin-bottom:1rem}
+.byline{font-family:var(--mono);font-size:14px;color:var(--ink2)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.jump a{font-family:var(--mono);font-size:16px;color:var(--ink);text-decoration:none;border:1.5px solid var(--ink);padding:0 14px;min-height:44px;display:inline-flex;align-items:center;background:var(--pad)}
+.jump a:hover{background:var(--ink);color:var(--pad)}
+.tree{width:100%;height:auto;display:block}
+.tree text{font-family:var(--mono)}
+.tree .hand{font-family:var(--hand)}
+.figcap{font-family:var(--hand);font-size:17px;color:var(--blue);margin:6px 0 0;line-height:1.35}
+
+/* essay */
+.essay{padding:10px 0 20px}
+.essay .sheet{padding:30px 34px 22px;margin-bottom:26px}
+.essay .sheet::before{content:"";position:absolute;top:0;bottom:0;left:22px;width:1px;background:var(--margin);opacity:.6}
+.kicker{font-family:var(--mono);font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:0 0 .4rem}
+.lede::first-letter{font-family:var(--disp);float:left;font-size:4.2em;line-height:.8;padding:6px 8px 0 0;color:var(--red)}
+.formula{font-family:var(--mono);background:var(--pad);border:1px dashed var(--grid2);padding:12px 14px;margin:0 0 1rem;font-size:16px;overflow-x:auto;white-space:nowrap}
+.note{font-family:var(--hand);color:var(--blue);font-size:19px;line-height:1.35;border-left:3px solid var(--blue);padding:2px 0 2px 12px;margin:0 0 1rem}
+.caveat{font-size:16.5px;background:#f3ecd9;border-left:3px solid #8a6a1f;padding:10px 14px;margin:0 0 1rem}
+
+/* lab */
+.lab-intro{padding:10px 0}
+.lab-intro .sheet{padding:26px 30px}
+.scen{margin:0 0 26px}
+.scen .body{padding:20px 26px 22px}
+.scen h3{margin:0 0 .5rem;font-size:1.7rem}
+.given{font-family:var(--mono);font-size:16px;background:var(--pad);border:1px solid var(--grid2);padding:10px 12px;margin:0 0 1rem}
+.given li{margin:0 0 2px}
+.given ul{margin:0;padding-left:18px}
+.est{margin:0 0 14px;padding:12px 14px;border:1.5px solid var(--blue);background:rgba(29,74,143,.05)}
+.est label{display:block;font-family:var(--hand);font-size:19px;color:var(--blue);line-height:1.3;margin-bottom:4px}
+.slider-row{display:flex;align-items:center;gap:12px}
+.slider-row output{font-family:var(--hand);font-weight:700;font-size:26px;color:var(--blue);min-width:3.4ch;text-align:right}
+input[type=range]{flex:1;height:44px;accent-color:var(--blue);background:transparent;margin:0}
+details{margin:0 0 12px;border:1px solid var(--grid2);background:var(--sheet)}
+details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;padding:0 14px;font-family:var(--mono);font-size:16px;font-weight:600;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"+";font-size:20px;width:16px;color:var(--red)}
+details[open]>summary::before{content:"−"}
+details .inner{padding:4px 16px 12px}
+.work{font-family:var(--mono);font-size:16px;line-height:1.55;overflow-x:auto}
+.work table{border-collapse:collapse;margin:6px 0 10px;min-width:300px}
+.work td,.work th{border:1px solid var(--grid2);padding:4px 8px;text-align:right}
+.work th{text-align:left;font-weight:600;background:var(--pad)}
+.answer{font-family:var(--disp);font-size:2rem;color:var(--red);line-height:1.1;margin:2px 0 8px}
+.compare{font-family:var(--hand);font-size:19px;color:var(--blue);margin:0 0 8px;min-height:0}
+.lesson{border-top:1px dashed var(--grid2);padding-top:8px;margin-top:6px}
+
+/* scoreboard */
+.score .body{padding:20px 26px}
+.tbl{overflow-x:auto}
+table.board{border-collapse:collapse;width:100%;min-width:440px;font-family:var(--mono);font-size:16px}
+table.board th,table.board td{border-bottom:1px solid var(--grid2);padding:8px 8px;text-align:right}
+table.board th:first-child,table.board td:first-child{text-align:left}
+table.board thead th{border-bottom:2px solid var(--ink);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+.you{color:var(--blue)} .bayes{color:var(--red)}
+
+/* calibration */
+.quiz{list-style:none;margin:0;padding:0;counter-reset:q}
+.quiz li{counter-increment:q;padding:12px 0 12px 40px;border-bottom:1px dashed var(--grid2);position:relative}
+.quiz li::before{content:counter(q,decimal-leading-zero);position:absolute;left:0;top:13px;font-family:var(--mono);color:var(--red);font-weight:600}
+.quiz .stmt{margin:0 0 8px}
+.choice{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.seg{display:inline-flex;border:1.5px solid var(--ink)}
+.seg label{position:relative;cursor:pointer}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg span{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 10px;font-family:var(--mono);font-size:16px;border-right:1px solid var(--ink)}
+.seg label:last-child span{border-right:0}
+.seg input:checked+span{background:var(--ink);color:var(--pad)}
+.seg input:focus-visible+span{outline:3px solid var(--red);outline-offset:-3px}
+.conf{font-family:var(--mono);font-size:16px;min-height:44px;border:1.5px solid var(--ink);background:var(--sheet);color:var(--ink);padding:0 8px}
+.btn{font-family:var(--mono);font-size:16px;font-weight:600;min-height:44px;padding:0 18px;border:2px solid var(--ink);background:var(--ink);color:var(--pad);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+.result{margin-top:16px}
+.calchart{width:100%;max-width:420px;height:auto;display:block}
+.calchart text{font-family:var(--mono)}
+.keylist{font-size:16px;padding-left:20px}
+.keylist li{margin:0 0 4px}
+
+/* worksheet */
+.ws .body{padding:20px 26px}
+.ws fieldset{border:0;padding:0;margin:0 0 14px}
+.ws label,.ws legend{display:block;font-family:var(--mono);font-size:16px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin:0 0 4px}
+.ws .hint{font-size:16px;color:var(--ink2);margin:0 0 6px}
+.ws textarea,.ws input[type=text],.ws input[type=date],.ws input[type=number]{width:100%;font-family:var(--hand);font-size:19px;color:var(--blue);border:0;border-bottom:1.5px solid var(--ink2);background:transparent;padding:6px 2px;min-height:44px;resize:vertical;
+ background-image:linear-gradient(transparent 31px,var(--grid2) 32px);background-size:100% 32px;line-height:32px}
+.ws .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ws .three{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;align-items:end}
+.ws .opts .three+.three{margin-top:4px}
+.ws .evout{font-family:var(--mono);font-size:16px;padding:10px 0}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+
+/* 2-4-6 */
+.wason{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
+.wason input{width:74px;min-height:44px;font-family:var(--mono);font-size:17px;border:1.5px solid var(--ink);background:var(--sheet);padding:0 8px;color:var(--ink)}
+.wlog{font-family:var(--mono);font-size:16px;margin:0;padding-left:20px}
+.wlog .y{color:#2d6b2a}.wlog .n{color:var(--red)}
+
+/* sources & footer */
+.sources .sheet{padding:26px 30px}
+.sources ol{padding-left:26px;margin:0;font-size:16px;line-height:1.5}
+.sources li{margin:0 0 8px;overflow-wrap:anywhere}
+.sources li:target{background:rgba(168,36,28,.08)}
+.sources .pub{color:var(--ink2)}
+.foot{background:var(--ink);color:var(--pad);padding:26px 0 34px;margin-top:30px;font-size:16px}
+.foot a{color:#c9dcff;display:inline-flex;min-height:44px;align-items:center}
+.foot p{margin:0 0 4px}
+
+@media (max-width:820px){
+ .hero-grid{grid-template-columns:1fr;padding:22px 20px 24px}
+ .ws .two{grid-template-columns:1fr}
+ .ws .three{grid-template-columns:1fr 1fr 1fr}
+ .ws .three>:first-child{grid-column:1/-1}
+}
+@media (max-width:560px){
+ body{font-size:17.5px;background-size:18px 18px}
+ .wrap,.wide{padding:0 12px}
+ .essay .sheet{padding:22px 18px 14px 28px}
+ .essay .sheet::before{left:14px}
+ .scen .body,.score .body,.ws .body,.lab-intro .sheet,.sources .sheet{padding:18px 16px}
+ .titleblock{grid-template-columns:1fr auto;font-size:12px}
+ .titleblock div:nth-child(3){display:none}
+ .quiz li{padding-left:32px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+@media print{
+ body{background:#fff}
+ .strip,.hero,.essay,.lab,.score,.calib,.sources,.foot,.tools,.noprint{display:none!important}
+ .ws{display:block!important}
+ .sheet{box-shadow:none;background:#fff}
+}
+</style>
+</head>
+<body>
+<div class="strip"><div class="wide strip-in"><a href="/daily/">← Daily</a><span>No. 064 · Sunday 20 December 2026</span></div></div>
+
+<header class="hero"><div class="wide"><div class="sheet">
+ <div class="titleblock"><div>Project<b>Decisions under uncertainty</b></div><div>Sheet<b>0 of 8</b></div><div>Date<b>20.12.26</b></div></div>
+ <div class="hero-grid">
+  <div>
+   <p class="kicker">Interactive explainer · Daily No. 064</p>
+   <h1>The Uncertainty <em>Lab</em></h1>
+   <p class="dek">A working lab for reasoning with incomplete information: eight scenarios to update your estimates in, a calibration test that scores your confidence, and a decision worksheet to reuse.</p>
+   <p class="byline">Nick Carbone · about 20 minutes, plus the exercises</p>
+   <nav class="jump" aria-label="Jump to"><a href="#essay">The method</a><a href="#lab">Eight scenarios</a><a href="#calibration">Calibration test</a><a href="#worksheet">Worksheet</a></nav>
+  </div>
+  <figure style="margin:0">
+   <svg class="tree" viewBox="0 0 440 330" role="img" aria-labelledby="treeT treeD">
+    <title id="treeT">A natural-frequency tree for a screening test</title>
+    <desc id="treeD">Of 1,000 people screened, 10 have the disease and 990 do not. Of the 10, 9 test positive. Of the 990, about 89 test positive. So of roughly 98 positive results, only 9 are true: about 1 in 10.</desc>
+    <g stroke="#23271f" stroke-width="1.6" fill="none">
+     <path d="M220 52 L110 128"/><path d="M220 52 L330 128"/>
+     <path d="M110 160 L55 236"/><path d="M110 160 L165 236"/>
+     <path d="M330 160 L275 236"/><path d="M330 160 L385 236"/>
+    </g>
+    <g font-size="13" text-anchor="middle" fill="#23271f">
+     <rect x="170" y="18" width="100" height="34" fill="#f7f9ef" stroke="#23271f"/><text x="220" y="40" font-weight="600">1,000 screened</text>
+     <rect x="62" y="128" width="96" height="32" fill="#f7f9ef" stroke="#23271f"/><text x="110" y="149">10 ill</text>
+     <rect x="282" y="128" width="96" height="32" fill="#f7f9ef" stroke="#23271f"/><text x="330" y="149">990 well</text>
+     <rect x="14" y="236" width="82" height="32" fill="#a8241c" stroke="#a8241c"/><text x="55" y="257" fill="#fff" font-weight="600">9 test +</text>
+     <rect x="124" y="236" width="82" height="32" fill="#f7f9ef" stroke="#23271f"/><text x="165" y="257">1 test −</text>
+     <rect x="234" y="236" width="82" height="32" fill="#fff" stroke="#a8241c" stroke-width="2"/><text x="275" y="257" fill="#a8241c" font-weight="600">89 test +</text>
+     <rect x="344" y="236" width="82" height="32" fill="#f7f9ef" stroke="#23271f"/><text x="385" y="257">901 test −</text>
+    </g>
+    <g font-size="11" fill="#4c5444" text-anchor="middle"><text x="150" y="88">1%</text><text x="292" y="88">99%</text><text x="70" y="200">90%</text><text x="304" y="200">9%</text></g>
+    <path d="M55 272 C 80 312, 250 312, 275 272" stroke="#1d4a8f" stroke-width="1.8" fill="none" stroke-dasharray="4 4"/>
+    <text class="hand" x="165" y="322" text-anchor="middle" font-size="19" fill="#1d4a8f">9 of 98 positives are real ≈ 1 in 10</text>
+   </svg>
+   <figcaption class="figcap">The screening problem drawn as counts of people instead of percentages. Numbers from Gigerenzer and colleagues’ teaching example.<sup class="ref"><a href="#s1">1</a></sup></figcaption>
+  </figure>
+ </div>
+</div></div></header>
+
+<main>
+<section class="essay" id="essay"><div class="wrap">
+
+<div class="sheet">
+ <p class="kicker">Sheet 1 · The problem</p>
+ <h2>Clever people, bad guesses</h2>
+ <p class="lede">In 2007, at the start of a continuing-education session, 160 gynaecologists were given a short problem. About 1 per cent of women of a certain age who come for a mammogram have breast cancer. If a woman has cancer, the test comes back positive 90 per cent of the time. If she does not, it still comes back positive 9 per cent of the time. A woman tests positive. What should her doctor tell her about the chance she has cancer?<sup class="ref"><a href="#s1">1</a></sup></p>
+ <p>The best of the four multiple-choice answers was “about 1 in 10”. Only 21 per cent of the doctors chose it, slightly worse than they would have done by picking at random. Most answered 90 per cent or 81 per cent, and their answers ranged from 1 per cent to 90 per cent. These were specialists who discuss exactly this result with patients. After a session on presenting the same numbers as counts of people, 87 per cent got it right.<sup class="ref"><a href="#s1">1</a></sup></p>
+ <p>The error has nothing to do with intelligence or medical knowledge. Every number needed was on the page. What went wrong was the process: the doctors anchored on the test’s accuracy and ignored how rare the disease was to begin with. That is the territory of this lab. It covers a small set of tools that change answers in practice: base rates, Bayesian updating, the difference between evidence that feels persuasive and evidence that discriminates, missing data, expected value, and calibration. Each comes with a scenario to try below.</p>
+ <p class="note">A good decision can still turn out badly, and a bad one can get lucky. The aim here is a better process, judged over many decisions.</p>
+</div>
+
+<div class="sheet">
+ <p class="kicker">Sheet 2 · Base rates</p>
+ <h2>Start with how common the thing is</h2>
+ <p>A base rate is how often something happens in the relevant population before you know anything specific about the case in front of you. It is usually the most important number in the problem and the one most often dropped.</p>
+ <p>The classic demonstration is the cab problem, which Kahneman and Tversky used in the early 1970s and which the psychologist Maya Bar-Hillel analysed in a 1977 report for the US Defense Advanced Research Projects Agency. In one city 85 per cent of cabs are Blue and 15 per cent are Green. A cab is involved in a hit-and-run at night. A witness says it was Green, and tests show the witness identifies colours correctly 80 per cent of the time under those conditions. How likely is it the cab was Green? Across three studies with 147 subjects, the median and most common answer was 80 per cent. The correct answer is 41 per cent.<sup class="ref"><a href="#s2">2</a></sup><sup class="ref"><a href="#s3">3</a></sup></p>
+ <p>The witness is fairly reliable, but there are so many more Blue cabs that the witness’s mistakes about Blue cabs (20 per cent of 85) outnumber correct sightings of Green ones (80 per cent of 15). People treat the witness’s accuracy as the answer and the 85:15 split as background colour.</p>
+ <h3>Count people, not percentages</h3>
+ <p>Gerd Gigerenzer and colleagues argue that the cure is mostly a matter of presentation. Restate the problem as “natural frequencies”, actual counts of imagined people, and the arithmetic becomes obvious: of 1,000 women, 10 have cancer and 9 of them test positive; of the 990 without cancer, about 89 also test positive. So 9 of the roughly 98 positives are real.<sup class="ref"><a href="#s1">1</a></sup> The tree at the top of this page is that calculation. It is worth drawing one whenever a test, a tip-off or a signal arrives.</p>
+</div>
+
+<div class="sheet">
+ <p class="kicker">Sheet 3 · Updating</p>
+ <h2>How far should evidence move you?</h2>
+ <p>Bayes’ theorem is the rule for combining a prior belief with new evidence. Its most useful form for everyday work uses odds:</p>
+ <p class="formula">posterior odds = prior odds × likelihood ratio</p>
+ <p>The likelihood ratio asks one question: how much more likely is this evidence if my hypothesis is true than if it is false? In the cab problem the witness says “Green” 80 per cent of the time when the cab is Green and 20 per cent of the time when it is Blue, a ratio of 4. The prior odds of Green are 15 to 85. Multiply: 60 to 85, which is about 41 per cent.</p>
+ <p>Three habits follow from the formula. First, evidence moves you a fixed distance in odds, so the same clue can take a rare hypothesis from 1 per cent to 9 per cent, or a common one from 50 to 90. Second, independent pieces of evidence multiply: a second, independent positive test takes the mammography patient from about 9 per cent to about 50. (In real medicine repeat tests are often not independent, which is one reason doctors use a different test to confirm.) Third, evidence with a ratio close to 1 should barely move you at all, however vivid it is.</p>
+ <p class="note">Rule of thumb: before reacting to a clue, ask “would I expect to see this anyway if I were wrong?”</p>
+</div>
+
+<div class="sheet">
+ <p class="kicker">Sheet 4 · Confirmation</p>
+ <h2>Evidence that only feels like proof</h2>
+ <p>In 1960 the psychologist Peter Wason gave 29 undergraduates three numbers, 2, 4, 6, and told them they fitted a simple rule. They could test any triple they liked and would be told whether it fitted. When confident, they announced the rule. The rule was simply “three numbers in increasing order of magnitude”. Only six of the 29 named it at their first announcement. The commonest wrong answer was “increasing intervals of two”. Someone holding that idea tests 8, 10, 12 or 20, 22, 24, hears “yes” each time, and grows sure of a rule that is too narrow.<sup class="ref"><a href="#s4">4</a></sup></p>
+ <p>The trap is testing only cases your theory predicts will pass. Those tests cannot tell your theory apart from the broader truth. A triple such as 1, 2, 50 or 6, 4, 2, one that your hypothesis says should fail, would have taught them more in one go.</p>
+ <h3>Try it</h3>
+ <p>The rule below is hidden. Start from 2, 4, 6 and test triples until you are confident. Then open the answer.</p>
+ <div class="wason noprint" id="wason">
+  <label class="small" for="w1">Triple</label>
+  <input id="w1" type="number" inputmode="numeric" value="8" aria-label="First number">
+  <input id="w2" type="number" inputmode="numeric" value="10" aria-label="Second number">
+  <input id="w3" type="number" inputmode="numeric" value="12" aria-label="Third number">
+  <button class="btn" type="button" id="wtest">Test</button>
+ </div>
+ <ol class="wlog" id="wlog" aria-live="polite"></ol>
+ <details><summary>Show the rule</summary><div class="inner"><p>Any three numbers in increasing order. The tests that teach you most are the ones you expect to fail.<sup class="ref"><a href="#s4">4</a></sup></p></div></details>
+</div>
+
+<div class="sheet">
+ <p class="kicker">Sheet 5 · Missing data</p>
+ <h2>Count the ones that didn’t come back</h2>
+ <p>Survivorship bias is judging from the cases that made it through a filter while forgetting the filter. The best-known story concerns Abraham Wald, the statistician who joined Columbia University’s Statistical Research Group in its first months in 1942. In the popular version, officers want to add armour where returning bombers show the most bullet holes, and Wald tells them to armour the places with no holes, because planes hit there did not come back.</p>
+ <p class="caveat">The story is better than the record. A 2016 review for the American Mathematical Society by Bill Casselman found only two real sources: brief, vague mentions in a memoir by W. Allen Wallis, which do not name Wald, and Wald’s own memoranda. Those eight papers are technical work on estimating the survival probabilities of aircraft that have been hit, and they make no recommendation about where to put armour. The widely shared diagrams of bullet-riddled planes are internet illustrations that, Casselman notes, mostly do not match the aircraft involved. He calls much of the popular account “plausible reconstruction”.<sup class="ref"><a href="#s5">5</a></sup></p>
+ <p>The statistical point stands, and it applies well beyond aircraft. Lists of successful companies, funds, founders and diets are lists of survivors. Before learning from winners, ask how many tried the same thing and vanished from the sample, and whether the winners would look any different from the luckiest members of a crowd of people doing it at random. Scenario 4 below puts numbers on that.</p>
+</div>
+
+<div class="sheet">
+ <p class="kicker">Sheet 6 · Stakes</p>
+ <h2>Expected value, and why losses sting</h2>
+ <p>Expected value is the average result of a choice if you could make it many times: each outcome multiplied by its probability, then added up. A coin flip that pays $150 on heads and costs $100 on tails has an expected value of +$25. Most people still turn down bets of that shape.</p>
+ <p>Daniel Kahneman and Amos Tversky’s prospect theory, published in <i>Econometrica</i> in 1979, offered an explanation: people judge outcomes as gains and losses from a reference point, and the value function is “generally steeper for losses than for gains”.<sup class="ref"><a href="#s6">6</a></sup> The size of that asymmetry is usually written as a coefficient, λ. A 2024 meta-analysis in the <i>Journal of Economic Literature</i>, pooling 607 estimates from 150 articles, put the mean at 1.955, with a 95 per cent probability that the true value lies between 1.82 and 2.10: on average a loss weighs roughly twice as much as an equal gain.<sup class="ref"><a href="#s7">7</a></sup></p>
+ <p class="caveat">This is not settled. David Gal and Derek Rucker’s review in the <i>Journal of Consumer Psychology</i> argued that “current evidence does not support that losses, on balance, tend to be any more impactful than gains”, and that the effect depends heavily on context.<sup class="ref"><a href="#s8">8</a></sup> The meta-analysis is the larger body of evidence, but the debate continues over when loss aversion appears and how strong it is.</p>
+ <p>For decisions, the practical lesson is to notice when a sure loss of $100 is driving you away from a favourable bet you will face many times. A single flip is a coin toss. A hundred such flips leave you ahead about 97 per cent of the time (scenario 6). Where one bad outcome would be ruinous, though, expected value is the wrong guide on its own: survival matters more than the average.</p>
+</div>
+
+<div class="sheet">
+ <p class="kicker">Sheet 7 · Calibration</p>
+ <h2>Confidence is not accuracy</h2>
+ <p>Psychologists Don Moore and Paul Healy separate overconfidence into three kinds: overestimation of your own ability or chances, overplacement of yourself relative to others, and overprecision, “excessive certainty regarding the accuracy of one’s beliefs”. The last is the most stubborn. When people are asked for 90 per cent confidence intervals around quantities they are unsure of, the intervals contain the right answer less than half the time.<sup class="ref"><a href="#s9">9</a></sup> In a version of the exercise adapted from Marc Alpert and Howard Raiffa, readers asked for 98 per cent intervals typically capture only three to seven of ten answers.<sup class="ref"><a href="#s10">10</a></sup></p>
+ <p>Being well calibrated means that of all the things you say are 70 per cent likely, about 70 per cent happen. It can be measured. The standard tool is the Brier score, introduced by the meteorologist Glenn Brier in 1950: the average squared difference between your probabilities and what happened (1 if it did, 0 if it did not). Zero is perfect. Someone who always says 50 per cent scores 0.25.<sup class="ref"><a href="#s11">11</a></sup></p>
+ <p>The best evidence that calibration can be trained comes from the Good Judgment Project, run by Philip Tetlock, Barbara Mellers and Don Moore in a forecasting tournament for the US intelligence research agency IARPA from 2011 to 2015. Thousands of volunteers forecast geopolitical questions. An hour-long training module in probabilistic reasoning, covering base rates and biases, improved accuracy by 6 to 11 per cent over a control group, and the top performers, the “superforecasters”, tended to make many small updates and only occasional large ones.<sup class="ref"><a href="#s12">12</a></sup><sup class="ref"><a href="#s13">13</a></sup> Tetlock has said the project beat a prediction market of intelligence analysts with access to classified information by “25 or 30 percent”.<sup class="ref"><a href="#s13">13</a></sup></p>
+ <h3>Your own plans are the worst offenders</h3>
+ <p>Kahneman and Tversky named the planning fallacy in 1979. Roger Buehler, Dale Griffin and Michael Ross tested it on final-year psychology students writing honours theses at the University of Waterloo. The students predicted on average that they would finish in 33.9 days; they took 55.5. Only 29.7 per cent finished by their own best estimate, and fewer than half (48.7 per cent) finished even by the date they gave for “everything went as poorly as it possibly could”.<sup class="ref"><a href="#s14">14</a></sup> The fix is to start from the reference class (how long did similar projects take?) and adjust from there, the method scenario 7 rehearses.</p>
+ <p>One more tool belongs here. The psychologist Gary Klein’s “premortem” asks a team to imagine that the project has already failed and to write down why. Klein cites 1989 research by Deborah Mitchell, Jay Russo and Nancy Pennington finding that this kind of prospective hindsight increased people’s ability to identify reasons for future outcomes correctly by 30 per cent.<sup class="ref"><a href="#s15">15</a></sup> It is built into the worksheet at the end.</p>
+</div>
+
+</div></section>
+
+<section class="lab" id="lab">
+ <div class="wrap lab-intro"><div class="sheet">
+  <p class="kicker">The lab · Eight scenarios</p>
+  <h2>Estimate, update, check</h2>
+  <p>Each scenario gives you a situation and asks for a probability. Set the slider, open the evidence, set your updated estimate, then open the working to see the Bayesian answer. Your scores collect in the table after scenario 8. The probabilities in the scenarios are illustrative, except where a study is named. Nothing is sent anywhere; it all happens in your browser.</p>
+ </div></div>
+ <div class="wrap" id="scenarios">
+
+ <!-- SCENARIO 1 -->
+ <article class="scen sheet" data-s="1" data-answer="9.2">
+  <div class="titleblock"><div>Base rates<b>The positive screen</b></div><div>Sheet<b>1 of 8</b></div><div>Source<b>Gigerenzer et al.</b></div></div>
+  <div class="body">
+   <div class="given"><ul><li>1% of women screened have the disease</li><li>If she has it, the test is positive 90% of the time</li><li>If she doesn’t, it is still positive 9% of the time</li></ul></div>
+   <div class="est"><label for="s1a">Before any test: how likely is it that a woman picked at random from this group has the disease?</label><div class="slider-row"><input type="range" id="s1a" min="0" max="100" step="1" value="50" data-role="first"><output for="s1a">50%</output></div></div>
+   <details><summary>Evidence: her test comes back positive</summary><div class="inner">
+    <div class="est"><label for="s1b">Now: how likely is it that she has the disease?</label><div class="slider-row"><input type="range" id="s1b" min="0" max="100" step="1" value="50" data-role="final"><output for="s1b">50%</output></div></div>
+   </div></details>
+   <details class="reveal"><summary>Working and answer</summary><div class="inner">
+    <p class="compare" aria-live="polite"></p>
+    <p class="answer">≈ 9%</p>
+    <div class="work"><table><tr><th>Of 1,000 women</th><th>Test +</th><th>Test −</th></tr><tr><th>10 with disease</th><td>9</td><td>1</td></tr><tr><th>990 without</th><td>89.1</td><td>900.9</td></tr></table>
+    9 ÷ (9 + 89.1) = 0.092</div>
+    <p class="lesson">The prior was 1%, the base rate. A positive result multiplies the odds by 90 ÷ 9 = 10, which takes 1-in-99 odds to 10-in-99: about 9%. This is the problem the gynaecologists were set; 21% chose the right answer.<sup class="ref"><a href="#s1">1</a></sup></p>
+   </div></details>
+  </div>
+ </article>
+
+ <!-- SCENARIO 2 -->
+ <article class="scen sheet" data-s="2" data-answer="41.4">
+  <div class="titleblock"><div>Base rates<b>The witness and the cab</b></div><div>Sheet<b>2 of 8</b></div><div>Source<b>Bar-Hillel 1977</b></div></div>
+  <div class="body">
+   <div class="given"><ul><li>85% of the city’s cabs are Blue, 15% Green</li><li>A cab hit someone at night and drove off</li><li>A witness identifies colours correctly 80% of the time in those conditions</li></ul></div>
+   <div class="est"><label for="s2a">Before the witness speaks: how likely is it the cab was Green?</label><div class="slider-row"><input type="range" id="s2a" min="0" max="100" step="1" value="50" data-role="first"><output for="s2a">50%</output></div></div>
+   <details><summary>Evidence: the witness says “Green”</summary><div class="inner">
+    <div class="est"><label for="s2b">Now: how likely is it the cab was Green?</label><div class="slider-row"><input type="range" id="s2b" min="0" max="100" step="1" value="50" data-role="final"><output for="s2b">50%</output></div></div>
+   </div></details>
+   <details class="reveal"><summary>Working and answer</summary><div class="inner">
+    <p class="compare" aria-live="polite"></p>
+    <p class="answer">≈ 41%</p>
+    <div class="work"><table><tr><th>Of 100 cabs</th><th>Says Green</th><th>Says Blue</th></tr><tr><th>15 Green</th><td>12</td><td>3</td></tr><tr><th>85 Blue</th><td>17</td><td>68</td></tr></table>
+    12 ÷ (12 + 17) = 0.41</div>
+    <p class="lesson">In Bar-Hillel’s summary of three studies, the median answer was 80%: people took the witness’s accuracy as the answer.<sup class="ref"><a href="#s2">2</a></sup> The witness makes more mistakes about the many Blue cabs than correct calls about the few Green ones.</p>
+   </div></details>
+  </div>
+ </article>
+
+ <!-- SCENARIO 3 -->
+ <article class="scen sheet" data-s="3" data-answer="50.3">
+  <div class="titleblock"><div>Updating<b>The second test</b></div><div>Sheet<b>3 of 8</b></div><div>Source<b>Illustrative</b></div></div>
+  <div class="body">
+   <p>Go back to the woman in scenario 1. After her positive screen, the probability she has the disease is about 9%. She takes a second test with the same accuracy (90% positive if ill, 9% if not), and assume its errors are independent of the first test’s.</p>
+   <div class="est"><label for="s3a">Before the second result: how likely is it that she has the disease?</label><div class="slider-row"><input type="range" id="s3a" min="0" max="100" step="1" value="50" data-role="first"><output for="s3a">50%</output></div></div>
+   <details><summary>Evidence: the second test is also positive</summary><div class="inner">
+    <div class="est"><label for="s3b">Now: how likely is it that she has the disease?</label><div class="slider-row"><input type="range" id="s3b" min="0" max="100" step="1" value="50" data-role="final"><output for="s3b">50%</output></div></div>
+   </div></details>
+   <details class="reveal"><summary>Working and answer</summary><div class="inner">
+    <p class="compare" aria-live="polite"></p>
+    <p class="answer">≈ 50%</p>
+    <div class="work">Prior odds: 9.2 : 90.8 (about 1 : 9.9)<br>Likelihood ratio: 90 ÷ 9 = 10<br>Posterior odds: 10 : 9.9 → 0.50</div>
+    <p class="lesson">Yesterday’s posterior is today’s prior. Two positives take her from 1% to about 50%: still a coin toss. If the two tests could fail for the same reason, the second adds less, which is why confirmation in practice usually uses a different kind of test.</p>
+   </div></details>
+  </div>
+ </article>
+
+ <!-- SCENARIO 4 -->
+ <article class="scen sheet" data-s="4" data-answer="9.9">
+  <div class="titleblock"><div>Survivorship<b>The five-year streak</b></div><div>Sheet<b>4 of 8</b></div><div>Source<b>Illustrative</b></div></div>
+  <div class="body">
+   <div class="given"><ul><li>1,000 fund managers</li><li>Assume 2% are truly skilled and beat the market in 70% of years</li><li>The other 98% have no edge: a 50% chance each year</li><li>Years are independent</li></ul></div>
+   <div class="est"><label for="s4a">Pick a manager at random. How likely is it they are skilled?</label><div class="slider-row"><input type="range" id="s4a" min="0" max="100" step="1" value="50" data-role="first"><output for="s4a">50%</output></div></div>
+   <details><summary>Evidence: this manager beat the market five years running</summary><div class="inner">
+    <div class="est"><label for="s4b">Now: how likely is it this manager is skilled?</label><div class="slider-row"><input type="range" id="s4b" min="0" max="100" step="1" value="50" data-role="final"><output for="s4b">50%</output></div></div>
+   </div></details>
+   <details class="reveal"><summary>Working and answer</summary><div class="inner">
+    <p class="compare" aria-live="polite"></p>
+    <p class="answer">≈ 10%</p>
+    <div class="work"><table><tr><th>Group</th><th>Managers</th><th>P(5 wins)</th><th>Streaks</th></tr><tr><th>Skilled</th><td>20</td><td>0.7⁵ = 0.168</td><td>3.4</td></tr><tr><th>No edge</th><td>980</td><td>0.5⁵ = 0.031</td><td>30.6</td></tr></table>
+    3.4 ÷ (3.4 + 30.6) = 0.099</div>
+    <p class="lesson">A five-year streak raises the odds about fivefold, but about 31 managers with no edge get one by luck, against about 3 skilled ones. If the lists you see drop managers whose funds closed after bad years, the survivors look even better than this.</p>
+   </div></details>
+  </div>
+ </article>
+
+ <!-- SCENARIO 5 -->
+ <article class="scen sheet" data-s="5" data-answer="61.5">
+  <div class="titleblock"><div>Diagnosticity<b>The impressive candidate</b></div><div>Sheet<b>5 of 8</b></div><div>Source<b>Illustrative</b></div></div>
+  <div class="body">
+   <div class="given"><ul><li>Of past hires for this role, 30% turned out to be strong performers</li><li>80% of strong performers interviewed confidently and fluently</li><li>So did 75% of weaker ones</li><li>A short work-sample test is passed by 70% of strong performers and 20% of weaker ones</li></ul></div>
+   <div class="est"><label for="s5a">The candidate interviews brilliantly: confident and fluent. How likely is it they will be a strong performer?</label><div class="slider-row"><input type="range" id="s5a" min="0" max="100" step="1" value="50" data-role="first"><output for="s5a">50%</output></div></div>
+   <details><summary>Evidence: they also pass the work-sample test</summary><div class="inner">
+    <div class="est"><label for="s5b">Now: how likely is it they will be a strong performer?</label><div class="slider-row"><input type="range" id="s5b" min="0" max="100" step="1" value="50" data-role="final"><output for="s5b">50%</output></div></div>
+   </div></details>
+   <details class="reveal"><summary>Working and answer</summary><div class="inner">
+    <p class="compare" aria-live="polite"></p>
+    <p class="answer">≈ 31%, then ≈ 62%</p>
+    <div class="work">Interview: likelihood ratio 0.80 ÷ 0.75 = 1.07 → 30% becomes 31%<br>Work sample: ratio 0.70 ÷ 0.20 = 3.5 → 31% becomes 62%</div>
+    <p class="lesson">The interview felt like strong evidence but barely discriminated: nearly everyone interviews well. The dull test did the work. Ask of every clue how often you would see it if you were wrong.</p>
+   </div></details>
+  </div>
+ </article>
+
+ <!-- SCENARIO 6 -->
+ <article class="scen sheet" data-s="6" data-answer="97.2">
+  <div class="titleblock"><div>Expected value<b>The favourable coin</b></div><div>Sheet<b>6 of 8</b></div><div>Source<b>Illustrative</b></div></div>
+  <div class="body">
+   <div class="given"><ul><li>A fair coin. Heads: you win $150. Tails: you lose $100.</li><li>Expected value per flip: 0.5 × $150 − 0.5 × $100 = +$25</li></ul></div>
+   <div class="est"><label for="s6a">You take the bet once. How likely is it you end up ahead?</label><div class="slider-row"><input type="range" id="s6a" min="0" max="100" step="1" value="50" data-role="first"><output for="s6a">50%</output></div></div>
+   <details><summary>Evidence: you will be offered the same bet 100 times</summary><div class="inner">
+    <div class="est"><label for="s6b">Taking all 100: how likely is it you end up ahead overall?</label><div class="slider-row"><input type="range" id="s6b" min="0" max="100" step="1" value="50" data-role="final"><output for="s6b">50%</output></div></div>
+   </div></details>
+   <details class="reveal"><summary>Working and answer</summary><div class="inner">
+    <p class="compare" aria-live="polite"></p>
+    <p class="answer">50%, then ≈ 97%</p>
+    <div class="work">With W heads in 100 flips: 150W − 100(100 − W) &gt; 0 when W ≥ 41<br>P(at least 41 heads in 100 fair flips) = 0.972<br>Expected total: +$2,500</div>
+    <p class="lesson">The single flip is a gamble; the hundred are close to a sure thing. If a sure-feeling $100 loss puts you off a bet you face repeatedly, that is loss aversion at work. If a single loss would ruin you, the calculation changes: then the size of the worst case matters more than the average.</p>
+   </div></details>
+  </div>
+ </article>
+
+ <!-- SCENARIO 7 -->
+ <article class="scen sheet" data-s="7" data-answer="32.5">
+  <div class="titleblock"><div>Reference class<b>The deadline</b></div><div>Sheet<b>7 of 8</b></div><div>Source<b>Illustrative</b></div></div>
+  <div class="body">
+   <p>Your team is launching a new internal system with a fixed deadline. The plan is detailed, the people are good, and the schedule looks comfortable.</p>
+   <div class="est"><label for="s7a">Going on your sense of this project: how likely is it to finish on time?</label><div class="slider-row"><input type="range" id="s7a" min="0" max="100" step="1" value="50" data-role="first"><output for="s7a">50%</output></div></div>
+   <details><summary>Evidence: the track record of similar projects</summary><div class="inner">
+    <div class="given"><ul><li>Of 40 comparable projects in your organisation, 12 finished on time (30%)</li><li>90% of the on-time projects had a detailed plan at this stage</li><li>So did 80% of the late ones</li></ul></div>
+    <div class="est"><label for="s7b">Now: how likely is your project to finish on time?</label><div class="slider-row"><input type="range" id="s7b" min="0" max="100" step="1" value="50" data-role="final"><output for="s7b">50%</output></div></div>
+   </div></details>
+   <details class="reveal"><summary>Working and answer</summary><div class="inner">
+    <p class="compare" aria-live="polite"></p>
+    <p class="answer">≈ 33%</p>
+    <div class="work">Start from the reference class: 30%<br>Detailed plan: likelihood ratio 0.9 ÷ 0.8 = 1.125<br>Odds 30 : 70 × 1.125 → 0.325</div>
+    <p class="lesson">The things that made the project feel safe are features almost every project has at the start. Begin from the outside view, then adjust modestly. In Buehler’s study under 30% of students met their own best estimate.<sup class="ref"><a href="#s14">14</a></sup></p>
+   </div></details>
+  </div>
+ </article>
+
+ <!-- SCENARIO 8 -->
+ <article class="scen sheet" data-s="8" data-answer="29.49">
+  <div class="titleblock"><div>Calibration<b>The 70% forecaster</b></div><div>Sheet<b>8 of 8</b></div><div>Source<b>Illustrative</b></div></div>
+  <div class="body">
+   <p>A new weather app might be well calibrated (when it says 70% chance of rain, it rains 70% of the time) or overconfident (when it says 70%, it really rains only half the time). You have no reason to favour either.</p>
+   <div class="est"><label for="s8a">How likely is it that the app is well calibrated?</label><div class="slider-row"><input type="range" id="s8a" min="0" max="100" step="1" value="50" data-role="first"><output for="s8a">50%</output></div></div>
+   <details><summary>Evidence: on 10 days it said “70% rain”; it rained on 5</summary><div class="inner">
+    <div class="est"><label for="s8b">Now: how likely is it that the app is well calibrated?</label><div class="slider-row"><input type="range" id="s8b" min="0" max="100" step="1" value="50" data-role="final"><output for="s8b">50%</output></div></div>
+   </div></details>
+   <details class="reveal"><summary>Working and answer</summary><div class="inner">
+    <p class="compare" aria-live="polite"></p>
+    <p class="answer">≈ 29%</p>
+    <div class="work">P(5 of 10 | calibrated, p = 0.7) = 252 × 0.7⁵ × 0.3⁵ = 0.103<br>P(5 of 10 | overconfident, p = 0.5) = 252 × 0.5¹⁰ = 0.246<br>0.103 ÷ (0.103 + 0.246) = 0.29</div>
+    <p class="lesson">A single dry day after a 70% forecast tells you almost nothing. Calibration can only be judged across many forecasts, and even ten leaves real doubt. The same goes for your own: keep a record.</p>
+   </div></details>
+  </div>
+ </article>
+ </div>
+</section>
+
+<section class="score" id="scoreboard"><div class="wrap"><div class="sheet"><div class="body">
+ <p class="kicker">Results</p>
+ <h2>Your scorecard</h2>
+ <p class="small">Fills in as you open each scenario’s working. “Gap” is the distance between your updated estimate and the Bayesian answer, in percentage points.</p>
+ <div class="tbl"><table class="board" id="board">
+  <thead><tr><th>Scenario</th><th>First</th><th>Updated</th><th>Bayes</th><th>Gap</th></tr></thead>
+  <tbody>
+   <tr data-s="1"><td>1 The positive screen</td><td class="you">–</td><td class="you">–</td><td class="bayes">9</td><td>–</td></tr>
+   <tr data-s="2"><td>2 The witness and the cab</td><td class="you">–</td><td class="you">–</td><td class="bayes">41</td><td>–</td></tr>
+   <tr data-s="3"><td>3 The second test</td><td class="you">–</td><td class="you">–</td><td class="bayes">50</td><td>–</td></tr>
+   <tr data-s="4"><td>4 The five-year streak</td><td class="you">–</td><td class="you">–</td><td class="bayes">10</td><td>–</td></tr>
+   <tr data-s="5"><td>5 The impressive candidate</td><td class="you">–</td><td class="you">–</td><td class="bayes">62</td><td>–</td></tr>
+   <tr data-s="6"><td>6 The favourable coin</td><td class="you">–</td><td class="you">–</td><td class="bayes">97</td><td>–</td></tr>
+   <tr data-s="7"><td>7 The deadline</td><td class="you">–</td><td class="you">–</td><td class="bayes">33</td><td>–</td></tr>
+   <tr data-s="8"><td>8 The 70% forecaster</td><td class="you">–</td><td class="you">–</td><td class="bayes">29</td><td>–</td></tr>
+  </tbody>
+ </table></div>
+ <p id="boardsum" class="small" aria-live="polite"></p>
+</div></div></div></section>
+
+<section class="calib" id="calibration"><div class="wrap"><div class="sheet"><div class="body" style="padding:22px 26px">
+ <p class="kicker">Calibration test</p>
+ <h2>How sure are you, really?</h2>
+ <p>Ten statements. For each, say whether it is true or false, then how confident you are, from 50% (a pure guess) to 100% (certain). When you have done all ten, score yourself. A well-calibrated person is right about 70% of the time on answers marked 70%.</p>
+ <ol class="quiz" id="quiz">
+  <li data-a="F"><p class="stmt">Mont Blanc is higher than Kilimanjaro.</p></li>
+  <li data-a="T"><p class="stmt">The Pacific Ocean is larger than all of the continents’ land put together.</p></li>
+  <li data-a="F"><p class="stmt">Light from the Sun takes more than ten minutes to reach Earth.</p></li>
+  <li data-a="T"><p class="stmt">Australia is wider from east to west than the Moon’s diameter.</p></li>
+  <li data-a="F"><p class="stmt">The Great Wall of China can be seen with the naked eye from the Moon.</p></li>
+  <li data-a="T"><p class="stmt">An octopus has three hearts.</p></li>
+  <li data-a="T"><p class="stmt">Brazil shares a border with every South American country except Chile and Ecuador.</p></li>
+  <li data-a="T"><p class="stmt">The Eiffel Tower was built for a world’s fair.</p></li>
+  <li data-a="F"><p class="stmt">An adult human skeleton has fewer than 200 bones.</p></li>
+  <li data-a="F"><p class="stmt">Istanbul is the capital of Turkey.</p></li>
+ </ol>
+ <div class="tools noprint"><button class="btn" type="button" id="scoreQuiz">Score me</button><button class="btn ghost" type="button" id="resetQuiz">Reset</button></div>
+ <div class="result" id="quizResult" aria-live="polite"></div>
+ <details><summary>Answer key and sources</summary><div class="inner"><ol class="keylist">
+  <li>False. Kilimanjaro is 5,895 m; Mont Blanc was measured at 4,807 m in 2026 (its height shifts by a metre or two between surveys).<sup class="ref"><a href="#s16">16</a></sup><sup class="ref"><a href="#s17">17</a></sup></li>
+  <li>True. NOAA: the Pacific is larger than the landmass of all the continents combined.<sup class="ref"><a href="#s18">18</a></sup></li>
+  <li>False. About 8 minutes 20 seconds.<sup class="ref"><a href="#s19">19</a></sup></li>
+  <li>True, narrowly: almost 4,000 km against the Moon’s 3,476 km.<sup class="ref"><a href="#s20">20</a></sup></li>
+  <li>False. NASA says the wall is not visible from the Moon, and is difficult or impossible to see from Earth orbit without powerful lenses.<sup class="ref"><a href="#s21">21</a></sup></li>
+  <li>True. Two pump blood through the gills; the third serves the rest of the body.<sup class="ref"><a href="#s22">22</a></sup></li>
+  <li>True.<sup class="ref"><a href="#s23">23</a></sup></li>
+  <li>True. It was built for the Exposition Universelle in Paris in 1889.<sup class="ref"><a href="#s24">24</a></sup></li>
+  <li>False. An adult skeleton has 206 bones.<sup class="ref"><a href="#s25">25</a></sup></li>
+  <li>False. Ankara has been the capital since 1923.<sup class="ref"><a href="#s26">26</a></sup></li>
+ </ol></div></details>
+</div></div></div></section>
+
+<section class="ws" id="worksheet"><div class="wrap"><div class="sheet">
+ <div class="titleblock"><div>Worksheet<b>One decision, under uncertainty</b></div><div>Use<b>Reusable</b></div><div>Print<b>A4 / Letter</b></div></div>
+ <div class="body">
+  <p class="small noprint">Fill it in on screen (your entries stay in this browser only), print it, or download it as text. Every prompt maps to a section above.</p>
+  <form id="wsform" autocomplete="off">
+   <fieldset><label for="ws-q">1. The decision</label><p class="hint">State it as a choice with a deadline. What are you actually deciding, and by when?</p><textarea id="ws-q" name="decision" rows="2"></textarea></fieldset>
+   <fieldset><label for="ws-ref">2. Reference class and base rate</label><p class="hint">What group of similar cases does this belong to, and how often did things go each way there? (Sheet 2, scenario 7)</p><textarea id="ws-ref" name="baserate" rows="2"></textarea></fieldset>
+   <fieldset><label for="ws-ev">3. The evidence, and its likelihood ratio</label><p class="hint">For each clue: how likely is it if you’re right, and how likely if you’re wrong? Cross out clues you’d expect to see either way. (Sheets 3–4)</p><textarea id="ws-ev" name="evidence" rows="3"></textarea></fieldset>
+   <fieldset><label for="ws-miss">4. What’s missing from the sample?</label><p class="hint">Whose failures are you not seeing? (Sheet 5)</p><textarea id="ws-miss" name="missing" rows="2"></textarea></fieldset>
+   <fieldset class="opts"><legend>5. Options and expected value</legend><p class="hint">Up to three options. For each: probability it goes well, payoff if it does, cost if it doesn’t (in any unit, as long as it’s the same for all). (Sheet 6)</p>
+    <div class="three"><input type="text" name="o1" aria-label="Option 1 name" placeholder="Option A"><input type="number" name="p1" aria-label="Option 1 probability of success, per cent" placeholder="% good" min="0" max="100"><input type="number" name="g1" aria-label="Option 1 payoff if good" placeholder="gain"><input type="number" name="l1" aria-label="Option 1 cost if bad" placeholder="loss"></div>
+    <div class="three"><input type="text" name="o2" aria-label="Option 2 name" placeholder="Option B"><input type="number" name="p2" aria-label="Option 2 probability of success, per cent" placeholder="% good" min="0" max="100"><input type="number" name="g2" aria-label="Option 2 payoff if good" placeholder="gain"><input type="number" name="l2" aria-label="Option 2 cost if bad" placeholder="loss"></div>
+    <div class="three"><input type="text" name="o3" aria-label="Option 3 name" placeholder="Option C"><input type="number" name="p3" aria-label="Option 3 probability of success, per cent" placeholder="% good" min="0" max="100"><input type="number" name="g3" aria-label="Option 3 payoff if good" placeholder="gain"><input type="number" name="l3" aria-label="Option 3 cost if bad" placeholder="loss"></div>
+    <div class="evout" id="evout" aria-live="polite"></div>
+   </fieldset>
+   <fieldset><label for="ws-ruin">6. Worst case</label><p class="hint">Could any option’s bad outcome be unrecoverable? If so, expected value alone shouldn’t decide.</p><textarea id="ws-ruin" name="worst" rows="2"></textarea></fieldset>
+   <fieldset><label for="ws-pm">7. Premortem</label><p class="hint">It is a year from now and this went badly. Write the most likely reasons. (Sheet 7)</p><textarea id="ws-pm" name="premortem" rows="3"></textarea></fieldset>
+   <fieldset><label for="ws-mind">8. What would change my mind</label><p class="hint">Name the evidence that would make you switch, before you see it.</p><textarea id="ws-mind" name="changemind" rows="2"></textarea></fieldset>
+   <div class="two">
+    <fieldset><label for="ws-conf">9. Choice and confidence (%)</label><input type="text" id="ws-conf" name="choice" placeholder="Option B, 65%"></fieldset>
+    <fieldset><label for="ws-date">10. Review date</label><input type="date" id="ws-date" name="review"></fieldset>
+   </div>
+   <fieldset><label for="ws-out">11. At review: what happened, and was it the decision or the luck?</label><textarea id="ws-out" name="outcome" rows="2"></textarea></fieldset>
+  </form>
+  <div class="tools noprint"><button class="btn" type="button" id="wsPrint">Print</button><button class="btn ghost" type="button" id="wsDownload">Download as text</button><button class="btn ghost" type="button" id="wsClear">Clear</button></div>
+ </div>
+</div></div></section>
+
+<section class="sources" id="sources"><div class="wrap"><div class="sheet">
+ <p class="kicker">Sources</p>
+ <h2>Sources</h2>
+ <ol>
+  <li id="s1">Gerd Gigerenzer, Wolfgang Gaissmaier, Elke Kurz-Milcke, Lisa M. Schwartz and Steven Woloshin, <a href="https://www.stat.berkeley.edu/~aldous/157/Papers/health_stats.pdf">“Helping Doctors and Patients Make Sense of Health Statistics”</a>, <i>Psychological Science in the Public Interest</i> 8(2), 53–96 (2007). <span class="pub">Association for Psychological Science; copy hosted by UC Berkeley. Record: <a href="https://pubmed.ncbi.nlm.nih.gov/26161749/">PubMed</a>.</span></li>
+  <li id="s2">Maya Bar-Hillel, <a href="https://apps.dtic.mil/sti/pdfs/ADA045772.pdf">“The Base-Rate Fallacy in Probability Judgments”</a>, Technical Report PTR-1042-77-4, April 1977. <span class="pub">Decision Research / Defense Technical Information Center.</span></li>
+  <li id="s3"><a href="https://plus.maths.org/issue2/puzzle/taxisolution.html">“Solution to the taxi problem”</a>, 1997. <span class="pub"><i>Plus</i> magazine, University of Cambridge Millennium Mathematics Project.</span></li>
+  <li id="s4">P. C. Wason, <a href="https://bear.warrington.ufl.edu/brenner/mar7588/Papers/wason-qjep1960.pdf">“On the Failure to Eliminate Hypotheses in a Conceptual Task”</a>, <i>Quarterly Journal of Experimental Psychology</i> 12(3), 129–140 (1960). <span class="pub">Copy hosted by the University of Florida.</span></li>
+  <li id="s5">Bill Casselman, <a href="https://www.ams.org/samplings/feature-column/fc-2016-06">“The Legend of Abraham Wald”</a>, Feature Column, June 2016. <span class="pub">American Mathematical Society.</span></li>
+  <li id="s6">Daniel Kahneman and Amos Tversky, <a href="https://www.econometricsociety.org/publications/econometrica/1979/03/01/prospect-theory-analysis-decision-under-risk">“Prospect Theory: An Analysis of Decision under Risk”</a>, <i>Econometrica</i> 47(2), 263–291 (1979). <span class="pub">Econometric Society.</span></li>
+  <li id="s7">Alexander L. Brown, Taisuke Imai, Ferdinand M. Vieider and Colin F. Camerer, <a href="https://www.aeaweb.org/doi/10.1257/jel.20221698">“Meta-analysis of Empirical Estimates of Loss Aversion”</a>, <i>Journal of Economic Literature</i> 62(2), 485–516 (2024). <span class="pub">American Economic Association.</span></li>
+  <li id="s8">David Gal and Derek D. Rucker, <a href="https://papers.ssrn.com/abstract=3049660">“The Loss of Loss Aversion: Will It Loom Larger Than Its Gain?”</a>, <i>Journal of Consumer Psychology</i> (2018). <span class="pub">Author version on SSRN.</span></li>
+  <li id="s9">Don A. Moore and Paul J. Healy, <a href="https://www.asc.ohio-state.edu/economics/healy/papers/Moore_Healy-TroubleWithOverconfidence.pdf">“The Trouble With Overconfidence”</a>, <i>Psychological Review</i> 115(2), 502–517 (2008). <span class="pub">Copy hosted by Ohio State University.</span></li>
+  <li id="s10">Andrade and Walker (eds), <a href="https://socialsci.libretexts.org/Bookshelves/Psychology/Cognitive_Psychology_(Andrade_and_Walker)/09:_Decision_Making/9.10:_Overconfidence">“9.10: Overconfidence”</a>, <i>Cognitive Psychology</i>. <span class="pub">LibreTexts, CC BY 4.0.</span></li>
+  <li id="s11"><a href="https://library.virginia.edu/data/articles/a-brief-on-brier-scores">“A Brief on Brier Scores”</a>. <span class="pub">University of Virginia Library, Research Data Services.</span></li>
+  <li id="s12"><a href="https://www.psychologicalscience.org/news/minds-business/superforecasters-the-art-of-accurate-predictions.html">“Superforecasters: The Art of Accurate Predictions”</a>, 5 November 2015. <span class="pub">Association for Psychological Science.</span></li>
+  <li id="s13">Daniel Kokotajlo, <a href="https://aiimpacts.org/evidence-on-good-forecasting-practices-from-the-good-judgment-project-an-accompanying-blog-post/">“Evidence on good forecasting practices from the Good Judgment Project”</a>, 2 July 2019. <span class="pub">AI Impacts (summarising Mellers et al. and Tetlock and Gardner, <i>Superforecasting</i>).</span></li>
+  <li id="s14">Roger Buehler, Dale Griffin and Michael Ross, <a href="https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf">“Exploring the ‘Planning Fallacy’: Why People Underestimate Their Task Completion Times”</a>, <i>Journal of Personality and Social Psychology</i> 67(3), 366–381 (1994). <span class="pub">American Psychological Association; copy hosted by the University of Florida.</span></li>
+  <li id="s15">Gary Klein, <a href="https://comprobo24.github.io/assignments/performing_a_project_premortem.pdf">“Performing a Project Premortem”</a>, <i>Harvard Business Review</i>, September 2007. <span class="pub">Harvard Business Review (reprint F0709A, course copy).</span></li>
+  <li id="s16"><a href="https://www.livescience.com/23421-kilimanjaro.html">“Kilimanjaro: Facts about Africa’s highest peak”</a>. <span class="pub">Live Science.</span></li>
+  <li id="s17"><a href="https://www.euronews.com/2026/10/14/mont-blanc-new-french-measurements-summit-grows-to-4807m">“Mont Blanc: new French measurements show summit grows to 4,807 m”</a>, 14 October 2026. <span class="pub">Euronews.</span></li>
+  <li id="s18"><a href="https://oceanexplorer.noaa.gov/facts/pacific-size.html">“How big is the Pacific Ocean?”</a>. <span class="pub">NOAA Ocean Exploration.</span></li>
+  <li id="s19"><a href="https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth">“How long does it take light from the Sun to get to Earth?”</a>. <span class="pub">Smithsonian National Air and Space Museum.</span></li>
+  <li id="s20"><a href="https://www.snopes.com/fact-check/australia-wider-than-earths-moon/">“Is Australia wider than the Moon?”</a>. <span class="pub">Snopes.</span></li>
+  <li id="s21"><a href="https://www.nasa.gov/image-article/great-wall">“Great Wall”</a>, 2 April 2009. <span class="pub">NASA.</span></li>
+  <li id="s22"><a href="https://www.smithsonianmag.com/science-nature/ten-curious-facts-about-octopuses-7625828/">“Ten Wild Facts About Octopuses”</a>. <span class="pub"><i>Smithsonian</i> magazine.</span></li>
+  <li id="s23"><a href="https://kids.nationalgeographic.com/geography/countries/article/brazil">“Brazil”</a>. <span class="pub">National Geographic Kids.</span></li>
+  <li id="s24"><a href="https://www.toureiffel.paris/en/the-monument/universal-exhibition">“The Eiffel Tower during the 1889 Exposition Universelle”</a>. <span class="pub">Société d’Exploitation de la Tour Eiffel.</span></li>
+  <li id="s25"><a href="https://medlineplus.gov/ency/imagepages/9065.htm">“Skeleton”</a>. <span class="pub">MedlinePlus, US National Library of Medicine.</span></li>
+  <li id="s26"><a href="https://www.ebsco.com/research-starters/geography-and-cartography/ankara-turkey">“Ankara, Turkey”</a>. <span class="pub">EBSCO Research Starters.</span></li>
+ </ol>
+</div></div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+ <p>Published 20 December 2026 in <a href="/daily/">Daily</a> by Nick Carbone · Researched and designed with Claude</p>
+ <p><a href="/daily/">More from Daily</a> · <a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20The%20Uncertainty%20Lab&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-20-the-uncertainty-lab%2F">Spot an error? Suggest a correction</a></p>
+</div></footer>
+
+<script>
+(function(){
+ // sliders
+ document.querySelectorAll('input[type=range]').forEach(function(r){
+  var o=r.parentNode.querySelector('output');
+  var upd=function(){o.textContent=r.value+'%';r.dataset.touched='1'};
+  r.addEventListener('input',upd);
+ });
+ // scenario reveal + scorecard
+ var gaps={};
+ function fmt(v){return Math.round(v)}
+ document.querySelectorAll('.scen').forEach(function(sc){
+  var s=sc.dataset.s, ans=parseFloat(sc.dataset.answer);
+  var first=sc.querySelector('[data-role=first]'), fin=sc.querySelector('[data-role=final]');
+  var rev=sc.querySelector('details.reveal');
+  rev.addEventListener('toggle',function(){
+   if(!rev.open)return;
+   var f=+first.value, u=+fin.value;
+   var gap=Math.abs(u-ans);
+   var cmp=rev.querySelector('.compare');
+   if(!fin.dataset.touched){cmp.textContent='You haven’t set an updated estimate yet: open the evidence and move the slider, then reopen this.';return}
+   cmp.textContent='You said '+f+'%, then '+u+'%. Bayes says '+fmt(ans)+'%: you were '+fmt(gap)+' points '+(u>ans?'too high':'too low')+(gap<5?' (close enough)':'')+'.';
+   var row=document.querySelector('#board tr[data-s="'+s+'"]');
+   row.children[1].textContent=f; row.children[2].textContent=u; row.children[4].textContent=fmt(gap);
+   gaps[s]=gap;
+   var k=Object.keys(gaps);
+   var mean=k.reduce(function(a,b){return a+gaps[b]},0)/k.length;
+   document.getElementById('boardsum').textContent=k.length+' of 8 scenarios checked. Average gap: '+mean.toFixed(1)+' points.'+(k.length===8?(mean<8?' That is careful updating.':mean<18?' Respectable; the base-rate problems are usually where the points go.':' Most of the gap usually comes from under-weighting base rates.'):'');
+  });
+ });
+ // Wason
+ var wl=document.getElementById('wlog');
+ document.getElementById('wtest').addEventListener('click',function(){
+  var a=parseFloat(document.getElementById('w1').value),b=parseFloat(document.getElementById('w2').value),c=parseFloat(document.getElementById('w3').value);
+  if([a,b,c].some(isNaN))return;
+  var ok=a<b&&b<c, li=document.createElement('li');
+  li.className=ok?'y':'n'; li.textContent=a+', '+b+', '+c+' → '+(ok?'fits the rule':'does not fit');
+  wl.appendChild(li);
+ });
+ // quiz
+ var CONF=[50,60,70,80,90,100];
+ document.querySelectorAll('#quiz li').forEach(function(li,i){
+  var d=document.createElement('div');d.className='choice';
+  d.innerHTML='<span class="seg" role="radiogroup" aria-label="True or false for statement '+(i+1)+'">'+
+   '<label><input type="radio" name="q'+i+'" value="T"><span>True</span></label>'+
+   '<label><input type="radio" name="q'+i+'" value="F"><span>False</span></label></span>'+
+   '<label class="small">Confidence <select class="conf" name="c'+i+'" aria-label="Confidence for statement '+(i+1)+'">'+CONF.map(function(c){return '<option value="'+c+'">'+c+'%</option>'}).join('')+'</select></label>';
+  li.appendChild(d);
+ });
+ var out=document.getElementById('quizResult');
+ document.getElementById('scoreQuiz').addEventListener('click',function(){
+  var items=[],missing=0;
+  document.querySelectorAll('#quiz li').forEach(function(li,i){
+   var r=li.querySelector('input[name=q'+i+']:checked');
+   if(!r){missing++;return}
+   var c=+li.querySelector('select').value/100, right=r.value===li.dataset.a;
+   items.push({c:c,right:right});
+  });
+  if(missing){out.innerHTML='<p class="note">'+missing+' statement'+(missing>1?'s':'')+' still need'+(missing>1?'':'s')+' a True or False.</p>';return}
+  var brier=items.reduce(function(a,it){var p=it.right?it.c:1-it.c;return a+Math.pow(1-p,2)},0)/items.length;
+  var correct=items.filter(function(i){return i.right}).length;
+  var meanC=items.reduce(function(a,i){return a+i.c},0)/items.length;
+  var buckets={};items.forEach(function(it){var k=Math.round(it.c*100);(buckets[k]=buckets[k]||[]).push(it.right)});
+  // chart
+  var W=400,H=300,L=58,B=40,T=14,R=16,x=function(v){return L+(v-50)/50*(W-L-R)},y=function(v){return H-B-(v/100)*(H-B-T)};
+  var svg='<svg class="calchart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Calibration chart: your confidence against your hit rate"><rect x="'+L+'" y="'+T+'" width="'+(W-L-R)+'" height="'+(H-B-T)+'" fill="#f7f9ef" stroke="#bccca1"/>';
+  [50,60,70,80,90,100].forEach(function(v){svg+='<line x1="'+x(v)+'" x2="'+x(v)+'" y1="'+T+'" y2="'+(H-B)+'" stroke="#d3dfbf"/><text x="'+x(v)+'" y="'+(H-B+18)+'" font-size="12" text-anchor="middle" fill="#4c5444">'+v+'</text>'});
+  [0,25,50,75,100].forEach(function(v){svg+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="#d3dfbf"/><text x="'+(L-6)+'" y="'+(y(v)+4)+'" font-size="12" text-anchor="end" fill="#4c5444">'+v+'</text>'});
+  svg+='<line x1="'+x(50)+'" y1="'+y(50)+'" x2="'+x(100)+'" y2="'+y(100)+'" stroke="#a8241c" stroke-width="2" stroke-dasharray="5 4"/>';
+  svg+='<text x="'+(L+(W-L-R)/2)+'" y="'+(H-6)+'" font-size="12" text-anchor="middle" fill="#23271f">Your confidence (%)</text><text transform="translate(13 '+((H-B+T)/2)+') rotate(-90)" font-size="12" text-anchor="middle" fill="#23271f">Share right (%)</text>';
+  var rows='';
+  Object.keys(buckets).sort(function(a,b){return a-b}).forEach(function(k){var arr=buckets[k],hr=arr.filter(Boolean).length/arr.length*100;var rr=Math.min(15,5+arr.length*2);
+   svg+='<circle cx="'+x(+k)+'" cy="'+y(hr)+'" r="'+rr+'" fill="#1d4a8f" fill-opacity=".85" stroke="#fff" stroke-width="1.5"/>';
+   rows+='<tr><td>'+k+'%</td><td>'+arr.length+'</td><td>'+Math.round(hr)+'%</td></tr>'});
+  svg+='</svg>';
+  var verdict = meanC*100 - correct*10 > 8 ? 'On this set you were overconfident: your average confidence was '+Math.round(meanC*100)+'% but you got '+correct*10+'% right.' :
+   correct*10 - meanC*100 > 8 ? 'On this set you were underconfident: you got '+correct*10+'% right with an average confidence of '+Math.round(meanC*100)+'%.' :
+   'Your average confidence ('+Math.round(meanC*100)+'%) was close to your hit rate ('+correct*10+'%).';
+  out.innerHTML='<p class="answer">'+correct+' of 10 right · Brier score '+brier.toFixed(3)+'</p><p>'+verdict+' Lower Brier scores are better; always answering 50% would score 0.250. Ten questions is a small sample, so treat this as a first reading.</p>'+svg+
+   '<div class="tbl"><table class="board" style="min-width:0;max-width:420px"><thead><tr><th>Confidence</th><th>Answers</th><th>Right</th></tr></thead><tbody>'+rows+'</tbody></table></div><p class="small">Dots on the dashed line mean perfect calibration. Dots below it mean you were surer than you were right.</p>';
+ });
+ document.getElementById('resetQuiz').addEventListener('click',function(){
+  document.querySelectorAll('#quiz input').forEach(function(i){i.checked=false});
+  document.querySelectorAll('#quiz select').forEach(function(s){s.value='50'});
+  out.innerHTML='';
+ });
+ // worksheet
+ var form=document.getElementById('wsform'), KEY='daily-uncertainty-worksheet';
+ function store(){try{var o={};new FormData(form).forEach(function(v,k){o[k]=v});localStorage.setItem(KEY,JSON.stringify(o))}catch(e){}}
+ function load(){try{var o=JSON.parse(localStorage.getItem(KEY)||'{}');Object.keys(o).forEach(function(k){if(form.elements[k])form.elements[k].value=o[k]})}catch(e){}}
+ function ev(){
+  var lines=[];
+  [1,2,3].forEach(function(n){
+   var name=form.elements['o'+n].value||('Option '+'ABC'[n-1]),p=parseFloat(form.elements['p'+n].value),g=parseFloat(form.elements['g'+n].value),l=parseFloat(form.elements['l'+n].value);
+   if(isNaN(p)||isNaN(g)||isNaN(l))return;
+   var e=p/100*g-(1-p/100)*Math.abs(l);
+   lines.push(name+': expected value '+(e>=0?'+':'')+(Math.round(e*100)/100)+' (worst case −'+Math.abs(l)+')');
+  });
+  document.getElementById('evout').textContent=lines.length?lines.join(' · '):'Enter a probability, gain and loss to see each option’s expected value.';
+ }
+ load();ev();
+ form.addEventListener('input',function(){store();ev()});
+ document.getElementById('wsPrint').addEventListener('click',function(){window.print()});
+ document.getElementById('wsClear').addEventListener('click',function(){form.reset();try{localStorage.removeItem(KEY)}catch(e){}ev()});
+ document.getElementById('wsDownload').addEventListener('click',function(){
+  var txt='DECISION WORKSHEET — The Uncertainty Lab (Daily)\n\n';
+  form.querySelectorAll('fieldset').forEach(function(fs){
+   var lab=fs.querySelector('label,legend');txt+=(lab?lab.textContent:'')+'\n';
+   fs.querySelectorAll('textarea,input').forEach(function(i){if(i.value)txt+='  '+(i.getAttribute('aria-label')||'')+(i.getAttribute('aria-label')?': ':'')+i.value+'\n'});
+   txt+='\n';
+  });
+  txt+=document.getElementById('evout').textContent+'\n';
+  var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));a.download='decision-worksheet.txt';document.body.appendChild(a);a.click();a.remove();
+ });
+})();
+</script>
+</body>
+</html>

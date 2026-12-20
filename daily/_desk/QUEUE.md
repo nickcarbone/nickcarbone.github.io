@@ -24,14 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The Decision-Making Under Uncertainty Lab
-New territory: cognitive science, statistics, behavioral economics
-The question: Why do intelligent people make bad decisions when information is incomplete, and how can a better process improve the outcome?
-Build a practical guide to reasoning rather than another collection of cognitive-bias definitions.
-Include: Bayesian updating, base rates, confirmation bias, survivorship bias, calibration, expected value, loss aversion, and the difference between confidence and accuracy.
-Interactive element: A set of short decision simulations. Users estimate the probability of an event, receive new evidence, update their estimate, and compare their calibration across scenarios.
-Finish line: Eight interactive scenarios, a probability-calibration exercise, and a reusable decision worksheet.
-
 Reading a Phone Number
 An OSINT guide to the world’s numbering plans. Examples: +1 shared by more than 20 countries and territories, which is why one-ring scams use Caribbean area codes; +7 shared by Russia and Kazakhstan (check the status of Kazakhstan’s planned move to its own code).
 Finish: a lookup reference covering structure, mobile versus landline prefixes, and the limits of carrier lookups.

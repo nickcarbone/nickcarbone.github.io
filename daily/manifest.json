@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 64,
+      "slug": "2026-12-20-the-uncertainty-lab",
+      "date": "2026-12-20",
+      "title": "The Uncertainty Lab",
+      "dek": "A working lab for reasoning with incomplete information: eight scenarios to update your estimates in, a calibration test that scores your confidence, and a decision worksheet to reuse.",
+      "kind": "Interactive explainer",
+      "readingMinutes": 20,
+      "design": "Bodoni Moda, Gelasio, IBM Plex Mono, Kalam; engineering computation-pad green grid, graphite, red and blue pencil; title-blocked pad sheets, natural-frequency tree hero.",
+      "source": "queue",
+      "brief": "The Decision-Making Under Uncertainty Lab\nNew territory: cognitive science, statistics, behavioral economics\nThe question: Why do intelligent people make bad decisions when information is incomplete, and how can a better process improve the outcome?\nBuild a practical guide to reasoning rather than another collection of cognitive-bias definitions.\nInclude: Bayesian updating, base rates, confirmation bias, survivorship bias, calibration, expected value, loss aversion, and the difference between confidence and accuracy.\nInteractive element: A set of short decision simulations. Users estimate the probability of an event, receive new evidence, update their estimate, and compare their calibration across scenarios.\nFinish line: Eight interactive scenarios, a probability-calibration exercise, and a reusable decision worksheet.",
+      "factcheck": {
+        "claims": 78,
+        "fixed": 3
+      },
+      "corrections": []
+    },
+    {
       "no": 63,
       "slug": "2026-12-19-the-short-seasons",
       "date": "2026-12-19",
