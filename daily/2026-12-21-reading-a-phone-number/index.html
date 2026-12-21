@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading a Phone Number · Daily</title>
+<meta name="description" content="A field guide to the world’s numbering plans: what each block of digits can tell you, which codes are shared, how to spot a mobile, and what no lookup can tell you.">
+<meta property="og:title" content="Reading a Phone Number">
+<meta property="og:description" content="A field guide to the world’s numbering plans: what each block of digits can tell you, which codes are shared, how to spot a mobile, and what no lookup can tell you.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-21-reading-a-phone-number/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-21-reading-a-phone-number/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400;0,600;1,400&family=Chivo:wght@400;700;900&family=Chivo+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plate:#e6e9e7; --paper:#f8f9f7; --ink:#18212b; --soft:#45505c; --rule:#b9c0c4;
+  --z1:#1f5fa8; --z2:#d9700f; --z3:#2e7d3c; --z4:#7a4a25; --z5:#66717d;
+  --z6:#c0312f; --z7:#222a33; --z8:#dcae0c; --z9:#6b3d9e;
+  --sans:"Chivo",system-ui,sans-serif; --mono:"Chivo Mono",ui-monospace,monospace; --serif:"Besley",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--plate);color:var(--ink);font:17px/1.62 var(--serif)}
+a{color:var(--z1);text-underline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--z8);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.strip{background:var(--ink);color:#e9edf0;font:600 14px/1 var(--mono)}
+.strip-in{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;flex-wrap:wrap}
+.strip a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.strip span{opacity:.85;padding:6px 0}
+
+/* pair-code rule: the nine zone colours as a cable stripe */
+.cable{display:grid;grid-template-columns:repeat(9,1fr);height:8px}
+.cable i:nth-child(1){background:var(--z1)}.cable i:nth-child(2){background:var(--z2)}.cable i:nth-child(3){background:var(--z3)}
+.cable i:nth-child(4){background:var(--z4)}.cable i:nth-child(5){background:var(--z5)}.cable i:nth-child(6){background:var(--z6)}
+.cable i:nth-child(7){background:var(--z7)}.cable i:nth-child(8){background:var(--z8)}.cable i:nth-child(9){background:var(--z9)}
+
+header.hero{padding:44px 0 28px}
+.kicker{font:700 15px/1.3 var(--sans);color:var(--soft);margin:0 0 10px}
+h1{font:900 clamp(44px,9vw,104px)/.92 var(--sans);letter-spacing:-.035em;margin:0 0 18px;max-width:11ch}
+.dek{font:400 clamp(19px,2.3vw,23px)/1.45 var(--serif);max-width:44ch;margin:0 0 30px;color:var(--ink)}
+.byline{font:400 15px/1.4 var(--sans);color:var(--soft)}
+
+/* the dissected number */
+.dissect{background:var(--paper);border:1px solid var(--rule);padding:26px 22px 22px;margin-top:26px}
+.num{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:flex-start;font:600 clamp(34px,7.6vw,84px)/1 var(--mono);letter-spacing:-.02em}
+.seg{display:flex;flex-direction:column;gap:10px}
+.seg b{font-weight:600;padding-bottom:8px;border-bottom:6px solid currentColor}
+.seg small{font:400 14px/1.3 var(--sans);color:var(--ink);max-width:16ch;letter-spacing:0}
+.seg.p b{color:var(--z5)} .seg.c b{color:var(--z1)} .seg.n b{color:var(--z3)} .seg.s b{color:var(--z4)}
+.dissect p{font:400 15px/1.5 var(--sans);color:var(--soft);margin:18px 0 0;max-width:70ch}
+
+/* layout */
+main{padding-bottom:30px}
+.sec{display:grid;grid-template-columns:200px minmax(0,1fr);gap:0 40px;padding:44px 0 10px;border-top:2px solid var(--ink)}
+.sec>.guide{font:700 15px/1.3 var(--sans);padding-top:6px}
+.sec>.guide .tab{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;color:#fff;font:900 20px/1 var(--sans);margin-bottom:10px}
+.sec>.guide span{display:block;color:var(--soft);font-weight:400}
+.body{max-width:720px}
+h2{font:900 clamp(30px,4.4vw,46px)/1.02 var(--sans);letter-spacing:-.02em;margin:0 0 18px}
+h3{font:700 22px/1.2 var(--sans);margin:30px 0 8px}
+p{margin:0 0 16px}
+sup a{font:600 12px/1 var(--mono);text-decoration:none;padding:0 1px}
+.wide{max-width:1180px}
+.note{font:400 15px/1.5 var(--sans);color:var(--soft);border-left:4px solid var(--z8);padding:4px 0 4px 14px;margin:18px 0}
+
+/* left-to-right steps */
+ol.steps{list-style:none;padding:0;margin:20px 0;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--rule)}
+ol.steps li:before{content:counter(s);font:900 30px/1 var(--sans);color:var(--paper);background:var(--ink);width:44px;height:44px;display:flex;align-items:center;justify-content:center}
+ol.steps strong{font-family:var(--sans)}
+
+/* map */
+figure{margin:24px 0}
+.mapbox{background:var(--paper);border:1px solid var(--rule);padding:10px}
+#map svg{display:block;width:100%;height:auto}
+#map .land{stroke:var(--paper);stroke-width:.4}
+#map .grey{fill:#c9cfd2}
+#map .sphere{fill:#dfe5e6}
+figcaption{font:400 14px/1.45 var(--sans);color:var(--soft);margin-top:10px}
+.zones{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 22px;margin:14px 0 0;padding:0;list-style:none}
+.zones li{display:grid;grid-template-columns:40px 1fr;gap:10px;align-items:start;padding:10px 0;border-bottom:1px solid var(--rule);font:400 15px/1.4 var(--sans)}
+.zones b{display:flex;align-items:center;justify-content:center;width:40px;height:40px;color:#fff;font:900 20px/1 var(--sans)}
+.zones b.l{color:var(--ink)}
+
+/* directory listings */
+.dir{columns:2 260px;column-gap:28px;margin:16px 0;font:400 15px/1.4 var(--sans)}
+.dir div{break-inside:avoid;display:flex;gap:8px;padding:6px 0;border-bottom:1px dotted var(--rule)}
+.dir div b{font:600 15px/1.4 var(--mono);min-width:4.4em}
+.dir div.flag b{color:var(--z6)}
+
+/* reference table */
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:18px 0 10px}
+.tools label{font:700 15px/1 var(--sans)}
+.tools input{font:400 17px/1 var(--sans);padding:10px 12px;min-height:44px;border:2px solid var(--ink);background:#fff;color:var(--ink);width:min(320px,100%)}
+.tablewrap{overflow-x:auto;background:var(--paper);border:1px solid var(--rule)}
+table{border-collapse:collapse;width:100%;font:400 15px/1.4 var(--sans);min-width:720px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font:700 14px/1.2 var(--sans);background:var(--ink);color:#fff;position:sticky;top:0}
+td.code,td.pat{font-family:var(--mono);white-space:nowrap}td.pat{white-space:normal;min-width:14em}
+td.no{color:var(--z6);font-weight:700}
+tr.hide{display:none}
+
+/* reader */
+.reader{background:var(--ink);color:#eef1f3;padding:24px 22px;margin:22px 0}
+.reader label{font:700 16px/1.3 var(--sans);display:block;margin-bottom:10px}
+.reader .row{display:flex;gap:10px;flex-wrap:wrap}
+.reader input{flex:1 1 240px;font:600 22px/1 var(--mono);padding:10px 12px;min-height:48px;border:0;background:#fff;color:var(--ink)}
+.reader button{font:700 16px/1 var(--sans);min-height:48px;padding:0 18px;border:0;background:var(--z8);color:var(--ink);cursor:pointer}
+.reader .eg{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+.reader .eg button{background:transparent;color:#fff;border:1px solid #8794a0;font:400 15px/1 var(--mono);min-height:40px;padding:0 10px}
+#out{margin-top:18px;font:400 16px/1.5 var(--sans)}
+#out .parts{display:flex;flex-wrap:wrap;gap:8px;font:600 24px/1 var(--mono);margin-bottom:12px}
+#out .parts span{padding:8px 10px;background:#2b3743}
+#out .parts span.cc{background:var(--z1)}
+#out dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 14px;margin:0}
+#out dt{font-weight:700;color:#c9d2d9}
+#out dd{margin:0}
+.reader .caveat{font:400 14px/1.45 var(--sans);color:#c9d2d9;margin:16px 0 0}
+
+/* sources & footer */
+.sources ol{padding-left:28px;font:400 15px/1.5 var(--sans)}
+.sources li{margin-bottom:8px;word-break:break-word}
+.sources li{line-height:1.75}
+footer{background:var(--ink);color:#dfe5e9;padding:26px 0 34px;font:400 15px/1.6 var(--sans)}
+footer a{color:#fff;display:inline-flex;align-items:center;min-height:40px}
+footer p{margin:0 0 6px}
+
+/* thumb index (desktop) */
+.thumbs{position:fixed;right:0;top:50%;transform:translateY(-50%);display:none;flex-direction:column;z-index:5}
+.thumbs a{width:40px;height:40px;display:flex;align-items:center;justify-content:center;color:#fff;font:900 15px/1 var(--sans);text-decoration:none}
+@media (min-width:1300px){.thumbs{display:flex}}
+@media (max-width:820px){
+  .sec{grid-template-columns:minmax(0,1fr);gap:0;padding-top:32px}
+  .sec>.guide{display:flex;gap:12px;align-items:center;margin-bottom:12px;padding:0}
+  .sec>.guide .tab{margin:0}
+  body{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="strip"><div class="wrap strip-in"><a href="/daily/">← Daily</a><span>No. 065 · Monday 21 December 2026</span></div></div>
+<div class="cable" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<nav class="thumbs" aria-label="Sections">
+  <a href="#anatomy" style="background:var(--z1)" title="Anatomy">A</a>
+  <a href="#zones" style="background:var(--z2)" title="World zones">Z</a>
+  <a href="#shared" style="background:var(--z3)" title="Shared codes">S</a>
+  <a href="#nowhere" style="background:var(--z4)" title="Codes with no country">N</a>
+  <a href="#mobile" style="background:var(--z5)" title="Mobile or landline">M</a>
+  <a href="#traps" style="background:var(--z6)" title="Traps">T</a>
+  <a href="#limits" style="background:var(--z7)" title="Limits">L</a>
+  <a href="#reader" style="background:#8a6d00" title="Number reader">R</a>
+  <a href="#sources" style="background:var(--z9)" title="Sources">§</a>
+</nav>
+
+<header class="hero"><div class="wrap">
+  <p class="kicker">Field guide · numbering plans</p>
+  <h1>Reading a Phone Number</h1>
+  <p class="dek">A field guide to the world’s numbering plans: what each block of digits can tell you, which codes are shared between countries, how to spot a mobile, and what no lookup can tell you.</p>
+  <p class="byline">About 14 minutes · with a reference table for 40 countries and a number reader</p>
+
+  <div class="dissect" role="figure" aria-label="The number +44 20 7946 0123 divided into its parts">
+    <div class="num">
+      <div class="seg p"><b>+</b><small>Dial your international prefix here</small></div>
+      <div class="seg c"><b>44</b><small>Country code: United Kingdom</small></div>
+      <div class="seg n"><b>20</b><small>Area code: London</small></div>
+      <div class="seg s"><b>7946&nbsp;0123</b><small>Subscriber number</small></div>
+    </div>
+    <p>This number sits in 020 7946 0000–0999, a block Ofcom keeps for television and radio drama. Ofcom says it will not be given to providers for their customers in the foreseeable future, so it rings nobody.<sup><a href="#s17">17</a></sup> The examples in this guide use reserved ranges like it wherever they exist.</p>
+  </div>
+</div></header>
+
+<main class="wrap">
+
+<section class="sec" id="anatomy">
+  <div class="guide"><span class="tab" style="background:var(--z1)">A</span>Anatomy<span>left to right</span></div>
+  <div class="body">
+    <h2>Read it from the left</h2>
+    <p>Every public phone number in the world belongs to one scheme, the International Telecommunication Union’s Recommendation E.164, first published in 1988 and most recently revised in February 2026.<sup><a href="#s4">4</a>,<a href="#s1">1</a></sup> An E.164 number has at most 15 digits, and it begins with a country code of one to three digits.<sup><a href="#s4">4</a></sup> The plus sign is not part of the number. It is an instruction to dial whatever international prefix your own network uses (00 in most of the world, 011 in North America) before the digits that follow.<sup><a href="#s4">4</a></sup></p>
+    <p>That gives a reading order that works anywhere:</p>
+    <ol class="steps">
+      <li><div><strong>The country code.</strong> One to three digits, and no code is the start of another, so you can read it unambiguously from the left: +1 cannot be confused with +12, because no code begins 12. The first digit tells you the broad region (see the map below).</div></li>
+      <li><div><strong>The trunk prefix, if you see one.</strong> Numbers written for domestic use usually carry a leading 0 (8 in Russia and Kazakhstan, 1 in North America). It is a dialling instruction for calls inside the country and disappears after the country code: 020 7946 0123 in London becomes +44 20 7946 0123. Italy is the well-known exception: its landline numbers keep their 0 from abroad.<sup><a href="#s24">24</a></sup></div></li>
+      <li><div><strong>The national destination code.</strong> Often an area code for a landline, sometimes a mobile network range or a service type such as freephone or premium rate. How long it is varies by country, and in some countries by city.</div></li>
+      <li><div><strong>The subscriber number.</strong> Whatever is left. Its length can be a plausibility check, though only where the plan is fixed-length: a French number is always nine digits once the 0 is dropped, while German numbers vary in length from town to town.<sup><a href="#s24">24</a></sup></div></li>
+    </ol>
+    <p>Two habits make all of this easier. Write and store numbers in full international form, with the plus. And when you meet a number written domestically, find out which country it belongs to before you guess, because the same-looking digits mean different things in different plans: 070 is a mobile range in Sweden and Japan, but in the UK it is a forwarding service that only looks like a mobile.<sup><a href="#s14">14</a>,<a href="#s24">24</a></sup></p>
+  </div>
+</section>
+
+<section class="sec" id="zones">
+  <div class="guide"><span class="tab" style="background:var(--z2)">Z</span>World zones<span>the first digit</span></div>
+  <div class="body" style="max-width:none">
+    <h2>Nine digits, nine rough regions</h2>
+    <p style="max-width:720px">The first digit of a country code points to a broad region of the world. The pattern is not tidy: Greenland and the Faroe Islands sit in zone 2 with Africa, and zone 8 holds East Asia alongside codes that belong to no country at all. Treat the first digit as a hint, then read the whole code.</p>
+    <figure>
+      <div class="mapbox"><div id="map" role="img" aria-label="World map shading each country by the first digit of its calling code"></div></div>
+      <figcaption>Each country is shaded by the first digit of its calling code, taken from Google’s libphonenumber metadata (version 1.13.19 of the JavaScript port).<sup><a href="#s24">24</a></sup> Grey areas have no single code of their own or are not separately listed in that data. The colours are borrowed from the code used to tell wire pairs apart in telephone cable.<sup><a href="#s27">27</a></sup> Borders from Natural Earth via world-atlas 2.0.2.<sup><a href="#s25">25</a></sup></figcaption>
+    </figure>
+    <ul class="zones">
+      <li><b style="background:var(--z1)">1</b><span><strong>North American Numbering Plan.</strong> The US and its territories, Canada, Bermuda and 17 Caribbean countries and territories, all under +1.</span></li>
+      <li><b style="background:var(--z2)">2</b><span><strong>Africa</strong>, plus a few islands elsewhere: Aruba +297, the Faroe Islands +298, Greenland +299, Saint Helena +290.</span></li>
+      <li><b style="background:var(--z3)">3</b><span><strong>Europe</strong>, west, south and east: France +33, Spain +34, Italy +39, Greece +30, Hungary +36, and three-digit codes from Gibraltar +350 through the Baltic states and Ukraine +380 to Kosovo +383.</span></li>
+      <li><b style="background:var(--z4)">4</b><span><strong>Europe</strong>, mostly north and centre: the UK +44, Germany +49, Poland +48, Switzerland +41, Austria +43, Czechia +420, plus Romania +40.</span></li>
+      <li><b style="background:var(--z5)">5</b><span><strong>Mexico, Central and South America</strong>: Mexico +52, Brazil +55, Argentina +54, plus the Falklands +500.</span></li>
+      <li><b style="background:var(--z6)">6</b><span><strong>South-east Asia and Oceania</strong>: Indonesia +62, the Philippines +63, Australia +61, New Zealand +64, and the Pacific island states.</span></li>
+      <li><b style="background:var(--z7)">7</b><span><strong>Russia and Kazakhstan</strong>, which share +7 (see below).</span></li>
+      <li><b class="l" style="background:var(--z8)">8</b><span><strong>East Asia</strong>, including Japan +81, South Korea +82, China +86, Hong Kong +852, plus Vietnam +84, Cambodia +855, Laos +856, Bangladesh +880 and global service codes such as +800 and +881.</span></li>
+      <li><b style="background:var(--z9)">9</b><span><strong>South, West and Central Asia</strong>: Türkiye +90, India +91, Pakistan +92, Iran +98, the Gulf states +96x and +97x, and the Central Asian republics +99x.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="shared">
+  <div class="guide"><span class="tab" style="background:var(--z3)">S</span>Shared codes<span>one code, many places</span></div>
+  <div class="body">
+    <h2>When a code is not a country</h2>
+    <h3>+1: twenty countries, one plan</h3>
+    <p>The North American Numbering Plan describes itself as “an integrated telephone numbering plan serving 20 North American countries”: the United States and its territories, Canada, Bermuda and 17 Caribbean nations and territories.<sup><a href="#s5">5</a></sup> Counting the US territories separately, the ITU’s list gives 25 entries under +1.<sup><a href="#s2">2</a></sup> Every number has the same shape, a three-digit area code followed by seven digits, and nothing in that shape says which country you are calling.<sup><a href="#s5">5</a>,<a href="#s26">26</a></sup> These are the area codes outside the US states and Canada:<sup><a href="#s24">24</a></sup></p>
+    <div class="dir" id="nanp">
+      <div><b>242</b>Bahamas</div><div><b>246</b>Barbados</div><div><b>264</b>Anguilla</div><div class="flag"><b>268</b>Antigua and Barbuda</div>
+      <div class="flag"><b>284</b>British Virgin Islands</div><div><b>340</b>US Virgin Islands</div><div><b>345</b>Cayman Islands</div><div><b>441</b>Bermuda</div>
+      <div class="flag"><b>473</b>Grenada</div><div class="flag"><b>649</b>Turks and Caicos Islands</div><div class="flag"><b>876</b>Jamaica</div><div><b>658</b>Jamaica (overlay)</div><div class="flag"><b>664</b>Montserrat</div>
+      <div><b>670</b>Northern Mariana Islands</div><div><b>671</b>Guam</div><div><b>684</b>American Samoa</div><div><b>721</b>Sint Maarten</div>
+      <div><b>758</b>Saint Lucia</div><div class="flag"><b>767</b>Dominica</div><div><b>784</b>Saint Vincent and the Grenadines</div><div><b>787, 939</b>Puerto Rico</div>
+      <div class="flag"><b>809, 829, 849</b>Dominican Republic</div><div><b>868</b>Trinidad and Tobago</div><div><b>869</b>Saint Kitts and Nevis</div>
+    </div>
+    <p>The codes in red are the ones the US Federal Trade Commission lists in its warning about “one-ring” calls.<sup><a href="#s7">7</a></sup> The trick, also called wangiri, is simple: an autodialler rings a mobile once and hangs up, hoping the owner calls back. Because the number looks like an ordinary US number, the caller may not realise they are dialling abroad, and the FTC says they can be billed “a per-minute charge on top of an international rate”.<sup><a href="#s7">7</a></sup> The Federal Communications Commission adds that some country codes, such as Sierra Leone’s 232, can look like US area codes, and advises checking whether an unfamiliar area code is international before calling back.<sup><a href="#s8">8</a></sup></p>
+
+    <h3>+7: Russia and Kazakhstan</h3>
+    <p>Russia and Kazakhstan share +7, which the ITU lists for both under an “integrated numbering plan”.<sup><a href="#s2">2</a></sup> Kazakhstan holds the 6xx and 7xx blocks within +7, and in practice its numbers start +7 7: Almaty landlines +7 727, mobiles +7 70x, 747, 76x or 77x. Russian mobiles start +7 9.<sup><a href="#s13">13</a>,<a href="#s24">24</a></sup></p>
+    <p>Kazakhstan came close to leaving. In September 2021 its digital ministry announced a move to its own code, +997, which the ITU had reserved for it, with a planned start in January 2023 and two years of parallel running.<sup><a href="#s9">9</a>,<a href="#s13">13</a></sup> On 15 November 2023 the ministry said it would keep +7 after all. It called the switch feasible but said it would bring “a number of financial and technological problems”, including forcing subscribers to update their details with every service, from state and banking services to apps, and said a new agreement with Russia on sharing the zone was being prepared.<sup><a href="#s10">10</a>,<a href="#s11">11</a>,<a href="#s12">12</a></sup> This desk found no report of +997 being brought into use as of December 2026; whether the new agreement with Russia has been signed is unclear from the sources available.</p>
+
+    <h3>Smaller shares</h3>
+    <p>Several codes cover a country and its dependencies or neighbours. They matter when a lookup confidently names one place and the number belongs to another:<sup><a href="#s2">2</a>,<a href="#s24">24</a></sup></p>
+    <div class="dir">
+      <div><b>+44</b>UK, Guernsey, Jersey, Isle of Man</div>
+      <div><b>+39</b>Italy and Vatican City (+379 is reserved for the Vatican but unused)</div>
+      <div><b>+47</b>Norway, Svalbard and Jan Mayen</div>
+      <div><b>+358</b>Finland and Åland</div>
+      <div><b>+61</b>Australia, Christmas Island, Cocos (Keeling) Islands</div>
+      <div><b>+262</b>Réunion, Mayotte</div>
+      <div><b>+590</b>Guadeloupe, Saint-Barthélemy, Saint Martin</div>
+      <div><b>+599</b>Curaçao and the Caribbean Netherlands</div>
+      <div><b>+290</b>Saint Helena, Tristan da Cunha</div>
+      <div><b>+672</b>Australian External Territories, including Norfolk Island</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="nowhere">
+  <div class="guide"><span class="tab" style="background:var(--z4)">N</span>No country<span>global services</span></div>
+  <div class="body">
+    <h2>Codes that point nowhere</h2>
+    <p>A handful of three-digit codes in zone 8 and 9 are assigned to services and networks, not territories. A number beginning with one of these cannot be placed on a map at all.<sup><a href="#s2">2</a>,<a href="#s3">3</a></sup></p>
+    <div class="dir">
+      <div><b>+800</b>International Freephone Service</div>
+      <div><b>+808</b>International Shared Cost Service</div>
+      <div><b>+870</b>Inmarsat (satellite)</div>
+      <div><b>+878</b>Universal Personal Telecommunication Service</div>
+      <div><b>+881</b>Global Mobile Satellite System, shared by satellite operators</div>
+      <div><b>+882, +883</b>International Networks, shared by operators that span borders</div>
+      <div><b>+888</b>Telecommunications for Disaster Relief</div>
+      <div><b>+979</b>International Premium Rate Service</div>
+      <div><b>+991</b>Trial of a proposed new international service</div>
+    </div>
+    <p>The ITU publishes the full list of assignments as an annex to its Operational Bulletin and amends it through later bulletins; the base edition in force is dated 15 December 2016.<sup><a href="#s2">2</a>,<a href="#s3">3</a></sup> The newest country codes are reminders that the map changes: South Sudan has +211, and Kosovo +383.<sup><a href="#s2">2</a></sup></p>
+  </div>
+</section>
+
+<section class="sec" id="mobile">
+  <div class="guide"><span class="tab" style="background:var(--z5)">M</span>Mobile or landline<span>40 countries</span></div>
+  <div class="body" style="max-width:none">
+    <h2 style="max-width:720px">Can you tell a mobile from a landline?</h2>
+    <p style="max-width:720px">In most countries, yes: mobiles get their own ranges. In North America and Mexico, no. The table gives the trunk prefix you will see in domestically written numbers, and the digits that start mobile numbers once that prefix is removed. It is drawn from Google’s libphonenumber metadata, which tracks national numbering plans, and checked against regulators’ documents where noted. Ranges are added and reassigned, so treat the table as a reading aid, not a verdict.<sup><a href="#s24">24</a>,<a href="#s14">14</a></sup></p>
+    <div class="tools"><label for="q">Filter</label><input id="q" type="search" placeholder="Country or code, e.g. Japan or 81" autocomplete="off"></div>
+    <div class="tablewrap" tabindex="0" aria-label="Mobile and landline reference table, scrolls sideways">
+    <table id="ref">
+      <thead><tr><th scope="col">Country</th><th scope="col">Code</th><th scope="col">Domestic trunk prefix</th><th scope="col">Mobiles look like</th><th scope="col">Can you tell?</th></tr></thead>
+      <tbody><tr><td>United States and Canada</td><td class="code">+1</td><td>1 (long-distance)</td><td class="pat">10 digits after +1</td><td class="no">No: mobiles share area codes with landlines</td></tr>
+<tr><td>United Kingdom</td><td class="code">+44</td><td>0</td><td class="pat">07xxx xxxxxx</td><td>Yes, but watch 070 and 076</td></tr>
+<tr><td>Ireland</td><td class="code">+353</td><td>0</td><td class="pat">083, 085–087, 089</td><td>Yes</td></tr>
+<tr><td>France</td><td class="code">+33</td><td>0</td><td class="pat">06 or 07, then 8 digits</td><td>Yes</td></tr>
+<tr><td>Germany</td><td class="code">+49</td><td>0</td><td class="pat">015x, 0160, 0162, 0163, 017x</td><td>Yes</td></tr>
+<tr><td>Italy</td><td class="code">+39</td><td>none (landlines keep their 0)</td><td class="pat">3xx xxx xxxx</td><td>Yes</td></tr>
+<tr><td>Spain</td><td class="code">+34</td><td>none</td><td class="pat">6xx, or 71–74</td><td>Yes</td></tr>
+<tr><td>Portugal</td><td class="code">+351</td><td>none</td><td class="pat">91, 92, 93, 96</td><td>Yes</td></tr>
+<tr><td>Netherlands</td><td class="code">+31</td><td>0</td><td class="pat">06 xxxxxxxx (most)</td><td>Yes</td></tr>
+<tr><td>Belgium</td><td class="code">+32</td><td>0</td><td class="pat">045–049</td><td>Yes</td></tr>
+<tr><td>Switzerland</td><td class="code">+41</td><td>0</td><td class="pat">mostly 075–079</td><td>Yes</td></tr>
+<tr><td>Sweden</td><td class="code">+46</td><td>0</td><td class="pat">070, 072, 073, 076, 079</td><td>Yes</td></tr>
+<tr><td>Norway</td><td class="code">+47</td><td>none</td><td class="pat">8 digits, mostly starting 4 or 9</td><td>Yes</td></tr>
+<tr><td>Poland</td><td class="code">+48</td><td>none</td><td class="pat">45, 50, 51, 53, 57, 60, 66, 69, 72, 73, 78, 79, 88</td><td>Yes, but the ranges are scattered</td></tr>
+<tr><td>Russia</td><td class="code">+7</td><td>8</td><td class="pat">8 9xx xxx xx xx</td><td>Yes</td></tr>
+<tr><td>Kazakhstan</td><td class="code">+7</td><td>8</td><td class="pat">8 70x, 747, 76x, 77x</td><td>Yes</td></tr>
+<tr><td>Türkiye</td><td class="code">+90</td><td>0</td><td class="pat">05xx xxx xx xx</td><td>Yes</td></tr>
+<tr><td>Israel</td><td class="code">+972</td><td>0</td><td class="pat">05x xxx xxxx</td><td>Yes</td></tr>
+<tr><td>United Arab Emirates</td><td class="code">+971</td><td>0</td><td class="pat">05x xxx xxxx</td><td>Yes</td></tr>
+<tr><td>Saudi Arabia</td><td class="code">+966</td><td>0</td><td class="pat">05x xxx xxxx</td><td>Yes</td></tr>
+<tr><td>Egypt</td><td class="code">+20</td><td>0</td><td class="pat">010, 011, 012, 015</td><td>Yes</td></tr>
+<tr><td>Nigeria</td><td class="code">+234</td><td>0</td><td class="pat">070, 080, 081, 090, 091</td><td>Yes</td></tr>
+<tr><td>Kenya</td><td class="code">+254</td><td>0</td><td class="pat">07xx, or 010/011</td><td>Yes</td></tr>
+<tr><td>India</td><td class="code">+91</td><td>0</td><td class="pat">10 digits starting 6–9</td><td>Yes, mostly</td></tr>
+<tr><td>Pakistan</td><td class="code">+92</td><td>0</td><td class="pat">03xx xxxxxxx</td><td>Yes</td></tr>
+<tr><td>Bangladesh</td><td class="code">+880</td><td>0</td><td class="pat">013–019</td><td>Yes</td></tr>
+<tr><td>China</td><td class="code">+86</td><td>0</td><td class="pat">11 digits starting 13–19</td><td>Yes</td></tr>
+<tr><td>Japan</td><td class="code">+81</td><td>0</td><td class="pat">070, 080, 090</td><td>Yes</td></tr>
+<tr><td>South Korea</td><td class="code">+82</td><td>0</td><td class="pat">010-xxxx-xxxx</td><td>Yes</td></tr>
+<tr><td>Singapore</td><td class="code">+65</td><td>none</td><td class="pat">8 digits starting 8 or 9</td><td>Yes</td></tr>
+<tr><td>Indonesia</td><td class="code">+62</td><td>0</td><td class="pat">08xx</td><td>Yes</td></tr>
+<tr><td>Philippines</td><td class="code">+63</td><td>0</td><td class="pat">09xx xxx xxxx</td><td>Yes</td></tr>
+<tr><td>Vietnam</td><td class="code">+84</td><td>0</td><td class="pat">03, 05, 07, 08, 09</td><td>Yes</td></tr>
+<tr><td>Thailand</td><td class="code">+66</td><td>0</td><td class="pat">06, 08, 09</td><td>Yes, mostly</td></tr>
+<tr><td>Australia</td><td class="code">+61</td><td>0</td><td class="pat">04xx xxx xxx</td><td>Yes</td></tr>
+<tr><td>New Zealand</td><td class="code">+64</td><td>0</td><td class="pat">02x</td><td>Yes</td></tr>
+<tr><td>Brazil</td><td class="code">+55</td><td>0 plus a carrier code for long distance</td><td class="pat">(area) 9xxxx-xxxx</td><td>Yes: a 9 opens the 9-digit mobile number after the area code</td></tr>
+<tr><td>Mexico</td><td class="code">+52</td><td>none since August 2019</td><td class="pat">10 digits</td><td class="no">No: since 2019 mobiles and landlines share one 10-digit format</td></tr>
+<tr><td>Argentina</td><td class="code">+54</td><td>0, and 15 before a local mobile</td><td class="pat">+54 9 + area code + number</td><td>Yes, but only in how you dial: +54 9 from abroad, 15 at home</td></tr></tbody>
+    </table>
+    </div>
+    <p class="note" style="max-width:720px">Some cells simplify. Not every 06 range in the Netherlands is mobile, only some of Germany’s 016 ranges are, Switzerland also has a few mobile ranges outside 075–079, and a minority of India’s and Thailand’s 6-ranges were not mobile in this data.<sup><a href="#s24">24</a></sup></p>
+  </div>
+</section>
+
+<section class="sec" id="traps">
+  <div class="guide"><span class="tab" style="background:var(--z6)">T</span>Traps<span>numbers that mislead</span></div>
+  <div class="body">
+    <h2>Five places the pattern breaks</h2>
+    <h3>The UK’s 07 that isn’t a mobile</h3>
+    <p>Ofcom’s numbering plan designates 071 to 075 and 077 to 079 for mobile services, 076 for radiopaging and 070 for “personal numbers”.<sup><a href="#s14">14</a></sup> A personal number forwards to almost any other number, mobile included.<sup><a href="#s15">15</a></sup> Ofcom’s own review found that “consumers are generally unable to distinguish 070 numbers from calls made to mobile numbers”, and that providers holding 070 numbers could set high termination rates that led to bill shock.<sup><a href="#s16">16</a></sup> One more wrinkle: 07624 is not British at all in practice; it is an Isle of Man mobile and paging range.<sup><a href="#s24">24</a></sup></p>
+    <h3>Mexico dropped its mobile markers</h3>
+    <p>On 3 August 2019 Mexico moved to 10-digit dialling for every number, fixed or mobile. The prefixes 044 and 045 for calling mobiles and 01 for long distance went, and so did the 1 that used to follow +52 when calling a Mexican mobile from abroad.<sup><a href="#s18">18</a>,<a href="#s19">19</a></sup> Old records may still show +52 1 numbers; today’s format is +52 and ten digits, and nothing in it separates a mobile from a landline.</p>
+    <h3>Brazil’s ninth digit</h3>
+    <p>Brazil added a 9 to the front of mobile numbers region by region, beginning in São Paulo and Rio de Janeiro where numbers were scarce. The last states, in the south, switched on 6 November 2016.<sup><a href="#s20">20</a>,<a href="#s21">21</a></sup> A Brazilian mobile now reads two-digit area code, then 9, then eight digits; an eight-digit mobile number is an old record.</p>
+    <h3>Argentina’s two ways to write a mobile</h3>
+    <p>At home, Argentines write a mobile with 15 between the area code and the number: 011 15-2345-6789 in Buenos Aires. From abroad the 15 disappears and a 9 goes straight after the country code: +54 9 11 2345 6789.<sup><a href="#s24">24</a></sup> The same phone can therefore appear in two forms that share almost no digits in the same positions.</p>
+    <h3>North America: no clue at all</h3>
+    <p>The North American plan has no area codes reserved for mobiles; mobile and fixed numbers are handed out within the same area codes.<sup><a href="#s26">26</a></sup> From the digits alone, a +1 number could be a landline, a mobile or an internet phone service.</p>
+  </div>
+</section>
+
+<section class="sec" id="limits">
+  <div class="guide"><span class="tab" style="background:var(--z7)">L</span>Limits<span>what lookups miss</span></div>
+  <div class="body">
+    <h2>What no lookup can tell you</h2>
+    <p>Carrier and “HLR” lookup services, reverse directories and number-validation tools all start from the same public fact: which block of numbers a range was allocated to. That fact goes stale in several ways.</p>
+    <h3>Numbers move between networks</h3>
+    <p>Mobile number portability lets people keep their number when they switch provider. In most systems, networks route calls by querying a central database of ported numbers rather than trusting the prefix.<sup><a href="#s22">22</a></sup> In the US, mobile portability began on 24 November 2003 in the largest markets.<sup><a href="#s22">22</a></sup> A prefix-based lookup tells you who the range was first given to; only a live query of the portability data tells you the current network, and even that says nothing about who holds the phone.</p>
+    <h3>Numbers say little about place</h3>
+    <p>A landline area code describes where the number was issued, which for a fixed line is usually where it rings. A mobile number’s area code, where it has one, records where the number was first issued; its user may have moved anywhere. Numbers issued by internet calling services need not have any link to where the customer lives.</p>
+    <h3>Caller ID can be faked</h3>
+    <p>The number on a screen is information sent by the calling network, and it can be spoofed. In the US the FCC has pushed carriers to adopt STIR/SHAKEN, a framework under which a call’s caller ID is “signed” as legitimate by the originating carrier and checked by the others before it reaches the recipient.<sup><a href="#s23">23</a></sup> It helps, but it does not make an incoming number trustworthy on its own.</p>
+    <h3>Reserved numbers are not real people</h3>
+    <p>Some numbers are fictional by design. In North America, 555-0100 to 555-0199 are reserved for entertainment and advertising.<sup><a href="#s6">6</a></sup> In the UK, Ofcom reserves ranges in several area codes for drama, including 020 7946 0000–0999 in London and mobile numbers 07700 900000–900999.<sup><a href="#s17">17</a></sup> A number in those ranges in a document is either fiction or a mistake.</p>
+    <p class="note">This guide covers what the structure of a number reveals. Tracing who owns a particular number is a different question, with legal and ethical limits that vary by country; the digits alone do not answer it.</p>
+  </div>
+</section>
+
+<section class="sec" id="reader">
+  <div class="guide"><span class="tab" style="background:#8a6d00">R</span>Reader<span>try a number</span></div>
+  <div class="body">
+    <h2>The number reader</h2>
+    <p>Paste a number in international form (with + or 00) and the reader splits off the country code, names the places that share it, and applies the table above where it can. It runs entirely in your browser and sends nothing anywhere.</p>
+    <div class="reader">
+      <label for="pn">International number</label>
+      <div class="row"><input id="pn" inputmode="tel" autocomplete="off" placeholder="+44 20 7946 0123"><button id="go" type="button">Read it</button></div>
+      <div class="eg" aria-label="Examples">
+        <button type="button" data-n="+44 7700 900123">+44 7700 900123</button>
+        <button type="button" data-n="+1 876 555 0123">+1 876 555 0123</button>
+        <button type="button" data-n="+7 701">+7 701 …</button>
+        <button type="button" data-n="+52 1 55">+52 1 55 …</button>
+        <button type="button" data-n="+881 6">+881 6 …</button>
+      </div>
+      <div id="out" aria-live="polite"><p>Results appear here.</p></div>
+      <p class="caveat">The reader recognises structure only. It cannot tell you the current network, whether a number is in service, where its user is, or who that is. The examples above are reserved fictional numbers or deliberately incomplete.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec sources" id="sources">
+  <div class="guide"><span class="tab" style="background:var(--z9)">§</span>Sources</div>
+  <div class="body">
+    <h2>Sources</h2>
+    <ol>
+      <li id="s1"><a href="https://www.itu.int/dms_pubrec/itu-t/rec/e/T-REC-E.164-202602-I!!SUM-HTM-E.htm">Summary of Recommendation E.164 (02/2026): The international public telecommunication numbering plan</a>, International Telecommunication Union.</li>
+      <li id="s2"><a href="https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.164D-2016-PDF-E.pdf">List of ITU-T Recommendation E.164 assigned country codes (position on 15 December 2016)</a>, International Telecommunication Union, annex to Operational Bulletin No. 1114.</li>
+      <li id="s3"><a href="https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1336-2026-OAS-PDF-E.pdf">ITU Operational Bulletin No. 1336, 15 March 2026</a>, International Telecommunication Union.</li>
+      <li id="s4"><a href="https://en.wikipedia.org/wiki/E.164">E.164</a>, Wikipedia.</li>
+      <li id="s5"><a href="https://nanpa.com/about">About NANPA</a>, North American Numbering Plan Administrator.</li>
+      <li id="s6"><a href="https://nanpa.com/numbering/555-line-numbers">555 line numbers</a>, North American Numbering Plan Administrator.</li>
+      <li id="s7"><a href="https://consumer.ftc.gov/consumer-alerts/2014/02/one-ring-cell-phone-scam-can-ding-your-wallet">“One ring” cell phone scam can ding your wallet</a>, US Federal Trade Commission consumer alert.</li>
+      <li id="s8"><a href="https://www.fcc.gov/node/23761">‘One Ring’ Phone Scam</a>, US Federal Communications Commission consumer guide.</li>
+      <li id="s9"><a href="https://www.rferl.org/a/kazakhstan-international-dialing-code/31471644.html">Kazakhstan will get its own international dialing code and abandon Russian one</a>, Radio Free Europe/Radio Liberty, 21 September 2021.</li>
+      <li id="s10"><a href="https://ru.sputnik.kz/20231115/kazakhstan-ne-budet-perekhodit-na-telefonnyy-kod-997-40196978.html">Казахстан не будет переходить на телефонный код +997</a> (Kazakhstan will not switch to the +997 code), Sputnik Kazakhstan, 15 November 2023.</li>
+      <li id="s11"><a href="https://forbes.kz/articles/semerka_ostaetsya_kazahstan_peredumal_menyat_telefonnyiy_kod">«Семёрка» остаётся: Казахстан передумал менять телефонный код</a> (The seven stays: Kazakhstan changes its mind on the phone code), Forbes Kazakhstan, 15 November 2023.</li>
+      <li id="s12"><a href="https://kazpravda.kz/n/kazahstan-ne-budet-perehodit-na-telefonnyy-kod-997/">Казахстан не будет переходить на телефонный код +997</a>, Kazakhstanskaya Pravda.</li>
+      <li id="s13"><a href="https://en.wikipedia.org/wiki/Telephone_numbers_in_Kazakhstan">Telephone numbers in Kazakhstan</a>, Wikipedia.</li>
+      <li id="s14"><a href="https://www.ofcom.org.uk/siteassets/resources/documents/phones-telecoms-and-internet/information-for-industry/numbering/other/national-numbering-plan.pdf?v=401943">The National Telephone Numbering Plan (version with effect from 22 April 2025)</a>, Ofcom.</li>
+      <li id="s15"><a href="https://www.ofcom.org.uk/phones-and-broadband/phone-numbers/070-guidance/">Personal Numbering: guidance on the acceptable use of 070 numbers</a>, Ofcom.</li>
+      <li id="s16"><a href="https://ofcom.org.uk/phones-and-broadband/phone-numbers/review-070-number-range">Personal numbering: review of the 070 number range</a>, Ofcom, 2017–18.</li>
+      <li id="s17"><a href="https://www.ofcom.org.uk/phones-and-broadband/phone-numbers/numbers-for-drama">Telephone numbers for drama</a>, Ofcom.</li>
+      <li id="s18"><a href="https://www.ift.org.mx/sites/default/files/comunicado_34_ift.pdf">Comunicado 34/2019: a partir del 3 de agosto, México tendrá una nueva forma de marcación telefónica</a>, Instituto Federal de Telecomunicaciones, 16 July 2019.</li>
+      <li id="s19"><a href="https://www.fcc.gov/sites/default/files/mexico-mobile-dialing-from-us.pdf">Dialing Mexico mobile numbers from the US</a>, US Federal Communications Commission.</li>
+      <li id="s20"><a href="https://teletime.com.br/08/12/2015/anatel-divulga-calendario-para-inclusao-do-9o-digito-nos-celulares-nos-10-estados-restantes/">Anatel divulga calendário para inclusão do 9º dígito nos celulares nos 10 estados restantes</a>, Teletime, 8 December 2015.</li>
+      <li id="s21"><a href="https://www.minhaoperadora.com.br/2016/11/termina-implantacao-do-nono-digito-no-brasi.html">Termina implantação do nono dígito no Brasil</a>, Minha Operadora, November 2016.</li>
+      <li id="s22"><a href="https://en.wikipedia.org/wiki/Mobile_number_portability">Mobile number portability</a>, Wikipedia.</li>
+      <li id="s23"><a href="https://www.fcc.gov/call-authentication">Combating spoofed robocalls with caller ID authentication</a>, US Federal Communications Commission.</li>
+      <li id="s24"><a href="https://github.com/google/libphonenumber">libphonenumber</a>, Google (metadata as packaged in <a href="https://www.npmjs.com/package/libphonenumber-js">libphonenumber-js 1.13.19</a>).</li>
+      <li id="s25"><a href="https://github.com/topojson/world-atlas">world-atlas 2.0.2</a>, Mike Bostock, from <a href="https://www.naturalearthdata.com/">Natural Earth</a> public-domain data.</li>
+      <li id="s26"><a href="https://en.wikipedia.org/wiki/North_American_Numbering_Plan">North American Numbering Plan</a>, Wikipedia.</li>
+      <li id="s27"><a href="https://en.wikipedia.org/wiki/25-pair_color_code">25-pair color code</a>, Wikipedia.</li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p>Published 21 December 2026 in <a href="/daily/">Daily</a> by Nick Carbone · Researched and designed with Claude</p>
+  <p><a href="/daily/">More from Daily</a> · <a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20Reading%20a%20Phone%20Number&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-21-reading-a-phone-number%2F">Spot an error? Suggest a correction</a></p>
+</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3-array@3.2.4/dist/d3-array.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3-geo@3.1.1/dist/d3-geo.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+const CODES={"1": ["United States", "Antigua and Barbuda", "Anguilla", "American Samoa", "Barbados", "Bermuda", "Bahamas", "Canada", "Dominica", "Dominican Republic", "Grenada", "Guam", "Jamaica", "Saint Kitts and Nevis", "Cayman Islands", "Saint Lucia", "Northern Mariana Islands", "Montserrat", "Puerto Rico", "Sint Maarten", "Turks and Caicos Islands", "Trinidad and Tobago", "Saint Vincent and the Grenadines", "British Virgin Islands", "US Virgin Islands"], "7": ["Russia", "Kazakhstan"], "20": ["Egypt"], "27": ["South Africa"], "30": ["Greece"], "31": ["Netherlands"], "32": ["Belgium"], "33": ["France"], "34": ["Spain"], "36": ["Hungary"], "39": ["Italy", "Vatican City"], "40": ["Romania"], "41": ["Switzerland"], "43": ["Austria"], "44": ["United Kingdom", "Guernsey", "Isle of Man", "Jersey"], "45": ["Denmark"], "46": ["Sweden"], "47": ["Norway", "Svalbard and Jan Mayen"], "48": ["Poland"], "49": ["Germany"], "51": ["Peru"], "52": ["Mexico"], "53": ["Cuba"], "54": ["Argentina"], "55": ["Brazil"], "56": ["Chile"], "57": ["Colombia"], "58": ["Venezuela"], "60": ["Malaysia"], "61": ["Australia", "Cocos (Keeling) Islands", "Christmas Island"], "62": ["Indonesia"], "63": ["Philippines"], "64": ["New Zealand"], "65": ["Singapore"], "66": ["Thailand"], "81": ["Japan"], "82": ["South Korea"], "84": ["Vietnam"], "86": ["People's Republic of China"], "90": ["Türkiye"], "91": ["India"], "92": ["Pakistan"], "93": ["Afghanistan"], "94": ["Sri Lanka"], "95": ["Myanmar"], "98": ["Islamic Republic of Iran"], "211": ["South Sudan"], "212": ["Morocco", "Western Sahara"], "213": ["Algeria"], "216": ["Tunisia"], "218": ["Libya"], "220": ["Republic of The Gambia"], "221": ["Senegal"], "222": ["Mauritania"], "223": ["Mali"], "224": ["Guinea"], "225": ["Cote d'Ivoire"], "226": ["Burkina Faso"], "227": ["Niger"], "228": ["Togo"], "229": ["Benin"], "230": ["Mauritius"], "231": ["Liberia"], "232": ["Sierra Leone"], "233": ["Ghana"], "234": ["Nigeria"], "235": ["Chad"], "236": ["Central African Republic"], "237": ["Cameroon"], "238": ["Cape Verde"], "239": ["Sao Tome and Principe"], "240": ["Equatorial Guinea"], "241": ["Gabon"], "242": ["Republic of the Congo"], "243": ["Democratic Republic of the Congo"], "244": ["Angola"], "245": ["Guinea-Bissau"], "246": ["British Indian Ocean Territory"], "247": ["Ascension Island"], "248": ["Seychelles"], "249": ["Sudan"], "250": ["Rwanda"], "251": ["Ethiopia"], "252": ["Somalia"], "253": ["Djibouti"], "254": ["Kenya"], "255": ["United Republic of Tanzania"], "256": ["Uganda"], "257": ["Burundi"], "258": ["Mozambique"], "260": ["Zambia"], "261": ["Madagascar"], "262": ["Reunion", "Mayotte"], "263": ["Zimbabwe"], "264": ["Namibia"], "265": ["Malawi"], "266": ["Lesotho"], "267": ["Botswana"], "268": ["Eswatini"], "269": ["Comoros"], "290": ["Saint Helena", "Tristan da Cunha"], "291": ["Eritrea"], "297": ["Aruba"], "298": ["Faroe Islands"], "299": ["Greenland"], "350": ["Gibraltar"], "351": ["Portugal"], "352": ["Luxembourg"], "353": ["Ireland"], "354": ["Iceland"], "355": ["Albania"], "356": ["Malta"], "357": ["Cyprus"], "358": ["Finland", "Åland Islands"], "359": ["Bulgaria"], "370": ["Lithuania"], "371": ["Latvia"], "372": ["Estonia"], "373": ["Moldova"], "374": ["Armenia"], "375": ["Belarus"], "376": ["Andorra"], "377": ["Monaco"], "378": ["San Marino"], "380": ["Ukraine"], "381": ["Serbia"], "382": ["Montenegro"], "383": ["Kosovo"], "385": ["Croatia"], "386": ["Slovenia"], "387": ["Bosnia and Herzegovina"], "389": ["The Republic of North Macedonia"], "420": ["Czech Republic"], "421": ["Slovakia"], "423": ["Liechtenstein"], "500": ["Falkland Islands"], "501": ["Belize"], "502": ["Guatemala"], "503": ["El Salvador"], "504": ["Honduras"], "505": ["Nicaragua"], "506": ["Costa Rica"], "507": ["Panama"], "508": ["Saint Pierre and Miquelon"], "509": ["Haiti"], "590": ["Guadeloupe", "Saint Barthélemy", "Saint Martin"], "591": ["Bolivia"], "592": ["Guyana"], "593": ["Ecuador"], "594": ["French Guiana"], "595": ["Paraguay"], "596": ["Martinique"], "597": ["Suriname"], "598": ["Uruguay"], "599": ["Curaçao", "Caribbean Netherlands"], "670": ["Timor-Leste"], "672": ["Norfolk Island"], "673": ["Brunei"], "674": ["Nauru"], "675": ["Papua New Guinea"], "676": ["Tonga"], "677": ["Solomon Islands"], "678": ["Vanuatu"], "679": ["Fiji"], "680": ["Palau"], "681": ["Wallis and Futuna"], "682": ["Cook Islands"], "683": ["Niue"], "685": ["Samoa"], "686": ["Kiribati"], "687": ["New Caledonia"], "688": ["Tuvalu"], "689": ["French Polynesia"], "690": ["Tokelau"], "691": ["Micronesia"], "692": ["Marshall Islands"], "850": ["North Korea"], "852": ["Hong Kong"], "853": ["Macau"], "855": ["Cambodia"], "856": ["Laos"], "880": ["Bangladesh"], "886": ["Taiwan"], "960": ["Maldives"], "961": ["Lebanon"], "962": ["Jordan"], "963": ["Syria"], "964": ["Iraq"], "965": ["Kuwait"], "966": ["Saudi Arabia"], "967": ["Yemen"], "968": ["Oman"], "970": ["State of Palestine"], "971": ["United Arab Emirates"], "972": ["Israel"], "973": ["Bahrain"], "974": ["Qatar"], "975": ["Bhutan"], "976": ["Mongolia"], "977": ["Nepal"], "992": ["Tajikistan"], "993": ["Turkmenistan"], "994": ["Azerbaijan"], "995": ["Georgia"], "996": ["Kyrgyzstan"], "998": ["Uzbekistan"]};
+const MAP={"100":"359","104":"95","108":"257","112":"375","116":"855","120":"237","124":"1","140":"236","144":"94","148":"235","152":"56","156":"86","158":"886","170":"57","178":"242","180":"243","188":"506","191":"385","192":"53","196":"357","203":"420","204":"229","208":"45","214":"1","218":"593","222":"503","226":"240","231":"251","232":"291","233":"372","238":"500","242":"679","246":"358","250":"33","262":"253","266":"241","268":"995","270":"220","275":"970","276":"49","288":"233","300":"30","304":"299","320":"502","324":"224","328":"592","332":"509","340":"504","348":"36","352":"354","356":"91","360":"62","364":"98","368":"964","372":"353","376":"972","380":"39","384":"225","388":"1","392":"81","398":"7","400":"962","404":"254","408":"850","410":"82","414":"965","417":"996","418":"856","422":"961","426":"266","428":"371","430":"231","434":"218","440":"370","442":"352","450":"261","454":"265","458":"60","466":"223","478":"222","484":"52","496":"976","498":"373","499":"382","504":"212","508":"258","512":"968","516":"264","524":"977","528":"31","540":"687","548":"678","554":"64","558":"505","562":"227","566":"234","578":"47","586":"92","591":"507","598":"675","600":"595","604":"51","608":"63","616":"48","620":"351","624":"245","626":"670","630":"1","634":"974","642":"40","643":"7","646":"250","682":"966","686":"221","688":"381","694":"232","703":"421","704":"84","705":"386","706":"252","710":"27","716":"263","724":"34","728":"211","729":"249","732":"212","740":"597","748":"268","752":"46","756":"41","760":"963","762":"992","764":"66","768":"228","780":"1","784":"971","788":"216","792":"90","795":"993","800":"256","804":"380","807":"389","818":"20","826":"44","834":"255","840":"1","854":"226","858":"598","860":"998","862":"58","887":"967","894":"260","032":"54","044":"1","076":"55","068":"591","084":"501","072":"267","024":"244","012":"213","050":"880","064":"975","004":"93","051":"374","040":"43","008":"355","056":"32","090":"677","036":"61","031":"994","096":"673","070":"387"};
+const TABLE=[["US", "United States and Canada", "1", "1 (long-distance)", [], "No: mobiles share area codes with landlines", "10 digits after +1"], ["GB", "United Kingdom", "44", "0", ["71", "72", "73", "74", "75", "77", "78", "79"], "Yes, but watch 070 and 076", "07xxx xxxxxx"], ["IE", "Ireland", "353", "0", ["83", "85", "86", "87", "89"], "Yes", "083, 085–087, 089"], ["FR", "France", "33", "0", ["6", "7"], "Yes", "06 or 07, then 8 digits"], ["DE", "Germany", "49", "0", ["15", "160", "162", "163", "17"], "Yes", "015x, 0160, 0162, 0163, 017x"], ["IT", "Italy", "39", "none (landlines keep their 0)", ["3"], "Yes", "3xx xxx xxxx"], ["ES", "Spain", "34", "none", ["6", "71", "72", "73", "74"], "Yes", "6xx, or 71–74"], ["PT", "Portugal", "351", "none", ["91", "92", "93", "96"], "Yes", "91, 92, 93, 96"], ["NL", "Netherlands", "31", "0", ["6"], "Yes", "06 xxxxxxxx (not 066)"], ["BE", "Belgium", "32", "0", ["45", "46", "47", "48", "49"], "Yes", "045–049"], ["CH", "Switzerland", "41", "0", ["75", "76", "77", "78", "79"], "Yes", "075–079"], ["SE", "Sweden", "46", "0", ["70", "72", "73", "76", "79"], "Yes", "070, 072, 073, 076, 079"], ["NO", "Norway", "47", "none", ["4", "9"], "Yes", "8 digits starting 4 or 9"], ["PL", "Poland", "48", "none", ["45", "50", "51", "53", "57", "60", "66", "69", "72", "73", "78", "79", "88"], "Yes, but the ranges are scattered", "45, 50, 51, 53, 57, 60, 66, 69, 72, 73, 78, 79, 88"], ["RU", "Russia", "7", "8", ["9"], "Yes", "8 9xx xxx xx xx"], ["KZ", "Kazakhstan", "7", "8", ["70", "747", "76", "77"], "Yes", "8 70x, 747, 76x, 77x"], ["TR", "Türkiye", "90", "0", ["5"], "Yes", "05xx xxx xx xx"], ["IL", "Israel", "972", "0", ["5"], "Yes", "05x xxx xxxx"], ["AE", "United Arab Emirates", "971", "0", ["5"], "Yes", "05x xxx xxxx"], ["SA", "Saudi Arabia", "966", "0", ["5"], "Yes", "05x xxx xxxx"], ["EG", "Egypt", "20", "0", ["10", "11", "12", "15"], "Yes", "010, 011, 012, 015"], ["NG", "Nigeria", "234", "0", ["70", "80", "81", "90", "91"], "Yes", "070, 080, 081, 090, 091"], ["KE", "Kenya", "254", "0", ["7", "10", "11"], "Yes", "07xx, or 010/011"], ["IN", "India", "91", "0", ["6", "7", "8", "9"], "Yes, mostly", "10 digits starting 6–9"], ["PK", "Pakistan", "92", "0", ["3"], "Yes", "03xx xxxxxxx"], ["BD", "Bangladesh", "880", "0", ["13", "14", "15", "16", "17", "18", "19"], "Yes", "013–019"], ["CN", "China", "86", "0", ["13", "14", "15", "16", "17", "18", "19"], "Yes", "11 digits starting 13–19"], ["JP", "Japan", "81", "0", ["70", "80", "90"], "Yes", "070, 080, 090"], ["KR", "South Korea", "82", "0", ["10"], "Yes", "010-xxxx-xxxx"], ["SG", "Singapore", "65", "none", ["8", "9"], "Yes", "8 digits starting 8 or 9"], ["ID", "Indonesia", "62", "0", ["8"], "Yes", "08xx"], ["PH", "Philippines", "63", "0", ["9"], "Yes", "09xx xxx xxxx"], ["VN", "Vietnam", "84", "0", ["3", "5", "7", "8", "9"], "Yes", "03, 05, 07, 08, 09"], ["TH", "Thailand", "66", "0", ["6", "8", "9"], "Yes, mostly", "06, 08, 09"], ["AU", "Australia", "61", "0", ["4"], "Yes", "04xx xxx xxx"], ["NZ", "New Zealand", "64", "0", ["2"], "Yes", "02x"], ["BR", "Brazil", "55", "0 plus a carrier code for long distance", [], "Yes: a 9 opens the 9-digit mobile number after the area code", "(area) 9xxxx-xxxx"], ["MX", "Mexico", "52", "none since August 2019", [], "No: since 2019 mobiles and landlines share one 10-digit format", "10 digits"], ["AR", "Argentina", "54", "0, and 15 before a local mobile", [], "Yes, but only in how you dial: +54 9 from abroad, 15 at home", "+54 9 + area code + number"]];
+const NANP={"242":"Bahamas","246":"Barbados","264":"Anguilla","268":"Antigua and Barbuda","284":"British Virgin Islands","340":"US Virgin Islands","345":"Cayman Islands","441":"Bermuda","473":"Grenada","649":"Turks and Caicos Islands","658":"Jamaica","876":"Jamaica","664":"Montserrat","670":"Northern Mariana Islands","671":"Guam","684":"American Samoa","721":"Sint Maarten","758":"Saint Lucia","767":"Dominica","784":"Saint Vincent and the Grenadines","787":"Puerto Rico","939":"Puerto Rico","809":"Dominican Republic","829":"Dominican Republic","849":"Dominican Republic","868":"Trinidad and Tobago","869":"Saint Kitts and Nevis"};
+const FTC=["268","284","473","664","649","767","809","829","849","876"];
+const GLOBAL={"800":"International Freephone Service","808":"International Shared Cost Service","870":"Inmarsat","878":"Universal Personal Telecommunication Service","881":"Global Mobile Satellite System","882":"International Networks","883":"International Networks","888":"Telecommunications for Disaster Relief","979":"International Premium Rate Service","991":"Trial service code"};
+const ZC=["","var(--z1)","var(--z2)","var(--z3)","var(--z4)","var(--z5)","var(--z6)","var(--z7)","var(--z8)","var(--z9)"];
+
+// map
+(function(){
+  try{
+    if(!window.d3||!window.topojson) return;
+    fetch("https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json").then(r=>r.json()).then(w=>{
+      const W=960,H=470, ns="http://www.w3.org/2000/svg";
+      const proj=d3.geoEqualEarth().fitExtent([[6,6],[W-6,H-6]],{type:"Sphere"});
+      const path=d3.geoPath(proj);
+      const svg=document.createElementNS(ns,"svg"); svg.setAttribute("viewBox","0 0 "+W+" "+H);
+      const sp=document.createElementNS(ns,"path"); sp.setAttribute("d",path({type:"Sphere"})); sp.setAttribute("class","sphere"); svg.appendChild(sp);
+      const feats=topojson.feature(w,w.objects.countries).features;
+      for(const f of feats){
+        let cc=MAP[f.id]; if(!cc && f.properties.name==="Kosovo") cc="383"; if(!cc && f.id==="260") cc="262";
+        const p=document.createElementNS(ns,"path"); p.setAttribute("d",path(f)||"");
+        p.setAttribute("class","land"+(cc?"":" grey"));
+        if(cc) p.style.fill=ZC[+cc[0]];
+        const t=document.createElementNS(ns,"title"); t.textContent=f.properties.name+(cc?" · +"+cc:" · no separate code in this data"); p.appendChild(t);
+        svg.appendChild(p);
+      }
+      document.getElementById("map").appendChild(svg);
+    }).catch(()=>{});
+  }catch(e){}
+})();
+
+// table filter
+(function(){
+  const q=document.getElementById("q"), rows=[...document.querySelectorAll("#ref tbody tr")];
+  q.addEventListener("input",()=>{const v=q.value.trim().toLowerCase().replace(/^\+/,"");rows.forEach(r=>{r.classList.toggle("hide",v&&!r.textContent.toLowerCase().includes(v));});});
+})();
+
+// reader
+(function(){
+  const inp=document.getElementById("pn"), out=document.getElementById("out");
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  function read(raw){
+    let s=raw.trim();
+    if(!s){out.innerHTML="<p>Results appear here.</p>";return;}
+    let intl=/^\s*\+/.test(s); let d=s.replace(/\D/g,"");
+    if(!intl&&d.startsWith("00")){d=d.slice(2);intl=true;} else if(!intl&&d.startsWith("011")){d=d.slice(3);intl=true;}
+    if(!intl){out.innerHTML="<p>That looks like a domestic number. Without the country it belongs to, its digits can’t be read reliably: add + and the country code.</p>";return;}
+    let cc=null; for(const n of [1,2,3]){const c=d.slice(0,n); if(CODES[c]||GLOBAL[c]){cc=c;break;}}
+    if(!cc){out.innerHTML="<p>No assigned country code matches the start of that number. Check for a typo or a missing digit.</p>";return;}
+    const rest=d.slice(cc.length); const info=[];
+    let places=CODES[cc]?CODES[cc].join(", "):GLOBAL[cc];
+    info.push(["Country code","+"+cc+" · zone "+cc[0]]);
+    info.push([CODES[cc]?"Used by":"Assigned to",places]);
+    let row=null;
+    if(cc==="1"){
+      const ac=rest.slice(0,3);
+      if(NANP[ac]) {info.push(["Area code",ac+": "+NANP[ac]]); if(FTC.includes(ac)) info.push(["Note","This area code is on the FTC’s one-ring warning list. Calls to it from the US are international."]);}
+      else if(ac.length===3) info.push(["Area code",ac+": United States or Canada (or not in use)"]);
+      row=TABLE.find(r=>r[0]==="US");
+    } else if(cc==="7"){
+      const k=rest[0]==="7"?"KZ":"RU"; row=TABLE.find(r=>r[0]===k);
+      info.push(["Probably",k==="KZ"?"Kazakhstan (the +7 7 block)":"Russia"]);
+    } else {
+      row=TABLE.find(r=>r[2]===cc);
+    }
+    if(cc==="52"&&rest[0]==="1") info.push(["Old format","The 1 after +52 for mobiles was dropped on 3 August 2019. Today this would be written +52 "+(rest.slice(1)||"…")+"."]);
+    if(cc==="44"&&rest.startsWith("70")) info.push(["Warning","070 is a UK personal-number (forwarding) range, not a mobile range."]);
+    if(cc==="44"&&rest.startsWith("7624")) info.push(["Note","07624 is an Isle of Man mobile range."]);
+    if(cc==="44"&&rest.startsWith("7700900")) info.push(["Note","07700 900000–900999 is reserved by Ofcom for drama. Not a real line."]);
+    if(cc==="44"&&rest.startsWith("2079460")) info.push(["Note","020 7946 0000–0999 is reserved by Ofcom for drama. Not a real line."]);
+    if(cc==="1"&&/^\d{3}55501\d\d$/.test(rest)) info.push(["Note","555-0100 to 555-0199 is reserved for fictional use."]);
+    if(row){
+      const pre=row[4]; let verdict=row[5];
+      if(pre.length){const m=pre.some(p=>rest.startsWith(p)); verdict=(m?"Starts like a mobile number":"Does not start like a mobile number")+" in this table.";}
+      info.push(["Domestic form", row[3]==="none"||row[3].startsWith("none")?"No trunk prefix: "+rest:"Prefix "+row[3].split(/[ ,]/)[0]+" then "+rest]);
+      info.push(["Mobile?",verdict]);
+    }
+    const len=cc.length+rest.length; if(len>15) info.push(["Length",len+" digits: longer than E.164’s 15-digit maximum, so something is wrong."]);
+    out.innerHTML='<div class="parts"><span class="cc">+'+esc(cc)+'</span><span>'+esc(rest||"…")+'</span></div><dl>'+info.map(([a,b])=>"<dt>"+esc(a)+"</dt><dd>"+esc(b)+"</dd>").join("")+"</dl>";
+  }
+  document.getElementById("go").addEventListener("click",()=>read(inp.value));
+  inp.addEventListener("keydown",e=>{if(e.key==="Enter")read(inp.value);});
+  document.querySelectorAll(".eg button").forEach(b=>b.addEventListener("click",()=>{inp.value=b.dataset.n;read(b.dataset.n);}));
+})();
+</script>
+</body>
+</html>

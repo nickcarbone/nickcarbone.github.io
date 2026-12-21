@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 65,
+      "slug": "2026-12-21-reading-a-phone-number",
+      "date": "2026-12-21",
+      "title": "Reading a Phone Number",
+      "dek": "A field guide to the world’s numbering plans: what each block of digits can tell you, which codes are shared, how to spot a mobile, and what no lookup can tell you.",
+      "kind": "Field guide",
+      "readingMinutes": 14,
+      "design": "Chivo, Chivo Mono, Besley; telco-grey plate, nine zone inks from the 25-pair cable code; dissected-number hero, zone choropleth, directory listings, dark number-reader console.",
+      "source": "queue",
+      "brief": "Reading a Phone Number\nAn OSINT guide to the world’s numbering plans. Examples: +1 shared by more than 20 countries and territories, which is why one-ring scams use Caribbean area codes; +7 shared by Russia and Kazakhstan (check the status of Kazakhstan’s planned move to its own code).\nFinish: a lookup reference covering structure, mobile versus landline prefixes, and the limits of carrier lookups.",
+      "factcheck": {
+        "claims": 90,
+        "fixed": 12
+      },
+      "corrections": []
+    },
+    {
       "no": 64,
       "slug": "2026-12-20-the-uncertainty-lab",
       "date": "2026-12-20",

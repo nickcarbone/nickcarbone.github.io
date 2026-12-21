@@ -24,10 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-Reading a Phone Number
-An OSINT guide to the world’s numbering plans. Examples: +1 shared by more than 20 countries and territories, which is why one-ring scams use Caribbean area codes; +7 shared by Russia and Kazakhstan (check the status of Kazakhstan’s planned move to its own code).
-Finish: a lookup reference covering structure, mobile versus landline prefixes, and the limits of carrier lookups.
-
 Split Cities
 Towns divided by a border: Baarle-Hertog/Baarle-Nassau, Gorizia/Nova Gorica, Görlitz/Zgorzelec, Tornio/Haparanda, Valga/Valka. Narva/Ivangorod is the counterexample on a hard external border.
 Finish: 12 towns, each with what changes across the line (prices, hours, beer, language) and rail access.
