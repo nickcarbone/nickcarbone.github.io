@@ -7,8 +7,13 @@
   </url>
   <url>
     <loc>https://nickcarbone.github.io/daily/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://nickcarbone.github.io/daily/2026-12-21-reading-a-phone-number/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nickcarbone.github.io/daily/2026-12-20-the-uncertainty-lab/</loc>
