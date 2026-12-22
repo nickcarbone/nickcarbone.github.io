@@ -28,6 +28,30 @@ The Wires
 A field guide to 20 news agencies: AP, Reuters, AFP, dpa, EFE, ANSA, Kyodo, PTI, Xinhua, TASS, Anadolu and others.
 Contents: ownership and state funding, language services, how to read datelines and priority codes, and fine print on editorial independence.
 
+The Naming of the Street
+Street names that fight: what gets renamed, by whom, at what cost, and what never moves. Colonial, fascist, communist and later-disgraced namesakes; dual-name streets in divided cities; and the rude ones that towns defend instead of change. Build: the legal mechanism first — who actually holds the power to rename (council resolution, ministerial decree, referendum, developer deed), the notice and consultation period, the appeal route, and what it costs a household to lose its address: deeds, licences, bank and insurance records, delivery, signage, the tax office. Then the case set, each with the instrument, the date, the campaign behind it and the outcome. Categories: colonial-era namesakes (London, Bristol, Cape Town, Pretoria/Tshwane); the post-communist cycles (Berlin 1991–93, Moscow, Kyiv 2022–23, Budapest's Moszkva tér); Franco-era Spain and the 2007 Historical Memory Law, including the Madrid reversals; streets named after the living; streets named after people later convicted. Then divided cities — Nicosia, Belfast, Mostar, Jerusalem — where the same street carries two official names or two sets of signs. Then the rude ones, and the counter-intuitive finding that comic names are merchandised and kept while honourific ones get voted out. Then the scholarship: critical toponymy and odonymy, and what it actually establishes about whether renaming changes what people say (mostly it doesn't, and not for long).
+
+Fatberg
+The geology of sewers: Whitechapel's 130-tonne, 250-metre monster of 2017, the chunk the Museum of London put on display, the fatberg genre since, and the "flushable" claim that feeds it. Spine: water-company releases and blockage figures, museum accession records, the Water UK "Fine to Flush" standard (check whether it's still running — that's the decay risk), the wet-wipe industry's own flushability criteria and the testing gaps. Finish: a fatberg log with composition and removal cost, the wipe-standard comparison, sewerage museum and tour guide. Low decay, except the standard.
+
+Dry Towns
+Blue laws, alcohol-free municipalities, the exemption categories that hollow them out (members' clubs, resort licences, bring-your-own), the bootlegger geography, and how residents actually drink. Spine: state alcohol-control boards, county option elections, the Bournville Trust's historic no-pub rule, Alaskan dry villages and local option. Finish: 20 places, legal instrument, nearest legal drink, what a visitor does. Medium decay.
+
+The Loo
+Public toilet provision as a municipal competence contest: the Loo of the Year Awards, Tokyo's transparent Shibuya toilets and the designer list behind them, Paris's sanisettes, the Great British Public Toilet Map, and the long council retreat from provision. Spine: award records, council budgets, closure notices, access-and-changing-places campaigns. Finish: 20 cities, provision per 100,000, opening rules, charges. Medium decay.
+
+Naming Rights and the Locals Who Refuse
+St James' Park becoming Sports Direct Arena, Vienna's sponsored station renamings, Enron Field's two successors, Dubai's Burj Khalifa station. The deal, the term, the money, and whether the public ever used the name. Spine: contract announcements, transit authority releases, fan campaigns, the eventual reversion. Finish: 30 deals, value, term, uptake, plus the distinction between clean and dirty naming. Medium-high decay.
+
+Bum Guns and Paper
+Who washes and who wipes: the Japanese washlet, the Finnish bidet shower, the Thai bum gun, the French bidet's rise and abandonment, and the 2020 run on toilet paper that made Americans buy bidets. Then the plumbing problem — which paper is compatible with which system, and what the manufacturers actually say. Spine: fixture-penetration data, the 2020 sales reporting, installation guides. Finish: 20 countries, the fixture, the paper convention, the hotel etiquette. Low decay.
+
+No Fixed Address
+Places that never had addresses and the systems fighting over them — Eircode, what3words, lat/long, rural route numbering, Navajo Nation addressing, and the courier and ambulance reality. Spine: procurement documents, emergency-service adoption, the documented what3words misidentifications, disability and pronunciation critiques. Finish: system comparison, failure log, glossary. Low decay.
+
+Slipping and Falling
+Liability-heavy local sport: Cooper's Hill cheese rolling, Sonkajärvi wife carrying, Llanwrtyd Wells bog snorkelling, shin kicking at Robert Dover's Games. Rules, entry, injury record, ambulance cover, and the insurer's position on each. Spine: event rules and waivers, first-aid provision, local reporting, the years events were cancelled for insurance or access. Finish: 15 events with the rules verbatim and the risk notes. Medium decay.
+
 The Lie Detector’s Evidence Problem
 Create an interactive HTML guide examining polygraphs and other methods used to detect deception, from physiological stress measurements to voice analysis, eye tracking, and newer AI-based approaches.
 Explain what each method actually measures, what researchers can reasonably infer, and why stress, fear, memory, and truthfulness are difficult to separate.
