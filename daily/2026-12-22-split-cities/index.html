@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Split Cities · Daily</title>
+<meta name="description" content="Twelve towns cut in two by a national border, and what changes when you step across the line: the money, the clock, the shop hours, the drink and the train.">
+<meta property="og:title" content="Split Cities">
+<meta property="og:description" content="Twelve towns cut in two by a national border, and what changes when you step across the line: the money, the clock, the shop hours, the drink and the train.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-22-split-cities/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-22-split-cities/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Martian+Mono:wght@400;600&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f1ece0; --paper2:#e8e0cf; --ink:#26211c; --muted:#5b5247; --rule:#c4b89f;
+  --a:#27498f; --a-wash:#dfe4ee; --b:#94401f; --b-wash:#f0ddd2; --stone:#d6cdb9;
+  --serif:"Gentium Book Plus",Georgia,serif; --display:"Young Serif",Georgia,serif; --mono:"Martian Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:19px/1.6 var(--serif);-webkit-text-size-adjust:100%}
+a{color:var(--a);text-underline-offset:2px}
+a:hover{color:var(--b)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.col{max-width:700px}
+.wrap.col{max-width:1120px}.wrap.col>*{max-width:700px}
+/* boundary line: dash-dot, the map symbol for an international border */
+.bline{background-image:linear-gradient(var(--ink),var(--ink));}
+.dashdot-h{height:3px;background:repeating-linear-gradient(90deg,var(--ink) 0 14px,transparent 14px 19px,var(--ink) 19px 22px,transparent 22px 27px)}
+.strip{border-bottom:1px solid var(--rule);font:12px/1 var(--mono);letter-spacing:.04em;background:var(--paper2)}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;flex-wrap:wrap}
+.strip a{color:var(--ink);text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+.strip span{color:var(--muted)}
+/* hero */
+header.hero{padding:44px 0 20px}
+.kicker{font:12px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+h1{font:400 clamp(52px,10vw,112px)/.95 var(--display);margin:0;letter-spacing:-.01em}
+h1 .l{color:var(--a)} h1 .r{color:var(--b)}
+h1 .cut{display:inline-block;width:.09em;height:.82em;margin:0 .06em;vertical-align:-.04em;background:repeating-linear-gradient(180deg,var(--ink) 0 .14em,transparent .14em .19em,var(--ink) .19em .22em,transparent .22em .27em)}
+.dek{font-size:clamp(20px,2.3vw,24px);line-height:1.45;max-width:720px;margin:20px 0 0}
+.herofig{margin:30px 0 0;border:1px solid var(--rule);background:#f6f2e8}
+.herofig svg{display:block;width:100%;height:auto}
+.herofig figcaption{font:12px/1.5 var(--mono);color:var(--muted);padding:10px 14px;border-top:1px solid var(--rule)}
+main p{margin:0 0 1em}
+h2{font:400 clamp(30px,4.4vw,44px)/1.1 var(--display);margin:0 0 16px}
+h3{font:400 24px/1.2 var(--display);margin:0 0 8px}
+section.block{padding:44px 0;border-top:1px solid var(--rule)}
+.note{font-size:16px;line-height:1.55;color:var(--muted);border-left:3px solid var(--rule);padding:4px 0 4px 14px;margin:20px 0}
+sup.c{font:600 11px/1 var(--mono);margin-left:1px}
+sup.c a{text-decoration:none;padding:2px 1px}
+/* map */
+.mapgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:26px;align-items:start}
+#map{width:100%;aspect-ratio:1/1.08;background:#e9e2d2;border:1px solid var(--rule);position:relative}
+#map svg{display:block;width:100%;height:100%}
+#map .fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:13px var(--mono);color:var(--muted);padding:20px;text-align:center}
+.land{fill:#f7f3ea;stroke:#a89b80;stroke-width:.6}
+.land.focus{fill:#fbf8f1}
+.mk circle{fill:var(--ink);stroke:#f7f3ea;stroke-width:2}
+.mk text{font:600 10px var(--mono);fill:#fff;text-anchor:middle;dominant-baseline:central}
+.mk.hard circle{fill:var(--b)}
+ol.places{list-style:none;margin:0;padding:0;font-size:16px;columns:1}
+ol.places li{display:grid;grid-template-columns:34px 1fr;gap:8px;padding:8px 0;border-bottom:1px dotted var(--rule)}
+ol.places .n{font:600 12px/24px var(--mono);background:var(--ink);color:#fff;border-radius:50%;width:24px;height:24px;text-align:center}
+ol.places .n.hard{background:var(--b)}
+ol.places a{color:var(--ink);text-decoration:none;display:block;min-height:40px}
+ol.places a:hover b{color:var(--a)}
+ol.places small{display:block;font:11px/1.5 var(--mono);color:var(--muted)}
+/* ledger table */
+.tscroll{overflow-x:auto;border:1px solid var(--rule);background:#f7f3ea;-webkit-overflow-scrolling:touch}
+table.ledger{border-collapse:collapse;width:100%;min-width:900px;font-size:16px;line-height:1.4}
+.ledger th{font:600 11px/1.3 var(--mono);letter-spacing:.05em;text-transform:uppercase;text-align:left;padding:10px 12px;background:var(--ink);color:#f7f3ea;position:sticky;top:0}
+.ledger td{padding:10px 12px;border-top:1px solid var(--rule);vertical-align:top}
+.ledger td:first-child{font-family:var(--display);font-size:17px;white-space:nowrap}
+.ledger td:first-child span{display:block;font:11px var(--mono);color:var(--muted);margin-top:3px}
+.ledger tr.hard td{background:var(--b-wash)}
+.ledger .yes{color:#1d5a37;font-weight:700}
+.ledger .no{color:var(--b);font-weight:700}
+.tcap{font:12px/1.5 var(--mono);color:var(--muted);margin:10px 0 0}
+/* entries */
+article.pair{padding:46px 0 40px;border-top:3px solid transparent;border-image:repeating-linear-gradient(90deg,var(--ink) 0 14px,transparent 14px 19px,var(--ink) 19px 22px,transparent 22px 27px) 3}
+.pairhead{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:0 18px;margin-bottom:22px}
+.pairhead .num{grid-column:1/-1;font:600 12px/1 var(--mono);letter-spacing:.12em;color:var(--muted);margin-bottom:12px}
+.pairhead .side{font:400 clamp(26px,4vw,40px)/1.05 var(--display)}
+.pairhead .side small{display:block;font:600 11px/1.6 var(--mono);letter-spacing:.1em;text-transform:uppercase;margin-top:6px}
+.pairhead .a{color:var(--a);text-align:right}
+.pairhead .b{color:var(--b)}
+.pairhead .post{width:4px;align-self:stretch;min-height:64px;background:repeating-linear-gradient(180deg,var(--ink) 0 12px,transparent 12px 16px,var(--ink) 16px 19px,transparent 19px 23px)}
+.pairbody{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:34px}
+.facing{border:1px solid var(--rule);background:#f7f3ea;font-size:16px;line-height:1.45;align-self:start}
+.facing .row{display:grid;grid-template-columns:1fr 1fr;position:relative}
+.facing .row+.row{border-top:1px solid var(--rule)}
+.facing .row::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:repeating-linear-gradient(180deg,var(--ink) 0 7px,transparent 7px 10px,var(--ink) 10px 12px,transparent 12px 15px)}
+.facing .lab{position:relative;z-index:1;grid-column:1/-1;font:600 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:9px 12px 0;text-align:center}
+.facing .lab span{background:#f7f3ea;padding:2px 6px}
+.facing .v{padding:6px 14px 10px}
+.facing .v.a{color:var(--a);text-align:right}
+.facing .v.b{color:var(--b)}
+.facing .v .s{color:var(--muted);font-size:13px}
+.label{font:600 11px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+.label:first-child{margin-top:0}
+ul.changes{margin:0;padding:0;list-style:none}
+ul.changes li{padding:0 0 12px 22px;position:relative}
+ul.changes li::before{content:"";position:absolute;left:0;top:.62em;width:12px;height:3px;background:repeating-linear-gradient(90deg,var(--ink) 0 5px,transparent 5px 7px,var(--ink) 7px 8px,transparent 8px 10px)}
+ul.changes b{font-weight:700}
+.rail{background:var(--paper2);padding:14px 16px;border-left:4px solid var(--ink);font-size:17px;margin-top:6px}
+.rail .label{margin-top:0}
+article.hardline{background:var(--b-wash)}
+.closed{display:inline-block;font:600 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;background:var(--b);color:#fff;padding:6px 8px;margin-left:8px;vertical-align:middle}
+/* fuel table */
+table.fuel{border-collapse:collapse;width:100%;font-size:16px}
+.fuel th,.fuel td{padding:9px 10px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+.fuel th{font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.fuel td.num{font-family:var(--mono);font-size:14px;white-space:nowrap}
+.fuel .cheap{color:#1d5a37;font-weight:700}
+/* sources */
+ol.sources{font-size:16px;line-height:1.45;padding-left:2.6em;margin:0}
+ol.sources li{margin:0 0 8px;scroll-margin-top:20px}
+ol.sources li:target{background:#f8e7a8}
+ol.sources .pub{color:var(--muted)}
+ol.sources a{word-break:break-word}
+footer{border-top:3px solid var(--ink);padding:28px 0 60px;font-size:16px;background:var(--paper2)}
+footer p{margin:0 0 8px}
+footer a{display:inline-block;min-height:40px;line-height:40px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.toc a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border:1px solid var(--rule);font:12px var(--mono);text-decoration:none;color:var(--ink);background:#f7f3ea}
+.toc a:hover{border-color:var(--ink)}
+@media (max-width:820px){
+  body{font-size:17.5px}
+  .mapgrid,.pairbody{grid-template-columns:1fr}
+  #map{aspect-ratio:1/1.15}
+  ol.places{columns:1}
+}
+@media (max-width:520px){
+  .wrap{padding:0 16px}
+  .pairhead{gap:0 10px}
+  .pairhead .side{font-size:24px}
+  .facing{font-size:16px}
+  .facing .v{padding:6px 10px 10px}
+  h1{font-size:54px}
+}
+</style>
+</head>
+<body>
+<div class="strip"><div class="wrap"><a href="/daily/">← Daily</a><span>No. 066 · Tuesday 22 December 2026</span></div></div>
+
+<header class="hero"><div class="wrap">
+  <p class="kicker">Field guide · Twelve towns, two countries each</p>
+  <h1><span class="l">Split</span><span class="cut" aria-hidden="true"></span><span class="r">Cities</span></h1>
+  <p class="dek">Twelve towns cut in two by a national border, and what changes when you step across the line: the money, the clock, the shop hours, the drink and the train.</p>
+  <figure class="herofig">
+    <svg viewBox="0 0 1100 300" role="img" aria-labelledby="hero-t">
+      <title id="hero-t">Schematic plan of a town divided by a border: houses and a street on either side of a dash-dot boundary line, the left half tinted blue and the right half tinted red-brown, with a boundary stone where the line meets the street.</title>
+      <defs>
+        <pattern id="hatchA" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#27498f" stroke-width="1" opacity=".35"/></pattern>
+        <pattern id="hatchB" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#94401f" stroke-width="1" opacity=".35"/></pattern>
+      </defs>
+      <rect width="1100" height="300" fill="#f6f2e8"/>
+      <path d="M0 0 H560 C540 60 600 110 575 160 C552 205 610 250 590 300 H0Z" fill="#dfe4ee"/>
+      <path d="M560 0 H1100 V300 H590 C610 250 552 205 575 160 C600 110 540 60 560 0Z" fill="#f0ddd2"/>
+      <!-- street crossing the line -->
+      <path d="M0 176 H1100" stroke="#c4b89f" stroke-width="44"/>
+      <path d="M0 176 H1100" stroke="#f6f2e8" stroke-width="2" stroke-dasharray="18 14"/>
+      <!-- river -->
+      <path d="M700 0 C690 70 760 120 740 176 C722 230 790 260 780 300" stroke="#9fb3cf" stroke-width="16" fill="none" opacity=".55"/>
+      <!-- blocks A -->
+      <g fill="url(#hatchA)" stroke="#27498f" stroke-width="1.5">
+        <rect x="40" y="40" width="120" height="96"/><rect x="190" y="30" width="90" height="106"/><rect x="310" y="52" width="140" height="84"/><rect x="470" y="40" width="60" height="96"/>
+        <rect x="40" y="214" width="160" height="62"/><rect x="230" y="214" width="110" height="70"/><rect x="370" y="214" width="150" height="56"/>
+      </g>
+      <!-- blocks B -->
+      <g fill="url(#hatchB)" stroke="#94401f" stroke-width="1.5">
+        <rect x="610" y="44" width="70" height="92"/><rect x="800" y="36" width="120" height="100"/><rect x="950" y="56" width="120" height="80"/>
+        <rect x="620" y="214" width="80" height="70"/><rect x="810" y="214" width="140" height="62"/><rect x="980" y="214" width="90" height="70"/>
+      </g>
+      <!-- an enclave: a blue plot inside the red side -->
+      <rect x="860" y="66" width="38" height="42" fill="#dfe4ee" stroke="#27498f" stroke-width="2"/>
+      <!-- boundary dash-dot -->
+      <path d="M560 0 C540 60 600 110 575 160 C552 205 610 250 590 300" fill="none" stroke="#26211c" stroke-width="3" stroke-dasharray="14 5 3 5"/>
+      <!-- boundary stone -->
+      <g transform="translate(560 140)">
+        <path d="M0 0 h30 v34 h-30z" fill="#d6cdb9" stroke="#26211c" stroke-width="1.5"/>
+        <path d="M0 0 q15 -12 30 0" fill="#d6cdb9" stroke="#26211c" stroke-width="1.5"/>
+        <line x1="15" y1="-6" x2="15" y2="34" stroke="#26211c" stroke-width="1"/>
+        <text x="8" y="22" font-family="Martian Mono, monospace" font-size="10" fill="#27498f" text-anchor="middle">A</text>
+        <text x="22" y="22" font-family="Martian Mono, monospace" font-size="10" fill="#94401f" text-anchor="middle">B</text>
+      </g>
+      <text x="40" y="22" font-family="Martian Mono, monospace" font-size="12" letter-spacing="2" fill="#27498f">COUNTRY A</text>
+      <text x="1060" y="22" font-family="Martian Mono, monospace" font-size="12" letter-spacing="2" fill="#94401f" text-anchor="end">COUNTRY B</text>
+    </svg>
+    <figcaption>Schematic, not a real town. The dash-dot line is the map symbol for an international boundary; the blue plot on the red side is an enclave, as in Baarle.</figcaption>
+  </figure>
+</div></header>
+
+<main>
+<section class="block" style="border-top:0;padding-top:20px"><div class="wrap col">
+  <p>Borders are usually drawn where few people live: along watersheds, through forest, down the middle of rivers with fields on both banks. The twelve on this page run through towns, or between two towns that grew up facing each other across a river. One runs down the middle of a residential street on the German–Dutch edge. One follows a stream through an old Livonian market town. One crossed a station forecourt in Gorizia and left the station in another country. In Baarle it wanders through gardens and living rooms.</p>
+  <p>Eleven of these towns now sit inside the Schengen area, where a pedestrian can usually cross without breaking stride. The two halves are still not the same place. The currency may change at the kerb, or the clock, or the hour the off-licence shuts, or whether the supermarket opens on a Sunday. Each entry below sets the two sides against each other in a facing ledger, lists what changes across the line, and says how to arrive by train.</p>
+  <p>The twelfth, Narva and Ivangorod on the Estonian–Russian border, is the counterexample: one town, split by a river that since 1 December 2026 nobody may cross by road or on foot.</p>
+  <p class="note">Four of these towns also appear in <a href="/daily/2026-12-03-twenty-unusual-border-journeys/">Crossing the Line</a> (Daily No. 47), which follows what happens at the crossing itself. This guide is about the towns on either side.<br><br>Border checks are as of 22 December 2026, from the European Commission’s list of notified internal controls<sup class="c"><a href="#s1">1</a></sup>. Prices in euros and Swiss francs carry US dollar equivalents at European Central Bank reference rates for 21 December 2026 (€1 = $1.0707; CHF 1 = about $1.15)<sup class="c"><a href="#s2">2</a>,<a href="#s3">3</a></sup>. Prices are snapshots from December 2026 and are not adjusted for later exchange-rate moves or inflation.</p>
+  <ul class="toc" aria-label="Jump to">
+    <li><a href="#map-sec">Map</a></li><li><a href="#ledger">The ledger</a></li><li><a href="#p1">The twelve towns</a></li><li><a href="#fuel">Fuel at the line</a></li><li><a href="#unknowns">Not pinned down</a></li><li><a href="#sources">Sources</a></li>
+  </ul>
+</div></section>
+
+<section class="block" id="map-sec"><div class="wrap">
+  <h2>Where the lines run</h2>
+  <div class="mapgrid">
+    <div id="map" aria-label="Map of Europe with the twelve split towns numbered"><div class="fallback">Map loading. The list of places beside it holds every point.</div></div>
+    <div>
+      <ol class="places" id="places">
+<li><span class="n">1</span><a href="#p1"><b>Tui / Valença</b><small>Spain / Portugal · International Bridge over the Minho · 42.040, -8.646</small></a></li>
+<li><span class="n">2</span><a href="#p2"><b>Baarle-Hertog / Baarle-Nassau</b><small>Belgium / Netherlands · Between the two town halls · 51.442, 4.929</small></a></li>
+<li><span class="n">3</span><a href="#p3"><b>Herzogenrath / Kerkrade</b><small>Germany / Netherlands · Neustraße / Nieuwstraat · 50.861, 6.078</small></a></li>
+<li><span class="n">4</span><a href="#p4"><b>Konstanz / Kreuzlingen</b><small>Germany / Switzerland · Lakeside border between the two centres · 47.656, 9.177</small></a></li>
+<li><span class="n">5</span><a href="#p5"><b>Gorizia / Nova Gorica</b><small>Italy / Slovenia · Piazza della Transalpina / Trg Evrope · 45.956, 13.637</small></a></li>
+<li><span class="n">6</span><a href="#p6"><b>Komárno / Komárom</b><small>Slovakia / Hungary · Elisabeth Bridge over the Danube · 47.751, 18.121</small></a></li>
+<li><span class="n">7</span><a href="#p7"><b>Cieszyn / Český Těšín</b><small>Poland / Czech Republic · Friendship Bridge over the Olza · 49.748, 18.630</small></a></li>
+<li><span class="n">8</span><a href="#p8"><b>Görlitz / Zgorzelec</b><small>Germany / Poland · Altstadtbrücke / Most Staromiejski · 51.158, 14.994</small></a></li>
+<li><span class="n">9</span><a href="#p9"><b>Frankfurt (Oder) / Słubice</b><small>Germany / Poland · Stadtbrücke / Most Miejski · 52.348, 14.555</small></a></li>
+<li><span class="n">10</span><a href="#p10"><b>Tornio / Haparanda</b><small>Finland / Sweden · Shared border district · 65.845, 24.145</small></a></li>
+<li><span class="n">11</span><a href="#p11"><b>Valga / Valka</b><small>Estonia / Latvia · Joint centre on the Konnaoja / Varžupīte stream · 57.777, 26.027</small></a></li>
+<li><span class="n hard">12</span><a href="#p12"><b>Narva / Ivangorod</b><small>Estonia / Russia · Friendship Bridge over the Narva · 59.377, 28.204</small></a></li>
+
+      </ol>
+      <p class="tcap">Points mark the border crossing at the heart of each pair (a bridge, square or street), taken from OpenStreetMap and municipal sources and rounded to three decimals. Red marks the closed external border. Country outlines: Natural Earth.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="block" id="ledger"><div class="wrap">
+  <h2>The ledger</h2>
+  <p class="col">What changes at each line, at a glance. “Same” means nothing changes; the detail and sources are in each entry below.</p>
+  <div class="tscroll" tabindex="0" role="region" aria-label="Comparison table of the twelve towns, scrolls sideways">
+  <table class="ledger">
+    <thead><tr><th scope="col">Pair</th><th scope="col">Money</th><th scope="col">Clock</th><th scope="col">The sharpest difference</th><th scope="col">Border checks (22 Dec 2026)</th><th scope="col">Train across the line</th></tr></thead>
+    <tbody>
+<tr><td><a href="#p1" style="color:inherit">Tui / Valença</a><span>Spain / Portugal</span></td><td>€ / €</td><td>Valença one hour behind</td><td>Fuel about 39 cents a litre cheaper in Spain</td><td>None</td><td><span class=no>Not now</span>: bus replaces the Celta’s Spanish leg until 7 Apr 2027</td></tr>
+<tr><td><a href="#p2" style="color:inherit">Baarle-Hertog / Baarle-Nassau</a><span>Belgium / Netherlands</span></td><td>€ / €</td><td>Same</td><td>Dutch consumer fireworks ban from 2026; Belgian shops may open daily to 21:00</td><td>None (Dutch checks ended 30 Sep 2026)</td><td><span class=no>No station</span></td></tr>
+<tr><td><a href="#p3" style="color:inherit">Herzogenrath / Kerkrade</a><span>Germany / Netherlands</span></td><td>€ / €</td><td>Same</td><td>Sunday shopping on the Dutch pavement only</td><td>German checks to 15 Mar 2027</td><td><span class=yes>Yes</span>: Aachen–Herzogenrath–Heerlen–Maastricht</td></tr>
+<tr><td><a href="#p4" style="color:inherit">Konstanz / Kreuzlingen</a><span>Germany / Switzerland</span></td><td>€ / CHF</td><td>Same</td><td>Customs border: VAT 19% vs 8.1%; CHF 150 a day VAT-free into Switzerland</td><td>German checks to 15 Mar 2027, plus customs</td><td><span class=yes>Yes</span>: Swiss trains run into Konstanz</td></tr>
+<tr><td><a href="#p5" style="color:inherit">Gorizia / Nova Gorica</a><span>Italy / Slovenia</span></td><td>€ / €</td><td>Same</td><td>Fuel about 47 cents a litre cheaper in Slovenia; casinos</td><td>Italian checks to 18 Jun 2027</td><td><span class=yes>Weekends in 2026</span>; cross-border bus INT</td></tr>
+<tr><td><a href="#p6" style="color:inherit">Komárno / Komárom</a><span>Slovakia / Hungary</span></td><td>€ / HUF</td><td>Same</td><td>Forint on one bank; Hungarian tobacco only in licensed shops</td><td>None</td><td>Rail bridge; current passenger service unconfirmed</td></tr>
+<tr><td><a href="#p7" style="color:inherit">Cieszyn / Český Těšín</a><span>Poland / Czech Republic</span></td><td>PLN / CZK</td><td>Same</td><td>Polish shops shut most Sundays; Czech shops open</td><td>None</td><td><span class=yes>Yes</span>: Cieszyn–Český Těšín–Frýdek-Místek</td></tr>
+<tr><td><a href="#p8" style="color:inherit">Görlitz / Zgorzelec</a><span>Germany / Poland</span></td><td>€ / PLN</td><td>Same</td><td>Fuel 54 cents a litre cheaper in Poland (Dec 2026)</td><td>German to 15 Mar 2027; Polish to 30 Mar 2027</td><td><span class=yes>Yes</span>: Polish and German regional trains meet</td></tr>
+<tr><td><a href="#p9" style="color:inherit">Frankfurt (Oder) / Słubice</a><span>Germany / Poland</span></td><td>€ / PLN</td><td>Same</td><td>Bus 983 stopped on 13 Dec 2026; bazaar on the Polish bank</td><td>German to 15 Mar 2027; Polish to 30 Mar 2027</td><td><span class=yes>Yes</span>: RB91 to Słubice and Rzepin</td></tr>
+<tr><td><a href="#p10" style="color:inherit">Tornio / Haparanda</a><span>Finland / Sweden</span></td><td>€ / SEK</td><td>Tornio one hour ahead</td><td>Alcohol rules: 8% in Finnish shops, 3.5% in Swedish</td><td>Swedish checks to 11 May 2027</td><td><span class=yes>Yes, since 10 Aug 2026</span>: change gauge at Haparanda</td></tr>
+<tr><td><a href="#p11" style="color:inherit">Valga / Valka</a><span>Estonia / Latvia</span></td><td>€ / €</td><td>Same</td><td>Latvian alcohol sales stop at 20:00 (18:00 Sunday); Estonian at 22:00</td><td>None</td><td><span class=yes>Yes</span>: Valga is the Estonia–Latvia junction</td></tr>
+<tr class=hard><td><a href="#p12" style="color:inherit">Narva / Ivangorod</a><span>Estonia / Russia</span></td><td>€ / RUB</td><td>Ivangorod one hour ahead in winter</td><td>Closed to all road and foot traffic since 1 Dec 2026</td><td><span class=no>Closed</span></td><td><span class=no>No</span>: no passenger trains since March 2020</td></tr>
+
+    </tbody>
+  </table>
+  </div>
+  <p class="tcap">Checks: from the European Commission’s list of notified internal border controls and national announcements. They are temporary and renewed every few months.</p>
+</div></section>
+
+<article class="pair" id="p1"><div class="wrap">
+  <div class="pairhead"><div class="num">No. 01 of 12</div>
+    <h3 class="side a" style="margin:0">Tui<small>Spain</small></h3><div class="post" aria-hidden="true"></div><h3 class="side b" style="margin:0">Valença<small>Portugal</small></h3></div>
+  <div class="pairbody">
+    <div>
+      <p class="label">The line</p><p>The Minho has divided Galicia from northern Portugal for centuries, and at Tui and Valença two walled hilltop towns face each other across it. The International Bridge between them, an iron lattice carrying a railway and a road on two decks, opened in 1886<sup class="c"><a href="#s4">4</a>,<a href="#s5">5</a></sup>. Local legend links it to Gustave Eiffel’s workshop; the Pontevedra provincial tourist board calls that a myth and names the engineer Pelayo Mancebo<sup class="c"><a href="#s4">4</a></sup>. The two towns now promote themselves together as the Eurocidade Tui–Valença, and RTP reported in 2024 that about 5,000 workers cross the river every day<sup class="c"><a href="#s6">6</a></sup>.</p>
+      <p class="label">What changes</p><ul class="changes"><li><b>The clock.</b> Spain moved to Central European Time in 1940<sup class="c"><a href="#s7">7</a></sup> and Portugal did not, so crossing the bridge into Portugal puts your watch back an hour. Both countries change for summer on the same EU dates, so the gap holds all year<sup class="c"><a href="#s8">8</a></sup>. Portuguese railway timetables for the line mark Spanish and Portuguese times separately<sup class="c"><a href="#s9">9</a></sup>.</li><li><b>Fuel.</b> In mid-December 2026 petrol averaged €1.445 a litre ($1.55) in Spain against €1.837 ($1.97) in Portugal<sup class="c"><a href="#s10">10</a></sup>. These are national averages, but the direction of the gap is clear.</li><li><b>Shopping the other way.</b> Guía Repsol lists what draws Spanish visitors to the shops inside Valença’s fortress: towels sold by weight, bedding, table linen, porcelain and coffee<sup class="c"><a href="#s11">11</a></sup>.</li><li><b>Checks.</b> None. Neither Spain nor Portugal has notified internal border controls<sup class="c"><a href="#s1">1</a></sup>.</li></ul>
+      
+      <div class="rail"><p class="label">By rail</p><p style="margin:0">The Celta, two trains a day each way between Vigo and Porto run by Portugal’s CP with Renfe, normally crosses the bridge. Track works on the Spanish side mean that from 6 April 2026 to 7 April 2027 a bus replaces it between Vigo-Guixar and Valença<sup class="c"><a href="#s12">12</a>,<a href="#s13">13</a></sup>. Valença also has Portuguese regional and intercity trains to and from Porto<sup class="c"><a href="#s9">9</a></sup>.</p></div>
+    </div>
+    <div class="facing" aria-label="Tui and Valença compared"><div class="row"><div class="lab"><span>Population</span></div><div class="v a">17,424 <span class=s>(2023)</span><sup class="c"><a href="#s14">14</a></sup></div><div class="v b">14,159 <span class=s>(2023)</span><sup class="c"><a href="#s15">15</a></sup></div></div><div class="row"><div class="lab"><span>Language</span></div><div class="v a">Galician and Spanish</div><div class="v b">Portuguese</div></div><div class="row"><div class="lab"><span>Money</span></div><div class="v a">Euro</div><div class="v b">Euro</div></div><div class="row"><div class="lab"><span>Clock</span></div><div class="v a">Central European Time</div><div class="v b">Western European Time: one hour earlier</div></div></div>
+  </div>
+</div></article>
+<article class="pair" id="p2"><div class="wrap">
+  <div class="pairhead"><div class="num">No. 02 of 12</div>
+    <h3 class="side a" style="margin:0">Baarle-Hertog<small>Belgium</small></h3><div class="post" aria-hidden="true"></div><h3 class="side b" style="margin:0">Baarle-Nassau<small>Netherlands</small></h3></div>
+  <div class="pairbody">
+    <div>
+      <p class="label">The line</p><p>The Belgian–Dutch boundary treaty signed at Maastricht on 8 August 1843 settled the frontier everywhere except here<sup class="c"><a href="#s16">16</a></sup>. Baarle kept the patchwork it had inherited from medieval land grants, which AFP counts as 22 Belgian enclaves inside the Netherlands, some with Dutch enclaves inside them in turn<sup class="c"><a href="#s17">17</a></sup>. Two plots were still disputed in 1959, when the International Court of Justice awarded them to Belgium<sup class="c"><a href="#s18">18</a></sup>. A building belongs to the country its front door stands in, and house-number plaques carry the national flag<sup class="c"><a href="#s19">19</a></sup>.</p>
+      <p class="label">What changes</p><ul class="changes"><li><b>Who lives where.</b> In 2022 the Belgian municipality recorded more Dutch than Belgian residents for the first time<sup class="c"><a href="#s20">20</a></sup>.</li><li><b>Shop hours.</b> Since 13 August 2026 Belgian shops may open every day until 21:00 and no longer have to close one day a week<sup class="c"><a href="#s21">21</a>,<a href="#s22">22</a></sup>. Dutch Sunday opening is decided by each municipality.</li><li><b>Fireworks.</b> The Netherlands banned consumer fireworks from 1 August 2026<sup class="c"><a href="#s23">23</a></sup>. This New Year’s Eve is the first under the Dutch ban, which covers the Nassau plots; on the Hertog plots, Belgian law and local rules apply instead.</li><li><b>Tax.</b> The standard VAT rate is 21% on both sides, but the reduced rates differ: 6% and 12% in Belgium, 9% in the Netherlands<sup class="c"><a href="#s24">24</a></sup>. A resident told AFP that petrol and cigarettes are cheaper on the Belgian side and food on the Dutch<sup class="c"><a href="#s17">17</a></sup>.</li><li><b>Checks.</b> None. The Netherlands ended its temporary internal border checks on 30 September 2026<sup class="c"><a href="#s25">25</a></sup>, and Belgium has notified none<sup class="c"><a href="#s1">1</a></sup>.</li></ul>
+      <p class="label">Drink</p><p>Brouwerij De Dochter van de Korenaar, run by a Dutch brewer, has brewed since 2017 in a farmhouse inside a Belgian enclave<sup class="c"><a href="#s19">19</a></sup>.</p>
+      <div class="rail"><p class="label">By rail</p><p style="margin:0">Baarle has no railway station. De Lijn’s network plan includes a bus from Turnhout in Belgium<sup class="c"><a href="#s26">26</a></sup>. The nearest Dutch stations are reached by regional bus.</p></div>
+    </div>
+    <div class="facing" aria-label="Baarle-Hertog and Baarle-Nassau compared"><div class="row"><div class="lab"><span>Population</span></div><div class="v a">3,078 <span class=s>(1 Jan 2025; municipality includes Zondereigen)</span><sup class="c"><a href="#s27">27</a></sup></div><div class="v b">7,205 <span class=s>(1 Jan 2025; municipality includes outlying villages)</span><sup class="c"><a href="#s28">28</a></sup></div></div><div class="row"><div class="lab"><span>Language</span></div><div class="v a">Dutch (Flemish Region)</div><div class="v b">Dutch</div></div><div class="row"><div class="lab"><span>Money</span></div><div class="v a">Euro</div><div class="v b">Euro</div></div><div class="row"><div class="lab"><span>Clock</span></div><div class="v a">Same</div><div class="v b">Same</div></div></div>
+  </div>
+</div></article>
+<article class="pair" id="p3"><div class="wrap">
+  <div class="pairhead"><div class="num">No. 03 of 12</div>
+    <h3 class="side a" style="margin:0">Herzogenrath<small>Germany</small></h3><div class="post" aria-hidden="true"></div><h3 class="side b" style="margin:0">Kerkrade<small>Netherlands</small></h3></div>
+  <div class="pairbody">
+    <div>
+      <p class="label">The line</p><p>After the Congress of Vienna, the Treaty of Aachen of 26 June 1816 divided the old Land van Rode between Prussia and the Netherlands. The frontier was laid along a road, today Neustraße on one pavement and Nieuwstraat on the other<sup class="c"><a href="#s29">29</a></sup>. Kerkrade’s municipality records what followed: a fence about two metres high around the First World War, a wire fence more than 2 km long after the Second, and a row of 40 cm blocks from 1968, before the street was rebuilt as a shared one in the 1990s<sup class="c"><a href="#s29">29</a>,<a href="#s30">30</a></sup>. The two towns now market themselves together as Eurode.</p>
+      <p class="label">What changes</p><ul class="changes"><li><b>Sundays.</b> Kerkrade lets shops open on Sundays and public holidays from 09:00 to 21:00<sup class="c"><a href="#s31">31</a></sup>. In North Rhine-Westphalia shops stay shut on Sundays apart from a small number of permitted openings a year<sup class="c"><a href="#s32">32</a></sup>. On a Sunday one pavement can trade and the other mostly cannot.</li><li><b>Tax.</b> Standard VAT is 19% on the German side and 21% on the Dutch<sup class="c"><a href="#s24">24</a></sup>.</li><li><b>Small things.</b> White number plates on one side, yellow on the other<sup class="c"><a href="#s30">30</a></sup>. dpa reported that the Eurode Business Center on the line has its men’s toilets in Germany and its women’s in the Netherlands, and that the towns’ fire crews carry couplings to fit either country’s hoses<sup class="c"><a href="#s33">33</a></sup>.</li><li><b>Checks.</b> Germany has notified checks on all its land borders, including this one, until 15 March 2027<sup class="c"><a href="#s1">1</a></sup>. The Dutch checks ended on 30 September 2026<sup class="c"><a href="#s25">25</a></sup>.</li></ul>
+      
+      <div class="rail"><p class="label">By rail</p><p style="margin:0">Herzogenrath station is on the RE18 from Aachen to Heerlen and Maastricht, hourly since January 2019<sup class="c"><a href="#s34">34</a></sup>. Kerkrade Centrum is the end of a Dutch branch from Heerlen; nothing runs from it into Germany, so the change is at Landgraaf or Heerlen<sup class="c"><a href="#s35">35</a></sup>.</p></div>
+    </div>
+    <div class="facing" aria-label="Herzogenrath and Kerkrade compared"><div class="row"><div class="lab"><span>Population</span></div><div class="v a">48,574 <span class=s>(31 Dec 2024)</span><sup class="c"><a href="#s36">36</a></sup></div><div class="v b">45,490 <span class=s>(1 Jan 2025), of whom 2,540 German nationals</span><sup class="c"><a href="#s37">37</a></sup></div></div><div class="row"><div class="lab"><span>Language</span></div><div class="v a">German</div><div class="v b">Dutch; the Kerkrade dialect is Ripuarian, kin to the Rhineland dialects across the street<sup class="c"><a href="#s38">38</a></sup></div></div><div class="row"><div class="lab"><span>Money</span></div><div class="v a">Euro</div><div class="v b">Euro</div></div><div class="row"><div class="lab"><span>Clock</span></div><div class="v a">Same</div><div class="v b">Same</div></div></div>
+  </div>
+</div></article>
+<article class="pair" id="p4"><div class="wrap">
+  <div class="pairhead"><div class="num">No. 04 of 12</div>
+    <h3 class="side a" style="margin:0">Konstanz<small>Germany</small></h3><div class="post" aria-hidden="true"></div><h3 class="side b" style="margin:0">Kreuzlingen<small>Switzerland</small></h3></div>
+  <div class="pairbody">
+    <div>
+      <p class="label">The line</p><p>Konstanz has had a state border at its walls since the Swabian War of 1499, when the Swiss Confederates held the Thurgau to the south. A plan to bring the city into Switzerland at the Congress of Vienna came to nothing<sup class="c"><a href="#s39">39</a></sup>. Kreuzlingen grew up outside the walls and became a municipality in 1874<sup class="c"><a href="#s40">40</a></sup>. Switzerland fenced the line in 1939; the last of that fence came down between 2006 and 2009<sup class="c"><a href="#s41">41</a></sup>. In March 2020 a pandemic fence briefly went back up<sup class="c"><a href="#s42">42</a></sup>.</p>
+      <p class="label">What changes</p><ul class="changes"><li><b>Tax and customs.</b> This is the only pair inside the Schengen area where the line is also a customs border: Switzerland is outside the EU customs union. Standard VAT is 19% in Germany<sup class="c"><a href="#s24">24</a></sup> and 8.1% in Switzerland<sup class="c"><a href="#s43">43</a></sup>.</li><li><b>Into Switzerland.</b> Since 1 January 2025 each person may bring CHF 150 (about $173) of goods a day into Switzerland free of Swiss VAT, down from CHF 300 ($346). Above that, VAT is due on the whole amount, not the excess. Quantity limits apply as well, among them 1 kg of meat, 5 litres of drinks up to 18% alcohol and 1 litre above it<sup class="c"><a href="#s44">44</a>,<a href="#s45">45</a></sup>.</li><li><b>Into Germany.</b> Swiss residents can reclaim German VAT with an export slip (Ausfuhrkassenzettel) stamped at the border, for purchases of at least €50 ($54)<sup class="c"><a href="#s46">46</a></sup>; a digital version entered trial in June 2026<sup class="c"><a href="#s47">47</a></sup>. Travellers entering Germany from Switzerland by land may bring €300 ($321) of goods duty-free<sup class="c"><a href="#s48">48</a></sup>. The Goethe-Institut describes Kreuzlingen residents shopping in cheaper Konstanz while rents are often lower on the Swiss side<sup class="c"><a href="#s41">41</a></sup>.</li><li><b>Sundays.</b> Baden-Württemberg allows each municipality at most three shopping Sundays a year<sup class="c"><a href="#s49">49</a></sup>.</li><li><b>Checks.</b> Germany has notified checks at its Swiss border until 15 March 2027<sup class="c"><a href="#s1">1</a></sup>, on top of ordinary customs controls.</li></ul>
+      <p class="label">Drink</p><p>Brauerei Ruppaner on the Konstanz side has brewed since 1795<sup class="c"><a href="#s50">50</a></sup>.</p>
+      <div class="rail"><p class="label">By rail</p><p style="margin:0">Trains cross. Swiss services, among them the IR75 from Zürich and the S14 from Weinfelden, run through Kreuzlingen into Konstanz station, where the German Seehas (S6) leaves for Singen and Engen<sup class="c"><a href="#s51">51</a></sup>.</p></div>
+    </div>
+    <div class="facing" aria-label="Konstanz and Kreuzlingen compared"><div class="row"><div class="lab"><span>Population</span></div><div class="v a">86,691 <span class=s>(31 Dec 2025)</span><sup class="c"><a href="#s52">52</a></sup></div><div class="v b">about 23,000 <span class=s>(end of 2024)</span><sup class="c"><a href="#s53">53</a></sup></div></div><div class="row"><div class="lab"><span>Language</span></div><div class="v a">German</div><div class="v b">German (Swiss German spoken)</div></div><div class="row"><div class="lab"><span>Money</span></div><div class="v a">Euro</div><div class="v b">Swiss franc</div></div><div class="row"><div class="lab"><span>Clock</span></div><div class="v a">Same</div><div class="v b">Same</div></div></div>
+  </div>
+</div></article>
+<article class="pair" id="p5"><div class="wrap">
+  <div class="pairhead"><div class="num">No. 05 of 12</div>
+    <h3 class="side a" style="margin:0">Gorizia<small>Italy</small></h3><div class="post" aria-hidden="true"></div><h3 class="side b" style="margin:0">Nova Gorica<small>Slovenia</small></h3></div>
+  <div class="pairbody">
+    <div>
+      <p class="label">The line</p><p>The 1947 Paris peace treaty left most of Gorizia in Italy and gave the town’s second station, the Transalpina on the Bohinj railway, to Yugoslavia, which built Nova Gorica from scratch beside it<sup class="c"><a href="#s54">54</a>,<a href="#s55">55</a></sup>. Barbed wire crossed the station square until 1954<sup class="c"><a href="#s56">56</a></sup>. In 2025 the two towns shared the title of European Capital of Culture<sup class="c"><a href="#s55">55</a></sup>.</p>
+      <p class="label">What changes</p><ul class="changes"><li><b>Fuel.</b> In mid-December 2026 petrol averaged €1.881 a litre ($2.01) in Italy and €1.412 ($1.51) in Slovenia<sup class="c"><a href="#s10">10</a></sup>. Friuli Venezia Giulia gives residents a regional fuel discount intended to stop them filling up across the border<sup class="c"><a href="#s57">57</a></sup>. Slovenia stopped regulating pump prices on 16 December 2026, so the gap may move<sup class="c"><a href="#s58">58</a></sup>.</li><li><b>Casinos.</b> Nova Gorica holds licences for two casinos, Perla and Park, and a third, the Drive-in, is licensed in neighbouring Šempeter<sup class="c"><a href="#s59">59</a></sup>. Slovenia’s tourist board bills Perla as the largest casino in Europe<sup class="c"><a href="#s60">60</a></sup>.</li><li><b>Checks.</b> Italy has notified checks at its Slovenian border until 18 June 2027<sup class="c"><a href="#s1">1</a></sup>.</li></ul>
+      
+      <div class="rail"><p class="label">By rail</p><p style="margin:0">Gorizia Centrale is on the Italian network and Nova Gorica on Slovenia’s Bohinj line; they are separate stations. Through 2026 the region paid for two pairs of weekend Trenitalia trains from Venice Mestre via Udine and Gorizia to Nova Gorica<sup class="c"><a href="#s61">61</a></sup>. Since 1 April 2026 a cross-border bus, line INT, has linked Gorizia Centrale, the Transalpina and Nova Gorica bus station, for €1.70 ($2) a single<sup class="c"><a href="#s62">62</a></sup>.</p></div>
+    </div>
+    <div class="facing" aria-label="Gorizia and Nova Gorica compared"><div class="row"><div class="lab"><span>Population</span></div><div class="v a">33,505 <span class=s>(31 Dec 2025)</span><sup class="c"><a href="#s63">63</a></sup></div><div class="v b">No current official figure found</div></div><div class="row"><div class="lab"><span>Language</span></div><div class="v a">Italian; Slovene protected by law, and a listed Friulian-language municipality<sup class="c"><a href="#s55">55</a>,<a href="#s64">64</a></sup></div><div class="v b">Slovene; Italian is not taught in Nova Gorica’s schools<sup class="c"><a href="#s55">55</a></sup></div></div><div class="row"><div class="lab"><span>Money</span></div><div class="v a">Euro</div><div class="v b">Euro</div></div><div class="row"><div class="lab"><span>Clock</span></div><div class="v a">Same</div><div class="v b">Same</div></div></div>
+  </div>
+</div></article>
+<article class="pair" id="p6"><div class="wrap">
+  <div class="pairhead"><div class="num">No. 06 of 12</div>
+    <h3 class="side a" style="margin:0">Komárno<small>Slovakia</small></h3><div class="post" aria-hidden="true"></div><h3 class="side b" style="margin:0">Komárom<small>Hungary</small></h3></div>
+  <div class="pairbody">
+    <div>
+      <p class="label">The line</p><p>The Treaty of Trianon in 1920 put the new Czechoslovak–Hungarian border on the Danube, which ran through the middle of Komárom. The northern half became Komárno; the southern half kept the Hungarian name<sup class="c"><a href="#s65">65</a></sup>.</p>
+      <p class="label">What changes</p><ul class="changes"><li><b>Money.</b> The only pair here with the euro on one bank and the forint on the other.</li><li><b>Tobacco.</b> In Hungary cigarettes may be sold only in licensed National Tobacco Shops, not in supermarkets or petrol stations<sup class="c"><a href="#s66">66</a></sup>.</li><li><b>Fuel.</b> Almost no difference: in mid-December 2026 petrol averaged €1.574 a litre ($1.69) in Hungary and €1.542 ($1.65) in Slovakia<sup class="c"><a href="#s10">10</a></sup>.</li><li><b>Bridges.</b> The Monostor road bridge, 600 metres long and largely paid for by the EU, opened on 17 September 2020, taking heavy traffic off the old Elisabeth Bridge, which cannot carry vehicles over 20 tonnes<sup class="c"><a href="#s67">67</a></sup>.</li><li><b>Checks.</b> None<sup class="c"><a href="#s1">1</a></sup>.</li></ul>
+      
+      <div class="rail"><p class="label">By rail</p><p style="margin:0">A rail bridge carries the line between Komárno and Komárom stations<sup class="c"><a href="#s68">68</a></sup>, and a cross-border passenger service was restored in December 2007<sup class="c"><a href="#s69">69</a></sup>. We could not confirm a regular passenger timetable across it as of December 2026.</p></div>
+    </div>
+    <div class="facing" aria-label="Komárno and Komárom compared"><div class="row"><div class="lab"><span>Population</span></div><div class="v a">31,599 <span class=s>(31 Dec 2022)</span><sup class="c"><a href="#s70">70</a></sup></div><div class="v b">No current official figure found</div></div><div class="row"><div class="lab"><span>Language</span></div><div class="v a">Slovak and Hungarian: 17,696 residents gave Hungarian nationality in the 2021 census, 10,315 Slovak<sup class="c"><a href="#s70">70</a></sup>; Hungarian may be used with the district office<sup class="c"><a href="#s71">71</a></sup></div><div class="v b">Hungarian</div></div><div class="row"><div class="lab"><span>Money</span></div><div class="v a">Euro</div><div class="v b">Hungarian forint</div></div><div class="row"><div class="lab"><span>Clock</span></div><div class="v a">Same</div><div class="v b">Same</div></div></div>
+  </div>
+</div></article>
+<article class="pair" id="p7"><div class="wrap">
+  <div class="pairhead"><div class="num">No. 07 of 12</div>
+    <h3 class="side a" style="margin:0">Cieszyn<small>Poland</small></h3><div class="post" aria-hidden="true"></div><h3 class="side b" style="margin:0">Český Těšín<small>Czech Republic</small></h3></div>
+  <div class="pairbody">
+    <div>
+      <p class="label">The line</p><p>On 28 July 1920 the Conference of Ambassadors divided Cieszyn Silesia between Poland and Czechoslovakia in place of a planned plebiscite. The Olza became the border, and Cieszyn’s districts on the west bank became Český Těšín<sup class="c"><a href="#s72">72</a></sup>.</p>
+      <p class="label">What changes</p><ul class="changes"><li><b>Sundays.</b> The sharpest Sunday line on this page. Poland’s 2018 law closes most shops on Sundays, with eight trading Sundays a year<sup class="c"><a href="#s73">73</a>,<a href="#s74">74</a></sup>. Czech law sets no Sunday restriction; larger shops close only on certain public holidays<sup class="c"><a href="#s75">75</a></sup>. Days before the first closed Sunday in March 2018, money.pl pointed out that Cieszyn residents could get round the ban with a walk of about 950 metres from the Friendship Bridge to a Czech supermarket<sup class="c"><a href="#s76">76</a></sup>.</li><li><b>Money.</b> Two currencies, neither of them the euro.</li><li><b>Checks.</b> None. Poland’s current checks cover its German and Lithuanian borders only<sup class="c"><a href="#s1">1</a></sup>.</li></ul>
+      <p class="label">Drink</p><p>Browar Zamkowy Cieszyn, the castle brewery on the Polish side, has brewed since 1846<sup class="c"><a href="#s77">77</a></sup>.</p>
+      <div class="rail"><p class="label">By rail</p><p style="margin:0">České dráhy runs trains from Cieszyn across the Olza to Český Těšín and on to Frýdek-Místek, about nine a day each way in the 2025–26 timetable<sup class="c"><a href="#s78">78</a></sup>. The service returned on 1 August 2022 after a pandemic suspension<sup class="c"><a href="#s79">79</a></sup>.</p></div>
+    </div>
+    <div class="facing" aria-label="Cieszyn and Český Těšín compared"><div class="row"><div class="lab"><span>Population</span></div><div class="v a">32,760 <span class=s>(31 Dec 2024)</span><sup class="c"><a href="#s80">80</a></sup></div><div class="v b">22,870 <span class=s>(31 Dec 2025)</span><sup class="c"><a href="#s81">81</a></sup></div></div><div class="row"><div class="lab"><span>Language</span></div><div class="v a">Polish</div><div class="v b">Czech, with a Polish minority and Polish-language schools<sup class="c"><a href="#s82">82</a></sup></div></div><div class="row"><div class="lab"><span>Money</span></div><div class="v a">Polish złoty</div><div class="v b">Czech koruna</div></div><div class="row"><div class="lab"><span>Clock</span></div><div class="v a">Same</div><div class="v b">Same</div></div></div>
+  </div>
+</div></article>
+<article class="pair" id="p8"><div class="wrap">
+  <div class="pairhead"><div class="num">No. 08 of 12</div>
+    <h3 class="side a" style="margin:0">Görlitz<small>Germany</small></h3><div class="post" aria-hidden="true"></div><h3 class="side b" style="margin:0">Zgorzelec<small>Poland</small></h3></div>
+  <div class="pairbody">
+    <div>
+      <p class="label">The line</p><p>The Potsdam Agreement of 2 August 1945 placed the land east of the Oder and Western Neisse under Polish administration<sup class="c"><a href="#s83">83</a></sup>. The Neisse ran through Görlitz: the old town stayed German and the eastern districts became Zgorzelec<sup class="c"><a href="#s84">84</a></sup>. East Germany and Poland signed their border agreement in Zgorzelec on 6 July 1950<sup class="c"><a href="#s85">85</a></sup>. In 1998 the two declared themselves the Europastadt Görlitz/Zgorzelec<sup class="c"><a href="#s86">86</a></sup>, and the old-town footbridge reopened in 2004<sup class="c"><a href="#s84">84</a></sup>.</p>
+      <p class="label">What changes</p><ul class="changes"><li><b>Fuel.</b> ADAC’s December 2026 comparison found petrol and diesel were 54 cents a litre ($0.58) cheaper in Poland than in Germany, helped by a temporary Polish VAT cut and price cap<sup class="c"><a href="#s87">87</a></sup>.</li><li><b>Sundays.</b> Mostly shut on both banks: Poland’s Sunday trading law<sup class="c"><a href="#s73">73</a></sup> on one side, Saxony’s shop-hours law, which allows a few Sunday openings a year, on the other<sup class="c"><a href="#s88">88</a></sup>.</li><li><b>Labels.</b> deutschland.de reported supermarket goods in Görlitz labelled in both languages<sup class="c"><a href="#s86">86</a></sup>.</li><li><b>Checks.</b> On both sides. Germany has checked at the Polish border since October 2023<sup class="c"><a href="#s89">89</a></sup>, currently until 15 March 2027; Poland has checked at the German border since July 2025<sup class="c"><a href="#s90">90</a></sup>, currently until 30 March 2027<sup class="c"><a href="#s1">1</a></sup>.</li></ul>
+      <p class="label">Drink</p><p>Landskron has brewed on the Görlitz bank of the Neisse since 1869<sup class="c"><a href="#s91">91</a></sup>.</p>
+      <div class="rail"><p class="label">By rail</p><p style="margin:0">Koleje Dolnośląskie trains from Wrocław and Jelenia Góra run to Zgorzelec and connect with German trains to Dresden<sup class="c"><a href="#s92">92</a></sup>. A Görlitz city bus, line A, was due to start running across to Zgorzelec in early 2023 and is contracted until the end of 2028<sup class="c"><a href="#s93">93</a></sup>.</p></div>
+    </div>
+    <div class="facing" aria-label="Görlitz and Zgorzelec compared"><div class="row"><div class="lab"><span>Population</span></div><div class="v a">56,635 <span class=s>(Feb 2026, main residence)</span><sup class="c"><a href="#s94">94</a></sup></div><div class="v b">28,706 <span class=s>(31 Dec 2024)</span><sup class="c"><a href="#s95">95</a></sup></div></div><div class="row"><div class="lab"><span>Language</span></div><div class="v a">German; Polish is offered at almost all Görlitz schools<sup class="c"><a href="#s86">86</a></sup></div><div class="v b">Polish</div></div><div class="row"><div class="lab"><span>Money</span></div><div class="v a">Euro</div><div class="v b">Polish złoty</div></div><div class="row"><div class="lab"><span>Clock</span></div><div class="v a">Same</div><div class="v b">Same</div></div></div>
+  </div>
+</div></article>
+<article class="pair" id="p9"><div class="wrap">
+  <div class="pairhead"><div class="num">No. 09 of 12</div>
+    <h3 class="side a" style="margin:0">Frankfurt (Oder)<small>Germany</small></h3><div class="post" aria-hidden="true"></div><h3 class="side b" style="margin:0">Słubice<small>Poland</small></h3></div>
+  <div class="pairbody">
+    <div>
+      <p class="label">The line</p><p>The same 1945 settlement made the Oder the border here. Frankfurt’s suburb on the east bank was cut off from the city and became Polish Słubice. Travel between the two was visa-free from 1972 until 1980, when East Germany reimposed restrictions as the Solidarity movement grew in Poland<sup class="c"><a href="#s96">96</a></sup>.</p>
+      <p class="label">What changes</p><ul class="changes"><li><b>The university.</b> The Viadrina, founded in 1506 and closed in 1811, was re-established in Frankfurt in 1991<sup class="c"><a href="#s97">97</a></sup>. Its partner across the bridge, the Collegium Polonicum in Słubice, is run jointly by the Viadrina and Adam Mickiewicz University in Poznań<sup class="c"><a href="#s98">98</a></sup>.</li><li><b>The bazaar.</b> Słubice’s market, aimed at German shoppers, covers about 16,000 square metres<sup class="c"><a href="#s99">99</a></sup>.</li><li><b>The bus that stopped.</b> Line 983, which had linked the two towns since 2012 and carried more than 1,000 passengers a day, stopped running on 13 December 2026 after a funding dispute<sup class="c"><a href="#s100">100</a></sup>. On 17 December Słubice’s council voted against a joint cross-border body to which the bus’s return had been linked<sup class="c"><a href="#s101">101</a></sup>.</li><li><b>Sundays.</b> Mostly shut on both banks: Brandenburg allows municipalities up to five Sunday openings a year<sup class="c"><a href="#s102">102</a></sup>, and Poland’s Sunday law applies across the river<sup class="c"><a href="#s73">73</a></sup>.</li><li><b>Checks.</b> On both sides, as at Görlitz<sup class="c"><a href="#s1">1</a></sup>.</li></ul>
+      
+      <div class="rail"><p class="label">By rail</p><p style="margin:0">The RB91 runs from Frankfurt (Oder) across the Oder to Słubice and Rzepin, operated by Poland’s Polregio, with some trains on to Zielona Góra<sup class="c"><a href="#s103">103</a></sup>. Frankfurt (Oder) is also on the Berlin–Warsaw route: Deutsche Bahn gives eight connections a day each way, about five hours end to end<sup class="c"><a href="#s104">104</a></sup>.</p></div>
+    </div>
+    <div class="facing" aria-label="Frankfurt (Oder) and Słubice compared"><div class="row"><div class="lab"><span>Population</span></div><div class="v a">56,862 <span class=s>(31 Oct 2025)</span><sup class="c"><a href="#s105">105</a></sup></div><div class="v b">16,169 <span class=s>(31 Dec 2024)</span><sup class="c"><a href="#s106">106</a></sup></div></div><div class="row"><div class="lab"><span>Language</span></div><div class="v a">German</div><div class="v b">Polish</div></div><div class="row"><div class="lab"><span>Money</span></div><div class="v a">Euro</div><div class="v b">Polish złoty</div></div><div class="row"><div class="lab"><span>Clock</span></div><div class="v a">Same</div><div class="v b">Same</div></div></div>
+  </div>
+</div></article>
+<article class="pair" id="p10"><div class="wrap">
+  <div class="pairhead"><div class="num">No. 10 of 12</div>
+    <h3 class="side a" style="margin:0">Tornio<small>Finland</small></h3><div class="post" aria-hidden="true"></div><h3 class="side b" style="margin:0">Haparanda<small>Sweden</small></h3></div>
+  <div class="pairbody">
+    <div>
+      <p class="label">The line</p><p>The Treaty of Fredrikshamn, signed on 17 September 1809, ceded Finland to Russia<sup class="c"><a href="#s107">107</a></sup>. The old Swedish town of Torneå, now Tornio, went with it, and Sweden built Haparanda on its own bank to replace it; Haparanda received town rights in 1842<sup class="c"><a href="#s108">108</a></sup>.</p>
+      <p class="label">What changes</p><ul class="changes"><li><b>The clock.</b> Tornio is an hour ahead of Haparanda all year<sup class="c"><a href="#s109">109</a>,<a href="#s8">8</a></sup>. The joint tourist office warns that Swedish buses run on Swedish time<sup class="c"><a href="#s109">109</a></sup>.</li><li><b>Alcohol.</b> Since 10 June 2024 Finnish shops may sell fermented drinks up to 8% alcohol<sup class="c"><a href="#s110">110</a></sup>. Swedish shops stop at beer of 3.5%; anything stronger comes from the state monopoly, Systembolaget, which serves only customers aged 20 or over<sup class="c"><a href="#s111">111</a></sup>.</li><li><b>What they share.</b> A joint town district was planned from 1995 and built from 2005, with an IKEA from 2006<sup class="c"><a href="#s112">112</a></sup>; Victoria Square, a common market square, opened in 2011, and the Torne Valley museum has been shared since 2014<sup class="c"><a href="#s113">113</a></sup>.</li><li><b>Checks.</b> Sweden has notified checks at all its internal borders, including this one, until 11 May 2027<sup class="c"><a href="#s1">1</a></sup>.</li></ul>
+      <p class="label">Drink</p><p>Lapin Kulta was brewed in Tornio until Heineken closed the brewery in 2010<sup class="c"><a href="#s114">114</a></sup>; a crowdfunded brewery, Tornion Panimo, revived brewing in the town in 2016<sup class="c"><a href="#s115">115</a></sup>.</p>
+      <div class="rail"><p class="label">By rail</p><p style="margin:0">Haparanda station reopened to passengers on 1 April 2021 after 29 years<sup class="c"><a href="#s116">116</a></sup>. Since 10 August 2026 Finland’s VR has run trains from Oulu via Kemi and Tornio to Haparanda, twice a day each way: the first cross-border passenger service since 1988<sup class="c"><a href="#s117">117</a>,<a href="#s118">118</a></sup>. The two countries use different gauges, 1524 mm and 1435 mm, so passengers change at Haparanda for Swedish trains to Luleå<sup class="c"><a href="#s119">119</a>,<a href="#s117">117</a></sup>.</p></div>
+    </div>
+    <div class="facing" aria-label="Tornio and Haparanda compared"><div class="row"><div class="lab"><span>Population</span></div><div class="v a">20,823 <span class=s>(31 Dec 2025)</span><sup class="c"><a href="#s120">120</a></sup></div><div class="v b">9,151 <span class=s>(municipality, 31 Dec 2024)</span><sup class="c"><a href="#s121">121</a></sup></div></div><div class="row"><div class="lab"><span>Language</span></div><div class="v a">Finnish</div><div class="v b">Swedish, with Finnish and Meänkieli also in use<sup class="c"><a href="#s108">108</a></sup></div></div><div class="row"><div class="lab"><span>Money</span></div><div class="v a">Euro</div><div class="v b">Swedish krona; some shops take euros<sup class="c"><a href="#s109">109</a></sup></div></div><div class="row"><div class="lab"><span>Clock</span></div><div class="v a">Eastern European Time: one hour ahead</div><div class="v b">Central European Time</div></div></div>
+  </div>
+</div></article>
+<article class="pair" id="p11"><div class="wrap">
+  <div class="pairhead"><div class="num">No. 11 of 12</div>
+    <h3 class="side a" style="margin:0">Valga<small>Estonia</small></h3><div class="post" aria-hidden="true"></div><h3 class="side b" style="margin:0">Valka<small>Latvia</small></h3></div>
+  <div class="pairbody">
+    <div>
+      <p class="label">The line</p><p>Both new states claimed the town, then called Walk, after the First World War. In 1920 an international commission chaired by a British officer, Colonel Stephen Tallents, divided it, largely along a small stream<sup class="c"><a href="#s122">122</a>,<a href="#s123">123</a></sup>. Estonia and Latvia both joined the Schengen area on 21 December 2007, ending checks on the line<sup class="c"><a href="#s122">122</a></sup>.</p>
+      <p class="label">What changes</p><ul class="changes"><li><b>The off-licence hour.</b> Estonian shops may sell alcohol from 10:00 to 22:00<sup class="c"><a href="#s124">124</a></sup>. Since 1 August 2025 Latvian shops must stop at 20:00 from Monday to Saturday and at 18:00 on Sunday<sup class="c"><a href="#s125">125</a></sup>. After eight in the evening, the Estonian side is the one still selling.</li><li><b>The price war.</b> In 2016 LSM reported Latvian excise about 40% below Estonia’s and Estonians crossing in numbers to buy drink in Valka<sup class="c"><a href="#s126">126</a></sup>. In a 2025 survey cited by Nordic Alcohol Monopolies, 4% of Estonians said they had travelled to Latvia to buy alcohol<sup class="c"><a href="#s124">124</a></sup>. Coffee runs the other way: Latvia taxes it and Estonia does not<sup class="c"><a href="#s123">123</a></sup>.</li><li><b>What they share.</b> A central square opened across the border in 2018, with a swing and a bench that straddle the line<sup class="c"><a href="#s127">127</a></sup>.</li><li><b>Checks.</b> None<sup class="c"><a href="#s1">1</a></sup>.</li></ul>
+      
+      <div class="rail"><p class="label">By rail</p><p style="margin:0">Valga is the only station linking the Estonian and Latvian rail networks<sup class="c"><a href="#s127">127</a></sup>. Since 12 January 2026 a through train has run from Tallinn via Tartu and Valga to Riga<sup class="c"><a href="#s128">128</a></sup>, and since 13 December 2026 it has continued to Daugavpils<sup class="c"><a href="#s129">129</a></sup>.</p></div>
+    </div>
+    <div class="facing" aria-label="Valga and Valka compared"><div class="row"><div class="lab"><span>Population</span></div><div class="v a">12,010 <span class=s>(town, 2021 census)</span><sup class="c"><a href="#s130">130</a></sup></div><div class="v b">4,578 <span class=s>(town, 1 Jan 2025)</span><sup class="c"><a href="#s131">131</a></sup></div></div><div class="row"><div class="lab"><span>Language</span></div><div class="v a">Estonian; Russian was the first language of about 28% in Valga municipality in 2021<sup class="c"><a href="#s132">132</a></sup></div><div class="v b">Latvian</div></div><div class="row"><div class="lab"><span>Money</span></div><div class="v a">Euro</div><div class="v b">Euro</div></div><div class="row"><div class="lab"><span>Clock</span></div><div class="v a">Same</div><div class="v b">Same</div></div></div>
+  </div>
+</div></article>
+<article class="pair hardline" id="p12"><div class="wrap">
+  <div class="pairhead"><div class="num">No. 12 of 12 · the counterexample<span class="closed">Closed</span></div>
+    <h3 class="side a" style="margin:0">Narva<small>Estonia</small></h3><div class="post" aria-hidden="true"></div><h3 class="side b" style="margin:0">Ivangorod<small>Russia</small></h3></div>
+  <div class="pairbody">
+    <div>
+      <p class="label">The line</p><p>The Tartu Peace Treaty of 2 February 1920 drew Estonia’s border east of the river, putting Ivangorod inside Estonia<sup class="c"><a href="#s133">133</a></sup>. In 1944–45 the Soviet authorities moved Ivangorod into Leningrad oblast, and the Narva river became the boundary between the two Soviet republics<sup class="c"><a href="#s134">134</a>,<a href="#s133">133</a></sup>. That line became the external border of the EU and NATO. Russia has not ratified the border treaty the two countries signed in 2014<sup class="c"><a href="#s133">133</a></sup>. Two fortresses face each other across the water: Narva’s castle and the Ivangorod fortress that Ivan III founded in 1492<sup class="c"><a href="#s134">134</a></sup>.</p>
+      <p class="label">What changes</p><ul class="changes"><li><b>February 2024.</b> Russia shut the Ivangorod road checkpoint for renovation, and the crossing became pedestrian-only<sup class="c"><a href="#s135">135</a></sup>. From May 2024 Estonia also closed it overnight<sup class="c"><a href="#s136">136</a></sup>.</li><li><b>May 2024.</b> Estonia’s Police and Border Guard Board said Russian border guards removed 24 of the 50 navigation buoys Estonia had laid to mark shipping lanes in the border river<sup class="c"><a href="#s137">137</a></sup>.</li><li><b>December 2026.</b> At 19:00 on 30 November Estonia closed all its road crossings with Russia, including Narva’s, to people and vehicles alike from 1 December<sup class="c"><a href="#s138">138</a>,<a href="#s139">139</a></sup>. The government cited alleged sabotage by Russian intelligence, which the Kremlin denies, and said the decision would be reviewed after six months<sup class="c"><a href="#s140">140</a>,<a href="#s138">138</a></sup>. Rail freight through Narva continues<sup class="c"><a href="#s138">138</a></sup>.</li><li><b>Everything else.</b> Every line in the ledger changes here: currency, clock, alliance, and since December the simple ability to walk across.</li></ul>
+      
+      <div class="rail"><p class="label">By rail</p><p style="margin:0">There have been no passenger trains between Estonia and Russia since Russian Railways suspended them in March 2020<sup class="c"><a href="#s141">141</a></sup>. Narva is reached by domestic train from Tallinn.</p></div>
+    </div>
+    <div class="facing" aria-label="Narva and Ivangorod compared"><div class="row"><div class="lab"><span>Population</span></div><div class="v a">52,495 <span class=s>(1 Jan 2025)</span><sup class="c"><a href="#s142">142</a></sup></div><div class="v b">9,861 <span class=s>(2021 census)</span><sup class="c"><a href="#s143">143</a></sup></div></div><div class="row"><div class="lab"><span>Language</span></div><div class="v a">Russian is the first language of about 96% of residents (2021)<sup class="c"><a href="#s142">142</a></sup>; Estonian is the state language</div><div class="v b">Russian</div></div><div class="row"><div class="lab"><span>Money</span></div><div class="v a">Euro</div><div class="v b">Russian rouble</div></div><div class="row"><div class="lab"><span>Clock</span></div><div class="v a">Eastern European Time</div><div class="v b">Moscow Time: an hour ahead in winter, the same in summer<sup class="c"><a href="#s144">144</a>,<a href="#s145">145</a></sup></div></div></div>
+  </div>
+</div></article>
+
+<section class="block" id="fuel"><div class="wrap col">
+  <h2>Fuel at the line, December 2026</h2>
+  <p>Fuel is the price difference that most often turns a split town into a filling station. These are national averages, not prices at any particular forecourt, from the European Commission’s Weekly Oil Bulletin for 14 December 2026<sup class="c"><a href="#s10">10</a></sup> and, for Germany and Poland, from the German motoring club ADAC<sup class="c"><a href="#s87">87</a></sup>. Prices with taxes, per litre.</p>
+  <div class="tscroll" tabindex="0" role="region" aria-label="Fuel price table">
+  <table class="fuel" style="min-width:560px">
+    <thead><tr><th>Pair</th><th>Petrol (Euro-super 95)</th><th>Diesel</th><th>Cheaper side</th></tr></thead>
+    <tbody>
+      <tr><td>Gorizia / Nova Gorica</td><td class="num">IT €1.881 ($2.01)<br>SI €1.412 ($1.51)</td><td class="num">IT €2.157 ($2.31)<br>SI €1.677 ($1.80)</td><td class="cheap">Slovenia, by about 47–48 cents a litre (50 US cents)</td></tr>
+      <tr><td>Tui / Valença</td><td class="num">ES €1.445 ($1.55)<br>PT €1.837 ($1.97)</td><td class="num">ES €1.660 ($1.78)<br>PT €1.923 ($2.06)</td><td class="cheap">Spain, by about 39 cents (petrol) and 26 cents (diesel)</td></tr>
+      <tr><td>Komárom / Komárno</td><td class="num">HU €1.574 ($1.69)<br>SK €1.542 ($1.65)</td><td class="num">HU €1.807 ($1.93)<br>SK €1.761 ($1.89)</td><td>Slovakia, by 3–5 cents: barely worth the bridge</td></tr>
+      <tr><td>Görlitz, Frankfurt (Oder)</td><td class="num">PL €1.30 ($1.39)</td><td class="num">PL €1.52 ($1.63)</td><td class="cheap">Poland, by 54 cents a litre ($0.58) on both fuels, per ADAC’s December comparison</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="tcap">Per-litre amounts are shown to the cent rather than rounded to the dollar. The ADAC petrol figure is for E10. Two of these gaps were shaped by temporary policy: ADAC reported that Poland had cut VAT on fuel and capped pump prices until the end of 2026<sup class="c"><a href="#s87">87</a></sup>, and Slovenia ended its regulation of fuel prices on 16 December 2026, after the bulletin date<sup class="c"><a href="#s58">58</a></sup>.</p>
+</div></section>
+
+<section class="block" id="unknowns"><div class="wrap col">
+  <h2>What we could not pin down</h2>
+  <ul class="changes">
+    <li><b>Baarle’s enclave count.</b> AFP reports 22 Belgian enclaves; the number of Dutch enclaves nested inside them is given differently by different sources, so this guide does not state one.</li>
+    <li><b>Nova Gorica’s and Komárom’s current populations.</b> We could not reach a current official figure for either, so they are left out of the ledgers rather than estimated.</li>
+    <li><b>Trains between Komárno and Komárom.</b> The rail bridge is in place and a passenger service was restored in December 2007, but we could not confirm a regular cross-border passenger timetable as of December 2026.</li>
+    <li><b>Neustraße house numbers.</b> Reports disagree on which side of the Herzogenrath–Kerkrade street has odd numbers and which even, so the claim is left out.</li>
+    <li><b>Görlitz’s line A bus.</b> It is contracted to run until the end of 2028; we found no 2026 timetable confirming it still runs every 30 minutes.</li>
+    <li><b>Valga and Valka’s division.</b> Sources date the arbitration that split the town to 1919 or 1920; the municipality gives 1920, which this guide uses.</li>
+    <li><b>Swiss Sunday rules in Kreuzlingen.</b> Shop opening hours in Switzerland are set by each canton, and we could not confirm the current Thurgau rules from an official page.</li>
+    <li><b>Timetables after 13 December 2026.</b> Most rail details come from timetables for 2025–26 or autumn 2026; check the operator before travelling.</li>
+  </ul>
+</div></section>
+
+<section class="block" id="sources"><div class="wrap col">
+  <h2>Sources</h2>
+  <ol class="sources">
+<li id="s1">Temporary reintroduction of border control. <span class="pub">European Commission, DG Migration and Home Affairs.</span> <a href="https://home-affairs.ec.europa.eu/policies/schengen/schengen-area/temporary-reintroduction-border-control_en">https://home-affairs.ec.europa.eu/policies/schengen/schengen-area/temporary-reintroduction-border-control_en</a></li>
+<li id="s2">Euro foreign exchange reference rates, 21 December 2026. <span class="pub">European Central Bank.</span> <a href="https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml">https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml</a></li>
+<li id="s3">Euro foreign exchange reference rates (daily table). <span class="pub">European Central Bank.</span> <a href="https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf">https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf</a></li>
+<li id="s4">Puente Internacional de Tui. <span class="pub">Turismo Rías Baixas, Deputación de Pontevedra.</span> <a href="https://turismoriasbaixas.com/en/search/puente-internacional-de-tui">https://turismoriasbaixas.com/en/search/puente-internacional-de-tui</a></li>
+<li id="s5">Ponte Internacional (Tui–Valença). <span class="pub">Structurae.</span> <a href="https://structurae.net/en/structures/ponte-internationale">https://structurae.net/en/structures/ponte-internationale</a></li>
+<li id="s6">Valença, sem fronteiras. <span class="pub">RTP.</span> <a href="https://www.rtp.pt/noticias/eleicoes-europeias-2024-vamos-a-votos/valenca-sem-fronteiras_a1574695">https://www.rtp.pt/noticias/eleicoes-europeias-2024-vamos-a-votos/valenca-sem-fronteiras_a1574695</a></li>
+<li id="s7">Horário de verão: porque é que Espanha tem um fuso horário diferente de Portugal. <span class="pub">Postal do Algarve.</span> <a href="https://postal.pt/cultura/horario-de-verao-porque-e-que-espanha-tem-um-fuso-horario-diferente-de-portugal/">https://postal.pt/cultura/horario-de-verao-porque-e-que-espanha-tem-um-fuso-horario-diferente-de-portugal/</a></li>
+<li id="s8">Summertime. <span class="pub">European Commission, DG Mobility and Transport.</span> <a href="https://transport.ec.europa.eu/transport-themes/summertime_en">https://transport.ec.europa.eu/transport-themes/summertime_en</a></li>
+<li id="s9">Comboios regionais Porto–Valença. <span class="pub">CP – Comboios de Portugal.</span> <a href="https://www.cp.pt/info/documents/d/cp/comboios-regionais-porto-valenca-minho">https://www.cp.pt/info/documents/d/cp/comboios-regionais-porto-valenca-minho</a></li>
+<li id="s10">Weekly Oil Bulletin: prices with taxes, 14 December 2026. <span class="pub">European Commission, DG Energy.</span> <a href="https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en">https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en</a></li>
+<li id="s11">De compras por Valença do Minho. <span class="pub">Guía Repsol.</span> <a href="https://www.guiarepsol.com/es/viajar/vamos-de-excursion/de-compras-por-valenca-do-minho-portugal/">https://www.guiarepsol.com/es/viajar/vamos-de-excursion/de-compras-por-valenca-do-minho-portugal/</a></li>
+<li id="s12">Comboio Celta entre Porto e Vigo terá transbordo rodoviário em Espanha durante um ano. <span class="pub">ECO.</span> <a href="https://eco.sapo.pt/2026/03/23/comboio-celta-entre-porto-e-vigo-tera-transbordo-rodoviario-em-espanha-durante-um-ano/">https://eco.sapo.pt/2026/03/23/comboio-celta-entre-porto-e-vigo-tera-transbordo-rodoviario-em-espanha-durante-um-ano/</a></li>
+<li id="s13">Atenção Valença: comboio Celta passa a fazer transbordo na Galiza. <span class="pub">Rádio Vale do Minho.</span> <a href="https://www.radiovaledominho.com/atencao-valenca-comboio-celta-passa-a-fazer-transbordo-na-galiza-eis-o-que-muda/">https://www.radiovaledominho.com/atencao-valenca-comboio-celta-passa-a-fazer-transbordo-na-galiza-eis-o-que-muda/</a></li>
+<li id="s14">Ficha municipal: Tui. <span class="pub">Instituto Galego de Estatística.</span> <a href="https://ige.gal/igebdt/fichas/municipais/ficha_36055.pdf">https://ige.gal/igebdt/fichas/municipais/ficha_36055.pdf</a></li>
+<li id="s15">Valença: estatísticas regionais. <span class="pub">Gabinete de Estratégia e Estudos, Ministério da Economia (Portugal).</span> <a href="https://www.gee.gov.pt/pt/lista-publicacoes/estatisticas-regionais/distritos-concelhos/viana-do-castelo/valenca/3116-valenca/file">https://www.gee.gov.pt/pt/lista-publicacoes/estatisticas-regionais/distritos-concelhos/viana-do-castelo/valenca/3116-valenca/file</a></li>
+<li id="s16">Agreement between the Netherlands and Belgium on delimitation (Maastricht, 8 August 1843). <span class="pub">Netherlands Treaty Database.</span> <a href="https://treatydatabase.overheid.nl/en/Treaty/Details/001294">https://treatydatabase.overheid.nl/en/Treaty/Details/001294</a></li>
+<li id="s17">‘Europe in miniature’: welcome to Baarle. <span class="pub">AFP via Yahoo News.</span> <a href="https://uk.news.yahoo.com/europe-miniature-welcome-baarle-worlds-164055140.html">https://uk.news.yahoo.com/europe-miniature-welcome-baarle-worlds-164055140.html</a></li>
+<li id="s18">Sovereignty over Certain Frontier Land (Belgium/Netherlands). <span class="pub">International Court of Justice.</span> <a href="https://icj-cij.org/node/5031">https://icj-cij.org/node/5031</a></li>
+<li id="s19">Border hopping at Baarle’s Brouwerij De Dochter van de Korenaar. <span class="pub">Belgian Smaak.</span> <a href="https://belgiansmaak.com/baarle-hertog-brouwerij-dochter-van-de-korenaar/">https://belgiansmaak.com/baarle-hertog-brouwerij-dochter-van-de-korenaar/</a></li>
+<li id="s20">Voor het eerst meer Nederlandse dan Belgische inwoners in Baarle. <span class="pub">VRT NWS.</span> <a href="https://www.vrt.be/vrtnws/nl/2022/02/09/voor-het-eerst-meer-nederlandse-dan-belgische-inwoners-in-baarle/">https://www.vrt.be/vrtnws/nl/2022/02/09/voor-het-eerst-meer-nederlandse-dan-belgische-inwoners-in-baarle/</a></li>
+<li id="s21">Shops in Belgium allowed to stay open late from this week. <span class="pub">The Brussels Times.</span> <a href="https://brusselstimes.com/belgium/2260763/shops-in-belgium-allowed-to-stay-open-late-from-this-week/">https://brusselstimes.com/belgium/2260763/shops-in-belgium-allowed-to-stay-open-late-from-this-week/</a></li>
+<li id="s22">Hervorming openingsurenwet definitief. <span class="pub">Legal News.</span> <a href="https://legalnews.be/handel-consument/hervorming-openingsurenwet-definitief-wijziging-openingsuren-en-afschaffing-verplichte-sluitingsdag-vanaf-13-augustus-2026-scale/">https://legalnews.be/handel-consument/hervorming-openingsurenwet-definitief-wijziging-openingsuren-en-afschaffing-verplichte-sluitingsdag-vanaf-13-augustus-2026-scale/</a></li>
+<li id="s23">Landelijk vuurwerkverbod voor consumenten dit jaar van kracht. <span class="pub">Rijksoverheid.</span> <a href="https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht">https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht</a></li>
+<li id="s24">VAT rules and rates. <span class="pub">Your Europe, European Commission.</span> <a href="https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates">https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates</a></li>
+<li id="s25">Tijdelijke binnengrenscontroles. <span class="pub">Rijksoverheid (Government of the Netherlands).</span> <a href="https://www.rijksoverheid.nl/themas/migratie-en-reizen/migratie/tijdelijke-binnengrenscontroles">https://www.rijksoverheid.nl/themas/migratie-en-reizen/migratie/tijdelijke-binnengrenscontroles</a></li>
+<li id="s26">Basisbereikbaarheid: vervoersplan Baarle-Hertog. <span class="pub">De Lijn / Vlaamse overheid.</span> <a href="https://assets.vlaanderen.be/image/upload/v1719924726/Baarle-Hertog_vmdwbb.pdf">https://assets.vlaanderen.be/image/upload/v1719924726/Baarle-Hertog_vmdwbb.pdf</a></li>
+<li id="s27">Population au 1er janvier 2025. <span class="pub">FPS Interior, National Register (Belgium).</span> <a href="https://www.ibz.rrn.fgov.be/sites/default/files/documents/fr/population/statistiques/population-bevolking-20250101.pdf">https://www.ibz.rrn.fgov.be/sites/default/files/documents/fr/population/statistiques/population-bevolking-20250101.pdf</a></li>
+<li id="s28">Baarle-Nassau: population (CBS data). <span class="pub">City Population.</span> <a href="https://www.citypopulation.de/en/netherlands/admin/noord_brabant/0744__baarle_nassau">https://www.citypopulation.de/en/netherlands/admin/noord_brabant/0744__baarle_nassau</a></li>
+<li id="s29">History of Kerkrade. <span class="pub">Gemeente Kerkrade.</span> <a href="https://en.kerkrade.nl/geschiedenis-van-kerkrade">https://en.kerkrade.nl/geschiedenis-van-kerkrade</a></li>
+<li id="s30">Kerkrade and Herzogenrath go together to form Eurode. <span class="pub">deutschland.de.</span> <a href="https://www.deutschland.de/en/topic/life/kerkrade-and-herzogenrath-go-together-to-form-eurode">https://www.deutschland.de/en/topic/life/kerkrade-and-herzogenrath-go-together-to-form-eurode</a></li>
+<li id="s31">Gemeente Kerkrade verruimt winkeltijden op zon- en feestdagen. <span class="pub">Gemeente Kerkrade.</span> <a href="https://en.kerkrade.nl/gemeente-kerkrade-verruimt-winkeltijden-op-zon-en-feestdagen">https://en.kerkrade.nl/gemeente-kerkrade-verruimt-winkeltijden-op-zon-en-feestdagen</a></li>
+<li id="s32">Ladenöffnungszeiten in NRW. <span class="pub">IHK Aachen.</span> <a href="https://www.ihk.de/aachen/recht/rechtsinformationen/aktuelle-dokumente-zum-thema-recht/ladenoeffnungszeiten-in-nrw-607368">https://www.ihk.de/aachen/recht/rechtsinformationen/aktuelle-dokumente-zum-thema-recht/ladenoeffnungszeiten-in-nrw-607368</a></li>
+<li id="s33">Schnitzel or stroopwafels: daily life in a German-Dutch town. <span class="pub">dpa via Yahoo News.</span> <a href="https://www.yahoo.com/news/schnitzel-stroopwafels-daily-life-german-061118089.html">https://www.yahoo.com/news/schnitzel-stroopwafels-daily-life-german-061118089.html</a></li>
+<li id="s34">RE 18 nach Maastricht: neue stündliche Direktverbindung. <span class="pub">Aachener Verkehrsverbund (AVV).</span> <a href="https://avv.de/de/aktuelles/neuigkeiten/re-18-nach-maastricht-neue-stuendliche-direktverbindung-30363?rPdf=27">https://avv.de/de/aktuelles/neuigkeiten/re-18-nach-maastricht-neue-stuendliche-direktverbindung-30363?rPdf=27</a></li>
+<li id="s35">Line Heerlen – Kerkrade Centrum. <span class="pub">Rijden de Treinen.</span> <a href="https://www.rijdendetreinen.nl/en/lines/heerlen-kerkrade-centrum">https://www.rijdendetreinen.nl/en/lines/heerlen-kerkrade-centrum</a></li>
+<li id="s36">Kommunalprofil Herzogenrath. <span class="pub">IT.NRW (Statistical Office of North Rhine-Westphalia).</span> <a href="https://statistik.nrw/sites/default/files/municipalprofiles/l05334016.pdf">https://statistik.nrw/sites/default/files/municipalprofiles/l05334016.pdf</a></li>
+<li id="s37">Kerkrade in figures 2024. <span class="pub">Gemeente Kerkrade.</span> <a href="https://en.kerkrade.nl/kerkrade-in-cijfers-2024">https://en.kerkrade.nl/kerkrade-in-cijfers-2024</a></li>
+<li id="s38">The Kerkrade dialect. <span class="pub">Gemeente Kerkrade.</span> <a href="https://en.kerkrade.nl/het-kerkraads-dialect">https://en.kerkrade.nl/het-kerkraads-dialect</a></li>
+<li id="s39">Konstanz (Stadt). <span class="pub">Historisches Lexikon der Schweiz.</span> <a href="https://hls-dhs-dss.ch/de/articles/007046">https://hls-dhs-dss.ch/de/articles/007046</a></li>
+<li id="s40">Kreuzlingen. <span class="pub">Historisches Lexikon der Schweiz.</span> <a href="https://hls-dhs-dss.ch/articles/001932">https://hls-dhs-dss.ch/articles/001932</a></li>
+<li id="s41">Nachbarschaften: Konstanz – Kreuzlingen – Bregenz. <span class="pub">Goethe-Institut.</span> <a href="https://www.goethe.de/ins/it/de/kul/ges/26012042.html">https://www.goethe.de/ins/it/de/kul/ges/26012042.html</a></li>
+<li id="s42">Grenzzaun in Kreuzlingen verdoppelt. <span class="pub">SRF.</span> <a href="https://www.srf.ch/news/zu-viel-kontakt-grenzzaun-in-kreuzlingen-verdoppelt">https://www.srf.ch/news/zu-viel-kontakt-grenzzaun-in-kreuzlingen-verdoppelt</a></li>
+<li id="s43">Current Swiss VAT rates. <span class="pub">Swiss Federal Tax Administration (ESTV).</span> <a href="https://www.estv.admin.ch/en/vat-rates-switzerland">https://www.estv.admin.ch/en/vat-rates-switzerland</a></li>
+<li id="s44">Info Zoll: value-added tax exemption limit and duty-free allowances. <span class="pub">Federal Office for Customs and Border Security (BAZG).</span> <a href="https://www.bazg.admin.ch/dam/en/sd-web/Mv9dMMMmYzCG/Info-Zoll-Wertfreigrenze-Freimengen_e.pdf">https://www.bazg.admin.ch/dam/en/sd-web/Mv9dMMMmYzCG/Info-Zoll-Wertfreigrenze-Freimengen_e.pdf</a></li>
+<li id="s45">Wertfreigrenze Mehrwertsteuer bei der Einreise: 150 Franken. <span class="pub">BAZG.</span> <a href="https://www.bazg.admin.ch/de/wertfreigrenze-mehrwertsteuer-einreise-150-franken">https://www.bazg.admin.ch/de/wertfreigrenze-mehrwertsteuer-einreise-150-franken</a></li>
+<li id="s46">Wirtschaft trifft Zoll 2026: Ausfuhrkassenzettel und Jahressteuergesetz. <span class="pub">IHK.</span> <a href="https://www.ihk.de/blueprint/servlet/resource/blob/7258286/73e82666a119b792e82e418d29b3e4a6/wtz-2026-schopfheim-eakz-jahressteuergesetz--data.pdf">https://www.ihk.de/blueprint/servlet/resource/blob/7258286/73e82666a119b792e82e418d29b3e4a6/wtz-2026-schopfheim-eakz-jahressteuergesetz--data.pdf</a></li>
+<li id="s47">Digitaler Ausfuhrkassenzettel startet. <span class="pub">IHK Hochrhein-Bodensee.</span> <a href="https://www.ihk.de/konstanz/servicemarken/presse/presse0126/digitaler-ausfuhrkassenzettel-7090094">https://www.ihk.de/konstanz/servicemarken/presse/presse0126/digitaler-ausfuhrkassenzettel-7090094</a></li>
+<li id="s48">Zoll: was darf ich mitbringen? <span class="pub">Europäisches Verbraucherzentrum Deutschland.</span> <a href="https://www.evz.de/themen/reisen-tourismus/zoll/">https://www.evz.de/themen/reisen-tourismus/zoll/</a></li>
+<li id="s49">Verkaufsoffene Sonntage in der Region. <span class="pub">IHK Hochrhein-Bodensee.</span> <a href="https://www.ihk.de/konstanz/starthilfe/handel-und-tourismus/handel-und-tourismus-uebersicht/verkaufsoffene-sonntage-in-der-region-6501768">https://www.ihk.de/konstanz/starthilfe/handel-und-tourismus/handel-und-tourismus-uebersicht/verkaufsoffene-sonntage-in-der-region-6501768</a></li>
+<li id="s50">Bier und Brauereien am Bodensee. <span class="pub">Bodensee tourism (bodensee.de).</span> <a href="https://www.bodensee.de/erleben/genuss/bodenseebier">https://www.bodensee.de/erleben/genuss/bodenseebier</a></li>
+<li id="s51">Konstanz: departures. <span class="pub">search.ch timetable.</span> <a href="https://search.ch/timetable/Konstanz.en.html">https://search.ch/timetable/Konstanz.en.html</a></li>
+<li id="s52">Amtliche Bevölkerung im Landkreis Konstanz nach Gemeinden bis 31.12.2025. <span class="pub">Stadt Konstanz / Statistisches Landesamt Baden-Württemberg.</span> <a href="https://www.konstanz.de/site/Konstanz-Microsites/get/params_E1341794519_Dattachment/646385/Amtliche%20Bev%C3%B6lkerung%20im%20Landkreis%20Konstanz%20nach%20Gemeinden%20bis%2031.12.2025%20-%20Basis%20Zensus%202022.pdf">https://www.konstanz.de/site/Konstanz-Microsites/get/params_E1341794519_Dattachment/646385/Amtliche%20Bev%C3%B6lkerung%20im%20Landkreis%20Konstanz%20nach%20Gemeinden%20bis%2031.12.2025%20-%20Basis%20Zensus%202022.pdf</a></li>
+<li id="s53">Thurgauer Zahlen 2026. <span class="pub">Thurgauer Kantonalbank / Amt für Daten und Statistik Thurgau.</span> <a href="https://www.tkb.ch/.dam/4d033bec-5f49-4e48-b699-3b869e96fe5c/web_Thurgauer_Zahlen_2026.pdf">https://www.tkb.ch/.dam/4d033bec-5f49-4e48-b699-3b869e96fe5c/web_Thurgauer_Zahlen_2026.pdf</a></li>
+<li id="s54">Nova Gorica railway station. <span class="pub">Institute for the Protection of Cultural Heritage of Slovenia (ZVKDS).</span> <a href="https://www.zvkds.si/eng/?p=18235">https://www.zvkds.si/eng/?p=18235</a></li>
+<li id="s55">A border no more? The European Capital of Culture 2025. <span class="pub">Eurac Research.</span> <a href="https://www.eurac.edu/en/blogs/midas/the-european-capital-of-culture-2025-between-tito-and-the-tricol">https://www.eurac.edu/en/blogs/midas/the-european-capital-of-culture-2025-between-tito-and-the-tricol</a></li>
+<li id="s56">Transalpina Square and the border. <span class="pub">Comune di Gorizia tourism.</span> <a href="https://letsgo.gorizia.it/en/point-of-interest/transalpine-square-and-the-border/">https://letsgo.gorizia.it/en/point-of-interest/transalpine-square-and-the-border/</a></li>
+<li id="s57">Carburanti, arriva lo sconto regionale anti-sconfinamento. <span class="pub">auto.it.</span> <a href="https://www.auto.it/news/attualita/2026/11/11-9283389/carburanti_arriva_lo_sconto_regionale_anti-sconfinamento">https://www.auto.it/news/attualita/2026/11/11-9283389/carburanti_arriva_lo_sconto_regionale_anti-sconfinamento</a></li>
+<li id="s58">Cene naftnih derivatov. <span class="pub">Government of Slovenia.</span> <a href="https://www.gov.si/teme/cene-naftnih-derivatov/">https://www.gov.si/teme/cene-naftnih-derivatov/</a></li>
+<li id="s59">Register of casino concessionaires 2025 (extract). <span class="pub">Ministry of Finance of Slovenia.</span> <a href="https://gov.si/assets/ministrstva/MF/Financni-sistem/DOKUMENTI/Igre-na-sreco/Izvlecek-iz-registra-koncesionarjev-za-igralnico-2025.pdf">https://gov.si/assets/ministrstva/MF/Financni-sistem/DOKUMENTI/Igre-na-sreco/Izvlecek-iz-registra-koncesionarjev-za-igralnico-2025.pdf</a></li>
+<li id="s60">Casinos. <span class="pub">Slovenian Tourist Board (slovenia.info).</span> <a href="https://www.slovenia.info/en/things-to-do/casinos">https://www.slovenia.info/en/things-to-do/casinos</a></li>
+<li id="s61">Si rinnovano per tutto il 2026 i collegamenti tra Gorizia e Nova Gorica. <span class="pub">Voce Isontina.</span> <a href="https://www.voceisontina.eu/2026/03/25/si-rinnovano-per-tutto-il-2026-i-collegamenti-tra-gorizia-e-nova-gorica/">https://www.voceisontina.eu/2026/03/25/si-rinnovano-per-tutto-il-2026-i-collegamenti-tra-gorizia-e-nova-gorica/</a></li>
+<li id="s62">Collegamenti transfrontalieri. <span class="pub">TPL FVG.</span> <a href="https://tplfvg.it/it/servizi/transfrontalieri/">https://tplfvg.it/it/servizi/transfrontalieri/</a></li>
+<li id="s63">Nell’anno di GO!2025 città più attrattiva. <span class="pub">ANSA via L’Adige.</span> <a href="https://www.ladige.it/attualita/nellanno-di-go2025-citta-piu-attrattiva-e-ce-linversione-demografica-akszkjj8">https://www.ladige.it/attualita/nellanno-di-go2025-citta-piu-attrattiva-e-ce-linversione-demografica-akszkjj8</a></li>
+<li id="s64">Comuni di lingua friulana. <span class="pub">Regione Autonoma Friuli Venezia Giulia.</span> <a href="https://www.regione.fvg.it/rafvg/export/sites/default/RAFVG/GEN/statistica/Allegati/comuni_lingua_friulana.pdf">https://www.regione.fvg.it/rafvg/export/sites/default/RAFVG/GEN/statistica/Allegati/comuni_lingua_friulana.pdf</a></li>
+<li id="s65">Komárno: a city on the edge. <span class="pub">The Slovak Spectator.</span> <a href="https://spectator.sme.sk/travel/c/komarno-a-city-on-the-edge-spectacular-slovakia">https://spectator.sme.sk/travel/c/komarno-a-city-on-the-edge-spectacular-slovakia</a></li>
+<li id="s66">The case of tobacco in Hungary. <span class="pub">Noerr.</span> <a href="https://www.noerr.com/en/insights/the-case-of-tobacco-in-hungary">https://www.noerr.com/en/insights/the-case-of-tobacco-in-hungary</a></li>
+<li id="s67">Opening of EU-funded cross-border bridge connecting Hungary and Slovakia. <span class="pub">European Commission, DG Mobility and Transport.</span> <a href="https://transport.ec.europa.eu/news-events/news/opening-eu-funded-cross-border-bridge-connecting-hungary-and-slovakia-2020-09-17_en">https://transport.ec.europa.eu/news-events/news/opening-eu-funded-cross-border-bridge-connecting-hungary-and-slovakia-2020-09-17_en</a></li>
+<li id="s68">ŽSR 135: Nové Zámky – Komárno – Komárom. <span class="pub">vlaky.net.</span> <a href="https://www.vlaky.net/trate/25/zsr-135-nove-zamky-komarno-komarom-mav/">https://www.vlaky.net/trate/25/zsr-135-nove-zamky-komarno-komarom-mav/</a></li>
+<li id="s69">Nové spojenie medzi mestami Komárno (SR) a Komárom (MR). <span class="pub">vlaky.net.</span> <a href="https://www.vlaky.net/zeleznice/spravy/002283-Nove-spojenie-medzi-mestami-Komarno-SR-a-Komarom-MR/">https://www.vlaky.net/zeleznice/spravy/002283-Nove-spojenie-medzi-mestami-Komarno-SR-a-Komarom-MR/</a></li>
+<li id="s70">Program hospodárskeho rozvoja a sociálneho rozvoja mesta Komárno. <span class="pub">Mesto Komárno.</span> <a href="https://komarno.sk/wp-content/uploads/2024/01/PHSR_OK.pdf">https://komarno.sk/wp-content/uploads/2024/01/PHSR_OK.pdf</a></li>
+<li id="s71">Informácia o jazyku národnostných menšín. <span class="pub">Okresný úrad Komárno, Ministry of the Interior of Slovakia.</span> <a href="https://www.minv.sk/swift_data/source/miestna_statna_sprava/ou_komarno/oo/INFORMACIA%20o%20jazyku%20narodnostnych%20mensin.pdf">https://www.minv.sk/swift_data/source/miestna_statna_sprava/ou_komarno/oo/INFORMACIA%20o%20jazyku%20narodnostnych%20mensin.pdf</a></li>
+<li id="s72">Czechoslovakia in the face of the Polish-Bolshevik war in 1920 and the matter of Cieszyn Silesia. <span class="pub">Institute of National Remembrance (IPN), Przystanek Historia.</span> <a href="https://przystanekhistoria.pl/pa2/tematy/english-content/87170,Czechoslovakia-in-the-face-of-the-Polish-Bolshevik-war-in-1920-and-the-matter-of.html">https://przystanekhistoria.pl/pa2/tematy/english-content/87170,Czechoslovakia-in-the-face-of-the-Polish-Bolshevik-war-in-1920-and-the-matter-of.html</a></li>
+<li id="s73">Zakaz handlu w niedziele. <span class="pub">Ministry of Family, Labour and Social Policy (gov.pl).</span> <a href="https://www.gov.pl/web/rodzina/zakaz-handlu-w-niedziele">https://www.gov.pl/web/rodzina/zakaz-handlu-w-niedziele</a></li>
+<li id="s74">Ustawa z dnia 6 grudnia 2024 (Dz.U. 2024 poz. 1965). <span class="pub">Government Legislation Centre, Poland (ELI).</span> <a href="https://eli.gov.pl/api/acts/DU/2024/1965/text/T/D20241965L.pdf">https://eli.gov.pl/api/acts/DU/2024/1965/text/T/D20241965L.pdf</a></li>
+<li id="s75">Prodejní doba v maloobchodě a velkoobchodě. <span class="pub">BusinessInfo.cz (CzechTrade).</span> <a href="https://www.businessinfo.cz/navody/prodejni-doba-v-maloobchode-a-velkoobchode/">https://www.businessinfo.cz/navody/prodejni-doba-v-maloobchode-a-velkoobchode/</a></li>
+<li id="s76">Zakaz handlu w niedziele: Czeski Cieszyn. <span class="pub">money.pl.</span> <a href="https://www.money.pl/gospodarka/wiadomosci/artykul/zakaz-handlu-w-niedziele-czeski-cieszyn,150,0,2400150.html">https://www.money.pl/gospodarka/wiadomosci/artykul/zakaz-handlu-w-niedziele-czeski-cieszyn,150,0,2400150.html</a></li>
+<li id="s77">Browar Zamkowy Cieszyn. <span class="pub">Śląskie Travel.</span> <a href="https://slaskie.travel/pl-PL/Poi/Pokaz/2930/561/browar-zamkowy-cieszyn">https://slaskie.travel/pl-PL/Poi/Pokaz/2930/561/browar-zamkowy-cieszyn</a></li>
+<li id="s78">České dráhy timetable Cieszyn – Český Těšín – Frýdek-Místek (as of 4 December 2025). <span class="pub">Koleje Śląskie.</span> <a href="https://www.kolejeslaskie.pl/app/uploads/2025/12/cd-codziennie-zrj1-stan-na-4.12.pdf">https://www.kolejeslaskie.pl/app/uploads/2025/12/cd-codziennie-zrj1-stan-na-4.12.pdf</a></li>
+<li id="s79">Wkrótce nowe połączenia kolejowe. <span class="pub">ox.pl.</span> <a href="https://wiadomosci.ox.pl/wkrotce-nowe-polaczenia-kolejowe,76381/pdf">https://wiadomosci.ox.pl/wkrotce-nowe-polaczenia-kolejowe,76381/pdf</a></li>
+<li id="s80">Cieszyn w liczbach (GUS data). <span class="pub">Polska w liczbach.</span> <a href="https://www.polskawliczbach.pl/Cieszyn">https://www.polskawliczbach.pl/Cieszyn</a></li>
+<li id="s81">Počet obyvatel v obcích Moravskoslezského kraje k 31. 12. 2025. <span class="pub">Czech Statistical Office (ČSÚ).</span> <a href="https://csu.gov.cz/docs/107815/e9f4edb3-cf21-a528-8a17-e5d21b491e1b/obce_msk_2025.pdf?version=1.0">https://csu.gov.cz/docs/107815/e9f4edb3-cf21-a528-8a17-e5d21b491e1b/obce_msk_2025.pdf?version=1.0</a></li>
+<li id="s82">Polskie Gimnazjum im. Juliusza Słowackiego w Czeskim Cieszynie. <span class="pub">Gympol.</span> <a href="https://gympol.cz/EN/0">https://gympol.cz/EN/0</a></li>
+<li id="s83">Excerpts from the report on the Potsdam Conference (2 August 1945). <span class="pub">German History in Documents and Images, German Historical Institute.</span> <a href="https://germanhistorydocs.org/occupation-and-the-emergence-of-two-states-1945-1961/excerpts-from-the-report-on-the-potsdam-conference-potsdam-agreement-august-2-1945">https://germanhistorydocs.org/occupation-and-the-emergence-of-two-states-1945-1961/excerpts-from-the-report-on-the-potsdam-conference-potsdam-agreement-august-2-1945</a></li>
+<li id="s84">Nachbarschaften: Görlitz – Zgorzelec. <span class="pub">Goethe-Institut.</span> <a href="https://www.goethe.de/ins/it/de/kul/ges/24820828.html">https://www.goethe.de/ins/it/de/kul/ges/24820828.html</a></li>
+<li id="s85">Foreign Relations of the United States, 1950, vol. IV, editorial note. <span class="pub">US Office of the Historian.</span> <a href="https://history.state.gov/historicaldocuments/frus1950v04/d514">https://history.state.gov/historicaldocuments/frus1950v04/d514</a></li>
+<li id="s86">Zwillingsstädte Görlitz und Zgorzelec. <span class="pub">deutschland.de.</span> <a href="https://www.deutschland.de/de/topic/leben/deutschland-polen-zwillingsstaedte-goerlitz-und-zgorzelec">https://www.deutschland.de/de/topic/leben/deutschland-polen-zwillingsstaedte-goerlitz-und-zgorzelec</a></li>
+<li id="s87">Spritpreise im Ausland. <span class="pub">ADAC.</span> <a href="https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/ausland/spritpreise-ausland/">https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/ausland/spritpreise-ausland/</a></li>
+<li id="s88">Gesetz über die Ladenöffnungszeiten im Freistaat Sachsen. <span class="pub">IHK Chemnitz.</span> <a href="https://www.ihk.de/chemnitz/recht-und-steuern/rechtsinformationen/gewerberecht/nach-branchen/handel/gesetz-ueber-die-ladenoeffnungszeiten-im-freistaat-sachsen-saechsladoeffg--4800656">https://www.ihk.de/chemnitz/recht-und-steuern/rechtsinformationen/gewerberecht/nach-branchen/handel/gesetz-ueber-die-ladenoeffnungszeiten-im-freistaat-sachsen-saechsladoeffg--4800656</a></li>
+<li id="s89">Border checks at Germany’s land borders with Poland, the Czech Republic and Switzerland. <span class="pub">Federal Ministry of the Interior (BMI).</span> <a href="https://bmi.bund.de/SharedDocs/pressemitteilungen/EN/2023/10/notifizierung-bgk.html">https://bmi.bund.de/SharedDocs/pressemitteilungen/EN/2023/10/notifizierung-bgk.html</a></li>
+<li id="s90">The government is extending checks at the borders with Germany and Lithuania. <span class="pub">Ministry of the Interior and Administration (gov.pl).</span> <a href="https://www.gov.pl/web/mswia-en/the-government-is-extending-checks-at-the-borders-with-germany-and-lithuania">https://www.gov.pl/web/mswia-en/the-government-is-extending-checks-at-the-borders-with-germany-and-lithuania</a></li>
+<li id="s91">Perfection in a glass: a portrait of the Landskron brewery. <span class="pub">DLG.</span> <a href="https://www.dlg-testservice.com/en/food/food-testing/bier/perfection-in-a-glass-a-portrait-of-the-landskron-brewery">https://www.dlg-testservice.com/en/food/food-testing/bier/perfection-in-a-glass-a-portrait-of-the-landskron-brewery</a></li>
+<li id="s92">Dresden Promotion. <span class="pub">Koleje Dolnośląskie.</span> <a href="https://kolejedolnoslaskie.pl/en/tariff-offers/dresden-promotion">https://kolejedolnoslaskie.pl/en/tariff-offers/dresden-promotion</a></li>
+<li id="s93">Od nowego roku nowa linia autobusowa i nowy bilet. <span class="pub">Miasto Zgorzelec.</span> <a href="https://zgorzelec.eu/aktualnosci/od-nowego-roku-nowa-linia-autobusowa-i-nowy-bilet">https://zgorzelec.eu/aktualnosci/od-nowego-roku-nowa-linia-autobusowa-i-nowy-bilet</a></li>
+<li id="s94">Statistik Februar 2026. <span class="pub">Stadt Görlitz.</span> <a href="https://www.goerlitz.de/uploads/02-Buerger-Dokumente/Statistiken/Statistiken2026/Februar_022026.pdf">https://www.goerlitz.de/uploads/02-Buerger-Dokumente/Statistiken/Statistiken2026/Februar_022026.pdf</a></li>
+<li id="s95">Zgorzelec w liczbach (GUS data). <span class="pub">Polska w liczbach.</span> <a href="https://www.polskawliczbach.pl/Zgorzelec">https://www.polskawliczbach.pl/Zgorzelec</a></li>
+<li id="s96">Zwei Städte, ein Fluss. <span class="pub">Bundeszentrale für politische Bildung.</span> <a href="https://www.bpb.de/themen/europaeische-geschichte/geschichte-im-fluss/135937/zwei-staedte-ein-fluss/">https://www.bpb.de/themen/europaeische-geschichte/geschichte-im-fluss/135937/zwei-staedte-ein-fluss/</a></li>
+<li id="s97">History and tradition. <span class="pub">Europa-Universität Viadrina.</span> <a href="https://www.europa-uni.de/en/universitaet/profil/geschichte-tradition/index.html">https://www.europa-uni.de/en/universitaet/profil/geschichte-tradition/index.html</a></li>
+<li id="s98">Collegium Polonicum: profile. <span class="pub">Collegium Polonicum.</span> <a href="https://www.cp.edu.pl/en/o-nas/profil/index.html">https://www.cp.edu.pl/en/o-nas/profil/index.html</a></li>
+<li id="s99">Ausflugsziel Słubice. <span class="pub">Verkehrsverbund Berlin-Brandenburg (VBB).</span> <a href="https://www.vbb.de/unterwegs-im-vbb/freizeitangebote/polen/ausflugsziele-polen/slubice/">https://www.vbb.de/unterwegs-im-vbb/freizeitangebote/polen/ausflugsziele-polen/slubice/</a></li>
+<li id="s100">„Eine Lebensader“: deutsch-polnischer Bus 983 eingestellt. <span class="pub">Volksstimme / dpa.</span> <a href="https://www.volksstimme.de/panorama/eine-lebensader-deutsch-polnischer-bus-983-eingestellt-4373128">https://www.volksstimme.de/panorama/eine-lebensader-deutsch-polnischer-bus-983-eingestellt-4373128</a></li>
+<li id="s101">Rückschlag: Aus für Grenzverbund Frankfurt–Słubice. <span class="pub">Volksstimme / dpa.</span> <a href="https://www.volksstimme.de/panorama/ruckschlag-aus-fur-grenzverbund-frankfurt-slubice-4376519">https://www.volksstimme.de/panorama/ruckschlag-aus-fur-grenzverbund-frankfurt-slubice-4376519</a></li>
+<li id="s102">Brandenburgisches Ladenöffnungsgesetz (BbgLöG). <span class="pub">Land Brandenburg (BRAVORS).</span> <a href="https://bravors.brandenburg.de/gesetze/bbgloeg">https://bravors.brandenburg.de/gesetze/bbgloeg</a></li>
+<li id="s103">RB91. <span class="pub">Verkehrsverbund Berlin-Brandenburg (VBB).</span> <a href="https://www.vbb.de/unterwegs-im-vbb/regionalbahnlinien/rb91/">https://www.vbb.de/unterwegs-im-vbb/regionalbahnlinien/rb91/</a></li>
+<li id="s104">Gelebte deutsch-polnische Freundschaft: Berlin-Warschau-Express feiert Jubiläum. <span class="pub">Deutsche Bahn.</span> <a href="https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Gelebte-deutsch-polnische-Freundschaft-Berlin-Warschau-Express-feiert-Jubilaeum-14033114">https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Gelebte-deutsch-polnische-Freundschaft-Berlin-Warschau-Express-feiert-Jubilaeum-14033114</a></li>
+<li id="s105">Statistischer Bericht A I 7: Bevölkerung im Land Brandenburg, Oktober 2025. <span class="pub">Amt für Statistik Berlin-Brandenburg.</span> <a href="https://download.statistik-berlin-brandenburg.de/037d9a7a4b91616d/0c5e911e5282/SB_A01-07_00_2025m10_BB.pdf">https://download.statistik-berlin-brandenburg.de/037d9a7a4b91616d/0c5e911e5282/SB_A01-07_00_2025m10_BB.pdf</a></li>
+<li id="s106">Słubice w liczbach (GUS data). <span class="pub">Polska w liczbach.</span> <a href="https://www.polskawliczbach.pl/Slubice">https://www.polskawliczbach.pl/Slubice</a></li>
+<li id="s107">On this day: Treaty of Fredrikshamn signed, 1809. <span class="pub">Library of Congress, In Custodia Legis.</span> <a href="https://blogs.loc.gov/law/2019/09/on-this-day-treaty-of-fredrikshamn-signed-1809/">https://blogs.loc.gov/law/2019/09/on-this-day-treaty-of-fredrikshamn-signed-1809/</a></li>
+<li id="s108">Haparanda – by i Sverige. <span class="pub">Store norske leksikon.</span> <a href="https://snl.no/Haparanda_-_by_i_Sverige">https://snl.no/Haparanda_-_by_i_Sverige</a></li>
+<li id="s109">Area guide: general. <span class="pub">HaparandaTornio (joint tourism office).</span> <a href="https://haparandatornio.com/area-guide/general/">https://haparandatornio.com/area-guide/general/</a></li>
+<li id="s110">What is changing in the retail sale of alcoholic beverages after 10 June 2024. <span class="pub">Finnish Government (Ministry of Social Affairs and Health).</span> <a href="https://valtioneuvosto.fi/en/-/152634019/what-is-changing-in-the-retail-sale-of-alcoholic-beverages-after-10-june-2024-">https://valtioneuvosto.fi/en/-/152634019/what-is-changing-in-the-retail-sale-of-alcoholic-beverages-after-10-june-2024-</a></li>
+<li id="s111">Sweden: availability. <span class="pub">Nordic Alcohol Monopolies.</span> <a href="https://www.nordicalcohol.org/sweden-availability">https://www.nordicalcohol.org/sweden-availability</a></li>
+<li id="s112">Twin cities as a tool for improving social and economic cohesion: the Haparanda–Tornio case. <span class="pub">European Commission, Border Focal Point Network.</span> <a href="https://futurium.ec.europa.eu/en/border-focal-point-network/good-practices/twin-cities-tool-improving-social-and-economic-cohesion-haparanda-tornio-case">https://futurium.ec.europa.eu/en/border-focal-point-network/good-practices/twin-cities-tool-improving-social-and-economic-cohesion-haparanda-tornio-case</a></li>
+<li id="s113">Cross-border cooperation. <span class="pub">City of Tornio.</span> <a href="https://tornio.fi/?p=17016">https://tornio.fi/?p=17016</a></li>
+<li id="s114">Heineken to close the Tornio brewery. <span class="pub">Brauwelt.</span> <a href="https://brauwelt.com/en/international-report/europe-russia/625262-heineken-to-close-the-tornio-brewery--625262">https://brauwelt.com/en/international-report/europe-russia/625262-heineken-to-close-the-tornio-brewery--625262</a></li>
+<li id="s115">Tornion Panimo: Lappish beer. <span class="pub">House of Lapland (lapland.fi).</span> <a href="https://www.lapland.fi/live-work/tornion-panimo-lappish-beer/">https://www.lapland.fi/live-work/tornion-panimo-lappish-beer/</a></li>
+<li id="s116">Haparanda station reopens to passenger trains. <span class="pub">Yle News.</span> <a href="https://yle.fi/news/3-11860824">https://yle.fi/news/3-11860824</a></li>
+<li id="s117">Finland–Sweden passenger service restored. <span class="pub">International Railway Journal.</span> <a href="https://www.railjournal.com/passenger/main-line/finland-sweden-passenger-service-restored/">https://www.railjournal.com/passenger/main-line/finland-sweden-passenger-service-restored/</a></li>
+<li id="s118">Start för persontrafik mellan Sverige och Finland. <span class="pub">Trafikverket.</span> <a href="https://www.trafikverket.se/om-oss/nyheter/lansnyheter/norrbotten/2026/start-for-persontrafik-mellan-sverige-och-finland/">https://www.trafikverket.se/om-oss/nyheter/lansnyheter/norrbotten/2026/start-for-persontrafik-mellan-sverige-och-finland/</a></li>
+<li id="s119">Railway traffic between Tornio and Haparanda. <span class="pub">Traficom.</span> <a href="https://traficom.fi/en/rail-transport-operations/railway-traffic-between-tornio-and-haparanda">https://traficom.fi/en/rail-transport-operations/railway-traffic-between-tornio-and-haparanda</a></li>
+<li id="s120">Tornio: population (Statistics Finland data). <span class="pub">City Population.</span> <a href="https://www.citypopulation.de/en/finland/admin/lappi/851__tornio">https://www.citypopulation.de/en/finland/admin/lappi/851__tornio</a></li>
+<li id="s121">Haparanda: population (SCB data). <span class="pub">City Population.</span> <a href="https://citypopulation.de/en/sweden/admin/norrbotten/2583__haparanda">https://citypopulation.de/en/sweden/admin/norrbotten/2583__haparanda</a></li>
+<li id="s122">Valga municipality: introduction. <span class="pub">Valga vald.</span> <a href="https://valga.ee/en/vald-uudised-ja-kontakt/valla-info/tutvustus/">https://valga.ee/en/vald-uudised-ja-kontakt/valla-info/tutvustus/</a></li>
+<li id="s123">Along the Latvia–Estonia border: Valka–Valga Express. <span class="pub">LSM (Latvian Public Broadcasting).</span> <a href="https://eng.lsm.lv/article/features/features/25.11.2023-along-the-latvia-estonia-border-valka-valga-express.a532392/">https://eng.lsm.lv/article/features/features/25.11.2023-along-the-latvia-estonia-border-valka-valga-express.a532392/</a></li>
+<li id="s124">Estonia. <span class="pub">Nordic Alcohol Monopolies.</span> <a href="https://www.nordicalcohol.org/estonia">https://www.nordicalcohol.org/estonia</a></li>
+<li id="s125">Tighter alcohol sales restrictions come into effect today. <span class="pub">The Baltic Times.</span> <a href="https://www.baltictimes.com/tighter_alcohol_sales_restrictions_come_into_effect_today">https://www.baltictimes.com/tighter_alcohol_sales_restrictions_come_into_effect_today</a></li>
+<li id="s126">Estonians flock to Valka to buy cheap booze. <span class="pub">LSM.</span> <a href="https://eng.lsm.lv/article/economy/economy/estonians-flock-to-valka-to-buy-cheap-booze.a202748/">https://eng.lsm.lv/article/economy/economy/estonians-flock-to-valka-to-buy-cheap-booze.a202748/</a></li>
+<li id="s127">Valga and Valka: twin towns on the Estonia–Latvia border. <span class="pub">Visit Estonia.</span> <a href="https://visitestonia.com/en/where-to-go/valga-and-valka-twin-towns-on-the-estonia-latvia-border">https://visitestonia.com/en/where-to-go/valga-and-valka-twin-towns-on-the-estonia-latvia-border</a></li>
+<li id="s128">Opening of the Tartu–Riia train line in Valga. <span class="pub">Valga vald.</span> <a href="https://valga.ee/en/?p=8174">https://valga.ee/en/?p=8174</a></li>
+<li id="s129">Direct passenger train service launched between Tallinn and Daugavpils. <span class="pub">Elron.</span> <a href="https://elron.ee/en/elronist/uudised/direct-passenger-train-service-launched-between-tallinn-and-daugavpils">https://elron.ee/en/elronist/uudised/direct-passenger-train-service-launched-between-tallinn-and-daugavpils</a></li>
+<li id="s130">Valga: population (Statistics Estonia data). <span class="pub">City Population.</span> <a href="https://citypopulation.de/en/estonia/valga/valga/8918__valga/">https://citypopulation.de/en/estonia/valga/valga/8918__valga/</a></li>
+<li id="s131">Valka: population (Central Statistical Bureau of Latvia data). <span class="pub">City Population.</span> <a href="https://www.citypopulation.de/en/latvia/vidzeme/valkas_novads/LV005320000__valka">https://www.citypopulation.de/en/latvia/vidzeme/valkas_novads/LV005320000__valka</a></li>
+<li id="s132">Valga municipality: population (Statistics Estonia data). <span class="pub">City Population.</span> <a href="https://www.citypopulation.de/en/estonia/admin/valga/855__valga">https://www.citypopulation.de/en/estonia/admin/valga/855__valga</a></li>
+<li id="s133">The Tartu Peace Treaty and Estonia’s eastern border. <span class="pub">International Centre for Defence and Security (ICDS).</span> <a href="https://icds.ee/en/the-tartu-peace-treaty-and-estonias-eastern-border-2/">https://icds.ee/en/the-tartu-peace-treaty-and-estonias-eastern-border-2/</a></li>
+<li id="s134">Ivangorod. <span class="pub">Great Russian Encyclopedia.</span> <a href="https://bigenc.ru/c/ivangorod-322e21">https://bigenc.ru/c/ivangorod-322e21</a></li>
+<li id="s135">Нарвский пограничный пункт открыт с 1 февраля только для пешеходов. <span class="pub">Estonian Tax and Customs Board (EMTA).</span> <a href="https://www.emta.ee/ru/novosti/narvskiy-pogranichnyy-punkt-otkryt-s-1-fevralya-tolko-dlya-peshekhodov">https://www.emta.ee/ru/novosti/narvskiy-pogranichnyy-punkt-otkryt-s-1-fevralya-tolko-dlya-peshekhodov</a></li>
+<li id="s136">Estonia begins to close border crossing with Russia for the night. <span class="pub">The Kyiv Independent.</span> <a href="https://kyivindependent.com/estonia-begins-to-close-border-crossing-with-russia-for-night/">https://kyivindependent.com/estonia-begins-to-close-border-crossing-with-russia-for-night/</a></li>
+<li id="s137">Border guard of the Russian Federation removed light buoys from Narva River. <span class="pub">Estonian Police and Border Guard Board.</span> <a href="https://www.politsei.ee/en/news/border-guard-of-the-russian-federation-removed-light-buoys-from-narva-river-11981">https://www.politsei.ee/en/news/border-guard-of-the-russian-federation-removed-light-buoys-from-narva-river-11981</a></li>
+<li id="s138">Estonian-Russian road border crossing points will be closed from 1 December 2026. <span class="pub">Estonian Tax and Customs Board (EMTA).</span> <a href="https://www.emta.ee/en/news/estonian-russian-road-border-crossing-points-will-be-closed-1-december-2026">https://www.emta.ee/en/news/estonian-russian-road-border-crossing-points-will-be-closed-1-december-2026</a></li>
+<li id="s139">Estonia’s land border crossings with Russia are closed. <span class="pub">Reflect.ee.</span> <a href="https://en.reflect.ee/article/estonias-land-border-crossings-with-russia-are-closed-cd8105">https://en.reflect.ee/article/estonias-land-border-crossings-with-russia-are-closed-cd8105</a></li>
+<li id="s140">Why is Estonia closing all border crossings with Russia? <span class="pub">Al Jazeera.</span> <a href="https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia">https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia</a></li>
+<li id="s141">Russian Railways suspends services with Eastern Europe. <span class="pub">Railway Technology.</span> <a href="https://www.railway-technology.com/news/covid-19-russian-railways-suspends-services-with-eastern-europe">https://www.railway-technology.com/news/covid-19-russian-railways-suspends-services-with-eastern-europe</a></li>
+<li id="s142">Narva: population (Statistics Estonia data). <span class="pub">City Population.</span> <a href="https://www.citypopulation.de/en/estonia/admin/ida-viru/511__narva/">https://www.citypopulation.de/en/estonia/admin/ida-viru/511__narva/</a></li>
+<li id="s143">Ivangorod: population (Rosstat data). <span class="pub">City Population.</span> <a href="https://citypopulation.de/en/russia/places/leningrad/kingiseppskij_rajon/41621102001__ivangorod/">https://citypopulation.de/en/russia/places/leningrad/kingiseppskij_rajon/41621102001__ivangorod/</a></li>
+<li id="s144">Time in Narva, Estonia. <span class="pub">timeanddate.com.</span> <a href="https://timeanddate.com/worldclock/estonia/narva">https://timeanddate.com/worldclock/estonia/narva</a></li>
+<li id="s145">Russia time zone change, 26 October 2014 (tz mailing list). <span class="pub">IANA.</span> <a href="https://lists.iana.org/hyperkitty/list/tz@iana.org/message/WNELVMGKJRMXIIK2F6FRRIK2LUHYDRZM/">https://lists.iana.org/hyperkitty/list/tz@iana.org/message/WNELVMGKJRMXIIK2F6FRRIK2LUHYDRZM/</a></li>
+
+  </ol>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>Published 22 December 2026 in <a href="/daily/" style="display:inline;line-height:inherit;min-height:0">Daily</a> by Nick Carbone · Researched and designed with Claude</p>
+  <p><a href="/daily/">More from Daily</a> · <a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20Split%20Cities&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-22-split-cities%2F">Spot an error? Suggest a correction</a></p>
+</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+(function(){
+  var P=[{"n": 1, "name": "Tui / Valença", "lat": 42.04, "lon": -8.646, "hard": false}, {"n": 2, "name": "Baarle-Hertog / Baarle-Nassau", "lat": 51.442, "lon": 4.929, "hard": false}, {"n": 3, "name": "Herzogenrath / Kerkrade", "lat": 50.861, "lon": 6.078, "hard": false}, {"n": 4, "name": "Konstanz / Kreuzlingen", "lat": 47.656, "lon": 9.177, "hard": false}, {"n": 5, "name": "Gorizia / Nova Gorica", "lat": 45.956, "lon": 13.637, "hard": false}, {"n": 6, "name": "Komárno / Komárom", "lat": 47.751, "lon": 18.121, "hard": false}, {"n": 7, "name": "Cieszyn / Český Těšín", "lat": 49.748, "lon": 18.63, "hard": false}, {"n": 8, "name": "Görlitz / Zgorzelec", "lat": 51.158, "lon": 14.994, "hard": false}, {"n": 9, "name": "Frankfurt (Oder) / Słubice", "lat": 52.348, "lon": 14.555, "hard": false}, {"n": 10, "name": "Tornio / Haparanda", "lat": 65.845, "lon": 24.145, "hard": false}, {"n": 11, "name": "Valga / Valka", "lat": 57.777, "lon": 26.027, "hard": false}, {"n": 12, "name": "Narva / Ivangorod", "lat": 59.377, "lon": 28.204, "hard": true}];
+  var el=document.getElementById('map');
+  if(!window.d3||!window.topojson){return;}
+  fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json').then(function(r){return r.json()}).then(function(world){
+    var W=600,H=650;
+    var land=topojson.feature(world,world.objects.countries);
+    var proj=d3.geoConicConformal().parallels([40,62]).rotate([-12,0]).fitExtent([[10,10],[W-10,H-10]],{type:"MultiPoint",coordinates:[[-10,40],[31,40],[-6,67.5],[31,67.5]]});
+    var path=d3.geoPath(proj);
+    var svg=d3.create('svg').attr('viewBox','0 0 '+W+' '+H).attr('role','img').attr('aria-label','Map of Europe showing the twelve split towns, numbered as in the list');
+    svg.append('rect').attr('width',W).attr('height',H).attr('fill','#dbe3ea');
+    svg.append('g').selectAll('path').data(land.features).join('path').attr('class','land').attr('d',path);
+    var g=svg.append('g');
+    P.forEach(function(p){
+      var xy=proj([p.lon,p.lat]);
+      var m=g.append('g').attr('class','mk'+(p.hard?' hard':''));
+      m.append('title').text(p.n+'. '+p.name);
+      m.append('circle').attr('cx',xy[0]).attr('cy',xy[1]).attr('r',21).attr('style','fill:transparent;stroke:none');
+      m.append('circle').attr('cx',xy[0]).attr('cy',xy[1]).attr('r',10);
+      m.append('text').attr('x',xy[0]).attr('y',xy[1]).text(p.n);
+    });
+    el.innerHTML='';el.appendChild(svg.node());
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>

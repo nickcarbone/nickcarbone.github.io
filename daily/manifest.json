@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 66,
+      "slug": "2026-12-22-split-cities",
+      "date": "2026-12-22",
+      "title": "Split Cities",
+      "dek": "Twelve towns cut in two by a national border, and what changes when you step across the line: the money, the clock, the shop hours, the drink and the train.",
+      "kind": "Field guide",
+      "readingMinutes": 22,
+      "design": "Young Serif, Gentium Book Plus, Martian Mono; boundary-commission ultramarine and sienna on linen; dash-dot border motif, facing two-column ledgers per town, enclave street-plan hero.",
+      "source": "queue",
+      "brief": "Split Cities\nTowns divided by a border: Baarle-Hertog/Baarle-Nassau, Gorizia/Nova Gorica, Görlitz/Zgorzelec, Tornio/Haparanda, Valga/Valka. Narva/Ivangorod is the counterexample on a hard external border.\nFinish: 12 towns, each with what changes across the line (prices, hours, beer, language) and rail access.",
+      "factcheck": {
+        "claims": 190,
+        "fixed": 24
+      },
+      "corrections": []
+    },
+    {
       "no": 65,
       "slug": "2026-12-21-reading-a-phone-number",
       "date": "2026-12-21",

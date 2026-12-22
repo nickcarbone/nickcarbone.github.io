@@ -24,10 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-Split Cities
-Towns divided by a border: Baarle-Hertog/Baarle-Nassau, Gorizia/Nova Gorica, Görlitz/Zgorzelec, Tornio/Haparanda, Valga/Valka. Narva/Ivangorod is the counterexample on a hard external border.
-Finish: 12 towns, each with what changes across the line (prices, hours, beer, language) and rail access.
-
 The Wires
 A field guide to 20 news agencies: AP, Reuters, AFP, dpa, EFE, ANSA, Kyodo, PTI, Xinhua, TASS, Anadolu and others.
 Contents: ownership and state funding, language services, how to read datelines and priority codes, and fine print on editorial independence.
