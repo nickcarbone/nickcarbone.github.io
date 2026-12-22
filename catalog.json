@@ -101,6 +101,16 @@
       "hidden": true
     },
     {
+      "slug": "change-of-address",
+      "title": "Change of Address",
+      "category": "Culture",
+      "tags": [
+        "street names",
+        "cities"
+      ],
+      "hidden": false
+    },
+    {
       "slug": "chase",
       "title": "CSR Benefits Playbook",
       "category": "Money",
