@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 67,
+      "slug": "2026-12-23-the-wires",
+      "date": "2026-12-23",
+      "title": "The Wires",
+      "dek": "Twenty news agencies that feed the world's newsrooms: who owns them, who pays for them, which languages they file in, and how to read the codes and datelines on their copy.",
+      "kind": "Field guide",
+      "readingMinutes": 28,
+      "design": "Big Shoulders Display, Petrona, Cutive Mono; teleprinter canary roll with sprocket margins, five ownership-model inks; specimen take hero, priority-code ladder, slugged wire-take entries.",
+      "source": "queue",
+      "brief": "The Wires\nA field guide to 20 news agencies: AP, Reuters, AFP, dpa, EFE, ANSA, Kyodo, PTI, Xinhua, TASS, Anadolu and others.\nContents: ownership and state funding, language services, how to read datelines and priority codes, and fine print on editorial independence.",
+      "factcheck": {
+        "claims": 250,
+        "fixed": 17
+      },
+      "corrections": []
+    },
+    {
       "no": 66,
       "slug": "2026-12-22-split-cities",
       "date": "2026-12-22",

@@ -24,10 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The Wires
-A field guide to 20 news agencies: AP, Reuters, AFP, dpa, EFE, ANSA, Kyodo, PTI, Xinhua, TASS, Anadolu and others.
-Contents: ownership and state funding, language services, how to read datelines and priority codes, and fine print on editorial independence.
-
 Fatberg
 The geology of sewers: Whitechapel's 130-tonne, 250-metre monster of 2017, the chunk the Museum of London put on display, the fatberg genre since, and the "flushable" claim that feeds it. Spine: water-company releases and blockage figures, museum accession records, the Water UK "Fine to Flush" standard (check whether it's still running — that's the decay risk), the wet-wipe industry's own flushability criteria and the testing gaps. Finish: a fatberg log with composition and removal cost, the wipe-standard comparison, sewerage museum and tour guide. Low decay, except the standard.
 

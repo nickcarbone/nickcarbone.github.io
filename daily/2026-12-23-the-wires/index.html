@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Wires · Daily</title>
+<meta name="description" content="Twenty news agencies that feed the world's newsrooms: who owns them, who pays for them, which languages they file in, and how to read the codes and datelines on their copy.">
+<meta property="og:title" content="The Wires">
+<meta property="og:description" content="Twenty news agencies that feed the world's newsrooms: who owns them, who pays for them, which languages they file in, and how to read the codes and datelines on their copy.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-23-the-wires/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-23-the-wires/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Cutive+Mono&family=Petrona:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f4e8b6; --paper2:#ecdc98; --paper3:#e3cf7d; --ink:#1c1a15; --ink2:#3d3a31; --rule:#b9a55c;
+  --red:#a3211a;
+  --m-press:#2b6439; --m-comm:#1e4c86; --m-nfp:#6a4890; --m-chart:#7f5207; --m-organ:#a3211a;
+  --mono:"Cutive Mono", "Courier New", monospace;
+  --disp:"Big Shoulders Display", "Arial Narrow", sans-serif;
+  --body:"Petrona", Georgia, serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper3);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6}
+a{color:var(--m-comm)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+/* the roll */
+.roll{max-width:980px;margin:0 auto;background:var(--paper);position:relative;
+  box-shadow:0 0 0 1px #c9b66a, 0 10px 40px rgba(60,40,0,.25);
+  padding:0 64px}
+.roll::before,.roll::after{content:"";position:absolute;top:0;bottom:0;width:30px;
+  background-image:radial-gradient(circle at 50% 50%, var(--paper3) 0 5px, transparent 5.5px);
+  background-size:30px 26px;background-repeat:repeat-y;opacity:.95}
+.roll::before{left:8px;border-right:1px dashed #cdb96e}
+.roll::after{right:8px;border-left:1px dashed #cdb96e}
+.strip{font-family:var(--mono);font-size:15px;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;align-items:center;
+  border-bottom:1px solid var(--ink);padding:10px 0}
+.strip a{color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;min-height:40px;padding:0 4px;font-weight:bold}
+.strip a:hover{text-decoration:underline}
+/* hero */
+.hero{padding:34px 0 26px;border-bottom:3px double var(--ink)}
+.kicker{font-family:var(--mono);font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+h1{font-family:var(--disp);font-weight:900;font-size:clamp(76px,17vw,176px);line-height:.82;margin:.12em 0 .14em;letter-spacing:-.01em;text-transform:uppercase}
+.dek{font-size:clamp(19px,2.6vw,23px);line-height:1.45;max-width:40em;margin:0 0 22px}
+.byline{font-family:var(--mono);font-size:15px;color:var(--ink2)}
+.sheet{margin:26px 0 6px;background:#fbf4d6;border:1px solid #c9b66a;padding:18px 18px 14px;font-family:var(--mono);font-size:15px;line-height:1.55;
+  position:relative;overflow:hidden}
+.sheet .lab{display:inline-block;margin-bottom:8px;font-size:12.5px;color:var(--ink2);background:var(--paper2);padding:1px 6px;border:1px solid var(--rule)}
+.sheet pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:inherit}
+.sheet .hot{color:var(--red);font-weight:bold}
+.typed{display:inline}
+@media (prefers-reduced-motion:no-preference){
+  .caret{display:inline-block;width:.6em;height:1.05em;background:var(--ink);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+}
+/* body */
+main{padding:10px 0 20px}
+section{padding:26px 0 8px;border-bottom:1px solid var(--rule)}
+h2{font-family:var(--disp);font-weight:800;font-size:clamp(34px,5.5vw,50px);line-height:1;text-transform:uppercase;margin:.2em 0 .45em;letter-spacing:.005em}
+h2 .n{font-family:var(--mono);font-weight:normal;font-size:16px;letter-spacing:.06em;display:block;color:var(--red);margin-bottom:6px}
+h3{font-family:var(--disp);font-weight:800;font-size:27px;line-height:1.1;text-transform:uppercase;margin:1.3em 0 .4em}
+p{margin:0 0 1em}
+.lede::first-letter{font-family:var(--disp);font-weight:900;float:left;font-size:5.1em;line-height:.8;margin:.06em .08em 0 0;color:var(--red)}
+sup.ref{font-family:var(--mono);font-size:.68em;line-height:0;vertical-align:super}
+sup.ref a{text-decoration:none;color:var(--m-comm);padding:0 1px}
+.note{font-family:var(--mono);font-size:15px;line-height:1.5;background:var(--paper2);border-left:4px solid var(--ink);padding:10px 14px;margin:14px 0 18px}
+/* dateline anatomy */
+.anat{background:#fbf4d6;border:1px solid #c9b66a;padding:18px;margin:12px 0 18px}
+.anat .line{font-family:var(--mono);font-size:clamp(17px,2.4vw,22px);display:flex;flex-wrap:wrap;gap:4px 0;align-items:flex-start}
+.anat .seg{display:inline-flex;flex-direction:column;align-items:flex-start;margin-right:.45em}
+.anat .seg b{font-weight:normal;border-bottom:3px solid var(--c,#000);padding-bottom:2px}
+.anat .seg i{font-style:normal;font-family:var(--mono);font-size:13px;color:var(--c);margin-top:4px;max-width:12em;line-height:1.3}
+.anat .cap{font-size:14px;font-family:var(--mono);color:var(--ink2);margin-top:12px}
+/* ladder */
+.ladder{list-style:none;margin:14px 0 18px;padding:0;border-top:2px solid var(--ink)}
+.ladder li{display:grid;grid-template-columns:62px 1fr;gap:4px 14px;padding:11px 0;border-bottom:1px solid var(--rule);align-items:start}
+.ladder .code{font-family:var(--mono);font-size:30px;line-height:1;text-align:center;border:2px solid var(--ink);padding:8px 0;background:#fbf4d6}
+.ladder li:first-child .code{background:var(--ink);color:var(--paper)}
+.ladder li:nth-child(2) .code{border-color:var(--red);color:var(--red)}
+.ladder .what b{font-family:var(--disp);font-weight:800;font-size:22px;text-transform:uppercase;letter-spacing:.02em}
+.ladder .what span{display:block;font-size:16.5px;line-height:1.5}
+.iptc{display:grid;grid-template-columns:repeat(9,1fr);gap:3px;margin:12px 0 6px}
+.iptc div{font-family:var(--mono);text-align:center;padding:8px 0 6px;background:var(--paper2);border:1px solid var(--rule);font-size:16px}
+.iptc div small{display:block;font-size:11.5px;line-height:1.2;margin-top:3px;min-height:2.4em}
+.iptc .hi{background:var(--ink);color:var(--paper)}
+/* glossary */
+dl.gl{margin:8px 0 10px;display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:0 18px}
+dl.gl dt{font-family:var(--mono);font-size:17px;font-weight:bold;padding:10px 0;border-top:1px solid var(--rule);text-transform:uppercase}
+dl.gl dd{margin:0;padding:10px 0;border-top:1px solid var(--rule);font-size:17px}
+/* key */
+.key{display:flex;flex-wrap:wrap;gap:8px 16px;margin:6px 0 16px;padding:0;list-style:none;font-family:var(--mono);font-size:15px}
+.key li{display:flex;align-items:center;gap:7px}
+.sw{width:15px;height:15px;border-radius:50%;background:var(--c);display:inline-block;flex:none;border:1.5px solid var(--ink)}
+/* map */
+.mapwrap{border:1px solid #c9b66a;background:#fbf4d6;padding:8px;margin:10px 0 6px;position:relative}
+.mapwrap svg{display:block;width:100%;height:auto}
+.mapcap{font-family:var(--mono);font-size:14px;color:var(--ink2);margin:6px 0 14px}
+.maps{display:grid;grid-template-columns:1.75fr 1fr;gap:10px}
+.maps .t{font-family:var(--mono);font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 4px}
+.nomap{font-family:var(--mono);font-size:14px;padding:20px;text-align:center}
+/* table */
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px;align-items:center;font-family:var(--mono);font-size:15px}
+.tools button{font-family:var(--mono);font-size:15px;min-height:40px;padding:6px 12px;background:var(--paper2);border:1.5px solid var(--ink);color:var(--ink);cursor:pointer}
+.tools button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--ink);background:#fbf4d6}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:15.5px;line-height:1.4}
+th,td{padding:8px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+th{font-family:var(--mono);font-weight:bold;font-size:14px;text-transform:uppercase;background:var(--paper2);position:sticky;top:0}
+th button{all:unset;cursor:pointer;display:inline-flex;align-items:center;min-height:40px}
+th button:focus-visible{outline:3px solid var(--red)}
+td.mono{font-family:var(--mono)}
+td .sw{width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+/* entries */
+.take{border-top:2px solid var(--ink);padding:16px 0 10px;margin-top:22px}
+.slug{font-family:var(--mono);font-size:15px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 14px;color:var(--ink2)}
+.slug .pri{color:var(--red);font-weight:bold}
+.take h3{font-size:clamp(30px,4.6vw,40px);margin:.25em 0 .15em;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.take h3 .no{font-family:var(--mono);font-weight:normal;font-size:18px;width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--c);color:#fff;flex:none;align-self:center}
+.take h3 small{font-family:var(--body);text-transform:none;font-weight:400;font-style:italic;font-size:19px;color:var(--ink2)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:10px 0 14px;border:1px solid var(--rule);background:#fbf4d6}
+.facts div{padding:8px 10px;border-right:1px solid var(--rule);font-size:15.5px;line-height:1.4}
+.facts div:last-child{border-right:0}
+.facts span{display:block;font-family:var(--mono);font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2)}
+.facts span.model,.model{display:inline-block;letter-spacing:.03em;font-family:var(--mono);font-size:13px;color:#fff;background:var(--c);padding:1px 7px;margin-left:2px;text-transform:uppercase}
+.fine{border-left:4px solid var(--c,var(--ink));background:var(--paper2);padding:10px 14px;margin:6px 0 14px;font-size:17px}
+.fine b{font-family:var(--mono);font-weight:bold;font-size:14px;text-transform:uppercase;letter-spacing:.05em;display:block;margin-bottom:2px}
+.facts span.model{color:#fff;font-size:13px}
+/* money table */
+.mini{width:100%;min-width:0;font-size:15.5px;margin:4px 0 14px;border:1px solid var(--rule);background:#fbf4d6}
+.mini th{position:static}
+/* sources */
+ol.src{padding-left:2.4em;font-size:15.5px;line-height:1.45}
+ol.src li{margin:0 0 .55em;scroll-margin-top:20px}
+ol.src li:target{background:var(--paper2)}
+ol.src a{word-break:break-word}
+footer{font-family:var(--mono);font-size:15px;padding:22px 0 34px;line-height:1.6}
+footer a{color:var(--ink);display:inline-flex;align-items:center;min-height:40px}
+@media (max-width:760px){
+  body{font-size:17px}
+  .roll{padding:0 18px}
+  .roll::before,.roll::after{display:none}
+  .facts{grid-template-columns:1fr 1fr}
+  .facts div:nth-child(2){border-right:0}
+  .facts div:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+  .maps{grid-template-columns:1fr}
+  dl.gl{grid-template-columns:1fr}
+  dl.gl dd{border-top:0;padding-top:0}
+  .iptc div small{font-size:10.5px}
+  .ladder li{grid-template-columns:50px 1fr}
+}
+@media (max-width:400px){ .iptc{grid-template-columns:repeat(5,1fr)} }
+</style>
+</head>
+<body>
+<div class="roll">
+<div class="strip"><a href="/daily/">← Daily</a><span>No. 067 · Wednesday 23 December 2026</span></div>
+
+<header class="hero">
+  <div class="kicker">Field guide · 20 agencies · 5 ownership models</div>
+  <h1>The Wires</h1>
+  <p class="dek">Twenty news agencies that feed the world's newsrooms: who owns them, who pays for them, which languages they file in, and how to read the codes and datelines on their copy.</p>
+  <div class="byline">By the Daily desk · Prices converted at ECB reference rates of 18 December 2026</div>
+  <div class="sheet" aria-label="Specimen wire take, invented for illustration">
+    <span class="lab">specimen · invented for illustration</span>
+<pre>
+<span class="hot">b</span> i BC-Specimen-Dateline    12-23 0612
+<span class="hot">BULLETIN</span>
+LISBON, Dec 23 (Daily) - This is not a real story. It shows
+the parts of a wire take: a priority code, a slug, a
+dateline, the agency credit in brackets, then the news.
+<span id="typed" class="typed"></span><span class="caret" aria-hidden="true"></span>
+</pre>
+  </div>
+</header>
+
+<main>
+<section id="intro">
+<h2><span class="n">00 · Overview</span>Wholesale news</h2>
+<p class="lede">A news agency sells news to other newsrooms rather than to readers. Its customers are newspapers, broadcasters, websites and governments, and a single agency story can reappear under many mastheads, often with the agency's name reduced to a credit line in brackets or dropped altogether. The trade is old: Reuters began in London in 1851, after Paul Julius Reuter had spent 1850 flying stock prices between Aachen and Brussels by pigeon<sup class="ref">[<a href="#s-1">1</a>]</sup>, and the Associated Press grew out of five New York papers agreeing in 1846 to share the cost of getting news of the Mexican-American War<sup class="ref">[<a href="#s-2">2</a>]</sup>.</p>
+<p>The twenty agencies below were chosen to cover the range of ways the business is owned and paid for, because that is what determines what the copy can be trusted to do. At one end are cooperatives owned by the newspapers they serve, which no single owner can capture. In the middle sit agencies that are owned or chartered by the state but bound by statute to keep the government out of the newsroom, with varying success. At the far end are agencies that describe themselves openly as the voice of a party or government. All of them file copy that ends up in somebody else's paper.</p>
+<p>The guide is in three parts. First, how to read wire copy: datelines, credits, priority codes and the vocabulary of kills and writethrus. Second, a map and a sortable table of all twenty. Third, an entry for each agency, giving its founding, ownership, state money, languages, scale and the clause or arrangement that is supposed to protect its independence.</p>
+<div class="note">On money: sums in other currencies carry an approximate US dollar figure, converted at the European Central Bank's euro reference rates of 18 December 2026 (the latest the desk could retrieve), cross-converted through the euro<sup class="ref">[<a href="#s-3">3</a>, <a href="#s-4">4</a>, <a href="#s-5">5</a>]</sup>. Older sums are not adjusted for the exchange rate at the time or for inflation. The ECB has not published a rouble rate since March 2022<sup class="ref">[<a href="#s-4">4</a>]</sup>, so Russian sums are given in roubles only.</div>
+</section>
+
+<section id="read">
+<h2><span class="n">01 · Reading the copy</span>Datelines, credits, codes</h2>
+<h3>The dateline</h3>
+<p>The dateline is the place name at the start of the first paragraph, saying where the story was filed<sup class="ref">[<a href="#s-6">6</a>]</sup>. It makes a claim. The AP Stylebook says a dateline "should tell the reader that the AP obtained the basic information for the story in the datelined city", and that a byline should be used only if the reporter was in that place to gather the information<sup class="ref">[<a href="#s-7">7</a>]</sup>. The Reuters Handbook makes the same point from the reader's side: "Readers assume that the byline shows the writer was at the dateline," and Reuters may only use datelines where it has staff or freelancers on the spot for text, photos or television<sup class="ref">[<a href="#s-8">8</a>]</sup>. Colleagues who fed in from elsewhere are credited in an additional reporting line at the foot of the story<sup class="ref">[<a href="#s-8">8</a>]</sup>.</p>
+<div class="anat" role="figure" aria-label="Anatomy of a Reuters-style dateline">
+  <div class="line">
+    <span class="seg" style="--c:var(--m-comm)"><b>NEW YORK,</b><i>city, in capitals</i></span>
+    <span class="seg" style="--c:var(--m-press)"><b>Sept 12</b><i>abbreviated month, no full stop</i></span>
+    <span class="seg" style="--c:var(--red)"><b>(Reuters)</b><i>agency credit in brackets</i></span>
+    <span class="seg" style="--c:var(--m-chart)"><b>-</b><i>dash, then the first paragraph</i></span>
+  </div>
+  <div class="cap">The format and example are the Reuters Handbook's own; Reuters abbreviates months as Jan Feb March April May June July Aug Sept Oct Nov Dec<sup class="ref">[<a href="#s-8">8</a>]</sup>.</div>
+</div>
+<p>Some cities are deemed famous enough to stand alone. The 2000 edition of the AP Stylebook lists 30 US cities that need no state after them, from Atlanta to Washington, plus a list of international cities that need no country, including London, Paris, Tokyo, Jerusalem and Vatican City<sup class="ref">[<a href="#s-7">7</a>]</sup>. A university handout based on the 56th edition still gives 30 domestic cities, while its international examples include Amsterdam and Vienna, which were not on the 2000 list, so the foreign list has grown<sup class="ref">[<a href="#s-9">9</a>]</sup>. AP does not appear to publish a running total, and the current Stylebook sits behind a subscription. When AP assembles a story from places far apart, the convention has been to drop the dateline altogether rather than pick one.</p>
+<p>Newspapers disagree about how much a dateline promises. In a 2003 Poynter survey, the Chicago Tribune's stylebook said a dateline on a bylined story "suggests that the reporter has been to the dateline location", while the Shelby Star said the dateline gives the story's location, "not necessarily the location of the reporter"<sup class="ref">[<a href="#s-10">10</a>]</sup>.</p>
+
+<h3>The credit line</h3>
+<p>When a paper uses agency copy, the credit tells you how much. The Guardian's guidance, as its readers' editor described it in 2012, was to credit "Reuters" for verbatim use, "Staff and agencies" for substantial use, and otherwise to write "as reported by Reuters". Its editorial code says bylines belong only on material that is "substantially the work of the bylined journalist"<sup class="ref">[<a href="#s-11">11</a>]</sup>. A story bylined to a staff reporter with "and agencies" underneath is usually a blend: the paper's own reporting threaded through wire copy.</p>
+
+<h3>Priority codes</h3>
+<p>Every take on the wire carries a priority, set by the sending desk, which decides how loudly it arrives in customers' systems. The North American standard for decades was the American Newspaper Publishers Association's transmission format, Bulletin 1312, first issued in 1979. Its 1989 guidelines define these single-letter codes<sup class="ref">[<a href="#s-12">12</a>]</sup>:</p>
+<ol class="ladder">
+  <li><div class="code">f</div><div class="what"><b>Flash</b><span>"Highest priority of wire communications (seldom used)."<sup class="ref">[<a href="#s-12">12</a>]</sup> AP's 2014 service guide says a major event gets a news alert, and the alert says FLASH only if the event is of "transcendent importance"<sup class="ref">[<a href="#s-13">13</a>]</sup>.</span></div></li>
+  <li><div class="code">b</div><div class="what"><b>Bulletin</b><span>"A priority level of prime spot news, kill notes and release information."<sup class="ref">[<a href="#s-12">12</a>]</sup> AP also uses it for first adds to bulletins and kill notes<sup class="ref">[<a href="#s-7">7</a>]</sup>.</span></div></li>
+  <li><div class="code">u</div><div class="what"><b>Urgent</b><span>"Just under prime spot news but not to be used on routine spot news copy."<sup class="ref">[<a href="#s-12">12</a>]</sup> AP's 2000 Stylebook puts all corrections at this level<sup class="ref">[<a href="#s-7">7</a>]</sup>.</span></div></li>
+  <li><div class="code">r</div><div class="what"><b>Rush</b><span>Routine copy. Both the ANPA guidelines and the AP Stylebook of 2000 use "Rush"; AP's describes it as priority for "stories of a routine nature"<sup class="ref">[<a href="#s-12">12</a>, <a href="#s-7">7</a>]</sup>.</span></div></li>
+  <li><div class="code">d</div><div class="what"><b>Daily, or deferred</b><span>The documents differ: "Daily" in the ANPA text<sup class="ref">[<a href="#s-12">12</a>]</sup>, "Deferred" in AP's<sup class="ref">[<a href="#s-7">7</a>]</sup>. ANPA also defines codes for advances held for release: <i>w</i> (release at will), <i>a</i> (weekday advance) and <i>s</i> (weekend advance)<sup class="ref">[<a href="#s-12">12</a>]</sup>.</span></div></li>
+</ol>
+<p>Other agencies use their own ladders. The Reuters Handbook puts the "Alert" at the top, filed at priority 1 and limited to 100 characters; stories sent at priority 2 must carry the word URGENT in brackets after the slug, and a fuller "Newsbreak" follows to put the facts in context<sup class="ref">[<a href="#s-8">8</a>]</sup>. AFP's top level is the FLASH, which a French education ministry teaching resource describes as the shortest and most urgent dispatch, carrying news "of world importance", followed by the ALERTE, a one-line dispatch drawing all clients' attention to important, urgent news<sup class="ref">[<a href="#s-14">14</a>]</sup>. A Bibliothèque nationale de France sheet instead pairs the flash with a "bulletin" of under 30 words<sup class="ref">[<a href="#s-15">15</a>]</sup>, so the names of AFP's lower levels vary by source.</p>
+<p>The International Press Telecommunications Council, which sets the metadata standards most agencies now use, defines a nine-step urgency scale<sup class="ref">[<a href="#s-16">16</a>]</sup>:</p>
+<div class="iptc" role="img" aria-label="IPTC urgency scale: 1 highest, 5 normal, 8 lowest, 9 user-defined">
+  <div class="hi">1<small>highest</small></div><div>2<small></small></div><div>3<small></small></div><div>4<small></small></div><div>5<small>normal</small></div><div>6<small></small></div><div>7<small></small></div><div>8<small>lowest</small></div><div>9<small>user-defined</small></div>
+</div>
+<p class="mapcap">Note that 9 is not the lowest: it is left for the user to define<sup class="ref">[<a href="#s-16">16</a>]</sup>.</p>
+<p>The most studied flash in wire history went out from Dallas on 22 November 1963. UPI's Merriman Smith, in the front seat of the press pool car, held on to its radiotelephone; UPI's archive records a bulletin at 12:34 pm local time ("Three shots were fired at President Kennedy's motorcade today in downtown Dallas") and a flash at 12:39 reading "Kennedy seriously wounded / Perhaps seriously / Perhaps fatally by assassins bullet". UPI's own retrospective calls the flash "messed up", because a flash was meant to be one to three words<sup class="ref">[<a href="#s-17">17</a>]</sup>. The Pulitzer Prizes' account calls the 12:34 item a flash rather than a bulletin, and says UPI flashed Kennedy's death two minutes ahead of AP. Smith won the 1964 Pulitzer for National Reporting<sup class="ref">[<a href="#s-18">18</a>]</sup>.</p>
+
+<h3>Wire vocabulary</h3>
+<dl class="gl">
+  <dt>Slug</dt><dd>The short name a story travels under. In the ANPA format it is a keyword of up to 24 characters with no spaces, starting with a cycle code such as <i>am-</i>, <i>pm-</i> or <i>bc-</i> (both cycles)<sup class="ref">[<a href="#s-12">12</a>]</sup>.</dd>
+  <dt>Embargo</dt><dd>A restriction on when material may be published. Reuters defines a transmission embargo as one that "restricts publication to all clients until a time specified"<sup class="ref">[<a href="#s-8">8</a>]</sup>; AP marks embargoed copy HFR, hold for release<sup class="ref">[<a href="#s-13">13</a>]</sup>.</dd>
+  <dt>Kill</dt><dd>An order to remove a story already sent. AP's Stylebook says "The KILL is mandatory" and reserves it for cases where editorial discretion calls for prompt, mandatory action; a softer "elimination" advises members to drop a story without the same urgency<sup class="ref">[<a href="#s-7">7</a>]</sup>. Reuters reserves the kill for stories "totally wrong or so fundamentally flawed" that a correction will not do, and its withdrawal advisories carry the topic code WDW<sup class="ref">[<a href="#s-8">8</a>]</sup>.</dd>
+  <dt>Withhold</dt><dd>An ANPA version term that pulls an earlier story, "usually used when no formal kill note is needed"<sup class="ref">[<a href="#s-12">12</a>]</sup>.</dd>
+  <dt>Advisory</dt><dd>"A transmission providing guidance to editors"<sup class="ref">[<a href="#s-12">12</a>]</sup>: what is coming, what has changed, what to hold.</dd>
+  <dt>Writethru</dt><dd>A story that combines new material with earlier transmissions "to make a new, complete story"; numbered new leads are <i>1st Ld</i>, <i>2nd Ld</i> and so on<sup class="ref">[<a href="#s-12">12</a>]</sup>, and AP keywords combine them, as in "2nd Ld-Writethru"<sup class="ref">[<a href="#s-13">13</a>]</sup>.</dd>
+  <dt>Pickup</dt><dd>An instruction naming the highest paragraph of an earlier take that still stands, such as "pickup 2nd graf"<sup class="ref">[<a href="#s-12">12</a>]</sup>.</dd>
+  <dt>Correction, refile</dt><dd>Reuters issues a correction "whenever a substantive, factual error appears", and a refile to fix minor factual errors; both carry "(CORRECTED)" in the slug<sup class="ref">[<a href="#s-8">8</a>]</sup>.</dd>
+  <dt>Budget, daybook</dt><dd>A budget is a roundup of the stories a desk plans to file<sup class="ref">[<a href="#s-6">6</a>]</sup>; ANPA reserves the code <i>bjt</i> for AP budget items<sup class="ref">[<a href="#s-12">12</a>]</sup>. The AP Daybook is a list of major scheduled events and top stories<sup class="ref">[<a href="#s-19">19</a>]</sup>.</dd>
+  <dt>-30-</dt><dd>The North American end-of-story mark. Its origin is unknown; one theory traces it to telegraphers' numeric codes. In the ANPA machine format the end of a take is marked by control characters instead<sup class="ref">[<a href="#s-12">12</a>]</sup>.</dd>
+</dl>
+</section>
+
+<section id="atlas">
+<h2><span class="n">02 · The twenty</span>Who owns the wire</h2>
+<p>The agencies fall into five broad ownership models. The colours below are used on the map, in the table and on each entry. The labels are this guide's own shorthand; each entry spells out the actual legal form.</p>
+<ul class="key">
+  <li><span class="sw" style="--c:var(--m-press)"></span>Owned by the press (cooperative or publisher-owned)</li>
+  <li><span class="sw" style="--c:var(--m-comm)"></span>Commercial owners</li>
+  <li><span class="sw" style="--c:var(--m-nfp)"></span>Not-for-profit charity</li>
+  <li><span class="sw" style="--c:var(--m-chart)"></span>State-owned or state-chartered, with statutory safeguards</li>
+  <li><span class="sw" style="--c:var(--m-organ)"></span>State organ</li>
+</ul>
+<div class="maps">
+  <div><p class="t">World</p><div class="mapwrap" id="mapWorld"><div class="nomap">Map loading. The home city of every agency is listed in the table below.</div></div></div>
+  <div><p class="t">Europe</p><div class="mapwrap" id="mapEurope"><div class="nomap">Map loading.</div></div></div>
+</div>
+<p class="mapcap">Home cities, numbered as in the entries. Pins mark city centres, not office addresses. Reuters is plotted at London, its founding city, though its parent company, Thomson Reuters, has its head office in Toronto<sup class="ref">[<a href="#s-20">20</a>]</sup>; dpa is plotted at Hamburg, its registered seat, though its central newsroom is in Berlin<sup class="ref">[<a href="#s-21">21</a>]</sup>. Country outlines: Natural Earth.</p>
+
+<div class="tools" role="group" aria-label="Filter the table by ownership model">
+  <span>Show:</span>
+  <button type="button" data-f="all" aria-pressed="true">All 20</button>
+  <button type="button" data-f="press" aria-pressed="false">Press-owned</button>
+  <button type="button" data-f="comm" aria-pressed="false">Commercial</button>
+  <button type="button" data-f="nfp" aria-pressed="false">Not-for-profit</button>
+  <button type="button" data-f="chart" aria-pressed="false">State-chartered</button>
+  <button type="button" data-f="organ" aria-pressed="false">State organ</button>
+</div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Table of 20 news agencies, scrolls sideways">
+<table id="tbl">
+<thead><tr>
+<th><button type="button" data-k="0">No.</button></th>
+<th><button type="button" data-k="1">Agency</button></th>
+<th><button type="button" data-k="2">Home city</button></th>
+<th><button type="button" data-k="3">Founded</button></th>
+<th><button type="button" data-k="4">Model</button></th>
+<th>State money, in short</th>
+<th>Publishing languages</th>
+</tr></thead>
+<tbody>
+<tr data-m="press"><td class="mono">01</td><td><a href="#ap">AP</a></td><td>New York</td><td class="mono">1846</td><td><span class="sw" style="--c:var(--m-press)"></span>Press</td><td>None</td><td>English, Spanish, Arabic</td></tr>
+<tr data-m="comm"><td class="mono">02</td><td><a href="#reuters">Reuters</a></td><td>London</td><td class="mono">1851</td><td><span class="sw" style="--c:var(--m-comm)"></span>Commercial</td><td>None found</td><td>"Over 16"</td></tr>
+<tr data-m="chart"><td class="mono">03</td><td><a href="#afp">AFP</a></td><td>Paris</td><td class="mono">1944</td><td><span class="sw" style="--c:var(--m-chart)"></span>State-chartered</td><td>About €120m (about $128m) a year compensation, plus state subscriptions</td><td>6</td></tr>
+<tr data-m="press"><td class="mono">04</td><td><a href="#dpa">dpa</a></td><td>Hamburg</td><td class="mono">1949</td><td><span class="sw" style="--c:var(--m-press)"></span>Press</td><td>Refuses contributions; sells to governments at market prices</td><td>German, English, Spanish, Arabic</td></tr>
+<tr data-m="press"><td class="mono">05</td><td><a href="#pa">PA</a></td><td>London</td><td class="mono">1868</td><td><span class="sw" style="--c:var(--m-press)"></span>Press</td><td>None found</td><td>English</td></tr>
+<tr data-m="chart"><td class="mono">06</td><td><a href="#efe">EFE</a></td><td>Madrid</td><td class="mono">1939</td><td><span class="sw" style="--c:var(--m-chart)"></span>State-chartered</td><td>Public-service contract, ceiling €53.9m (about $58m) a year</td><td>Spanish and five others</td></tr>
+<tr data-m="press"><td class="mono">07</td><td><a href="#ansa">ANSA</a></td><td>Rome</td><td class="mono">1945</td><td><span class="sw" style="--c:var(--m-press)"></span>Press</td><td>Sells services to the government under contract</td><td>Italian, English, Spanish, Portuguese, Arabic</td></tr>
+<tr data-m="chart"><td class="mono">08</td><td><a href="#lusa">Lusa</a></td><td>Lisbon</td><td class="mono">1986</td><td><span class="sw" style="--c:var(--m-chart)"></span>State-chartered</td><td>€15.0m (about $16m) public-service payment, 2025</td><td>Portuguese, some English</td></tr>
+<tr data-m="press"><td class="mono">09</td><td><a href="#apa">APA</a></td><td>Vienna</td><td class="mono">1946</td><td><span class="sw" style="--c:var(--m-press)"></span>Press</td><td>No subsidies; the state is a customer</td><td>German</td></tr>
+<tr data-m="chart"><td class="mono">10</td><td><a href="#aa">Anadolu</a></td><td>Ankara</td><td class="mono">1920</td><td><span class="sw" style="--c:var(--m-chart)"></span>State-chartered</td><td>Most income from a state budget allocation</td><td>13</td></tr>
+<tr data-m="organ"><td class="mono">11</td><td><a href="#xinhua">Xinhua</a></td><td>Beijing</td><td class="mono">1931</td><td><span class="sw" style="--c:var(--m-organ)"></span>State organ</td><td>CNY 2.13bn (about $317m) budget appropriation, 2025</td><td>15</td></tr>
+<tr data-m="organ"><td class="mono">12</td><td><a href="#tass">TASS</a></td><td>Moscow</td><td class="mono">1904</td><td><span class="sw" style="--c:var(--m-organ)"></span>State organ</td><td>RUB 4.8bn federal budget, 2025</td><td>6 (the UN languages)</td></tr>
+<tr data-m="organ"><td class="mono">13</td><td><a href="#kcna">KCNA</a></td><td>Pyongyang</td><td class="mono">1946</td><td><span class="sw" style="--c:var(--m-organ)"></span>State organ</td><td>State-funded; no figures published</td><td>Korean and several foreign languages</td></tr>
+<tr data-m="organ"><td class="mono">14</td><td><a href="#irna">IRNA</a></td><td>Tehran</td><td class="mono">1934</td><td><span class="sw" style="--c:var(--m-organ)"></span>State organ</td><td>State-funded; no audited figure</td><td>About 10</td></tr>
+<tr data-m="organ"><td class="mono">15</td><td><a href="#pl">Prensa Latina</a></td><td>Havana</td><td class="mono">1959</td><td><span class="sw" style="--c:var(--m-organ)"></span>State organ</td><td>State-funded; no figure found</td><td>7</td></tr>
+<tr data-m="press"><td class="mono">16</td><td><a href="#kyodo">Kyodo</a></td><td>Tokyo</td><td class="mono">1945</td><td><span class="sw" style="--c:var(--m-press)"></span>Press</td><td>Foreign Ministry service contract</td><td>Japanese, English, Chinese</td></tr>
+<tr data-m="press"><td class="mono">17</td><td><a href="#pti">PTI</a></td><td>New Delhi</td><td class="mono">1947</td><td><span class="sw" style="--c:var(--m-press)"></span>Press</td><td>State broadcaster's subscription ended in 2020</td><td>Mainly English</td></tr>
+<tr data-m="chart"><td class="mono">18</td><td><a href="#yonhap">Yonhap</a></td><td>Seoul</td><td class="mono">1980</td><td><span class="sw" style="--c:var(--m-chart)"></span>State-chartered</td><td>KRW 27.9bn (about $21m) government subscription, 2026 budget</td><td>Korean, English and others</td></tr>
+<tr data-m="nfp"><td class="mono">19</td><td><a href="#aap">AAP</a></td><td>Sydney</td><td class="mono">1935</td><td><span class="sw" style="--c:var(--m-nfp)"></span>Not-for-profit</td><td>A$26m (about $17m) federal funding, 2026–27</td><td>English</td></tr>
+<tr data-m="comm"><td class="mono">20</td><td><a href="#cp">Canadian Press</a></td><td>Toronto</td><td class="mono">1917</td><td><span class="sw" style="--c:var(--m-comm)"></span>Commercial</td><td>Small federal grants only</td><td>English, French</td></tr>
+</tbody></table>
+</div>
+<p class="mapcap">Founding years follow each agency's own account where it gives one; Reuters' and AP's dates are for their first services. Language counts are as each agency or the cited source stated them; see the entries for dates and caveats.</p>
+</section>
+
+<section id="entries">
+<h2><span class="n">03 · The entries</span>Twenty takes</h2>
+
+<!-- AP -->
+<article class="take" id="ap" style="--c:var(--m-press)">
+<div class="slug"><span>BC-WIRES-01 · AP</span><span>NEW YORK · est. 1846</span></div>
+<h3><span class="no">01</span>Associated Press <small>United States</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">Press</span></div>
+<div><span>Legal form</span>Not-for-profit cooperative</div>
+<div><span>State money</span>None</div>
+<div><span>Languages</span>English, Spanish, Arabic</div>
+</div>
+<p>AP began in May 1846 when Moses Yale Beach of the New York Sun persuaded four other New York papers to pool the cost of a courier-and-telegraph relay for news of the Mexican-American War<sup class="ref">[<a href="#s-2">2</a>]</sup>. It remains a not-for-profit news cooperative owned by its American newspaper and broadcast members, and it is neither privately owned nor government-funded<sup class="ref">[<a href="#s-22">22</a>]</sup>. It publishes in English, Spanish and Arabic<sup class="ref">[<a href="#s-23">23</a>]</sup>. AP's own counts of its network vary by year and source: the Smithsonian, marking its 175th anniversary in 2021, gave 248 bureaus in 99 countries<sup class="ref">[<a href="#s-2">2</a>]</sup>.</p>
+<p>Its best-known self-inflicted wound came on 7 May 1945, when its reporter Edward Kennedy broke the Allied embargo on news of Germany's surrender at Reims. He was expelled from France and later fired. In 2012 AP's chief executive, Tom Curley, apologised, calling it "a terrible day for the AP"<sup class="ref">[<a href="#s-24">24</a>]</sup>. In 2025 the White House barred AP from some events after it kept using the name "Gulf of Mexico"; a district court sided with AP in April, and on 6 June 2025 an appeals panel allowed the White House to exclude AP from the Oval Office and Air Force One while leaving its access to larger spaces such as the East Room<sup class="ref">[<a href="#s-25">25</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>Independence rests on structure: members own the cooperative and elect its board, so no outside investor or government has a stake. AP's motto, quoted in its own 180th-anniversary history, is "get it first, but first get it right"<sup class="ref">[<a href="#s-26">26</a>]</sup>.</div>
+</article>
+
+<!-- Reuters -->
+<article class="take" id="reuters" style="--c:var(--m-comm)">
+<div class="slug"><span>BC-WIRES-02 · REUTERS</span><span>LONDON · est. 1851</span></div>
+<h3><span class="no">02</span>Reuters <small>United Kingdom</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">Commercial</span></div>
+<div><span>Legal form</span>Unit of Thomson Reuters Corp.</div>
+<div><span>State money</span>None found</div>
+<div><span>Languages</span>"Over 16"</div>
+</div>
+<p>Paul Julius Reuter opened his London office at the Royal Exchange in 1851, selling stock prices before he sold news; the Morning Advertiser became his first newspaper client in 1858<sup class="ref">[<a href="#s-1">1</a>]</sup>. Today Reuters News is a business unit of Thomson Reuters, whose head office is in Toronto<sup class="ref">[<a href="#s-20">20</a>]</sup>. Woodbridge, the Thomson family's holding company, owned 68.21% of its common shares as of a November 2026 filing<sup class="ref">[<a href="#s-27">27</a>]</sup>. The news segment brought in $621m in revenue in the first nine months of 2025<sup class="ref">[<a href="#s-28">28</a>]</sup>. Reuters says it publishes in more than 16 languages, without listing them<sup class="ref">[<a href="#s-29">29</a>]</sup>.</p>
+<p>In December 2017 Myanmar arrested two Reuters reporters, Wa Lone and Kyaw Soe Oo, who were sentenced to seven years. They were freed by presidential pardon on 7 May 2019 after 511 days in detention, weeks after their work won Reuters the 2019 Pulitzer Prize for International Reporting<sup class="ref">[<a href="#s-30">30</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>The Reuters Trust Principles date from 1941, when the agency was owned by British newspaper groups including the Press Association. They state that "Reuters shall at no time pass into the hands of any one interest, group or faction" and that its "integrity, independence, and freedom from bias" shall be preserved. A Founders Share Company, created in 1984 when Reuters floated, holds a share with enhanced voting rights to block any takeover that would breach them<sup class="ref">[<a href="#s-31">31</a>]</sup>. Its chair is Stephen Toope, named in January 2026 to succeed Kim Williams<sup class="ref">[<a href="#s-32">32</a>]</sup>.</div>
+</article>
+
+<!-- AFP -->
+<article class="take" id="afp" style="--c:var(--m-chart)">
+<div class="slug"><span>BC-WIRES-03 · AFP</span><span>PARIS · est. 1944</span></div>
+<h3><span class="no">03</span>Agence France-Presse <small>France</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">State-chartered</span></div>
+<div><span>Legal form</span>Autonomous body under a 1957 law; no shareholders</div>
+<div><span>State money</span>About €120m (about $128m) a year, plus subscriptions</div>
+<div><span>Languages</span>6</div>
+</div>
+<p>AFP was born on 20 August 1944, during the liberation of Paris, when eight Resistance journalists, most of them former staff of the Havas agency, took over the Vichy regime's news office on the place de la Bourse. The first dispatches were run off on Roneo stencil duplicators and sent out by bicycle courier<sup class="ref">[<a href="#s-33">33</a>]</sup>. Since a law of 10 January 1957 it has been an autonomous body with no shareholders. Its board includes newspaper publishers, public broadcasters, representatives of state services that use it, and staff<sup class="ref">[<a href="#s-34">34</a>]</sup>. It publishes in French, English, German, Spanish, Portuguese and Arabic, and the culture ministry puts it at 201 offices, a presence in more than 150 countries and about 2,600 staff of 100 nationalities<sup class="ref">[<a href="#s-34">34</a>]</sup>.</p>
+<p>The state pays in two ways. It compensates AFP for its "missions of general interest": €113.3m (about $121m) in the 2023 budget, according to the culture ministry<sup class="ref">[<a href="#s-35">35</a>]</sup>, and €119m (about $127m) in 2024, according to the Senate<sup class="ref">[<a href="#s-36">36</a>]</sup>, under a scheme the European Commission approved in December 2023 at €120m (about $128m) a year for 2024 to 2028<sup class="ref">[<a href="#s-37">37</a>]</sup>. It also buys subscriptions for government departments: the Senate put these at €22.7m (about $24m) in 2024<sup class="ref">[<a href="#s-36">36</a>]</sup>, though one culture ministry page gives a much lower figure of €11m (about $12m) and another €21.7m (about $23m) for 2023<sup class="ref">[<a href="#s-34">34</a>, <a href="#s-35">35</a>]</sup>. In 2025 AFP reported €120m of state funding alongside €200.3m (about $214m) of commercial revenue and a small profit<sup class="ref">[<a href="#s-38">38</a>]</sup>. The 2026 budget bill provided €124m (about $133m) in compensation and €23.2m (about $25m) in subscriptions<sup class="ref">[<a href="#s-39">39</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>The 1957 statute requires AFP to provide "les éléments d'une information complète et objective" and forbids it to take account of "influences ou considérations de nature à compromettre l'exactitude ou l'objectivité de l'information": influences or considerations that would compromise the accuracy or objectivity of the news<sup class="ref">[<a href="#s-34">34</a>]</sup>.</div>
+</article>
+
+<!-- dpa -->
+<article class="take" id="dpa" style="--c:var(--m-press)">
+<div class="slug"><span>BC-WIRES-04 · DPA</span><span>HAMBURG / BERLIN · est. 1949</span></div>
+<h3><span class="no">04</span>dpa <small>Deutsche Presse-Agentur, Germany</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">Press</span></div>
+<div><span>Legal form</span>GmbH owned by about 170 media companies</div>
+<div><span>State money</span>Refuses contributions</div>
+<div><span>Languages</span>German, English, Spanish, Arabic</div>
+</div>
+<p>dpa was founded in Goslar in August 1949 by merging the news agencies of the western occupation zones, and sent its first item on 1 September 1949<sup class="ref">[<a href="#s-40">40</a>, <a href="#s-21">21</a>]</sup>. Its registered seat is Hamburg; its central newsroom has been in Berlin since 2010<sup class="ref">[<a href="#s-40">40</a>, <a href="#s-21">21</a>]</sup>. It is a limited company with 172 shareholders as of 2025, all of them publishers and broadcasters<sup class="ref">[<a href="#s-41">41</a>]</sup>. In 2025 it reported 692 staff at dpa itself, 1,320 across the group, 79 offices (51 of them in Germany) and turnover of about €107m (about $115m)<sup class="ref">[<a href="#s-21">21</a>]</sup>. Its core services are in German, English, Spanish and Arabic, though its 2024 annual report also lists French, Serbian and Russian output, probably through subsidiaries<sup class="ref">[<a href="#s-21">21</a>, <a href="#s-42">42</a>]</sup>.</p>
+<p>Its own history page records two milestones and a blunder: a false 1964 report that Nikita Khrushchev had died; ERNA, the first electronic news exchange, launched in 1973; and in 2022 its selection as lead agency of the European Newsroom in Brussels, shared by 18 agencies<sup class="ref">[<a href="#s-21">21</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>No shareholder may own more than 1.5% of the capital; all public broadcasters together may hold no more than 15%, and all broadcasters no more than 25%. dpa says it "rejects financial contributions from government agencies"; ministries buy its services as customers at market prices. Project funding from 2021 to the end of 2024 came to about €2.3m (about $2.5m), or 0.35% of business volume, the largest item being €1m (about $1.1m) from the interior ministry<sup class="ref">[<a href="#s-41">41</a>, <a href="#s-43">43</a>]</sup>.</div>
+</article>
+
+<!-- PA -->
+<article class="take" id="pa" style="--c:var(--m-press)">
+<div class="slug"><span>BC-WIRES-05 · PA</span><span>LONDON · est. 1868</span></div>
+<h3><span class="no">05</span>The Press Association <small>United Kingdom</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">Press</span></div>
+<div><span>Legal form</span>Private company</div>
+<div><span>State money</span>None found</div>
+<div><span>Languages</span>English</div>
+</div>
+<p>Provincial newspaper owners founded the Press Association in 1868 because they wanted an accurate, impartial supply of national news; its first press telegrams went out on 5 February 1870<sup class="ref">[<a href="#s-44">44</a>]</sup>. It serves the UK and Ireland. The agency rebranded as PA Media in 2018–19, and in October 2026 returned to the name the Press Association, with the group styled The PA; its chief executive, Emily Shelley, called it a "return to our roots"<sup class="ref">[<a href="#s-45">45</a>]</sup>. The group reported revenue of £115.9m (about $148m) in 2025, with an average of 970 staff<sup class="ref">[<a href="#s-46">46</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>PA has no statutory or trust-style independence clause of the kind AFP and Reuters have; its annual statement to the press regulator IPSO says it "must be editorially independent" and commits it to the Editors' Code<sup class="ref">[<a href="#s-47">47</a>]</sup>. Its place in agency history is as one of the newspaper owners of Reuters that agreed the 1941 Trust Principles<sup class="ref">[<a href="#s-31">31</a>]</sup>.</div>
+</article>
+
+<!-- EFE -->
+<article class="take" id="efe" style="--c:var(--m-chart)">
+<div class="slug"><span>BC-WIRES-06 · EFE</span><span>MADRID · est. 1939</span></div>
+<h3><span class="no">06</span>EFE <small>Spain</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">State-chartered</span></div>
+<div><span>Legal form</span>State company, 100% owned by SEPI</div>
+<div><span>State money</span>Contract, up to €53.9m (about $58m) a year</div>
+<div><span>Languages</span>Spanish and five others</div>
+</div>
+<p>EFE was set up in Burgos in 1939, as the Civil War ended in Franco's victory, and moved to Madrid the same year<sup class="ref">[<a href="#s-48">48</a>]</sup>. Its legal name, Agencia EFE, S.M.E., S.A.U., marks it as a single-shareholder state company; the shareholder is SEPI, the state holding company under the finance ministry<sup class="ref">[<a href="#s-49">49</a>, <a href="#s-50">50</a>]</sup>. It works under a public-service news contract: in October 2024 the Council of Ministers extended the framework through 2025 and 2026 with a maximum annual compensation of €53.9m (about $58m)<sup class="ref">[<a href="#s-49">49</a>]</sup>. State Media Monitor, citing the audited 2025 accounts, reports turnover of €89.56m (about $96m), of which €58.1m (about $62m) was public-service income, and a net loss of €15.78m (about $17m)<sup class="ref">[<a href="#s-50">50</a>]</sup>. Besides Spanish it has offered services in Portuguese, English, Arabic, Catalan and Galician<sup class="ref">[<a href="#s-48">48</a>]</sup>. EFE won the Prince of Asturias Award for Communication in 1995<sup class="ref">[<a href="#s-48">48</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>A newsroom statute, first approved in 2006, sets up an elected five-member newsroom council. The government proposes the president: in December 2023 it put forward Miguel Ángel Oliver, Pedro Sánchez's former secretary of state for communication, and a Congress committee approved him by 20 votes to 17, with the Partido Popular and Vox voting against<sup class="ref">[<a href="#s-50">50</a>, <a href="#s-51">51</a>]</sup>. State Media Monitor concluded that the evidence "does not establish a sustained, state-directed editorial line", while describing the government ties as "significant vulnerabilities"<sup class="ref">[<a href="#s-50">50</a>]</sup>.</div>
+</article>
+
+<!-- ANSA -->
+<article class="take" id="ansa" style="--c:var(--m-press)">
+<div class="slug"><span>BC-WIRES-07 · ANSA</span><span>ROME · est. 1945</span></div>
+<h3><span class="no">07</span>ANSA <small>Agenzia Nazionale Stampa Associata, Italy</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">Press</span></div>
+<div><span>Legal form</span>Cooperative of newspaper publishers</div>
+<div><span>State money</span>Government service contracts</div>
+<div><span>Languages</span>Italian, English, Spanish, Portuguese, Arabic</div>
+</div>
+<p>ANSA sent its first bulletin from Rome on 15 January 1945, replacing Stefani, the Fascist-era agency. Its owners were to be the newspapers themselves; its director, Luigi Contu, has said the Allies advised publisher ownership "so it would be free"<sup class="ref">[<a href="#s-52">52</a>, <a href="#s-53">53</a>]</sup>. It is still a cooperative of publishers, based on Via della Dataria in Rome<sup class="ref">[<a href="#s-54">54</a>]</sup>. The membership count depends on the date and the source: ANSA said three new partners joined in November 2022<sup class="ref">[<a href="#s-55">55</a>]</sup>, and L'Espresso put the total at "about thirty" in 2025<sup class="ref">[<a href="#s-53">53</a>]</sup>. It also sells services to the state: L'Indipendente reported in 2024 that ANSA's share of contracts awarded by the prime minister's information department was €6.36m (about $6.8m), out of more than €17m (about $18m) shared among 11 agencies<sup class="ref">[<a href="#s-56">56</a>]</sup>. Services run in Italian, English, Spanish and Portuguese, with ANSAmed covering the Mediterranean in English, Italian and Arabic<sup class="ref">[<a href="#s-57">57</a>]</sup>.</p>
+<p>On 11 February 2013 the ANSA Vatican correspondent Giovanna Chirri was alone in understanding Benedict XVI's Latin announcement that he would resign, and broke the story<sup class="ref">[<a href="#s-53">53</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>According to L'Espresso, the cooperative's founding statute, which it reports has not changed, commits the agency to objectivity, pluralism and timeliness<sup class="ref">[<a href="#s-53">53</a>]</sup>. ANSA's own internal ethics code bars the use of generative AI to create content<sup class="ref">[<a href="#s-53">53</a>]</sup>.</div>
+</article>
+
+<!-- Lusa -->
+<article class="take" id="lusa" style="--c:var(--m-chart)">
+<div class="slug"><span>BC-WIRES-08 · LUSA</span><span>LISBON · est. 1986</span></div>
+<h3><span class="no">08</span>Lusa <small>Portugal</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">State-chartered</span></div>
+<div><span>Legal form</span>State company, 100% state-owned since 2025</div>
+<div><span>State money</span>€15.0m (about $16m), 2025</div>
+<div><span>Languages</span>Portuguese, some English</div>
+</div>
+<p>Lusa was created in 1986 as a cooperative after the state agency ANOP and the private NP were wound up; the present company dates from a deed of December 1997<sup class="ref">[<a href="#s-58">58</a>]</sup>. The Portuguese state bought Global Media's stake in July 2024 and became sole owner in November 2025, then put in €5m (about $5.4m) of new capital<sup class="ref">[<a href="#s-58">58</a>, <a href="#s-59">59</a>]</sup>. Under a public-service contract running from 2022 to 2027, the state paid €14,984,438 (about $16m) in 2025, 19.1% more than in 2024. That year Lusa published 257,763 items, 706 a day, covering 202 countries, with delegations from Brussels to Macau and Timor-Leste<sup class="ref">[<a href="#s-60">60</a>]</sup>.</p>
+<p>Guinea-Bissau's government ordered Lusa's delegation closed and its journalists out in August 2025, and the agency's work there has been suspended since<sup class="ref">[<a href="#s-60">60</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>New statutes in January 2026 set out to "salvaguardar a independência e qualidade editorial" (safeguard editorial independence and quality). They created an advisory council of media bodies, staff, regions and parliamentary appointees that gives non-binding opinions on appointments to the board and of the news director, and board members may be dismissed only in exceptional cases<sup class="ref">[<a href="#s-61">61</a>]</sup>.</div>
+</article>
+
+<!-- APA -->
+<article class="take" id="apa" style="--c:var(--m-press)">
+<div class="slug"><span>BC-WIRES-09 · APA</span><span>VIENNA · est. 1946</span></div>
+<h3><span class="no">09</span>APA <small>Austria Presse Agentur, Austria</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">Press</span></div>
+<div><span>Legal form</span>Registered cooperative</div>
+<div><span>State money</span>No subsidies</div>
+<div><span>Languages</span>German</div>
+</div>
+<p>APA began on 1 September 1946 as a cooperative of Austrian daily newspapers<sup class="ref">[<a href="#s-62">62</a>]</sup>. Its largest member is the public broadcaster ORF with 45.6%, followed by the Styria group, oe24 and Kurier at roughly 11% each, according to its July 2025 disclosure under the Media Act; the country's biggest-selling paper, the Kronen Zeitung, is not a member<sup class="ref">[<a href="#s-63">63</a>, <a href="#s-64">64</a>]</sup>. A Swiss federal media commission study found in 2021 that APA receives no state subsidies or press funding, though the state is a customer<sup class="ref">[<a href="#s-64">64</a>]</sup>. In 2025 the group reported revenue of €77.5m (about $83m) and 474 full-time equivalent staff; the newsroom has 145 editors and produces about 350 of its own reports a day<sup class="ref">[<a href="#s-65">65</a>, <a href="#s-66">66</a>]</sup>. APA also owns 30% of Switzerland's Keystone-SDA and 24.24% of dpa-AFX, a financial news joint venture with dpa<sup class="ref">[<a href="#s-65">65</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>"Die Redaktionen der APA arbeiten nach den Grundsätzen Unabhängigkeit, Zuverlässigkeit, Ausgewogenheit und Schnelligkeit": independence, reliability, balance and speed<sup class="ref">[<a href="#s-66">66</a>]</sup>. In 2021 Reporters Without Borders Austria opposed a plan that would have brought APA under the Court of Audit through ORF's stake, arguing that APA "als Genossenschaft muss unabhängig bleiben" (as a cooperative, it must stay independent)<sup class="ref">[<a href="#s-67">67</a>]</sup>.</div>
+</article>
+
+<!-- Anadolu -->
+<article class="take" id="aa" style="--c:var(--m-chart)">
+<div class="slug"><span>BC-WIRES-10 · ANADOLU</span><span>ANKARA · est. 1920</span></div>
+<h3><span class="no">10</span>Anadolu Agency <small>Türkiye</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">State-chartered</span></div>
+<div><span>Legal form</span>Joint-stock company, state-controlled</div>
+<div><span>State money</span>Budget allocation via the Directorate of Communications</div>
+<div><span>Languages</span>13</div>
+</div>
+<p>Anadolu is older than the Turkish Republic. It was founded on 6 April 1920, during the War of Independence, on Mustafa Kemal's instruction, and sent its first reports on 12 April<sup class="ref">[<a href="#s-68">68</a>]</sup>. It has been a joint-stock company since 1925. The Treasury and Finance Ministry holds 47.75% of the shares directly, the agency holds 50.07% as its own shares, over which the Treasury has a statutory right of use, and 47 individuals hold the remaining 2.19%<sup class="ref">[<a href="#s-69">69</a>]</sup>. Most of its income comes through a section of the presidential Directorate of Communications budget, under contracts of up to five years<sup class="ref">[<a href="#s-70">70</a>, <a href="#s-69">69</a>]</sup>. It publishes in 13 languages, from Turkish, English and Arabic to Sorani and Kurmanji Kurdish, Bosnian and Macedonian, and claims 38 offices abroad as of 2026<sup class="ref">[<a href="#s-68">68</a>]</sup>.</p>
+<p>On the night of the Istanbul mayoral election of 31 March 2019, Anadolu stopped updating its results as the opposition candidate Ekrem İmamoğlu was overtaking, or had overtaken, the ruling party's candidate; the accounts differ on which, and Al-Monitor put the silence at about ten hours and Bianet at 13<sup class="ref">[<a href="#s-71">71</a>, <a href="#s-72">72</a>]</sup>. In May 2019 an Israeli air strike destroyed Anadolu's Gaza City bureau; Israel said Hamas used the building; Reporters Without Borders condemned the strike<sup class="ref">[<a href="#s-73">73</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>Article 133 of the Turkish constitution protects the autonomy of state-supported news agencies, and in 2020 the Constitutional Court struck down the Directorate of Communications' oversight of Anadolu<sup class="ref">[<a href="#s-69">69</a>]</sup>. Outside assessments are less generous: Reporters Without Borders has called it "the Turkish government's official news agency"<sup class="ref">[<a href="#s-73">73</a>]</sup>, and State Media Monitor classifies it as state-controlled<sup class="ref">[<a href="#s-69">69</a>]</sup>.</div>
+</article>
+
+<!-- Xinhua -->
+<article class="take" id="xinhua" style="--c:var(--m-organ)">
+<div class="slug"><span>BC-WIRES-11 · XINHUA</span><span>BEIJING · est. 1931</span></div>
+<h3><span class="no">11</span>Xinhua <small>China</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">State organ</span></div>
+<div><span>Legal form</span>Ministry-level institution under the State Council</div>
+<div><span>State money</span>CNY 2.13bn (about $317m), 2025</div>
+<div><span>Languages</span>15</div>
+</div>
+<p>Xinhua traces itself to the Red China News Agency of the Chinese Communist Party, founded in 1931, and is now a ministry-level institution directly under the State Council<sup class="ref">[<a href="#s-74">74</a>]</sup>. It is unusually open about its money. Its 2025 departmental final accounts show total income of CNY 6.59bn (about $983m), of which CNY 2.13bn (about $317m), about a third, was a direct appropriation from the general public budget. The same document says it publishes in 15 languages, 24 hours a day, to more than 8,000 media clients, through 184 overseas branches<sup class="ref">[<a href="#s-75">75</a>]</sup>.</p>
+<p>In February 2020 the US State Department designated Xinhua and four other Chinese state media outlets as "foreign missions", treating them as arms of the Chinese state<sup class="ref">[<a href="#s-76">76</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>Xinhua's own accounts describe its role without euphemism: it faithfully performs its duties as the "mouthpiece, eyes and ears, and think tank" of the Party Central Committee (党中央喉舌、耳目和智库)<sup class="ref">[<a href="#s-75">75</a>]</sup>.</div>
+</article>
+
+<!-- TASS -->
+<article class="take" id="tass" style="--c:var(--m-organ)">
+<div class="slug"><span>BC-WIRES-12 · TASS</span><span>MOSCOW · est. 1904</span></div>
+<h3><span class="no">12</span>TASS <small>Russia</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">State organ</span></div>
+<div><span>Legal form</span>Federal state unitary enterprise</div>
+<div><span>State money</span>RUB 4.8bn, 2025</div>
+<div><span>Languages</span>6</div>
+</div>
+<p>TASS dates its lineage to the St Petersburg Telegraph Agency, which began work on 1 September 1904 with about 70 staff, only nine of them journalists, reporting to the finance ministry. It became the Petrograd Telegraph Agency in 1914, ROSTA in 1918, the Telegraph Agency of the Soviet Union, TASS, in 1925, ITAR-TASS in 1992, and plain TASS again in 2014<sup class="ref">[<a href="#s-77">77</a>]</sup>. In Soviet times it held the exclusive right to gather and distribute information outside the USSR<sup class="ref">[<a href="#s-78">78</a>]</sup>. It now has 64 regional bureaus in Russia and 62 offices in 57 countries, more than 1,700 staff, and publishes in the six official UN languages: Russian, English, Arabic, Spanish, Chinese and French<sup class="ref">[<a href="#s-77">77</a>]</sup>. Kommersant reported a 2025 federal budget allocation of RUB 4.8bn<sup class="ref">[<a href="#s-79">79</a>]</sup>; the draft budget for 2027 set aside RUB 4.76bn<sup class="ref">[<a href="#s-80">80</a>]</sup>.</p>
+<p>Canada added TASS to its sanctions list under the Special Economic Measures (Russia) Regulations in July 2022<sup class="ref">[<a href="#s-81">81</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>TASS's own history says the Russian government confirmed it in 1994 as "the country's central state news agency", and that "the government of the Russian Federation is its founder"<sup class="ref">[<a href="#s-77">77</a>]</sup>. Its budget line is listed under its legal form, a federal state unitary enterprise<sup class="ref">[<a href="#s-79">79</a>]</sup>.</div>
+</article>
+
+<!-- KCNA -->
+<article class="take" id="kcna" style="--c:var(--m-organ)">
+<div class="slug"><span>BC-WIRES-13 · KCNA</span><span>PYONGYANG · est. 1946</span></div>
+<h3><span class="no">13</span>Korean Central News Agency <small>North Korea</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">State organ</span></div>
+<div><span>Legal form</span>State agency</div>
+<div><span>State money</span>No figures published</div>
+<div><span>Languages</span>Korean and others</div>
+</div>
+<p>KCNA was established in 1946 and is the official news agency of the North Korean government, with the stated aim of disseminating the government's policies and perspectives at home and abroad<sup class="ref">[<a href="#s-82">82</a>]</sup>. Its foreign-language output, including English and Spanish, has been published through North Korean state websites, which South Korea blocks: in 2010 South Korean users who tried to reach one were redirected to a police warning page<sup class="ref">[<a href="#s-83">83</a>]</sup>. In January 2012 AP opened a Pyongyang bureau inside the KCNA headquarters building<sup class="ref">[<a href="#s-84">84</a>]</sup>.</p>
+<p>In March 2013 KCNA released a photograph of a hovercraft landing exercise that AFP later withdrew from its own service "due to evidence of tampering": several of the craft appeared to have been digitally duplicated<sup class="ref">[<a href="#s-85">85</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>There is no independence clause to read. State Media Monitor describes KCNA as "technically accountable to the Korean Central Broadcasting Committee" but "in fact fully controlled by the propaganda unit at the Workers' Party of Korea"<sup class="ref">[<a href="#s-82">82</a>]</sup>.</div>
+</article>
+
+<!-- IRNA -->
+<article class="take" id="irna" style="--c:var(--m-organ)">
+<div class="slug"><span>BC-WIRES-14 · IRNA</span><span>TEHRAN · est. 1934</span></div>
+<h3><span class="no">14</span>IRNA <small>Islamic Republic News Agency, Iran</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">State organ</span></div>
+<div><span>Legal form</span>Under the Ministry of Culture and Islamic Guidance</div>
+<div><span>State money</span>No audited figure</div>
+<div><span>Languages</span>About 10</div>
+</div>
+<p>IRNA was founded by Iran's foreign ministry in 1934 as the Pars Agency and renamed by a parliamentary bill in 1981<sup class="ref">[<a href="#s-86">86</a>]</sup>. It sits under the Ministry of Culture and Islamic Guidance, whose minister appoints its managing director, and it has no independent board<sup class="ref">[<a href="#s-87">87</a>]</sup>. It publishes in about ten languages, including Persian, English and Arabic<sup class="ref">[<a href="#s-87">87</a>]</sup>, and its publishing arm extends to print: the daily Iran, the English-language Iran Daily, the Arabic Al-Vefagh, and Iran Sepid, a periodical in Braille<sup class="ref">[<a href="#s-86">86</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>None. The Iran Chamber Society describes IRNA as "government-funded and controlled"<sup class="ref">[<a href="#s-86">86</a>]</sup>, and State Media Monitor found no statutory editorial firewall<sup class="ref">[<a href="#s-87">87</a>]</sup>.</div>
+</article>
+
+<!-- Prensa Latina -->
+<article class="take" id="pl" style="--c:var(--m-organ)">
+<div class="slug"><span>BC-WIRES-15 · PRENSA LATINA</span><span>HAVANA · est. 1959</span></div>
+<h3><span class="no">15</span>Prensa Latina <small>Cuba</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">State organ</span></div>
+<div><span>Legal form</span>State agency (Agencia Informativa Latinoamericana S.A.)</div>
+<div><span>State money</span>No figure found</div>
+<div><span>Languages</span>7</div>
+</div>
+<p>Prensa Latina says it was founded on 16 June 1959 at the initiative of Fidel Castro, six months after the revolution<sup class="ref">[<a href="#s-88">88</a>]</sup>. It was conceived as a Latin American answer to the US wire services. It now runs editions in Spanish, English, Portuguese, Russian, French, Arabic and Italian, and says it has 30 bureaus on four continents<sup class="ref">[<a href="#s-88">88</a>]</sup>; the legal entity named on its website is Agencia Informativa Latinoamericana S.A.<sup class="ref">[<a href="#s-88">88</a>]</sup>.</p>
+<p>Its best-known story is about the agency itself. Cuban accounts, largely from the people involved, say that in 1960 its Argentine founding director, Jorge Ricardo Masetti, noticed coded traffic from Guatemala passing over the agency's teleprinter. The writer Rodolfo Walsh decrypted it with the help of cryptography manuals bought in a Havana bookshop, and it turned out to concern the training of an invasion force in Guatemala, the prelude to the Bay of Pigs<sup class="ref">[<a href="#s-89">89</a>]</sup>. The account rests mainly on participants' memories.</p>
+<div class="fine"><b>The fine print</b>Prensa Latina makes no claim to independence from the Cuban state; its own anniversary piece is titled "Resistencia y verdad" (resistance and truth)<sup class="ref">[<a href="#s-88">88</a>]</sup>.</div>
+</article>
+
+<!-- Kyodo -->
+<article class="take" id="kyodo" style="--c:var(--m-press)">
+<div class="slug"><span>BC-WIRES-16 · KYODO</span><span>TOKYO · est. 1945</span></div>
+<h3><span class="no">16</span>Kyodo News <small>Japan</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">Press</span></div>
+<div><span>Legal form</span>General incorporated association of member media</div>
+<div><span>State money</span>Foreign Ministry service contract</div>
+<div><span>Languages</span>Japanese, English, Chinese</div>
+</div>
+<p>Kyodo was founded on 1 November 1945 as a cooperative of the press, the day after the wartime state agency Domei was disbanded; Jiji Press, a for-profit company, came out of the same break-up<sup class="ref">[<a href="#s-90">90</a>, <a href="#s-91">91</a>]</sup>. Domei itself had been formed partly through a 1936 swap with Dentsu, which handed over its news business and took Domei's advertising arm in return<sup class="ref">[<a href="#s-90">90</a>]</sup>. Kyodo is now a general incorporated association with 56 member companies, newspapers across Japan plus the public broadcaster NHK, and no share capital; its commercial work runs through a stock company, K.K. Kyodo News, founded in 1972<sup class="ref">[<a href="#s-92">92</a>, <a href="#s-93">93</a>]</sup>. It had 1,499 employees in April 2025, 42 overseas bureaus, and ordinary revenue of ¥41.2bn (about $255m) in the year to March 2025, and publishes in English and Chinese as well as Japanese<sup class="ref">[<a href="#s-92">92</a>]</sup>. Its headquarters is the Shiodome Media Tower in Tokyo<sup class="ref">[<a href="#s-93">93</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>Kyodo publishes no independence charter, but it does take government money for a defined service. The foreign ministry's own review sheet shows a no-bid contract worth ¥237m (about $1.5m) in fiscal 2010 for a round-the-clock bilingual news service to the ministry and its missions abroad<sup class="ref">[<a href="#s-94">94</a>]</sup>. No current figure was found.</div>
+</article>
+
+<!-- PTI -->
+<article class="take" id="pti" style="--c:var(--m-press)">
+<div class="slug"><span>BC-WIRES-17 · PTI</span><span>NEW DELHI · est. 1947</span></div>
+<h3><span class="no">17</span>Press Trust of India <small>India</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">Press</span></div>
+<div><span>Legal form</span>Not-for-profit company owned by newspapers</div>
+<div><span>State money</span>State broadcaster's subscription ended 2020</div>
+<div><span>Languages</span>Mainly English</div>
+</div>
+<p>PTI was registered on 27 August 1947, a fortnight after independence, and began operating in 1949<sup class="ref">[<a href="#s-95">95</a>]</sup>. It describes itself as "a not-for-profit, private limited company owned by a group of Indian newspapers"; its shareholder papers take no dividends<sup class="ref">[<a href="#s-96">96</a>, <a href="#s-95">95</a>]</sup>. It publishes mainly in English, and told the International Fact-Checking Network in 2023 that it had more than 400 journalists and 500 stringers<sup class="ref">[<a href="#s-96">96</a>]</sup>.</p>
+<p>In June 2020, after PTI interviewed China's ambassador during the border crisis, the state broadcaster Prasar Bharati wrote to the agency alleging, according to ThePrint, that its reporting was detrimental to India's national interest, and put its subscription, worth more than Rs 6.75 crore (about $731,000) a year, under review<sup class="ref">[<a href="#s-97">97</a>]</sup>. It ended the subscription in October 2020<sup class="ref">[<a href="#s-98">98</a>]</sup>, and later signed a two-year feed deal worth about Rs 7.7 crore (about $834,000) with Hindusthan Samachar, an agency backed by the Hindu nationalist RSS<sup class="ref">[<a href="#s-99">99</a>]</sup>. PTI had been forced together with its rivals once before: during the 1975–77 Emergency, it and three other agencies were merged into a single agency, Samachar, and revived separately afterwards<sup class="ref">[<a href="#s-100">100</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>PTI says its structure keeps it "independent and free of any political, financial or business influence", and that its shareholders have "no say in business or editorial policies"<sup class="ref">[<a href="#s-96">96</a>]</sup>.</div>
+</article>
+
+<!-- Yonhap -->
+<article class="take" id="yonhap" style="--c:var(--m-chart)">
+<div class="slug"><span>BC-WIRES-18 · YONHAP</span><span>SEOUL · est. 1980</span></div>
+<h3><span class="no">18</span>Yonhap <small>South Korea</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">State-chartered</span></div>
+<div><span>Legal form</span>Company under a news-agency statute</div>
+<div><span>State money</span>Government subscription fee</div>
+<div><span>Languages</span>Korean, English and others</div>
+</div>
+<p>Yonhap was formed in December 1980, under the military government of Chun Doo-hwan, by merging South Korea's existing agencies<sup class="ref">[<a href="#s-101">101</a>]</sup>. It is governed by the Act on the Promotion of News Communications, which defines its status and duties, contains an article on the "independence of editorial rights" and sets up the Korea News Agency Commission, KONAC<sup class="ref">[<a href="#s-102">102</a>]</sup>. KONAC owns 30.77%, the broadcasters KBS and MBC about 28% and 22%<sup class="ref">[<a href="#s-101">101</a>]</sup>. KONAC's seven directors are appointed by the president, on nominations from the government (two), the National Assembly (three), the newspaper association and the broadcasters' association (one each), and it recommends Yonhap's executives<sup class="ref">[<a href="#s-103">103</a>]</sup>.</p>
+<p>The government also pays Yonhap an annual subscription fee, and the amount has swung sharply:</p>
+<table class="mini"><thead><tr><th>Year</th><th>Government subscription fee</th></tr></thead><tbody>
+<tr><td class="mono">2021–22</td><td>KRW 32.8bn (about $24m) a year</td></tr>
+<tr><td class="mono">2023</td><td>KRW 27.86bn (about $21m)</td></tr>
+<tr><td class="mono">2024</td><td>KRW 5bn (about $3.7m), after a cut</td></tr>
+<tr><td class="mono">2025</td><td>About KRW 25.4bn (about $19m), restored by a supplementary budget</td></tr>
+<tr><td class="mono">2026</td><td>KRW 27.9bn (about $21m) budgeted</td></tr>
+</tbody></table>
+<p class="mapcap">Sources: Journalists Association of Korea<sup class="ref">[<a href="#s-104">104</a>, <a href="#s-105">105</a>]</sup>.</p>
+<p>The cuts hollowed out its foreign network: from 60 people at the end of 2022, to 37 people in 23 locations in May 2026<sup class="ref">[<a href="#s-106">106</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>State Media Monitor found "no direct government instructions" on editorial decisions but described the presidentially appointed board as a structural risk<sup class="ref">[<a href="#s-101">101</a>]</sup>. In November 2026 a bill to enlarge the board and add a citizens' committee to choose Yonhap's president cleared a National Assembly subcommittee, against the opposition of the People Power Party<sup class="ref">[<a href="#s-107">107</a>]</sup>.</div>
+</article>
+
+<!-- AAP -->
+<article class="take" id="aap" style="--c:var(--m-nfp)">
+<div class="slug"><span>BC-WIRES-19 · AAP</span><span>SYDNEY · est. 1935</span></div>
+<h3><span class="no">19</span>Australian Associated Press <small>Australia</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">Not-for-profit</span></div>
+<div><span>Legal form</span>Not-for-profit charity</div>
+<div><span>State money</span>Federal grants</div>
+<div><span>Languages</span>English</div>
+</div>
+<p>AAP was founded in 1935<sup class="ref">[<a href="#s-108">108</a>]</sup> and for most of its life was owned by Australia's big newspaper groups. In March 2020 its shareholders, including News Corp and Nine, announced it would close<sup class="ref">[<a href="#s-109">109</a>]</sup>. On 29 June 2020 a consortium of philanthropists and investors finalised a deal to buy the newswire, with settlement due at the end of July<sup class="ref">[<a href="#s-110">110</a>, <a href="#s-111">111</a>]</sup>, and it now describes itself as a "purpose-driven not-for-profit company" and a charity<sup class="ref">[<a href="#s-108">108</a>, <a href="#s-112">112</a>]</sup>.</p>
+<p>The federal government has kept it going since. AAP received A$5m (about $3.2m) from a public-interest news programme in September 2020<sup class="ref">[<a href="#s-109">109</a>]</sup>, A$15m (about $9.7m) in the May 2021 budget<sup class="ref">[<a href="#s-113">113</a>]</sup>, a A$6m (about $3.9m) bridging grant in December 2023<sup class="ref">[<a href="#s-114">114</a>]</sup>, A$33m (about $21m) over three years under the News Media Assistance Program<sup class="ref">[<a href="#s-115">115</a>]</sup>, and a top-up in the May 2026 budget that took federal funding for 2026–27 to A$26m (about $17m)<sup class="ref">[<a href="#s-116">116</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>AAP's Charter of Editorial Independence requires it to be "free of the influence of advertisers and other bias"; it takes no advertising and publishes no opinion, and calls itself "Australia's only independent national newswire service"<sup class="ref">[<a href="#s-112">112</a>, <a href="#s-108">108</a>]</sup>. The charter says nothing about its now-largest single funder, the federal government.</div>
+</article>
+
+<!-- CP -->
+<article class="take" id="cp" style="--c:var(--m-comm)">
+<div class="slug"><span>BC-WIRES-20 · CP</span><span>TORONTO · est. 1917</span></div>
+<h3><span class="no">20</span>The Canadian Press <small>Canada</small></h3>
+<div class="facts">
+<div><span>Model</span><span class="model">Commercial</span></div>
+<div><span>Legal form</span>Private company owned by media groups</div>
+<div><span>State money</span>Small federal grants</div>
+<div><span>Languages</span>English, French</div>
+</div>
+<p>The Canadian Press was set up in 1917, by its own account, to bring home news of Canadian troops in the First World War, as a non-profit cooperative owned by its member newspapers<sup class="ref">[<a href="#s-117">117</a>]</sup>; The Canadian Encyclopedia traces its roots to a company formed in 1910 to redistribute AP copy<sup class="ref">[<a href="#s-118">118</a>]</sup>. Its French service, La Presse Canadienne, followed in 1951<sup class="ref">[<a href="#s-118">118</a>]</sup>. In 2010, facing a pension shortfall of about C$35m (about $24m), the cooperative ended: Torstar, The Globe and Mail and Gesca, owner of La Presse, invested in a for-profit company, and the former members became paying clients<sup class="ref">[<a href="#s-119">119</a>, <a href="#s-120">120</a>]</sup>. Its editorial staff fell from 407 in the early 1980s to about 190 by 2017<sup class="ref">[<a href="#s-117">117</a>]</sup>.</p>
+<div class="fine"><b>The fine print</b>CP said in 2010 that its editorial independence would be maintained under the new owners<sup class="ref">[<a href="#s-119">119</a>]</sup>. Its published news principles contain no clause on independence from its owners<sup class="ref">[<a href="#s-121">121</a>]</sup>. Its government money is small: a C$74,950 (about $52,000) research-council grant in 2025–26 to work on its historical archive is one example<sup class="ref">[<a href="#s-122">122</a>]</sup>.</div>
+</article>
+</section>
+
+<section id="sources">
+<h2><span class="n">04 · Sources</span>Sources</h2>
+<p class="mapcap">Accessed December 2026. Where an agency's own pages could not be reached, entries rely on the secondary sources listed; figures that change are dated in the text.</p>
+<ol class="src">
+<li id="s-1"><a href="https://pressgazette.co.uk/news/happy-200th-birthday-to-paul-julius-reuter-journalism-innovator-who-founded-a-news-empire-with-pigeons/">Happy 200th birthday to Paul Julius Reuter</a>. Press Gazette.</li>
+<li id="s-2"><a href="https://www.smithsonianmag.com/arts-culture/associated-press-turns-175-years-old-180977462/">The Associated Press Turns 175 Years Old</a>. Smithsonian Magazine.</li>
+<li id="s-3"><a href="https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf">Euro foreign exchange reference rates (daily table)</a>. European Central Bank.</li>
+<li id="s-4"><a href="https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218">Euro foreign exchange reference rates as of 18 December 2026</a>. Banca d&#x27;Italia (republishing ECB reference rates).</li>
+<li id="s-5"><a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html">ECB euro reference exchange rate: US dollar (USD)</a>. European Central Bank.</li>
+<li id="s-6"><a href="https://highered.mheducation.com/sites/0073378917/student_view0/glossary.html">Journalism glossary</a>. McGraw-Hill Higher Education.</li>
+<li id="s-7"><a href="https://coppelljournalism.wordpress.com/wp-content/uploads/2011/11/ap-stylebook.pdf">The Associated Press Stylebook and Briefing on Media Law, 35th edition (2000), posted copy</a>. Associated Press (copy hosted by Coppell Journalism).</li>
+<li id="s-8"><a href="https://www.mediareform.org.uk/wp-content/uploads/2015/12/Reuters_Handbook_of_Journalism.pdf">Reuters Handbook of Journalism (copy)</a>. Reuters (copy hosted by the Media Reform Coalition).</li>
+<li id="s-9"><a href="https://gcp-web.sjsu.edu/writingcenter/docs/handouts/AP%20Style-2024.pdf">AP Style (handout based on the 56th edition)</a>. San José State University Writing Center.</li>
+<li id="s-10"><a href="https://www.poynter.org/?p=11797">Datelines, Bylines, Other Lines (Julie Moos)</a>. Poynter, 2003.</li>
+<li id="s-11"><a href="https://thebaron.info/news/article/2012/10/15/on-giving-credit-where-it-is-due">On giving credit where it is due (Chris Elliott, The Guardian&#x27;s readers&#x27; editor)</a>. The Baron, 15 October 2012.</li>
+<li id="s-12"><a href="https://iptc.org/thirdparty/ANPA/ANPA89.pdf">ANPA Wire Service Transmission Guidelines No. 89-3 (1989)</a>. American Newspaper Publishers Association, hosted by IPTC.</li>
+<li id="s-13"><a href="https://www.ksl.com/article/28942844/bc-ap-service-guide">BC-AP Service Guide</a>. AP via KSL.com, 4 March 2014.</li>
+<li id="s-14"><a href="https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/12202/12202-document-support-sur-linformation-de-lafp.pdf">Document support sur l&#x27;information de l&#x27;AFP</a>. Éduscol (Ministère de l&#x27;Éducation nationale, France).</li>
+<li id="s-15"><a href="https://cdn.essentiels.bnf.fr/uploads/media/attachment/20231108091236000000_ficheafp.pdf">Fiche AFP</a>. Bibliothèque nationale de France, Les Essentiels.</li>
+<li id="s-16"><a href="https://iptc.org/std/topicset/topicset.iptc-urgency.xml">NewsCodes: urgency</a>. IPTC.</li>
+<li id="s-17"><a href="https://www.upi.com/Archives/2003/11/14/UPIs-Pulitzer-winning-coverage-of-JFK/4008667018804/">UPI&#x27;s Pulitzer-winning coverage of JFK</a>. UPI, 14 November 2003.</li>
+<li id="s-18"><a href="https://www.pulitzer.org/article/merriman-smiths-account-jfks-assassination">Merriman Smith&#x27;s account of JFK&#x27;s assassination</a>. The Pulitzer Prizes.</li>
+<li id="s-19"><a href="https://guides.library.columbia.edu/journalism/daybook">Journalism research guide: daybooks</a>. Columbia University Libraries.</li>
+<li id="s-20"><a href="https://www.sec.gov/Archives/edgar/data/1075124/000119312526094222/tri-ex99_1.htm">Thomson Reuters annual report, Form 40-F exhibit (FY2025)</a>. US Securities and Exchange Commission (EDGAR).</li>
+<li id="s-21"><a href="https://www.dpa.com/en/about-dpa/figures-history">Figures and history</a>. dpa.</li>
+<li id="s-22"><a href="https://ropercenter.cornell.edu/associated-press">Associated Press</a>. Roper Center for Public Opinion Research, Cornell University.</li>
+<li id="s-23"><a href="https://www.newsmediacoalition.org/companyprofile/associated-press/">Company profile: Associated Press</a>. News Media Coalition.</li>
+<li id="s-24"><a href="https://www.npr.org/sections/thetwo-way/2012/05/04/152009170/ap-apologizes-for-wwii-era-firing-of-reporter">AP apologizes for WWII-era firing of reporter</a>. NPR, 4 May 2012.</li>
+<li id="s-25"><a href="https://www.axios.com/2025/06/06/ap-ban-white-house-appeals-court">Appeals court allows White House to restrict AP access</a>. Axios, 6 June 2025.</li>
+<li id="s-26"><a href="https://www.clickorlando.com/news/2026/09/03/across-us-history-the-ap-has-watched-chronicled-and-helped-people-understand-a-complex-world/">Across US history, the AP has watched, chronicled and helped people understand a complex world (David Bauder, AP)</a>. AP via ClickOrlando, 3 September 2026.</li>
+<li id="s-27"><a href="https://www.sec.gov/Archives/edgar/data/0001075124/000114036126043900/primary_doc.xml">Schedule 13D/A: Woodbridge holding in Thomson Reuters</a>. US Securities and Exchange Commission (EDGAR).</li>
+<li id="s-28"><a href="https://www.sec.gov/Archives/edgar/data/1075124/000119312525267009/tri-ex99_1.htm">Thomson Reuters third-quarter 2025 results</a>. US Securities and Exchange Commission (EDGAR).</li>
+<li id="s-29"><a href="https://www.thomsonreuters.com/en/products-services/reuters-news-agency.html">Reuters News Agency</a>. Thomson Reuters.</li>
+<li id="s-30"><a href="https://www.pulitzer.org/news/2019-pulitzer-prize-winning-reuters-journalists-freed-presidential-pardon-myanmar">2019 Pulitzer Prize-winning Reuters journalists freed by presidential pardon in Myanmar</a>. The Pulitzer Prizes.</li>
+<li id="s-31"><a href="https://thomsonreuters.com/en/about-us/trust-principles.html">Trust Principles</a>. Thomson Reuters.</li>
+<li id="s-32"><a href="https://www.thomsonreuters.com/en/press-releases/2026/january/chairman-of-thomson-reuters-founders-share-company-kim-williams-to-retire-board-appoints-dr-stephen-j-toope-as-successor-and-names-emma-cowdroy-as-director">Chairman of Thomson Reuters Founders Share Company Kim Williams to retire; board appoints Dr Stephen J. Toope as successor</a>. Thomson Reuters, January 2026.</li>
+<li id="s-33"><a href="https://etvbharat.com/en/!offbeat/eighty-years-ago-as-paris-was-liberated-agence-france-presse-afp-was-born-enn24081402146">Eighty years ago, as Paris was liberated, Agence France-Presse was born (AFP)</a>. AFP via ETV Bharat, August 2024.</li>
+<li id="s-34"><a href="https://www.culture.gouv.fr/fr/Divers/Presentation-de-l-Agence-France-Presse">Présentation de l&#x27;Agence France-Presse</a>. Ministère de la Culture (France).</li>
+<li id="s-35"><a href="https://www.culture.gouv.fr/en/Divers/Presentation-of-Agence-France-Presse">Presentation of Agence France-Presse (English page)</a>. Ministère de la Culture (France).</li>
+<li id="s-36"><a href="https://www.senat.fr/rap/l23-128-319/l23-128-3193.html">Projet de loi de finances pour 2024: Médias, livre et industries culturelles (rapport)</a>. Sénat (France).</li>
+<li id="s-37"><a href="https://agenceurope.eu/en/bulletin/article/13317/25/european-commission-validates-french-measure-to-provide-annual-compensation-of-eur120-million-to-agence-france-presse">European Commission validates French measure to provide annual compensation of EUR 120 million to Agence France-Presse</a>. Agence Europe.</li>
+<li id="s-38"><a href="https://www.cbnews.fr/medias/afp-affiche-leger-benefice-2025">L&#x27;AFP affiche un léger bénéfice en 2025</a>. CB News, 19 April 2026.</li>
+<li id="s-39"><a href="https://www.senat.fr/fileadmin/cru-1762483659/Commissions/Culture_Education_Communication/2025-2026/PLF2026_Essentiel_Presse_VersionFinale.pdf">PLF 2026: l&#x27;essentiel, Presse</a>. Sénat, commission de la culture (France).</li>
+<li id="s-40"><a href="https://dewiki.de/Lexikon/Dpa">dpa (Deutsche Presse-Agentur)</a>. dewiki.de (mirror of German Wikipedia).</li>
+<li id="s-41"><a href="https://www.dpa.com/en/company/ownership-structure/">Ownership structure</a>. dpa.</li>
+<li id="s-42"><a href="https://www.lobbyregister.bundestag.de/media/2c/3f/631548/dpa_Geschaftsbericht_2024.pdf">dpa Geschäftsbericht 2024</a>. dpa, via Lobbyregister des Deutschen Bundestages.</li>
+<li id="s-43"><a href="https://www.dpa.com/en/about-dpa/independence">Independence</a>. dpa.</li>
+<li id="s-44"><a href="https://www.newsmediacoalition.org/?p=191">Company profile: PA Media</a>. News Media Coalition.</li>
+<li id="s-45"><a href="https://inpublishing.co.uk/articles/pa-rebrands-27009">PA rebrands</a>. InPublishing, October 2026.</li>
+<li id="s-46"><a href="https://pressgazette.co.uk/media_business/pa-media-group-revenue-flat-in-2025-afte-decade-of-growth/">PA Media Group revenue flat in 2025 after decade of growth</a>. Press Gazette, 29 September 2026.</li>
+<li id="s-47"><a href="https://www.ipso.co.uk/media/2392/pa-media-annual-statement.pdf">PA Media annual statement</a>. Independent Press Standards Organisation (IPSO).</li>
+<li id="s-48"><a href="https://www.enciclopedia.cat/EC-GEC-0244889">Agència EFE</a>. Enciclopèdia Catalana.</li>
+<li id="s-49"><a href="https://www.hacienda.gob.es/GabineteMinistro/Notas%20Prensa/2024/CONSEJO-MINISTROS/08-10-24-NP-CM-Prorroga-contrato-Agencia-EFE.pdf">Nota de prensa: prórroga del contrato con la Agencia EFE (8 October 2024)</a>. Ministerio de Hacienda (Spain).</li>
+<li id="s-50"><a href="https://statemediamonitor.com/?p=1255">EFE</a>. State Media Monitor (Media and Journalism Research Center).</li>
+<li id="s-51"><a href="https://theobjective.com/espana/politica/2023-12-12/miguel-angel-oliver-gobierno-presidente-efe/">Miguel Ángel Oliver, presidente de EFE</a>. The Objective, 12 December 2023.</li>
+<li id="s-52"><a href="https://www.ilpost.it/2020/01/15/ansa-agenzia-stampa/">L&#x27;ANSA ha 75 anni</a>. Il Post, 15 January 2020.</li>
+<li id="s-53"><a href="https://lespresso.it/c/attualita/2025/1/20/lansa-fa-ottanta-cosa-resta-del-take-ai-tempi-di-trump/52559">L&#x27;ANSA fa ottanta: cosa resta del take ai tempi di Trump</a>. L&#x27;Espresso, 20 January 2025.</li>
+<li id="s-54"><a href="https://ansa.it/corporate/en/info/profile.html">Profile</a>. ANSA.</li>
+<li id="s-55"><a href="https://ansa.it/english/news/2022/11/04/three-new-partners-join-ansas-ownership-cooperative_c62233f3-0e71-4d61-905d-3d55898f174f.html">Three new partners join ANSA&#x27;s ownership cooperative</a>. ANSA, 4 November 2022.</li>
+<li id="s-56"><a href="https://lindipendente.online/2024/06/24/il-governo-meloni-distribuisce-17-milioni-di-euro-alle-agenzie-di-stampa/">Il governo Meloni distribuisce 17 milioni di euro alle agenzie di stampa</a>. L&#x27;Indipendente, 24 June 2024.</li>
+<li id="s-57"><a href="https://www.ansa.it/corporate/it/informazione.html">L&#x27;informazione</a>. ANSA.</li>
+<li id="s-58"><a href="https://www2.lusa.pt/Files/lusamaterial/PDFs/Lusa_Relatorio_de_Governo_Societario_2025.pdf">Relatório de Governo Societário 2025</a>. Lusa – Agência de Notícias de Portugal.</li>
+<li id="s-59"><a href="https://eco.sapo.pt/2026/01/22/aumento-de-capital-da-lusa-e-para-financiar-a-modernizacao-da-agencia-de-noticias/">Aumento de capital da Lusa é para financiar a modernização da agência</a>. ECO, 22 January 2026.</li>
+<li id="s-60"><a href="https://www.lusa.pt/Files/lusamaterial/PDFs/Lusa_RelAnual_CPSNIIP_2025.pdf">Relatório Anual do Contrato de Prestação de Serviço Noticioso e Informativo de Interesse Público 2025</a>. Lusa – Agência de Notícias de Portugal.</li>
+<li id="s-61"><a href="https://portugal.gov.pt/gc25/comunicacao/comunicados/agencia-lusa-novos-estatutos-aumento-de-capital-e-novo-conselho-de-administracao">Agência Lusa: novos estatutos, aumento de capital e novo conselho de administração</a>. Governo de Portugal, 13 January 2026.</li>
+<li id="s-62"><a href="https://value-news.apa.at/index.html%3Fp=3889.html">APA anniversary history</a>. APA Value News.</li>
+<li id="s-63"><a href="https://apa.at/wp-content/uploads/2020/05/COMM_Offenlegung_07-2025.pdf">Offenlegung gemäß Mediengesetz (07/2025)</a>. APA.</li>
+<li id="s-64"><a href="https://www.emek.admin.ch/dam/it/sd-web/XJfcSllwFx95/Europaeische_Nachrichtenagenturen_20210831_Laenderberichte.pdf">Europäische Nachrichtenagenturen: Länderberichte (2021)</a>. Eidgenössische Medienkommission EMEK (Switzerland).</li>
+<li id="s-65"><a href="https://apa.at/about/facts-figures/">Facts &amp; figures</a>. APA.</li>
+<li id="s-66"><a href="https://apa.at/about/die-redaktion/">Die Redaktion</a>. APA.</li>
+<li id="s-67"><a href="https://orf.at/stories/3208311/">Reporter ohne Grenzen gegen Rechnungshof-Prüfung der APA</a>. ORF.at, 7 April 2021.</li>
+<li id="s-68"><a href="https://www.aa.com.tr/en/turkiye/-covering-the-changing-world-anadolu-celebrates-its-106th-anniversary/3892797">Covering the changing world: Anadolu celebrates its 106th anniversary</a>. Anadolu Agency, April 2026.</li>
+<li id="s-69"><a href="https://statemediamonitor.com/?p=1178">Anadolu Agency</a>. State Media Monitor (Media and Journalism Research Center).</li>
+<li id="s-70"><a href="https://sayistay.gov.tr/reports/download/X6QLV2qoyp-iletisim-baskanligi">İletişim Başkanlığı 2024 yılı denetim raporu</a>. Sayıştay (Turkish Court of Accounts).</li>
+<li id="s-71"><a href="https://www.al-monitor.com/originals/2019/04/turkey-official-news-agency-under-fire-for-election-coverage.html">Turkey&#x27;s official news agency under fire for election coverage</a>. Al-Monitor, April 2019.</li>
+<li id="s-72"><a href="https://bianet.org/english/politics/207014-state-run-aa-declares-chp-ahead-in-istanbul-elections-after-13-hour-silence">State-run AA declares CHP ahead in Istanbul elections after 13-hour silence</a>. Bianet, April 2019.</li>
+<li id="s-73"><a href="https://rsf.org/en/israeli-air-strike-destroys-turkish-news-agency-s-gaza-city-bureau">Israeli air strike destroys Turkish news agency&#x27;s Gaza City bureau</a>. Reporters Without Borders, 7 May 2019.</li>
+<li id="s-74"><a href="https://statemediamonitor.com/2026/08/xinhua/">Xinhua</a>. State Media Monitor (Media and Journalism Research Center), August 2026.</li>
+<li id="s-75"><a href="https://www.news.cn/xinhuashe/xxgk/xhtxs2025ndbmjs.pdf">新华通讯社2025年度部门决算 (Xinhua 2025 departmental final accounts)</a>. Xinhua News Agency.</li>
+<li id="s-76"><a href="https://cpj.org/2020/02/us-reclassifies-5-chinese-state-media-organization/">US reclassifies 5 Chinese state media organizations as &#x27;foreign missions&#x27;</a>. Committee to Protect Journalists, February 2020.</li>
+<li id="s-77"><a href="https://tass.com/society/1836641">FACTBOX: A history of TASS</a>. TASS.</li>
+<li id="s-78"><a href="https://tass.com/history">History</a>. TASS.</li>
+<li id="s-79"><a href="https://www.sostav.ru/publication/gosudarstvo-vydelit-gosudarstvennym-smi-pochti-140-mlrd-rublej-71914.html">Государство выделит государственным СМИ почти 140 млрд рублей</a>. Sostav (citing Kommersant).</li>
+<li id="s-80"><a href="https://novayagazeta.eu/articles/2026/10/01/v-proekte-biudzheta-zalozhili-145-mlrd-rublei-na-propagandu-i-podderzhku-smi-news">В проекте бюджета заложили 145 млрд рублей на пропаганду и поддержку СМИ</a>. Novaya Gazeta Europe, 1 October 2026.</li>
+<li id="s-81"><a href="https://gazette.gc.ca/rp-pr/p2/2022/2022-07-20/html/sor-dors170-eng.html">Regulations Amending the Special Economic Measures (Russia) Regulations, SOR/2022-170</a>. Canada Gazette, Part II, 20 July 2022.</li>
+<li id="s-82"><a href="https://statemediamonitor.com/?p=2087">Korean Central News Agency (KCNA)</a>. State Media Monitor (Media and Journalism Research Center).</li>
+<li id="s-83"><a href="https://www.computerworld.com/article/1539358/s-korea-begins-blocking-new-n-korean-web-site.html">South Korea begins blocking new North Korean web site</a>. Computerworld, 2010.</li>
+<li id="s-84"><a href="https://www.arabnews.com/node/404078">AP opens Pyongyang bureau (AP)</a>. Arab News, January 2012.</li>
+<li id="s-85"><a href="https://www.huffpost.com/entry/north-korea-marine-landing-photoshop_n_2963348">North Korea marine landing photo appears to be photoshopped</a>. HuffPost, March 2013.</li>
+<li id="s-86"><a href="https://iranchamber.com/media/articles/islamic_republic_news_agency.php">Islamic Republic News Agency (IRNA)</a>. Iran Chamber Society.</li>
+<li id="s-87"><a href="https://statemediamonitor.com/2023/08/islamic-republic-news-agency-irna/">Islamic Republic News Agency (IRNA)</a>. State Media Monitor (Media and Journalism Research Center).</li>
+<li id="s-88"><a href="https://www.prensa-latina.cu/2026/06/16/67-anos-de-prensa-latina-resistencia-y-verdad/">67 años de Prensa Latina: Resistencia y verdad</a>. Prensa Latina, 16 June 2026.</li>
+<li id="s-89"><a href="https://cubarte.cult.cu/en/about-cuban-literature/memories-journalist">Memories of a journalist</a>. Cubarte.</li>
+<li id="s-90"><a href="https://www.kyodo.co.jp/?p=37524">History of news agencies</a>. Kyodo News.</li>
+<li id="s-91"><a href="https://jiji.co.jp/en/company/aboutus">About us</a>. Jiji Press.</li>
+<li id="s-92"><a href="https://job.mynavi.jp/27/pc/search/corp65274/outline.html">共同通信社 会社概要 (Kyodo News company outline)</a>. Mynavi.</li>
+<li id="s-93"><a href="https://www.kyodo.co.jp/corp/wp-json/wp/v2/pages/174">Company profile, K.K. Kyodo News</a>. Kyodo News.</li>
+<li id="s-94"><a href="https://www.mofa.go.jp/mofaj/annai/yosan_kessan/kanshi_kouritsuka/gyosei_review/h23/h22jigyo/pdfs/0173.pdf">Administrative review sheet: Kyodo bilingual news service</a>. Ministry of Foreign Affairs of Japan.</li>
+<li id="s-95"><a href="https://www.outlookindia.com/national/the-banyan-tree-of-news-news-296753">The Banyan Tree of News</a>. Outlook.</li>
+<li id="s-96"><a href="https://mail.ifcncodeofprinciples.poynter.org/application/public/press-trust-of-india/13077964-B9AD-8AB6-6522-EC656C5028C7">IFCN application: Press Trust of India</a>. International Fact-Checking Network (Poynter).</li>
+<li id="s-97"><a href="https://theprint.in/india/governance/prasar-bharati-reviewing-rs-6-8-crore-year-pti-subscription-after-china-envoy-interview/449975">Prasar Bharati reviewing Rs 6.8 crore-a-year PTI subscription after China envoy interview</a>. ThePrint, June 2020.</li>
+<li id="s-98"><a href="https://business-standard.com/article/current-affairs/prasar-bharati-ends-pti-subscription-invites-proposal-from-other-agencies-120101600089_1.html">Prasar Bharati ends PTI subscription, invites proposal from other agencies</a>. Business Standard, 16 October 2020.</li>
+<li id="s-99"><a href="https://scroll.in/latest/1044672/prasar-bharati-signs-news-feed-deal-with-rss-backed-agency">Prasar Bharati signs news feed deal with RSS-backed agency</a>. Scroll.</li>
+<li id="s-100"><a href="https://www.theweek.in/wire-updates/national/2025/06/24/del11-emergency-media.html">Emergency and the media (PTI)</a>. The Week, 24 June 2025.</li>
+<li id="s-101"><a href="https://statemediamonitor.com/2026/08/yonhap-news/">Yonhap News</a>. State Media Monitor (Media and Journalism Research Center), August 2026.</li>
+<li id="s-102"><a href="https://elaw.klri.re.kr/eng_service/lawViewTitle.do?hseq=46197">Act on the Promotion of News Communications (contents)</a>. Korea Legislation Research Institute.</li>
+<li id="s-103"><a href="https://www.journalist.or.kr/m/m_article.html?no=56306">뉴스통신진흥회 이사회 구성 (KONAC board)</a>. Journalists Association of Korea, 16 July 2024.</li>
+<li id="s-104"><a href="https://journalist.or.kr/news/article.html?no=58478">연합뉴스 정부구독료 (Yonhap government subscription fee)</a>. Journalists Association of Korea, 7 May 2025.</li>
+<li id="s-105"><a href="https://journalist.or.kr/news/article.html?no=59834">2026년 연합뉴스 정부구독료 예산 (2026 subscription budget)</a>. Journalists Association of Korea, 9 December 2025.</li>
+<li id="s-106"><a href="https://journalist.or.kr/m/m_article.html?no=61153">연합뉴스 해외 취재망 (Yonhap overseas network)</a>. Journalists Association of Korea, 25 June 2026.</li>
+<li id="s-107"><a href="https://news.sbs.co.kr/english/article.do?news_id=N1008872064">Yonhap governance bill clears subcommittee</a>. SBS News, November 2026.</li>
+<li id="s-108"><a href="https://www.aap.com.au/about/">About AAP</a>. Australian Associated Press.</li>
+<li id="s-109"><a href="https://komonews.com/news/coronavirus/australia-pays-37-m-to-help-news-agency-though-pandemic">Australia pays $3.7M to help news agency through pandemic (AP)</a>. KOMO News, 18 September 2020.</li>
+<li id="s-110"><a href="https://www.sbs.com.au/news/article/aap-newswires-future-assured-after-sale/knxp94wda">AAP newswire&#x27;s future assured after sale</a>. SBS News, 30 June 2020.</li>
+<li id="s-111"><a href="https://mumbrella.com.au/aap-sale-finalised-as-consortium-of-investors-becomes-newswires-new-owner-637384">AAP sale finalised as consortium of investors becomes newswire&#x27;s new owner</a>. Mumbrella, June 2020.</li>
+<li id="s-112"><a href="https://www.aap.com.au/faq/">FAQ</a>. Australian Associated Press.</li>
+<li id="s-113"><a href="https://canberratimes.com.au/story/7248569/federal-budget-grants-15m-to-aap-newswire">Federal budget grants $15m to AAP newswire</a>. The Canberra Times, May 2021.</li>
+<li id="s-114"><a href="https://www.aap.com.au/about/announcements/aaps-vital-role-in-media-diversity-recognised/">AAP&#x27;s vital role in media diversity recognised</a>. Australian Associated Press, December 2023.</li>
+<li id="s-115"><a href="https://aapnews.aap.com.au/news/government-injects-180m-to-boost-vital-local-news">Government injects $180m to boost vital local news</a>. AAP News.</li>
+<li id="s-116"><a href="https://www.mediaweek.com.au/bc-sbs-and-aap-emerge-as-media-winners-in-2026-federal-budget/">SBS and AAP emerge as media winners in 2026 federal budget</a>. Mediaweek, 13 May 2026.</li>
+<li id="s-117"><a href="https://cfjctoday.com/?p=510702">The Canadian Press marks 100 years (Canadian Press)</a>. CFJC Today, 1 September 2017.</li>
+<li id="s-118"><a href="https://thecanadianencyclopedia.ca/en/article/canadian-press">Canadian Press</a>. The Canadian Encyclopedia.</li>
+<li id="s-119"><a href="https://thetyee.ca/Blogs/TheHook/Media/2010/11/30/Canadian-Press-bought-by-major-media-corporations/">Canadian Press bought by major media corporations</a>. The Tyee, 30 November 2010.</li>
+<li id="s-120"><a href="https://globalnews.ca/news/92765/canadian-press-wire-service-moving-to-end-co-operative">Canadian Press wire service moving to end co-operative</a>. Global News, 4 July 2010.</li>
+<li id="s-121"><a href="https://www.thecanadianpress.com/about/our-team-values/our-news-principles">Our news principles</a>. The Canadian Press.</li>
+<li id="s-122"><a href="https://search.open.canada.ca/grants/record/nrc-cnrc%2C172-2025-2026-Q1-1031868%2Ccurrent">Grants and contributions record: Canadian Press Enterprises Inc. (NRC IRAP)</a>. Government of Canada Open Government portal.</li>
+</ol>
+</section>
+</main>
+
+<footer>
+<div>Published 23 December 2026 in <a href="/daily/">Daily</a> by Nick Carbone · Researched and designed with Claude</div>
+<div><a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20The%20Wires&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-23-the-wires%2F">Spot an error? Suggest a correction</a></div>
+<div><a href="/daily/">← Back to Daily</a></div>
+</footer>
+</div>
+
+<script>
+(function(){
+  // typed line in hero
+  var el=document.getElementById('typed'); var msg='MORE';
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(el){ if(reduce){el.textContent=msg;} else { var i=0; var t=setInterval(function(){el.textContent=msg.slice(0,++i); if(i>=msg.length)clearInterval(t);},260);} }
+
+  // table filter + sort
+  var tbl=document.getElementById('tbl');
+  if(tbl){
+    var body=tbl.tBodies[0];
+    document.querySelectorAll('.tools button').forEach(function(b){
+      b.addEventListener('click',function(){
+        document.querySelectorAll('.tools button').forEach(function(x){x.setAttribute('aria-pressed','false')});
+        b.setAttribute('aria-pressed','true');
+        var f=b.getAttribute('data-f');
+        Array.prototype.forEach.call(body.rows,function(r){ r.hidden = !(f==='all'||r.getAttribute('data-m')===f); });
+      });
+    });
+    var dir={};
+    tbl.querySelectorAll('th button').forEach(function(b){
+      b.addEventListener('click',function(){
+        var k=+b.getAttribute('data-k'); dir[k]=!dir[k];
+        var rows=Array.prototype.slice.call(body.rows);
+        rows.sort(function(a,c){
+          var x=a.cells[k].textContent.trim(), y=c.cells[k].textContent.trim();
+          var nx=parseFloat(x), ny=parseFloat(y);
+          var r=(!isNaN(nx)&&!isNaN(ny))?nx-ny:x.localeCompare(y);
+          return dir[k]?r:-r;
+        });
+        rows.forEach(function(r){body.appendChild(r)});
+      });
+    });
+  }
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+(function(){
+  if(!window.d3||!window.topojson){ document.querySelectorAll('.nomap').forEach(function(n){n.textContent='The map could not load. Every home city is listed in the table below.'}); return; }
+  var C={press:'#2b6439',comm:'#1e4c86',nfp:'#6a4890',chart:'#7f5207',organ:'#a3211a'};
+  // [no, short name, city, lon, lat, model]
+  var P=[
+   [1,'AP','New York',-74.0060,40.7128,'press'],
+   [2,'Reuters','London',-0.1278,51.5074,'comm'],
+   [3,'AFP','Paris',2.3522,48.8566,'chart'],
+   [4,'dpa','Hamburg',9.9937,53.5511,'press'],
+   [5,'PA','London',-0.1278,51.5074,'press'],
+   [6,'EFE','Madrid',-3.7038,40.4168,'chart'],
+   [7,'ANSA','Rome',12.4964,41.9028,'press'],
+   [8,'Lusa','Lisbon',-9.1393,38.7223,'chart'],
+   [9,'APA','Vienna',16.3738,48.2082,'press'],
+   [10,'Anadolu','Ankara',32.8597,39.9334,'chart'],
+   [11,'Xinhua','Beijing',116.4074,39.9042,'organ'],
+   [12,'TASS','Moscow',37.6173,55.7558,'organ'],
+   [13,'KCNA','Pyongyang',125.7625,39.0392,'organ'],
+   [14,'IRNA','Tehran',51.3890,35.6892,'organ'],
+   [15,'Prensa Latina','Havana',-82.3666,23.1136,'organ'],
+   [16,'Kyodo','Tokyo',139.6503,35.6762,'press'],
+   [17,'PTI','New Delhi',77.2090,28.6139,'press'],
+   [18,'Yonhap','Seoul',126.9780,37.5665,'chart'],
+   [19,'AAP','Sydney',151.2093,-33.8688,'nfp'],
+   [20,'CP','Toronto',-79.3832,43.6532,'comm']
+  ];
+  var EU=[2,3,4,5,6,7,8,9,10,12];
+  // small nudges (px) so pins in the same city do not overlap
+  var nudge={13:[-6,-13],18:[7,11],16:[14,2],11:[-12,4],2:[0,0],5:[0,0]};
+  fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then(function(r){return r.json()}).then(function(w){
+    var land=topojson.feature(w,w.objects.countries);
+    var borders=topojson.mesh(w,w.objects.countries,function(a,b){return a!==b});
+    draw('mapWorld',d3.geoEqualEarth(),{type:'Sphere'},P,900,460,12,true);
+    var eu={type:'FeatureCollection',features:[{type:'Feature',geometry:{type:'MultiPoint',coordinates:[[-11,35.5],[36,35.5],[-11,58],[36,58]]}}]};
+    draw('mapEurope',d3.geoConicConformal().rotate([-12,0]).parallels([35,60]),eu,P.filter(function(p){return EU.indexOf(p[0])>=0}),520,460,13,false);
+    function draw(id,proj,fit,pts,W,H,r,world){
+      var box=document.getElementById(id); box.innerHTML='';
+      proj.fitExtent([[8,8],[W-8,H-8]],fit);
+      var path=d3.geoPath(proj);
+      var svg=d3.select(box).append('svg').attr('viewBox','0 0 '+W+' '+H).attr('role','img')
+        .attr('aria-label',(world?'World':'Europe')+' map of agency home cities: '+pts.map(function(p){return p[0]+' '+p[1]+', '+p[2]}).join('; '));
+      if(!world){ svg.append('clipPath').attr('id','clip'+id).append('rect').attr('width',W).attr('height',H); }
+      var g=svg.append('g').attr('clip-path',world?null:'url(#clip'+id+')');
+      if(world) g.append('path').attr('d',path({type:'Sphere'})).attr('fill','#f1e5ad').attr('stroke','#1c1a15').attr('stroke-width',1);
+      g.append('path').attr('d',path(land)).attr('fill','#d9c477').attr('stroke','none');
+      g.append('path').attr('d',path(borders)).attr('fill','none').attr('stroke','#9b8740').attr('stroke-width',.5);
+      var m=g.selectAll('g.pin').data(pts).enter().append('g').attr('class','pin').attr('transform',function(p){
+        var xy=proj([p[3],p[4]]); var n=(world||[2,5].indexOf(p[0])>=0)?(nudge[p[0]]||[0,0]):[0,0];
+        if(!world&&p[0]===2) n=[-11,0]; if(!world&&p[0]===5) n=[11,0];
+        return 'translate('+(xy[0]+n[0])+','+(xy[1]+n[1])+')';});
+      var rr=function(p){return (world&&EU.indexOf(p[0])>=0)?5:r};
+      m.append('circle').attr('r',rr).attr('fill',function(p){return C[p[5]]}).attr('stroke','#1c1a15').attr('stroke-width',1.2);
+      m.filter(function(p){return !(world&&EU.indexOf(p[0])>=0)}).append('text').text(function(p){return p[0]}).attr('text-anchor','middle').attr('dy','.36em')
+        .attr('font-family','Cutive Mono, monospace').attr('font-size',r*1.15).attr('fill','#fff');
+      if(!world){
+        var L={5:[-11,-r-5,'middle'],8:[0,r+15,'middle'],10:[-r-4,5,'end']};
+        m.filter(function(p){return p[0]!==2}).append('text').text(function(p){return p[2]})
+          .attr('x',function(p){return L[p[0]]?L[p[0]][0]:r+4}).attr('y',function(p){return L[p[0]]?L[p[0]][1]:5})
+          .attr('text-anchor',function(p){return L[p[0]]?L[p[0]][2]:'start'})
+          .attr('font-family','Petrona, serif').attr('font-size',16).attr('fill','#1c1a15')
+          .attr('paint-order','stroke').attr('stroke','#f1e5ad').attr('stroke-width',3);
+      }
+      if(world){ var c=proj([12,50]); g.append('text').attr('x',c[0]).attr('y',c[1]-22).attr('text-anchor','middle').attr('font-family','Cutive Mono, monospace').attr('font-size',15).attr('fill','#1c1a15').attr('paint-order','stroke').attr('stroke','#f1e5ad').attr('stroke-width',3).text('Europe: see inset'); }
+      m.append('title').text(function(p){return p[0]+'. '+p[1]+', '+p[2]});
+    }
+  }).catch(function(){ document.querySelectorAll('.nomap').forEach(function(n){n.textContent='The map could not load. Every home city is listed in the table below.'}); });
+})();
+</script>
+</body>
+</html>
