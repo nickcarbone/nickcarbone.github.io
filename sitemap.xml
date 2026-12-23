@@ -346,6 +346,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://nickcarbone.github.io/held-over/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://nickcarbone.github.io/change-of-address/</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
@@ -547,7 +552,7 @@
   </url>
   <url>
     <loc>https://nickcarbone.github.io/world-in-motion/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
