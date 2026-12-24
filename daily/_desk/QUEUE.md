@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-Fatberg
-The geology of sewers: Whitechapel's 130-tonne, 250-metre monster of 2017, the chunk the Museum of London put on display, the fatberg genre since, and the "flushable" claim that feeds it. Spine: water-company releases and blockage figures, museum accession records, the Water UK "Fine to Flush" standard (check whether it's still running — that's the decay risk), the wet-wipe industry's own flushability criteria and the testing gaps. Finish: a fatberg log with composition and removal cost, the wipe-standard comparison, sewerage museum and tour guide. Low decay, except the standard.
-
 Dry Towns
 Blue laws, alcohol-free municipalities, the exemption categories that hollow them out (members' clubs, resort licences, bring-your-own), the bootlegger geography, and how residents actually drink. Spine: state alcohol-control boards, county option elections, the Bournville Trust's historic no-pub rule, Alaskan dry villages and local option. Finish: 20 places, legal instrument, nearest legal drink, what a visitor does. Medium decay.
 

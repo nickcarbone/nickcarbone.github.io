@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fatberg · Daily</title>
+<meta name="description" content="How cooking fat and wet wipes set into sewer rock, a log of the biggest blockages on record, the long fight over the word “flushable”, and where to go underground to see the pipes.">
+<meta property="og:title" content="Fatberg">
+<meta property="og:description" content="How cooking fat and wet wipes set into sewer rock, a log of the biggest blockages on record, the long fight over the word “flushable”, and where to go underground to see the pipes.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-24-fatberg/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-24-fatberg/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Zilla+Slab:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --glaze:#efe7d3; --glaze2:#e4d9bd; --grout:#c9bc9c; --brick:#7b2f22; --brick2:#5c2118;
+  --tallow:#d8b448; --tallow2:#b38d22; --grease:#6c6650; --water:#24564f; --water2:#163b36;
+  --ink:#1f1c16; --ink2:#47423a; --cctv:#0f1412; --cctvtxt:#f3d54e;
+  --slab:"Zilla Slab", Rockwell, "Courier New", serif;
+  --body:"Literata", Georgia, serif;
+  --mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--glaze);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.62}
+a{color:var(--water)}
+a:hover{color:var(--brick)}
+sup a{font-family:var(--mono);font-size:.68em;text-decoration:none;padding:0 1px}
+.strip{background:var(--brick2);color:#f6eedb;font-family:var(--mono);font-size:clamp(12px,3.4vw,14px);display:flex;justify-content:space-between;align-items:center;gap:8px;padding:0 12px;flex-wrap:wrap}
+.strip a{color:#f6eedb;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+.strip span{padding:10px 0}
+/* tiled wall */
+.wall{background-color:var(--glaze);background-image:
+  linear-gradient(var(--grout) 2px,transparent 2px),
+  linear-gradient(90deg,var(--grout) 2px,transparent 2px);
+  background-size:64px 32px, 64px 64px;background-position:0 0, 0 0}
+header.hero{position:relative;overflow:hidden;border-bottom:10px solid var(--brick)}
+.hero-in{max-width:1180px;margin:0 auto;padding:40px 20px 44px;display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center}
+.kicker{font-family:var(--mono);font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--brick);background:var(--glaze);display:inline-block;padding:4px 8px;border:2px solid var(--brick)}
+h1{font-family:var(--slab);font-weight:700;font-size:clamp(64px,13vw,150px);line-height:.88;margin:18px 0 14px;color:var(--ink);letter-spacing:-.02em;text-shadow:3px 3px 0 var(--tallow)}
+.dek{font-size:clamp(19px,2.2vw,23px);line-height:1.45;background:rgba(239,231,211,.94);padding:12px 14px;border-left:6px solid var(--water);max-width:34em;margin:0}
+.byline{font-family:var(--mono);font-size:14px;margin-top:16px;color:var(--ink2);background:rgba(239,231,211,.94);display:inline-block;padding:4px 8px}
+.pipe-fig{margin:0;background:var(--cctv);border:6px solid var(--brick2);box-shadow:8px 8px 0 rgba(0,0,0,.18)}
+.pipe-fig svg{display:block;width:100%;height:auto}
+.pipe-fig figcaption{font-family:var(--mono);font-size:13px;color:#d8d2bf;padding:8px 12px 10px;line-height:1.45}
+main{max-width:780px;margin:0 auto;padding:12px 20px 40px}
+.wide{max-width:1180px;margin:0 auto;padding:0 20px}
+h2{font-family:var(--slab);font-weight:700;font-size:clamp(32px,5vw,46px);line-height:1.02;margin:64px 0 6px;color:var(--brick2)}
+h2 .ch{display:block;font-family:var(--mono);font-size:14px;font-weight:400;letter-spacing:.1em;color:var(--water);margin-bottom:8px}
+h3{font-family:var(--slab);font-weight:700;font-size:25px;line-height:1.15;margin:34px 0 6px}
+p{margin:0 0 1.05em}
+.lede::first-letter{font-family:var(--slab);font-weight:700;float:left;font-size:4.1em;line-height:.82;padding:6px 10px 0 0;color:var(--brick)}
+.note{font-family:var(--mono);font-size:14.5px;line-height:1.55;background:var(--glaze2);border:2px dashed var(--grease);padding:12px 14px;margin:18px 0}
+blockquote{margin:22px 0;padding:6px 0 6px 18px;border-left:6px solid var(--tallow);font-style:italic;font-size:20px}
+blockquote cite{display:block;font-style:normal;font-family:var(--mono);font-size:14px;color:var(--ink2);margin-top:6px}
+.contents{font-family:var(--mono);font-size:15px;columns:2;column-gap:28px;margin:28px 0 0;padding:16px 18px;border:2px solid var(--ink);background:#f7f1e3;list-style:none}
+.contents li{break-inside:avoid;margin:0}
+.contents a{display:block;padding:9px 0;min-height:40px;text-decoration:none;color:var(--ink)}
+.contents a b{color:var(--brick);font-weight:600;margin-right:6px}
+/* formation diagram */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:26px 0;border:3px solid var(--ink);background:#f7f1e3}
+.step{padding:14px 12px;border-right:2px solid var(--ink)}
+.step:last-child{border-right:0}
+.step svg{width:100%;height:70px;display:block;margin-bottom:8px}
+.step b{font-family:var(--slab);font-size:19px;display:block;line-height:1.15;margin-bottom:4px}
+.step span{font-size:15.5px;line-height:1.45;display:block}
+/* stat board */
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;background:var(--ink);border:3px solid var(--ink);margin:24px 0}
+.stat{background:var(--cctv);color:#eae4d2;padding:16px 14px}
+.stat .n{font-family:var(--mono);font-weight:600;font-size:30px;color:var(--cctvtxt);line-height:1.1;display:block}
+.stat .l{font-size:15.5px;line-height:1.42;display:block;margin-top:6px}
+.stat .l a{color:#9fd8cc}
+/* map */
+.mapwrap{background:var(--water2);border:6px solid var(--brick2);margin:26px 0 8px;color:#e9e2cf}
+.maphead{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-family:var(--mono);font-size:14px;padding:10px 14px;border-bottom:2px solid rgba(255,255,255,.2)}
+.legend span{display:inline-flex;align-items:center;gap:6px;margin-right:14px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:50%}
+.maps{display:grid;grid-template-columns:1.6fr 1fr;gap:0}
+.maps>div{position:relative;min-height:180px}
+.maps>div+div{border-left:2px solid rgba(255,255,255,.2)}
+.maps svg{display:block;width:100%;height:auto}
+.maptitle{position:absolute;top:8px;left:10px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#cfe5df;pointer-events:none}
+.nomap{font-family:var(--mono);font-size:14px;padding:20px}
+.maptip{font-family:var(--mono);font-size:14px;padding:10px 14px;border-top:2px solid rgba(255,255,255,.2);min-height:44px}
+details.places{font-family:var(--mono);font-size:14px;margin:0 0 20px}
+details.places summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+details.places ol{columns:2;column-gap:24px;margin:6px 0 0;padding-left:28px}
+/* log table */
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0;font-family:var(--mono);font-size:14px}
+.tools button{font:inherit;min-height:44px;padding:0 14px;border:2px solid var(--ink);background:#f7f1e3;color:var(--ink);cursor:pointer}
+.tools button[aria-pressed="true"]{background:var(--ink);color:var(--tallow)}
+.tablebox{overflow-x:auto;border:3px solid var(--ink);background:#f7f1e3;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.42}
+th{font-family:var(--mono);font-size:13px;font-weight:600;text-align:left;background:var(--ink);color:var(--tallow);padding:10px 10px;letter-spacing:.04em;vertical-align:bottom}
+td{padding:11px 10px;border-top:1px solid var(--grout);vertical-align:top}
+tbody tr:nth-child(even) td{background:#efe6cf}
+td.no{font-family:var(--mono);font-weight:600;color:var(--brick);white-space:nowrap}
+td.date{font-family:var(--mono);white-space:nowrap;font-size:15px}
+td .where{font-weight:600;display:block}
+td .op{font-family:var(--mono);font-size:13px;color:var(--ink2)}
+.flag{display:inline-block;font-family:var(--mono);font-size:12px;background:var(--tallow);color:var(--ink);padding:0 5px;margin-top:4px}
+.log{min-width:980px}
+/* matrix */
+.matrix{min-width:860px}
+.matrix td:first-child{font-weight:600}
+.matrix .ended{color:var(--brick);font-family:var(--mono);font-size:13px;display:block}
+/* law ledger */
+.ledger{list-style:none;padding:0;margin:20px 0;border-top:3px solid var(--ink)}
+.ledger li{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--grout)}
+.ledger .when{font-family:var(--mono);font-size:14px;font-weight:600;color:var(--water)}
+.ledger .when.live{color:var(--brick)}
+/* visits */
+.visits{list-style:none;padding:0;margin:24px 0;counter-reset:v}
+.visit{display:grid;grid-template-columns:76px 1fr;gap:16px;padding:18px 0;border-top:2px solid var(--ink)}
+.cover{width:68px;height:68px}
+.visit h3{margin:0 0 2px;font-size:22px}
+.visit .meta{font-family:var(--mono);font-size:13.5px;color:var(--ink2);margin-bottom:6px}
+.visit p{font-size:16.5px;margin:0 0 .5em}
+.visit .tag{display:inline-block;font-family:var(--mono);font-size:12.5px;padding:1px 6px;border:1.5px solid var(--water);color:var(--water);margin-right:6px}
+.visit .tag.warn{border-color:var(--brick);color:var(--brick)}
+/* sources */
+.sources{font-size:15.5px;line-height:1.45;padding-left:2.6em}
+.sources li{margin-bottom:7px;overflow-wrap:anywhere}
+.sources .pub{font-family:var(--mono);font-size:13px;color:var(--ink2)}
+.corrections{border:2px solid var(--brick);padding:12px 16px}
+footer{background:var(--ink);color:#e8e1cc;font-family:var(--mono);font-size:14px;line-height:1.6;padding:26px 20px 34px;border-top:10px solid var(--brick)}
+footer .in{max-width:780px;margin:0 auto}
+footer a{color:var(--tallow);display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:900px){
+  .hero-in{grid-template-columns:1fr;gap:24px;padding-top:28px}
+  .maps{grid-template-columns:1fr}
+  .maps>div+div{border-left:0;border-top:2px solid rgba(255,255,255,.2)}
+  .steps{grid-template-columns:1fr 1fr}
+  .step:nth-child(2){border-right:0}
+  .step:nth-child(-n+2){border-bottom:2px solid var(--ink)}
+  .board{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  body{font-size:17px}
+  .contents{columns:1}
+  .board{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .step{border-right:0;border-bottom:2px solid var(--ink)}
+  .step:last-child{border-bottom:0}
+  .ledger li{grid-template-columns:1fr;gap:2px}
+  .visit{grid-template-columns:52px 1fr;gap:12px}
+  .cover{width:48px;height:48px}
+  details.places ol{columns:1}
+  blockquote{font-size:18.5px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .drip{animation:drip 3.6s ease-in infinite}
+  @keyframes drip{0%{transform:translateY(0);opacity:0}15%{opacity:.9}80%{transform:translateY(46px);opacity:.9}100%{transform:translateY(54px);opacity:0}}
+}
+@media print{.strip,.tools,.mapwrap{display:none}}
+</style>
+</head>
+<body>
+
+<div class="strip"><a href="/daily/">← Daily</a><span>No. 068 · Thursday 24 December 2026</span></div>
+
+<header class="hero wall">
+  <div class="hero-in">
+    <div>
+      <span class="kicker">Field guide · under the street</span>
+      <h1>Fatberg</h1>
+      <p class="dek">How cooking fat and wet wipes set into sewer rock, a log of the biggest blockages on record, the long fight over the word “flushable”, and where to go underground to see the pipes.</p>
+      <div class="byline">By the Daily desk · about 25 minutes</div>
+    </div>
+    <figure class="pipe-fig">
+      <svg viewBox="0 0 480 420" role="img" aria-labelledby="pt pd">
+        <title id="pt">Illustration of a brick egg-shaped sewer almost filled by a fatberg</title>
+        <desc id="pd">A cross-section of a Victorian-style brick sewer, narrow at the bottom, with a lumpy pale-yellow mass of fat and wipes filling most of it and a thin trickle of water underneath.</desc>
+        <defs>
+          <pattern id="bricks" width="28" height="14" patternUnits="userSpaceOnUse">
+            <rect width="28" height="14" fill="#7b2f22"/>
+            <path d="M0 13.5H28M14 0V7M0 7H28M0 7V14M28 7V14" stroke="#4a1a12" stroke-width="1.5"/>
+          </pattern>
+          <radialGradient id="fat" cx="45%" cy="38%" r="70%">
+            <stop offset="0" stop-color="#efd98a"/><stop offset=".6" stop-color="#d8b448"/><stop offset="1" stop-color="#8f7424"/>
+          </radialGradient>
+          <clipPath id="bore"><path d="M240 62 C318 62 360 130 352 200 C344 268 292 352 240 368 C188 352 136 268 128 200 C120 130 162 62 240 62Z"/></clipPath>
+        </defs>
+        <rect width="480" height="420" fill="#0f1412"/>
+        <path d="M240 30 C350 30 400 120 390 205 C380 290 312 384 240 400 C168 384 100 290 90 205 C80 120 130 30 240 30Z" fill="url(#bricks)"/>
+        <path d="M240 62 C318 62 360 130 352 200 C344 268 292 352 240 368 C188 352 136 268 128 200 C120 130 162 62 240 62Z" fill="#1d2622"/>
+        <g clip-path="url(#bore)">
+          <path d="M120 120 C150 92 190 80 214 92 C236 70 270 74 296 92 C326 90 352 116 360 140 L360 330 L120 330Z" fill="url(#fat)"/>
+          <g fill="#f4ecd6" opacity=".55">
+            <path d="M160 160 l40 -8 l6 22 l-38 10z"/><path d="M250 128 l46 6 l-4 24 l-44 -8z"/><path d="M290 230 l40 -4 l2 22 l-40 4z"/><path d="M180 260 l34 10 l-6 20 l-32 -10z"/><path d="M226 196 l30 -2 l2 18 l-30 2z"/>
+          </g>
+          <g fill="#8f7424" opacity=".6"><circle cx="200" cy="210" r="6"/><circle cx="270" cy="180" r="4"/><circle cx="310" cy="280" r="7"/><circle cx="160" cy="230" r="3"/><circle cx="240" cy="300" r="5"/></g>
+          <path d="M150 330 C200 322 280 322 330 330 L330 370 L150 370Z" fill="#24564f"/>
+          <path d="M170 336 C210 331 270 331 310 336" stroke="#5fa597" stroke-width="2" fill="none"/>
+        </g>
+        <circle class="drip" cx="240" cy="96" r="4" fill="#e9d48a"/>
+        <g font-family="JetBrains Mono, monospace" font-size="13" fill="#f3d54e">
+          <text x="16" y="24">ILLUSTRATION · NOT A SURVEY FRAME</text>
+          <text x="16" y="404">FOG + WIPES</text>
+          <text x="464" y="404" text-anchor="end">FLOW →</text>
+        </g>
+      </svg>
+      <figcaption>A brick egg-shaped sewer of the kind the Victorians built, drawn by the desk. Not to scale.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+  <ol class="contents" aria-label="Contents">
+    <li><a href="#whitechapel"><b>01</b>The Whitechapel monster</a></li>
+    <li><a href="#chemistry"><b>02</b>How a fatberg sets</a></li>
+    <li><a href="#museum"><b>03</b>The chunk in the museum</a></li>
+    <li><a href="#log"><b>04</b>The fatberg log</a></li>
+    <li><a href="#numbers"><b>05</b>Blockages by the numbers</a></li>
+    <li><a href="#flushable"><b>06</b>The flushable argument</a></li>
+    <li><a href="#law"><b>07</b>Courts and laws</a></li>
+    <li><a href="#visit"><b>08</b>Going underground</a></li>
+    <li><a href="#sources"><b>09</b>Sources</a></li>
+  </ol>
+
+  <section id="whitechapel">
+    <h2><span class="ch">01 · LONDON E1 · SEPTEMBER 2017</span>The Whitechapel monster</h2>
+    <p class="lede">In September 2017 a routine inspection of the sewer under Whitechapel Road in east London found it choked by a mass that Thames Water put at 250 metres long and 130 tonnes in weight.<sup><a href="#s1">1</a></sup><sup><a href="#s2">2</a></sup> The pipe was Victorian brickwork about 1.2 metres high and 0.7 metres wide, and camera surveys showed it completely blocked.<sup><a href="#s3">3</a></sup> Thames Water compared the length to more than twice that of the Wembley pitch; the London Museum says it weighed about as much as 11 double-decker buses.<sup><a href="#s1">1</a></sup><sup><a href="#s2">2</a></sup> In 2025 Guinness World Records listed it as the largest fatberg on record.<sup><a href="#s6">6</a></sup></p>
+    <p>The weight is sometimes given as 140 or 143 tons. Those are conversions of the same 130 metric tonnes into US short tons, or rounding by newspapers; Thames Water’s own figure is 130 tonnes.<sup><a href="#s1">1</a></sup><sup><a href="#s4">4</a></sup></p>
+    <p>It was a solidified mass of wet wipes, nappies, fat and oil.<sup><a href="#s3">3</a></sup> Thames Water’s head of waste networks, Matt Rimmer, called it “a total monster”.</p>
+    <blockquote>“It’s basically like trying to break up concrete.”<cite>Matt Rimmer, Thames Water, September 2017<sup><a href="#s4">4</a></sup></cite></blockquote>
+    <p>An eight-strong crew worked nine-hour shifts, seven days a week, breaking the mass with high-pressure water jets and shovels while tankers sucked the pieces to the surface, 20 to 30 tonnes a shift.<sup><a href="#s1">1</a></sup><sup><a href="#s3">3</a></sup> Early estimates said the job would take about three weeks.<sup><a href="#s3">3</a></sup> It took nine, finishing on 3 November 2017.<sup><a href="#s5">5</a></sup> “Our work is finished, and the beast finally defeated after a mammoth effort from the team,” said Alex Saunders, the company’s waste network manager.<sup><a href="#s5">5</a></sup> Saunders told Vice that breaking it up cost £220,000 (about $280,000), as quoted by Guinness World Records; the desk found no second source for that figure.<sup><a href="#s6">6</a></sup></p>
+    <p>Argent Energy said it would process about 50 tonnes of it at its Ellesmere Port plant into roughly 10,000 litres of biodiesel.<sup><a href="#s7">7</a></sup><sup><a href="#s8">8</a></sup> The desk could not confirm how much fuel was actually produced.</p>
+    <div class="note">Money in this piece: sums in pounds, euros and other currencies carry an approximate US dollar figure, converted at the European Central Bank euro reference rates of 18 December 2026 (USD 1.0704, GBP 0.83648, JPY 172.87, AUD 1.6548, NZD 1.9989 to the euro), the latest the desk could retrieve, via the Bank of Italy’s republication.<sup><a href="#s120">120</a></sup> Older sums are not adjusted for the exchange rate at the time or for inflation.</div>
+    <p>Whitechapel was neither the first big London fatberg nor the last. In December 2025 Thames Water reported a new one in Whitechapel, about 100 metres long and roughly 100 tonnes, which it called the 2017 fatberg’s “grandchild”.<sup><a href="#s27">27</a></sup> The rest are in the <a href="#log">log</a>.</p>
+  </section>
+
+  <section id="chemistry">
+    <h2><span class="ch">02 · CHEMISTRY</span>How a fatberg sets</h2>
+    <p>Grease poured down a sink does not simply cool and stick. Researchers at North Carolina State University showed in 2011 that the hard deposits lining sewers are calcium salts of fatty acids: a soap, formed by saponification.<sup><a href="#s16">16</a></sup><sup><a href="#s17">17</a></sup> Using infrared spectroscopy they matched deposits taken from sewers with ones they made in the lab from free fatty acids and calcium. “FOG itself cannot create these deposits,” said Joel Ducoste, one of the authors, using the industry’s acronym for fats, oils and grease.<sup><a href="#s16">16</a></sup> The team’s final report to the US Environmental Protection Agency suggested calcium leaching out of concrete pipes could be a major source of the calcium.<sup><a href="#s17">17</a></sup></p>
+    <p>An earlier study by Kevin Keener and colleagues sampled deposits from 23 US cities and found most had a layered texture like sandstone, with 84% high in saturated fats and calcium.<sup><a href="#s18">18</a></sup> A 2017 review from University College Dublin set out the ingredients the research agrees are all needed: fat, oil and grease, free fatty acids, calcium and water.<sup><a href="#s19">19</a></sup></p>
+    <div class="steps" role="list">
+      <div class="step" role="listitem">
+        <svg viewBox="0 0 120 70" aria-hidden="true"><path d="M20 10h50l-8 50H28z" fill="none" stroke="#1f1c16" stroke-width="3"/><path d="M26 34h38l-3 22H29z" fill="#d8b448"/><path d="M78 30q14 4 22 20" stroke="#24564f" stroke-width="3" fill="none"/></svg>
+        <b>1 · Fat goes down</b><span>Cooking fat, oil and grease enter the sewer from kitchens, warm and liquid.</span>
+      </div>
+      <div class="step" role="listitem">
+        <svg viewBox="0 0 120 70" aria-hidden="true"><path d="M10 50h100" stroke="#24564f" stroke-width="6"/><g fill="#d8b448"><circle cx="30" cy="38" r="7"/><circle cx="58" cy="40" r="5"/><circle cx="84" cy="36" r="8"/></g><path d="M48 14v10M58 10v12M68 14v10" stroke="#6c6650" stroke-width="3"/></svg>
+        <b>2 · It breaks down</b><span>The fats break down into free fatty acids.</span>
+      </div>
+      <div class="step" role="listitem">
+        <svg viewBox="0 0 120 70" aria-hidden="true"><rect x="10" y="10" width="100" height="16" fill="#c9bc9c"/><text x="60" y="22" font-family="JetBrains Mono,monospace" font-size="11" text-anchor="middle" fill="#1f1c16">Ca²⁺ Ca²⁺ Ca²⁺</text><path d="M30 30v14M60 30v18M90 30v14" stroke="#7b2f22" stroke-width="3" stroke-dasharray="3 3"/><rect x="20" y="50" width="80" height="12" fill="#d8b448"/></svg>
+        <b>3 · Calcium joins</b><span>Calcium from concrete pipes and hard water reacts with the acids to form calcium soaps.</span>
+      </div>
+      <div class="step" role="listitem">
+        <svg viewBox="0 0 120 70" aria-hidden="true"><path d="M14 58c10-30 30-44 46-44s38 12 46 44z" fill="#d8b448"/><g fill="#f4ecd6"><path d="M34 42l16-4 3 9-16 4z"/><path d="M66 30l18 3-2 9-18-3z"/></g></svg>
+        <b>4 · Wipes bind it</b><span>Soap hardens around wet wipes and other fibres, which give the mass its structure.</span>
+      </div>
+    </div>
+    <p>The wipes matter. The London Museum, which studied the Whitechapel mass, describes it as mainly cooking fat and wet wipes, with the wipes forming “the main structure”.<sup><a href="#s2">2</a></sup> A laboratory sample analysed for the museum by Raffaella Villa of Cranfield University was about two-thirds fat and 20% ash and grit; about half the fat was palmitic acid.<sup><a href="#s9">9</a></sup></p>
+    <p>In April 2018 Channel 4 broadcast <cite>Fatberg Autopsy</cite>, which examined a different London fatberg, from near the South Bank, at the Abbey Mills pumping station. Its scientists reported palmitic and oleic acid in the fat, listeria, campylobacter and E. coli bacteria (some growing on antibiotic-treated plates), high levels of paracetamol and salicylic acid, and, among the pharmaceuticals, more gym supplements than cocaine or MDMA. They also found a needle and syringe.<sup><a href="#s20">20</a></sup></p>
+    <h3>The word</h3>
+    <p>Merriam-Webster dates the first known use of “fatberg” to 2008.<sup><a href="#s22">22</a></sup> Oxford Dictionaries added it to its online dictionary in August 2015, defining it as “a very large mass of solid waste in a sewerage system, consisting especially of congealed fat and personal hygiene products that have been flushed down toilets”.<sup><a href="#s21">21</a></sup></p>
+  </section>
+
+  <section id="museum">
+    <h2><span class="ch">03 · ACCESSIONED</span>The chunk in the museum</h2>
+    <p>The Museum of London collected two pieces of the Whitechapel fatberg and put them on show in a free exhibition, <cite>Fatberg!</cite>, from 9 February to 1 July 2018, part of a season called City Now City Future.<sup><a href="#s11">11</a></sup><sup><a href="#s12">12</a></sup> One piece was about the size of a loaf of bread; the other had crumbled.<sup><a href="#s10">10</a></sup> The museum says the material was so dangerous, “full of bacteria and releasing toxic gases”, that it was first dried at Thames Water’s Beckton site.<sup><a href="#s2">2</a></sup> Conservators rejected formaldehyde and freezing, X-rayed it for needles and displayed it sealed inside a series of boxes.<sup><a href="#s10">10</a></sup><sup><a href="#s11">11</a></sup></p>
+    <blockquote>“It might explode. It might turn into a hundred million flies. We don’t know.”<cite>Andy Holbrook, Museum of London conservation team, 2018<sup><a href="#s10">10</a></sup></cite></blockquote>
+    <p>It did neither, but it did not sit still. The museum records that it sweated in its case, turned from dark brown to pale grey and then a darker beige, grew mould and hatched flies, probably phorid or “coffin” flies. The flies have gone and it is slowly shrinking.<sup><a href="#s2">2</a></sup> For a while in 2018 the museum streamed it live on a “FatCam”.<sup><a href="#s13">13</a></sup></p>
+    <p>The fatberg is now part of the permanent collection of the museum, renamed the London Museum. When the museum’s new home in the former General Market at Smithfield opened on 28 November 2026, a sample was among the objects singled out on display.<sup><a href="#s14">14</a></sup><sup><a href="#s15">15</a></sup> A segment of a Michigan fatberg (entry F14 in the log) went on display at the Michigan Science Center in Detroit in December 2019.<sup><a href="#s44">44</a></sup></p>
+  </section>
+</main>
+
+<section id="log" class="wide">
+  <h2><span class="ch">04 · OBSERVATION LOG · 22 ENTRIES</span>The fatberg log</h2>
+  <p style="max-width:780px">Twenty-two documented blockages, in the words and figures their operators used. Sizes are as officially stated; where a figure comes from a contractor or a newspaper, it says so. Most utilities publish no cost for a single fatberg. Some, such as Valencia (F17) and Perth (F18), were mostly wipes rather than fat.</p>
+
+  <div class="mapwrap" id="mapwrap">
+    <div class="maphead"><span>MAP · FATBERGS AND PLACES TO VISIT</span><span class="legend"><span><i style="background:#d8b448"></i>Fatberg (F)</span><span><i style="background:#f6eedb;border:3px solid #24564f"></i>Museum or tour (V)</span></span></div>
+    <div class="maps">
+      <div id="mapWorld"><span class="maptitle">World</span><p class="nomap">Loading map…</p></div>
+      <div id="mapEurope"><span class="maptitle">Britain and Ireland</span></div>
+    </div>
+    <div class="maptip" id="maptip" aria-live="polite">Tap or hover a marker to see what it is. Every place is also listed below.</div>
+  </div>
+  <details class="places">
+    <summary>All mapped places, with coordinates</summary>
+    <ol id="placelist">
+      <li>F1–F6 London (Whitechapel, Kingston, Chelsea, Greenwich, Belgravia), approx. 51.50, −0.12</li><li>F22 Feltham, west London, 51.45, −0.41</li>
+      <li>F7 Oxford, 51.75, −1.26</li><li>F8 Poyle, near Heathrow, 51.47, −0.51</li><li>F9 Sidmouth, 50.68, −3.24</li>
+      <li>F10 Cardiff Bay, 51.46, −3.16</li><li>F11–F12 Liverpool (north), 53.43, −2.98</li><li>F13 Leeds, 53.80, −1.55</li><li>F15 Belfast, 54.60, −5.93</li>
+      <li>F14 Clinton Township, Michigan, 42.59, −82.92</li><li>F16 Baltimore, 39.31, −76.62</li><li>F17 Valencia, 39.47, −0.38</li>
+      <li>F18 Woodman Point, Perth, −32.14, 115.76</li><li>F19 Wallan, Victoria, −37.42, 144.98</li><li>F20 Malabar, Sydney, −33.96, 151.25</li><li>F21 Gisborne, −38.66, 178.02</li>
+      <li>V1 Paris Sewer Museum, 48.863, 2.303</li><li>V2 Brussels Sewer Museum, 50.845, 4.339</li><li>V3 Third Man Tour, Vienna, 48.201, 16.368</li>
+      <li>V4 Crossness, 51.509, 0.138</li><li>V5 Abbey Mills, 51.529, −0.002</li><li>V6 London Museum, Smithfield, 51.519, −0.102</li>
+      <li>V7 Claymills, 52.830, −1.611</li><li>V8 Abbey Pumping Station, Leicester, 52.655, −1.131</li><li>V9 Eastney, Portsmouth, 50.789, −1.046</li>
+      <li>V10 Tokyo Sewerage Museum Rainbow, 35.636, 139.790 (approx.)</li><li>V11 Metropolitan Area Outer Underground Discharge Channel, 35.997, 139.812</li>
+      <li>V12 Spotswood Pumping Station, Melbourne, −37.831, 144.894</li><li>V13 Deer Island, Boston, 42.351, −70.957</li>
+    </ol>
+    <p style="margin-top:10px">Fatberg positions are town or district centres unless a site is named; they are approximate. Visit positions are from OpenStreetMap or Wikidata.</p>
+  </details>
+
+  <div class="tools" id="sorttools" hidden>
+    <span>Sort:</span>
+    <button type="button" data-sort="no" aria-pressed="true">Log order</button>
+    <button type="button" data-sort="date" aria-pressed="false">Oldest first</button>
+    <button type="button" data-sort="tonnes" aria-pressed="false">Heaviest first</button>
+  </div>
+  <div class="tablebox" tabindex="0" role="region" aria-label="Fatberg log table, scrolls sideways">
+  <table class="log" id="logtable">
+    <thead><tr><th>No.</th><th>Found</th><th>Where · operator</th><th>Size as stated</th><th>What was in it</th><th>How it came out</th><th>Cost and notes</th></tr></thead>
+    <tbody>
+      <tr data-no="1" data-date="2017-09" data-t="130"><td class="no">F1</td><td class="date">Sep 2017</td><td><span class="where">Whitechapel Road, London</span><span class="op">Thames Water</span></td><td>250 m; 130 tonnes<sup><a href="#s1">1</a></sup></td><td>Wet wipes, nappies, fat and oil<sup><a href="#s3">3</a></sup></td><td>Jetting and shovels, eight-strong crew, nine weeks<sup><a href="#s1">1</a></sup><sup><a href="#s5">5</a></sup></td><td>£220,000 (about $280,000), per Thames Water’s Alex Saunders to Vice, quoted by Guinness<sup><a href="#s6">6</a></sup></td></tr>
+      <tr data-no="2" data-date="2013-08" data-t="15"><td class="no">F2</td><td class="date">Aug 2013</td><td><span class="where">London Road, Kingston upon Thames</span><span class="op">Thames Water</span></td><td>More than 15 tonnes, “bus-sized”; sewer down to about 5% of capacity<sup><a href="#s23">23</a></sup><sup><a href="#s24">24</a></sup></td><td>Congealed fat</td><td>Up to six weeks to repair 20 m of pipe<sup><a href="#s23">23</a></sup></td><td>“We’ve never seen a single, congealed lump of lard this big”: Gordon Hailwood, Thames Water<sup><a href="#s23">23</a></sup></td></tr>
+      <tr data-no="3" data-date="2015-04" data-t="10"><td class="no">F3</td><td class="date">Apr 2015</td><td><span class="where">Chelsea, London</span><span class="op">Thames Water</span></td><td>About 10 tonnes; cracked a 75-year-old sewer<sup><a href="#s25">25</a></sup></td><td>Fat</td><td>About 40 m of pipe replaced over two months<sup><a href="#s25">25</a></sup></td><td>£400,000 repair (about $510,000)<sup><a href="#s25">25</a></sup></td></tr>
+      <tr data-no="4" data-date="2019-10" data-t="40"><td class="no">F4</td><td class="date">Oct 2019</td><td><span class="where">Greenwich, London</span><span class="op">Thames Water</span></td><td>40 tonnes<sup><a href="#s1">1</a></sup></td><td>Fat and wipes</td><td>Three weeks to clear<sup><a href="#s1">1</a></sup></td><td>One of several in 2019, with Pall Mall and the Shard, totalling 140 tonnes<sup><a href="#s26">26</a></sup></td></tr>
+      <tr data-no="5" data-date="2020-10" data-t="10"><td class="no">F5</td><td class="date">Oct 2020</td><td><span class="where">Cadogan Place, Belgravia, London</span><span class="op">Thames Water</span></td><td>About 30 m; 10 tonnes<sup><a href="#s26">26</a></sup></td><td>Fat and wipes</td><td>—</td><td>No cost published</td></tr>
+      <tr data-no="6" data-date="2025-12" data-t="100"><td class="no">F6</td><td class="date">Dec 2025</td><td><span class="where">Whitechapel, London</span><span class="op">Thames Water</span></td><td>About 100 m; about 100 tonnes (estimated)<sup><a href="#s27">27</a></sup></td><td>Fats, oils and wipes</td><td>Extraction “could take weeks”<sup><a href="#s27">27</a></sup></td><td>Billed as the “grandchild” of the 2017 fatberg; the desk found no report of when it was cleared</td></tr>
+      <tr data-no="7" data-date="2025-08" data-t="120"><td class="no">F7</td><td class="date">Aug 2025</td><td><span class="where">Oxford</span><span class="op">Thames Water</span></td><td>More than 1 km; 120 tonnes, in a trunk sewer about 20 m down<sup><a href="#s28">28</a></sup></td><td>Fat, oil, grease and wipes</td><td>Two weeks, with gas venting and a dry-weather window<sup><a href="#s28">28</a></sup></td><td>No cost published</td></tr>
+      <tr data-no="8" data-date="2026-02" data-t=""><td class="no">F8</td><td class="date">Feb 2026</td><td><span class="where">Poyle Road, near Heathrow Terminal 5</span><span class="op">Thames Water</span></td><td>About 500 m of a 1,030 m sewer; no weight given<sup><a href="#s29">29</a></sup></td><td>Fat and wipes</td><td>Excavation tools then jetting, 16 Feb to 10 Mar 2026<sup><a href="#s29">29</a></sup></td><td>A collapsed section needed repair<sup><a href="#s29">29</a></sup></td></tr>
+      <tr data-no="9" data-date="2018-12" data-t=""><td class="no">F9</td><td class="date">Dec 2018</td><td><span class="where">Sidmouth, Devon</span><span class="op">South West Water</span></td><td>64 m; no weight given. “The largest discovered in our service history”<sup><a href="#s31">31</a></sup></td><td>Mostly animal fats, plus wipes and sanitary products (University of Exeter analysis)<sup><a href="#s33">33</a></sup></td><td>Hand tools and jetting by seven specialists, about eight weeks<sup><a href="#s32">32</a></sup></td><td>No cost published</td></tr>
+      <tr data-no="10" data-date="2018-09" data-t="800"><td class="no">F10</td><td class="date">Sep–Dec 2018</td><td><span class="where">Mermaid Quay, Cardiff Bay</span><span class="op">Welsh Water</span></td><td>About 800 tons removed by December 2018; no length given<sup><a href="#s34">34</a></sup></td><td>Mainly fat, oil and grease</td><td>Removal work across several months<sup><a href="#s34">34</a></sup></td><td>Part of a £2m (about $2.6m) sewer repair project. Welsh Water blamed fat, oil, grease and other items “illegally put into the sewer”<sup><a href="#s34">34</a></sup></td></tr>
+      <tr data-no="11" data-date="2019-02" data-t="90"><td class="no">F11</td><td class="date">Feb 2019</td><td><span class="where">Birchall Street, Liverpool</span><span class="op">United Utilities</span></td><td>Stated as 80 m and 90 tonnes in 2019; the release now online says 250 m and 400 tonnes<sup><a href="#s35">35</a></sup><sup><a href="#s36">36</a></sup><br><span class="flag">FIGURES CONFLICT</span></td><td>“Congealed fats, oils and other nasties”<sup><a href="#s35">35</a></sup></td><td>Pickaxes and shovels after jetting failed; up to eight weeks<sup><a href="#s35">35</a></sup></td><td>“In excess of £100k” (about $130,000)<sup><a href="#s35">35</a></sup></td></tr>
+      <tr data-no="12" data-date="2021-05" data-t="200"><td class="no">F12</td><td class="date">May 2021</td><td><span class="where">North Liverpool</span><span class="op">United Utilities</span></td><td>A “peak of 200 tonnes” along 250 m of sewer<sup><a href="#s37">37</a></sup></td><td>Fat</td><td>Bored through, then a jetting head pulled along a steel rope; relined afterwards<sup><a href="#s37">37</a></sup><sup><a href="#s38">38</a></sup></td><td>The streets overlap with F11; no source says whether it was the same mass</td></tr>
+      <tr data-no="13" data-date="2020-11" data-t="1.5"><td class="no">F13</td><td class="date">Nov 2020</td><td><span class="where">City Square, Leeds</span><span class="op">Yorkshire Water</span></td><td>1.5 tonnes, blocking up to 60% of a 100 m brick egg-shaped sewer<sup><a href="#s39">39</a></sup></td><td>Fats and greases</td><td>Four nights of breaking it up<sup><a href="#s39">39</a></sup></td><td>No cost published</td></tr>
+      <tr data-no="14" data-date="2018-09" data-t="19"><td class="no">F14</td><td class="date">Sep 2018</td><td><span class="where">Clinton Township, Macomb County, Michigan</span><span class="op">Macomb County Public Works</span></td><td>About 100 ft (30 m) long and six feet thick in an 11 ft pipe; about 19 tons, per the contractor<sup><a href="#s41">41</a></sup><sup><a href="#s43">43</a></sup></td><td>Fat, grease and wipes</td><td>Cut by hand with saws after vacuuming and jetting failed<sup><a href="#s42">42</a></sup><sup><a href="#s43">43</a></sup></td><td>$100,000, as reported by WXYZ; not found in a county release<sup><a href="#s41">41</a></sup></td></tr>
+      <tr data-no="15" data-date="2017-06" data-t=""><td class="no">F15</td><td class="date">Jun 2017</td><td><span class="where">Dublin Road and Shankill Road, Belfast</span><span class="op">NI Water</span></td><td>No size given; one rose to the top of the sewer and bore the imprint of the manhole<sup><a href="#s40">40</a></sup></td><td>Solidified fat, oil and grease</td><td>By hand, over several Sunday mornings<sup><a href="#s40">40</a></sup></td><td>NI Water: over £5m (about $6.4m) on blockages in two years<sup><a href="#s40">40</a></sup></td></tr>
+      <tr data-no="16" data-date="2017-09" data-t=""><td class="no">F16</td><td class="date">Sep 2017</td><td><span class="where">Charles Street at Lanvale Street, Baltimore</span><span class="op">Baltimore DPW</span></td><td>About 85% of a 24-inch pipe more than 100 years old<sup><a href="#s45">45</a></sup></td><td>Fat, oil, grease and wipes</td><td>Scraping, then camera, pressure washer and vacuum truck<sup><a href="#s46">46</a></sup></td><td>Caused an overflow of nearly 1.2 million gallons into the Jones Falls<sup><a href="#s45">45</a></sup></td></tr>
+      <tr data-no="17" data-date="2017-01" data-t="5000"><td class="no">F17</td><td class="date">2017–19</td><td><span class="where">Colector Norte, Valencia</span><span class="op">Valencia city council</span></td><td>About 1 km in the first phase; about 5,000 tonnes removed over two years to March 2019<sup><a href="#s47">47</a></sup><sup><a href="#s48">48</a></sup></td><td>Mostly wipes, with condoms, floss and cotton buds</td><td>Phased removal over two years</td><td>About €8m (about $8.6m) by March 2019, expected to pass €10m ($10.7m)<sup><a href="#s48">48</a></sup></td></tr>
+      <tr data-no="18" data-date="2025-03" data-t="30"><td class="no">F18</td><td class="date">Mar 2025</td><td><span class="where">Woodman Point plant, Perth</span><span class="op">Water Corporation</span></td><td>An estimated 30 tonnes, “biggest ever in WA”<sup><a href="#s51">51</a></sup></td><td>Wipes, paper towel and sanitary items with fat</td><td>Excavator, two days<sup><a href="#s51">51</a></sup></td><td>At a treatment plant; mostly “rags”</td></tr>
+      <tr data-no="19" data-date="2020-04" data-t="42"><td class="no">F19</td><td class="date">Apr 2020</td><td><span class="where">Wallan, Victoria</span><span class="op">Yarra Valley Water</span></td><td>42 tonnes<sup><a href="#s52">52</a></sup><sup><a href="#s53">53</a></sup></td><td>Wipes and fats</td><td>Nine hours<sup><a href="#s52">52</a></sup></td><td>Fatbergs cost the utility nearly A$1m (about $650,000) in an average year<sup><a href="#s52">52</a></sup></td></tr>
+      <tr data-no="20" data-date="2026-02" data-t=""><td class="no">F20</td><td class="date">Feb 2026</td><td><span class="where">Malabar ocean outfall, Sydney</span><span class="op">Sydney Water</span></td><td>Unknown; up to “the size of four buses”, said its managing director<sup><a href="#s49">49</a></sup></td><td>Fat, oil and grease in an inaccessible part of the outfall</td><td>Removal ordered by the NSW Environment Protection Authority<sup><a href="#s50">50</a></sup></td><td>Linked to debris balls washing up on Sydney beaches since October 2024<sup><a href="#s49">49</a></sup><sup><a href="#s50">50</a></sup></td></tr>
+      <tr data-no="21" data-date="2020-06" data-t="0.5"><td class="no">F21</td><td class="date">Jun 2020</td><td><span class="where">Wainui Road, Gisborne, New Zealand</span><span class="op">Gisborne District Council</span></td><td>About half a tonne, 15 m long<sup><a href="#s54">54</a></sup></td><td>Fat, rags, wipes and condoms</td><td>Picks, shovels and hoses, most of a day<sup><a href="#s54">54</a></sup></td><td>NZ$15,000 (about $8,000)<sup><a href="#s54">54</a></sup></td></tr>
+      <tr data-no="22" data-date="2025-10" data-t="100"><td class="no">F22</td><td class="date">Oct 2025</td><td><span class="where">Feltham, west London</span><span class="op">Thames Water</span></td><td>100 tonnes along 125 m of pipe<sup><a href="#s128">128</a></sup></td><td>Mostly wipes</td><td>Blasted, chiselled and sucked out through a 3 m manhole chamber, then craned into skips for landfill; more than a month<sup><a href="#s128">128</a></sup></td><td>“Hugely complex”: Alexander Dudfield, Thames Water<sup><a href="#s128">128</a></sup></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p style="max-width:780px;font-size:16px;margin-top:12px">Wipes without much fat cause the same trouble at pumps. In October 2018 divers brought up masses of wipes that had jammed pumps at Charleston Water System’s main treatment plant in South Carolina.<sup><a href="#s121">121</a></sup> In February 2026 wipes clogged the bypass pumps installed after the collapse of the Potomac Interceptor near Washington, spilling about 600,000 more gallons of sewage.<sup><a href="#s122">122</a></sup></p>
+</section>
+
+<main>
+  <section id="numbers">
+    <h2><span class="ch">05 · THE BILL</span>Blockages by the numbers</h2>
+    <p>Fatbergs are the dramatic end of a routine problem. Each figure below is dated, because utilities revise them often and several conflict.</p>
+    <div class="board">
+      <div class="stat"><span class="n">300,000</span><span class="l">sewer blockages a year in the UK, costing about £100m (about $130m), Water UK said in 2017<sup><a href="#s55">55</a></sup></span></div>
+      <div class="stat"><span class="n">93%</span><span class="l">of the material in 54 samples from UK sewers, pumps and treatment works studied in 2017 was wipes; most of those that could be identified were baby wipes. Products sold as flushable were under 1% by weight<sup><a href="#s56">56</a></sup></span></div>
+      <div class="stat"><span class="n">75,000+</span><span class="l">blockages a year on Thames Water’s network, costing about £40m (about $51m) to clear and repair, the company said in May 2026<sup><a href="#s30">30</a></sup></span></div>
+      <div class="stat"><span class="n">28%</span><span class="l">of Thames Water’s blockages, more than 20,000 a year, are caused by fat, oil and grease (December 2025)<sup><a href="#s27">27</a></sup></span></div>
+      <div class="stat"><span class="n">$441m</span><span class="l">a year in extra operating costs for US utilities from wipes, estimated from 2019 data by the National Association of Clean Water Agencies<sup><a href="#s57">57</a></sup></span></div>
+      <div class="stat"><span class="n">47%</span><span class="l">of reported sewer blockages in the US were caused by grease, according to the EPA’s 2004 report to Congress<sup><a href="#s59">59</a></sup></span></div>
+    </div>
+    <p>Read the 93% carefully. The 2017 study, run by the water research firm WRc for Water UK and paid for jointly with the government and the wipes industry’s trade body, measured the share of blockage <em>material</em> that was wipes, in 54 samples (44 of them from sewer blockages, the rest from pumps and treatment-works inlets). It did not find that 93% of blockages were caused by wipes, and it found products marketed as flushable made up about 0.88% of the total weight.<sup><a href="#s55">55</a></sup><sup><a href="#s56">56</a></sup> Water UK’s more recent campaigning in May 2026 said wipes “contribute to” 94% of blockages and cost about £200m (about $260m) a year to remove.<sup><a href="#s65">65</a></sup></p>
+    <p>New York City’s Department of Environmental Protection puts its own bill for degreasing sewers, repairing backups and plant damage, and landfilling the debris at about $18.8 million a year.<sup><a href="#s58">58</a></sup> Thames Water estimates 3.8 billion wet wipes are flushed into its network every year.<sup><a href="#s30">30</a></sup> Sydney Water says wipes contribute to 75% of the blockages it clears.<sup><a href="#s124">124</a></sup> Auckland’s Watercare recorded 5,558 wastewater overflows in the year to 30 June 2026 and linked three-quarters of them to blockages.<sup><a href="#s123">123</a></sup></p>
+  </section>
+
+  <section id="flushable">
+    <h2><span class="ch">06 · LABEL ON THE PACK</span>The flushable argument</h2>
+    <p>Most wet wipes are not designed to be flushed, and many carry a “Do Not Flush” symbol. The fight is over the minority sold as flushable, and over who decides what that word means. The wipes industry has its own test guidelines. Water utilities wrote stricter ones. Several countries have added a third set.</p>
+    <p>All of them use some version of the same rig: a “slosh box”, a tilting tank of water that rocks a wipe for a set time, after which the pieces are washed through a sieve and weighed. The differences are in the sieve size, the time and the share that must pass.</p>
+  </section>
+</main>
+
+<div class="wide">
+  <div class="tablebox" tabindex="0" role="region" aria-label="Flushability standards compared, scrolls sideways">
+  <table class="matrix">
+    <thead><tr><th>Standard</th><th>Written by</th><th>Disintegration test</th><th>Plastic</th><th>Status, December 2026</th></tr></thead>
+    <tbody>
+      <tr><td>GD4: Guidelines for Assessing the Flushability of Disposable Nonwoven Products</td><td>INDA and EDANA, the North American and European nonwovens industry bodies</td><td>More than 60% of dry mass through a 12.5 mm sieve after 60 minutes, in at least 80% of runs; plus toilet, pump, settling and biodegradation tests<sup><a href="#s69">69</a></sup></td><td>No limit<sup><a href="#s69">69</a></sup></td><td>Current edition dates from 2018; the desk found no fifth edition<sup><a href="#s68">68</a></sup></td></tr>
+      <tr><td>IWSFG PAS 1 to 3</td><td>International Water Services Flushability Group: water associations from the US, Canada, Australia, New Zealand, Japan, Spain and others<sup><a href="#s66">66</a></sup></td><td>PAS 1:2020: more than 80% through a 25 mm sieve after 30 minutes. The 2018 edition was stricter, at 95%<sup><a href="#s67">67</a></sup><sup><a href="#s92">92</a></sup></td><td>No more than 1%, none added on purpose<sup><a href="#s67">67</a></sup></td><td>2020 revision the latest the desk could confirm<sup><a href="#s67">67</a></sup></td></tr>
+      <tr><td>Fine to Flush, WIS 4-02-06</td><td>Water UK, with WRc testing and certifying</td><td>Toilet and drain-line clearance, disintegration through a 12.5 mm sieve, settling in a 2 m column, and a check for plastic fibres<sup><a href="#s61">61</a></sup></td><td>None from petrochemicals<sup><a href="#s61">61</a></sup></td><td>Launched January 2019; more than 150 products certified by April 2023.<sup><a href="#s60">60</a></sup><sup><a href="#s64">64</a></sup> <span class="ended">ENDED MARCH 2024<sup><a href="#s62">62</a></sup></span></td></tr>
+      <tr><td>AS/NZS 5328:2022 Flushable products</td><td>Standards Australia and Standards New Zealand</td><td>Six tests, including disintegration after 60 minutes into pieces smaller than about 2.45 cm square<sup><a href="#s72">72</a></sup><sup><a href="#s73">73</a></sup></td><td>Maker declares none; not tested<sup><a href="#s73">73</a></sup></td><td>Voluntary; four makers had compliant products as of October 2024, the latest figure the desk found<sup><a href="#s73">73</a></sup></td></tr>
+      <tr><td>ISO/TS 18671:2026</td><td>International Organization for Standardization, committee TC 224</td><td>Test methods and labelling for wet wipes and moist toilet tissue; the desk has not seen its thresholds<sup><a href="#s71">71</a></sup></td><td>—</td><td>Published August 2026 as a technical specification, not a full standard<sup><a href="#s71">71</a></sup></td></tr>
+    </tbody>
+  </table>
+  </div>
+</div>
+
+<main>
+  <section>
+    <p>The water industry’s complaint about the industry guidelines is mostly about leniency. In 2019 the US clean-water utilities’ association told Washington DC’s environment department that the INDA/EDANA criteria were “too lenient, with only 60% of the wipe required to disperse”, and that the test tank shook wipes far harder than a real sewer would.<sup><a href="#s70">70</a></sup> EDANA says GD4 is one of several test suites the new ISO document recognises.<sup><a href="#s68">68</a></sup></p>
+    <h3>Why Fine to Flush ended</h3>
+    <p>Water UK’s mark was the first flushability standard backed by British water companies. Natracare’s moist tissues were the first product certified, and Waitrose became the first supermarket to use the symbol.<sup><a href="#s60">60</a></sup> In May 2023 the government asked producers to reconsider calling wipes “flushable”, citing confusion among shoppers.<sup><a href="#s63">63</a></sup> That September Water UK announced the certification would stop in March 2024.<sup><a href="#s62">62</a></sup> It now argues that every wet wipe, including plastic-free moist toilet tissue, should carry a “Do Not Flush” label.<sup><a href="#s65">65</a></sup> WRc said in 2024 that it hoped to resume testing plastic-free tissue against a standard feeding into the ISO work.<sup><a href="#s64">64</a></sup></p>
+    <h3>What independent tests found</h3>
+    <p>In 2019 researchers at Ryerson University in Toronto (now Toronto Metropolitan University) tested 101 products with the water industry’s slosh-box method. Of the 23 labelled flushable, none fully disintegrated and only two partly did. The only products that passed were the 11 toilet-paper products used as controls.<sup><a href="#s92">92</a></sup><sup><a href="#s93">93</a></sup> The consumer group CHOICE rocked 12 brands of wipes, 11 labelled flushable, with toilet paper for six hours in 2016: the paper broke up within minutes and the wipes stayed largely intact.<sup><a href="#s94">94</a></sup> Consumer NZ reported that none of 11 flushable wipes broke down in its test.<sup><a href="#s95">95</a></sup> Consumer Reports found none of 11 flushable brands blocked its test toilet or drain pipe, but still advises against flushing them.<sup><a href="#s96">96</a></sup></p>
+  </section>
+
+  <section id="law">
+    <h2><span class="ch">07 · CASE FILE</span>Courts and laws</h2>
+    <h3>Australia</h3>
+    <p>In 2018 the Federal Court, by consent, declared that Pental had made false or misleading claims by selling White King toilet wipes as flushable between 2011 and 2016, and ordered A$700,000 (about $450,000) in penalties.<sup><a href="#s74">74</a></sup> The Australian Competition and Consumer Commission’s case against Kimberly-Clark over Kleenex Cottonelle wipes went the other way. In 2019 the court found the flushable claims were not shown to be false or misleading, because there was not enough evidence that those particular wipes, as opposed to wipes in general, had damaged sewers; the full court dismissed the regulator’s appeal in 2020.<sup><a href="#s75">75</a></sup><sup><a href="#s76">76</a></sup> Kimberly-Clark was fined A$200,000 (about $130,000) on a separate count, for falsely saying on its website that the wipes were made in Australia.<sup><a href="#s77">77</a></sup></p>
+    <h3>United States</h3>
+    <p>Charleston Water System in South Carolina sued Kimberly-Clark and six retailers and manufacturers in 2021. In a settlement approved in January 2022, Kimberly-Clark agreed to bring its Cottonelle flushable wipes into line with the water industry’s IWSFG standards and to improve labels on non-flushable wipes.<sup><a href="#s90">90</a></sup> The utility’s lawyers say four more settlements with the other defendants were approved in March 2024 on similar terms.<sup><a href="#s91">91</a></sup> A separate consumer class action against Kimberly-Clark, <cite>Kurtz</cite>, was settled; the settlement was approved again in March 2026 after an appeals court sent it back, and an objector’s further appeal was pending as of November 2026.<sup><a href="#s125">125</a></sup></p>
+    <h3>The rulebook</h3>
+    <ul class="ledger">
+      <li><span class="when">Jul 2021</span><span><b>European Union.</b> Wet wipes containing plastic must carry a “plastic in product” marking showing a toilet bowl and a sea turtle under the Single-Use Plastics Directive.<sup><a href="#s83">83</a></sup><sup><a href="#s84">84</a></sup></span></li>
+      <li><span class="when">2022 onward</span><span><b>US states.</b> Washington’s 2020 law and California’s AB 818 of 2021 require a “Do Not Flush” symbol on non-flushable wipes from mid-2022.<sup><a href="#s85">85</a></sup><sup><a href="#s86">86</a></sup> The industry’s Responsible Flushing Alliance lists similar laws in Oregon, Illinois, Colorado, New Jersey and Michigan.<sup><a href="#s89">89</a></sup></span></li>
+      <li><span class="when">2022</span><span><b>Canada.</b> The Competition Bureau closed an inquiry into flushable claims without action; it said it did “not endorse” the claims or the tests. Canada has no national flushability standard.<sup><a href="#s97">97</a></sup></span></li>
+      <li><span class="when live">18 Dec 2026</span><span><b>Wales.</b> Ban on supplying wet wipes containing plastic took effect, with exemptions for medical use.<sup><a href="#s80">80</a></sup></span></li>
+      <li><span class="when live">Dec 2026</span><span><b>United States.</b> The WIPPES Act, requiring “Do Not Flush” labels on non-flushable wipes nationally, passed the Senate in March 2026 and the House in December. Senator Susan Collins’s office, a co-author, announced on 23 December that it had been signed into law.<sup><a href="#s87">87</a></sup><sup><a href="#s88">88</a></sup><sup><a href="#s129">129</a></sup></span></li>
+      <li><span class="when">18 May 2027</span><span><b>Northern Ireland.</b> Plastic wet wipes ban due.<sup><a href="#s82">82</a></sup></span></li>
+      <li><span class="when">19 May 2027</span><span><b>England.</b> Ban on supplying plastic-containing wet wipes to the public, with exemptions for pharmacies and medical use; fixed penalty £200 (about $256).<sup><a href="#s78">78</a></sup><sup><a href="#s79">79</a></sup></span></li>
+      <li><span class="when">11 Aug 2027</span><span><b>Scotland.</b> Plastic wet wipes ban due.<sup><a href="#s81">81</a></sup></span></li>
+    </ul>
+    <p>None of the UK bans touches plastic-free wipes sold as flushable. Water UK wants a “Do Not Flush” label on all wet wipes, including plastic-free moist toilet tissue.<sup><a href="#s65">65</a></sup></p>
+  </section>
+
+  <section id="visit">
+    <h2><span class="ch">08 · ACCESS SHAFT</span>Going underground</h2>
+    <p>Thirteen places where the public can see sewers, the engines that pumped them, or the fatberg itself. Opening days are seasonal and change; check the operator’s site before travelling. Prices are as published by the operator, checked in December 2026.</p>
+    <ol class="visits">
+      <li class="visit" data-lat="48.863" data-lon="2.303" data-id="V1"><svg class="cover" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="31" fill="#47423a" stroke="#1f1c16" stroke-width="4"/><circle cx="34" cy="34" r="22" fill="none" stroke="#c9bc9c" stroke-width="2" stroke-dasharray="4 3"/><text x="34" y="40" font-family="JetBrains Mono,monospace" font-size="16" text-anchor="middle" fill="#f3d54e">V1</text></svg><div><h3>Musée des égouts de Paris</h3><div class="meta">Paris · City of Paris · Pont de l’Alma, 7e</div><p>A walk of about 500 metres through working sewer galleries beneath the Left Bank, with a full-size sewer-cleaning wagon and models. Public sewer visits in Paris date from 1867; the museum reopened in 2021 after renovation.<sup><a href="#s98">98</a></sup><sup><a href="#s100">100</a></sup></p><p><span class="tag">Museum</span> Adult €9 (about $10). Closed every year for the first 15 days of January, and on 25 December and 1 May.<sup><a href="#s99">99</a></sup></p></div></li>
+      <li class="visit" data-lat="50.845" data-lon="4.339" data-id="V2"><svg class="cover" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="31" fill="#47423a" stroke="#1f1c16" stroke-width="4"/><circle cx="34" cy="34" r="22" fill="none" stroke="#c9bc9c" stroke-width="2" stroke-dasharray="4 3"/><text x="34" y="40" font-family="JetBrains Mono,monospace" font-size="16" text-anchor="middle" fill="#f3d54e">V2</text></svg><div><h3>Brussels Sewer Museum</h3><div class="meta">Brussels · City of Brussels, with Vivaqua · Porte d’Anderlecht</div><p>Housed in two former toll pavilions, with a walk along a working collector about 10 metres down and the buried River Senne flowing below. Opened in 1988.<sup><a href="#s131">131</a></sup></p><p><span class="tag">Museum</span> Adult €10 (about $11). Sewer sections can close after heavy rain.<sup><a href="#s101">101</a></sup><sup><a href="#s102">102</a></sup></p></div></li>
+      <li class="visit" data-lat="48.201" data-lon="16.368" data-id="V3"><svg class="cover" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="31" fill="#47423a" stroke="#1f1c16" stroke-width="4"/><circle cx="34" cy="34" r="22" fill="none" stroke="#c9bc9c" stroke-width="2" stroke-dasharray="4 3"/><text x="34" y="40" font-family="JetBrains Mono,monospace" font-size="16" text-anchor="middle" fill="#f3d54e">V3</text></svg><div><h3>Third Man Tour</h3><div class="meta">Vienna · Wien Kanal · starts at Karlsplatz</div><p>Down the spiral staircase seen in <cite>The Third Man</cite> into sewers built in the 1830s after cholera, to the River Wien flowing in a vaulted tunnel. Vienna’s sewers run to about 2,500 km.<sup><a href="#s103">103</a></sup></p><p><span class="tag">Guided tour</span> May to October only; booking strongly recommended; minimum age 12.<sup><a href="#s103">103</a></sup><sup><a href="#s104">104</a></sup></p></div></li>
+      <li class="visit" data-lat="51.509" data-lon="0.138" data-id="V4"><svg class="cover" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="31" fill="#47423a" stroke="#1f1c16" stroke-width="4"/><circle cx="34" cy="34" r="22" fill="none" stroke="#c9bc9c" stroke-width="2" stroke-dasharray="4 3"/><text x="34" y="40" font-family="JetBrains Mono,monospace" font-size="16" text-anchor="middle" fill="#f3d54e">V4</text></svg><div><h3>Crossness Pumping Station</h3><div class="meta">London, Bexley · Crossness Engines Trust</div><p>Joseph Bazalgette’s southern outfall station, opened by the Prince of Wales on 4 April 1865, with ornate ironwork and the restored beam engine Prince Consort, run under steam on open days.<sup><a href="#s105">105</a></sup></p><p><span class="tag">Open days</span> Adult £20.37 (about $26), or £22.50 ($29) with Gift Aid; book ahead.<sup><a href="#s105">105</a></sup></p></div></li>
+      <li class="visit" data-lat="51.529" data-lon="-0.002" data-id="V5"><svg class="cover" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="31" fill="#47423a" stroke="#1f1c16" stroke-width="4"/><circle cx="34" cy="34" r="22" fill="none" stroke="#c9bc9c" stroke-width="2" stroke-dasharray="4 3"/><text x="34" y="40" font-family="JetBrains Mono,monospace" font-size="16" text-anchor="middle" fill="#f3d54e">V5</text></svg><div><h3>Abbey Mills Pumping Station</h3><div class="meta">London, West Ham · Thames Water</div><p>Bazalgette’s ornate station in West Ham, which lifted sewage into the Northern Outfall Sewer. The original engines are gone.<sup><a href="#s106">106</a></sup></p><p><span class="tag warn">Rarely open</span> Free tours only on occasional open days; the last the desk could confirm were in September 2023.<sup><a href="#s107">107</a></sup></p></div></li>
+      <li class="visit" data-lat="51.519" data-lon="-0.102" data-id="V6"><svg class="cover" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="31" fill="#d8b448" stroke="#1f1c16" stroke-width="4"/><circle cx="34" cy="34" r="22" fill="none" stroke="#7b2f22" stroke-width="2" stroke-dasharray="4 3"/><text x="34" y="40" font-family="JetBrains Mono,monospace" font-size="16" text-anchor="middle" fill="#1f1c16">V6</text></svg><div><h3>London Museum</h3><div class="meta">London, Smithfield · new site opened November 2026</div><p>The place to see a piece of the Whitechapel fatberg, shown among the collection’s highlights in the new galleries.<sup><a href="#s14">14</a></sup><sup><a href="#s15">15</a></sup></p><p><span class="tag">Museum</span> See <a href="#museum">section 03</a>.</p></div></li>
+      <li class="visit" data-lat="52.830" data-lon="-1.611" data-id="V7"><svg class="cover" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="31" fill="#47423a" stroke="#1f1c16" stroke-width="4"/><circle cx="34" cy="34" r="22" fill="none" stroke="#c9bc9c" stroke-width="2" stroke-dasharray="4 3"/><text x="34" y="40" font-family="JetBrains Mono,monospace" font-size="16" text-anchor="middle" fill="#f3d54e">V7</text></svg><div><h3>Claymills Victorian Pumping Station</h3><div class="meta">Burton upon Trent · Claymills Pumping Engines Trust</div><p>Four beam engines of 1885, which pumped Burton’s sewage and brewery waste, plus boilers, a Victorian workshop and more than 25 smaller engines.<sup><a href="#s111">111</a></sup></p><p><span class="tag">Steaming days</span> Adult £12 (about $15), pay on arrival.<sup><a href="#s111">111</a></sup></p></div></li>
+      <li class="visit" data-lat="52.655" data-lon="-1.131" data-id="V8"><svg class="cover" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="31" fill="#47423a" stroke="#1f1c16" stroke-width="4"/><circle cx="34" cy="34" r="22" fill="none" stroke="#c9bc9c" stroke-width="2" stroke-dasharray="4 3"/><text x="34" y="40" font-family="JetBrains Mono,monospace" font-size="16" text-anchor="middle" fill="#f3d54e">V8</text></svg><div><h3>Abbey Pumping Station</h3><div class="meta">Leicester · Leicester City Council</div><p>Opened in 1891 to pump the city’s sewage to the Beaumont Leys sewage farm; four restored Gimson beam engines, steamed on special days, and exhibits on public hygiene.<sup><a href="#s112">112</a></sup><sup><a href="#s113">113</a></sup></p><p><span class="tag">Museum</span> Open on selected days; general entry is free, with charges on event days.<sup><a href="#s132">132</a></sup></p></div></li>
+      <li class="visit" data-lat="50.789" data-lon="-1.046" data-id="V9"><svg class="cover" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="31" fill="#47423a" stroke="#1f1c16" stroke-width="4"/><circle cx="34" cy="34" r="22" fill="none" stroke="#c9bc9c" stroke-width="2" stroke-dasharray="4 3"/><text x="34" y="40" font-family="JetBrains Mono,monospace" font-size="16" text-anchor="middle" fill="#f3d54e">V9</text></svg><div><h3>Eastney Engine Houses</h3><div class="meta">Portsmouth, Southsea</div><p>A pair of James Watt &amp; Co beam engines of 1887 in a Grade II-listed engine house at a sewage pumping site in use since 1868.<sup><a href="#s114">114</a></sup><sup><a href="#s115">115</a></sup></p><p><span class="tag">Open days</span> Usually the last Sunday of the month, except August and December.<sup><a href="#s114">114</a></sup></p></div></li>
+      <li class="visit" data-lat="35.636" data-lon="139.790" data-id="V10"><svg class="cover" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="31" fill="#47423a" stroke="#1f1c16" stroke-width="4"/><circle cx="34" cy="34" r="22" fill="none" stroke="#c9bc9c" stroke-width="2" stroke-dasharray="4 3"/><text x="34" y="40" font-family="JetBrains Mono,monospace" font-size="15" text-anchor="middle" fill="#f3d54e">V10</text></svg><div><h3>Tokyo Sewerage Museum “Rainbow”</h3><div class="meta">Tokyo, Ariake · Bureau of Sewerage, Tokyo Metropolitan Government</div><p>Life-size reproductions of sewer pipes, a pumping station and a treatment centre, on the fifth floor of the Ariake Water Reclamation Center.<sup><a href="#s108">108</a></sup></p><p><span class="tag">Museum</span> Free. Closed over the new year, 29 December to 3 January.<sup><a href="#s108">108</a></sup></p></div></li>
+      <li class="visit" data-lat="35.997" data-lon="139.812" data-id="V11"><svg class="cover" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="31" fill="#47423a" stroke="#1f1c16" stroke-width="4"/><circle cx="34" cy="34" r="22" fill="none" stroke="#c9bc9c" stroke-width="2" stroke-dasharray="4 3"/><text x="34" y="40" font-family="JetBrains Mono,monospace" font-size="15" text-anchor="middle" fill="#f3d54e">V11</text></svg><div><h3>Metropolitan Area Outer Underground Discharge Channel</h3><div class="meta">Kasukabe, Saitama · Ministry of Land, Infrastructure, Transport and Tourism</div><p>The colonnaded pressure-control tank nicknamed the “underground temple”, about 50 metres below ground. It carries flood water from rivers, not sewage.<sup><a href="#s109">109</a></sup><sup><a href="#s110">110</a></sup></p><p><span class="tag">Guided tour</span> ¥1,200 (about $7) for the underground-temple course, ¥3,500 (about $22) for the shaft course, with longer courses costing more; reservation required.<sup><a href="#s130">130</a></sup></p></div></li>
+      <li class="visit" data-lat="-37.831" data-lon="144.894" data-id="V12"><svg class="cover" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="31" fill="#47423a" stroke="#1f1c16" stroke-width="4"/><circle cx="34" cy="34" r="22" fill="none" stroke="#c9bc9c" stroke-width="2" stroke-dasharray="4 3"/><text x="34" y="40" font-family="JetBrains Mono,monospace" font-size="15" text-anchor="middle" fill="#f3d54e">V12</text></svg><div><h3>Spotswood Pumping Station</h3><div class="meta">Melbourne · Museums Victoria, at Scienceworks</div><p>Pumped Melbourne’s sewage from 1898 to 1965; tours take in the station and a century-old pumping engine run on compressed air. About a quarter of the city’s sewage still passes through the site.<sup><a href="#s116">116</a></sup><sup><a href="#s117">117</a></sup></p><p><span class="tag">Museum tour</span> Included in Scienceworks entry, adult A$15 (about $10).<sup><a href="#s116">116</a></sup></p></div></li>
+      <li class="visit" data-lat="42.351" data-lon="-70.957" data-id="V13"><svg class="cover" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="31" fill="#47423a" stroke="#1f1c16" stroke-width="4"/><circle cx="34" cy="34" r="22" fill="none" stroke="#c9bc9c" stroke-width="2" stroke-dasharray="4 3"/><text x="34" y="40" font-family="JetBrains Mono,monospace" font-size="15" text-anchor="middle" fill="#f3d54e">V13</text></svg><div><h3>Deer Island Treatment Plant</h3><div class="meta">Boston · Massachusetts Water Resources Authority</div><p>A working treatment plant serving 43 communities, with 12 egg-shaped digesters about 130 feet tall and a 9.5-mile outfall tunnel.<sup><a href="#s119">119</a></sup></p><p><span class="tag">Guided tour</span> Free, April to November, booked in advance with a security form.<sup><a href="#s118">118</a></sup></p></div></li>
+    </ol>
+    <p style="font-size:16px">Not on the list: Rome’s Cloaca Maxima is closed to visitors for safety reasons, and London’s new Thames Tideway super sewer has so far opened riverside parks above its works.<sup><a href="#s126">126</a></sup><sup><a href="#s127">127</a></sup></p>
+  </section>
+
+  <section id="sources">
+    <h2><span class="ch">09 · REFERENCES</span>Sources</h2>
+    <p style="font-size:16px">Pages consulted in December 2026. Figures from news reports are attributed in the text.</p>
+    <ol class="sources">
+      <li id="s1"><a href="https://www.thameswater.co.uk/news/2019/oct/bus-sized-fatberg-cleared-in-london">Bus-sized fatberg cleared in London</a> <span class="pub">Thames Water, 29 Oct 2019</span></li>
+      <li id="s2"><a href="https://www.londonmuseum.org.uk/collections/london-stories/whitechapel-fatberg/">The Whitechapel fatberg</a> <span class="pub">London Museum</span></li>
+      <li id="s3"><a href="https://www.theconstructionindex.co.uk/news/view/engineers-battle-whitechapel-fatberg">Engineers battle Whitechapel fatberg</a> <span class="pub">The Construction Index, 14 Sep 2017</span></li>
+      <li id="s4"><a href="https://huffingtonpost.co.uk/amp/entry/it-s-a-total-monster-130-tonne-fatberg-blocks-sewer-under-london-street_n_17982144">“It’s a total monster”: 130-tonne fatberg blocks sewer under London street</a> <span class="pub">HuffPost UK, Sep 2017</span></li>
+      <li id="s5"><a href="https://itv.com/news/london/2017-11-03/londons-monster-fatberg-is-finally-gone-after-a-nine-week-clean">London’s monster fatberg is finally gone after a nine-week clean</a> <span class="pub">ITV News, 3 Nov 2017</span></li>
+      <li id="s6"><a href="https://www.guinnessworldrecords.com/news/2025/2/royal-flush-worlds-largest-fatberg-clogged-london-sewage-pipe-and-cost-city-220000">Royal flush: world’s largest fatberg clogged London sewage pipe</a> <span class="pub">Guinness World Records, 18 Feb 2025</span></li>
+      <li id="s7"><a href="https://www.cnbc.com/2017/09/19/a-monster-250-meter-long-fatberg-is-going-to-be-turned-into-thousands-of-litres-of-biodiesel.html">A monster 250-meter long fatberg is going to be turned into thousands of litres of biodiesel</a> <span class="pub">CNBC, 19 Sep 2017</span></li>
+      <li id="s8"><a href="https://www.thechemicalengineer.com/news/biodiesel-the-tip-of-the-fatberg/">Biodiesel: the tip of the fatberg</a> <span class="pub">The Chemical Engineer</span></li>
+      <li id="s9"><a href="https://www.atlasobscura.com/articles/london-fatberg-museum-exhibition-conservation">How the Museum of London conserved its fatberg</a> <span class="pub">Atlas Obscura, 16 Feb 2018</span></li>
+      <li id="s10"><a href="https://www.smithsonianmag.com/smart-news/monster-fatberg-goes-display-london-museum-180968137/">Monster fatberg goes on display at London museum</a> <span class="pub">Smithsonian, 13 Feb 2018</span></li>
+      <li id="s11"><a href="https://www.mentalfloss.com/culture/museums/how-london-museum-preserving-chunk-143-ton-whitechapel-fatberg">How a London museum is preserving a chunk of the Whitechapel fatberg</a> <span class="pub">Mental Floss, 8 Feb 2018</span></li>
+      <li id="s12"><a href="https://londonist.com/london/museums-and-galleries/the-fatberg-is-back-at-the-museum-of-london">The fatberg is at the Museum of London</a> <span class="pub">Londonist, 9 Feb 2018</span>; <a href="https://www.timeout.com/london/news/the-whitechapel-fatberg-is-going-on-display-at-the-museum-of-london-next-year-121217">The Whitechapel fatberg is going on display at the Museum of London</a> <span class="pub">Time Out</span></li>
+      <li id="s13"><a href="https://www.smithsonianmag.com/smart-news/you-can-now-livestream-decay-whitechapel-fatberg-180970018/">You can now livestream the decay of the Whitechapel fatberg</a> <span class="pub">Smithsonian, Aug 2018</span></li>
+      <li id="s14"><a href="https://theartnewspaper.com/2026/11/24/fatbergs-pigeons-and-pankhurst-rebranded-london-museum-opens-new-%C2%A3437m-home">Fatbergs, pigeons and Pankhurst: rebranded London Museum opens new home</a> <span class="pub">The Art Newspaper, 24 Nov 2026</span></li>
+      <li id="s15"><a href="https://www.bostonglobe.com/2026/11/24/world/huge-new-london-museum-tells-citys-story-romans-banksy/">Huge new London museum tells city’s story</a> <span class="pub">Associated Press via Boston Globe, 24 Nov 2026</span></li>
+      <li id="s16"><a href="https://news.ncsu.edu/2011/04/wms-ducoste-soap">Study shows sewer “fatbergs” are formed by soap</a> <span class="pub">NC State University News, 21 Apr 2011</span></li>
+      <li id="s17"><a href="https://cfpub.epa.gov/ncer_abstracts/index.cfm/fuseaction/display.abstractDetail/abstract_id/8982/report/F">Final report, grant on FOG deposit formation (He et al., Environmental Science &amp; Technology 45(10), 2011)</a> <span class="pub">US EPA, NCER</span></li>
+      <li id="s18"><a href="https://katalog.dhi-paris.fr/vufind/Record/NLM185767214/Description">Keener, Ducoste &amp; Holt, “Properties influencing fat, oil, and grease deposit formation”, Water Environment Research 80(12), 2008</a> <span class="pub">Catalogue record</span></li>
+      <li id="s19"><a href="https://researchrepository.ucd.ie/handle/10197/8257">Wallace et al., “International evolution of fat, oil and grease (FOG) waste management – a review”, J. Environmental Management 187, 2017</a> <span class="pub">University College Dublin</span></li>
+      <li id="s20"><a href="https://channel4.com/press/news/world-first-fatberg-autopsy-channel-4-reveals-uk-sewer-secrets">World-first Fatberg Autopsy reveals UK sewer secrets</a> <span class="pub">Channel 4 press, 23 Apr 2018</span></li>
+      <li id="s21"><a href="https://time.com/4010748/oxford-dictionary-update-2015/">Oxford Dictionaries adds new words</a> <span class="pub">Time, 26 Aug 2015</span></li>
+      <li id="s22"><a href="https://www.merriam-webster.com/dictionary/fatbergs">Fatberg</a> <span class="pub">Merriam-Webster</span></li>
+      <li id="s23"><a href="https://channel4.com/news/fatberg-london-sewers-sewage-pipe-fat-waste-kingston">“Fatberg” found in London sewer</a> <span class="pub">Channel 4 News, 6 Aug 2013</span></li>
+      <li id="s24"><a href="https://www.waterworld.com/wastewater-treatment/article/16207451/bus-sized-15-tonne-fatberg-discovered-in-london-sewer">Bus-sized 15-tonne fatberg discovered in London sewer</a> <span class="pub">WaterWorld, 6 Aug 2013</span></li>
+      <li id="s25"><a href="https://www.tntmagazine.com/archive/ten-tonne-fatberg-shatters-chelsea-sewer">Ten-tonne fatberg shatters Chelsea sewer</a> <span class="pub">TNT Magazine, 22 Apr 2015</span></li>
+      <li id="s26"><a href="https://www.thameswater.co.uk/news/2020/oct/belgravia-fatberg">Belgravia fatberg</a> <span class="pub">Thames Water, 30 Oct 2020</span></li>
+      <li id="s27"><a href="https://www.thameswater.co.uk/news/2025/dec/whitechapel-fatberg-plus-christmas-fog">Grandchild of the Whitechapel fatberg</a> <span class="pub">Thames Water, 22 Dec 2025</span></li>
+      <li id="s28"><a href="https://www.thameswater.co.uk/news/2025/aug/120-tonne-fatberg-removed-from-oxford-sewer">120 tonne fatberg removed from Oxford sewer</a> <span class="pub">Thames Water, 4 Aug 2025</span></li>
+      <li id="s29"><a href="https://www.thameswater.co.uk/news/2026/mar/thames-water-clears-500-metre-fatberg-near-heathrow">Thames Water clears 500-metre fatberg near Heathrow</a> <span class="pub">Thames Water, 19 Mar 2026</span></li>
+      <li id="s30"><a href="https://www.thameswater.co.uk/news/2026/may/wipe-out-155m-wet-wipe-users-flush-them-down-the-toilet">Wipe out: 15.5m wet wipe users flush them down the toilet</a> <span class="pub">Thames Water, 19 May 2026</span></li>
+      <li id="s31"><a href="https://itv.com/news/2019-01-08/giant-fatberg-blocking-sewer-in-devon-seaside-town">Giant 64-metre-long fatberg found blocking sewer in Devon seaside town</a> <span class="pub">ITV News, 8 Jan 2019</span></li>
+      <li id="s32"><a href="https://itv.com/news/2019-03-28/workers-remove-huge-fatberg-from-under-devon-town">Workers remove huge fatberg from under Devon town</a> <span class="pub">ITV News, 28 Mar 2019</span></li>
+      <li id="s33"><a href="https://www.itv.com/news/2019-10-04/cooking-fats-and-hygiene-products-main-culprits-of-monster-sidmouth-fatberg">Cooking fats and hygiene products main culprits of Sidmouth fatberg</a> <span class="pub">ITV News, 4 Oct 2019</span></li>
+      <li id="s34"><a href="https://corporate.dwrcymru.com/en/news-media/2018/fat-heavier-than-130-elephants-removed-from-mermaid-quay-sewer">Fat heavier than 130 elephants removed from Mermaid Quay sewer</a> <span class="pub">Welsh Water, 21 Dec 2018</span></li>
+      <li id="s35"><a href="https://corporate.unitedutilities.com/corporate/newsroom/latest-news/monster-250-metre-fatberg-found-in-liverpool-sewer/">Monster fatberg found in Liverpool sewer</a> <span class="pub">United Utilities, Feb 2019</span></li>
+      <li id="s36"><a href="https://www.marketscreener.com/UNITED-UTILITIES-9590184/news/United-Utilities-Monster-80-metre-fatberg-found-in-Liverpool-sewer-28040020/">United Utilities: Monster 80 metre fatberg found in Liverpool sewer</a> <span class="pub">MarketScreener (release copy), Feb 2019</span></li>
+      <li id="s37"><a href="https://waterworld.com/wastewater-treatment/press-release/14203569/clog-busting-method-clears-liverpool-fatberg">Clog-busting method clears Liverpool fatberg</a> <span class="pub">WaterWorld, 18 May 2021</span></li>
+      <li id="s38"><a href="https://itv.com/news/granada/2021-05-19/giant-fatberg-the-size-of-25-elephants-cleared-from-liverpool-sewer">Giant fatberg cleared from Liverpool sewer</a> <span class="pub">ITV Granada, 19 May 2021</span></li>
+      <li id="s39"><a href="https://www.yorkshirewater.com/news-media/2020/yorkshire-water-removes-15-tonne-fatberg-from-leeds-sewer">Yorkshire Water removes 1.5 tonne fatberg from Leeds sewer</a> <span class="pub">Yorkshire Water, Nov 2020</span></li>
+      <li id="s40"><a href="https://www.niwater.com/about-us/news/2017/dublin-road-shankill-road-fatberg">Dublin Road/Shankill Road fatberg</a> <span class="pub">NI Water, 26 Jun 2017</span></li>
+      <li id="s41"><a href="https://www.wxyz.com/news/region/macomb-county/public-asked-to-help-stop-fatbergs-from-forming-after-massive-one-found-in-macomb-county">Public asked to help stop fatbergs after massive one found in Macomb County</a> <span class="pub">WXYZ, 13 Sep 2018</span></li>
+      <li id="s42"><a href="https://www.wkar.org/around-michigan/2018-09-12/officials-hope-detroit-area-fatberg-offers-teaching-moment">Officials hope Detroit-area fatberg offers teaching moment</a> <span class="pub">Associated Press via WKAR, 12 Sep 2018</span></li>
+      <li id="s43"><a href="https://www.fox9.com/news/workers-had-to-cut-macomb-county-fatberg-with-handsaws-to-break-it-apart">Workers had to cut Macomb County fatberg with handsaws</a> <span class="pub">Fox 9, 13 Sep 2018</span></li>
+      <li id="s44"><a href="https://www.atlasobscura.com/articles/detroit-fatberg-exhibition">The Detroit fatberg exhibition</a> <span class="pub">Atlas Obscura, 24 Jan 2020</span></li>
+      <li id="s45"><a href="https://content.govdelivery.com/accounts/MDBALT/bulletins/1b93fbd">DPW reports sanitary overflow due to a “fatberg”</a> <span class="pub">Baltimore City DPW, 25 Sep 2017</span></li>
+      <li id="s46"><a href="https://thedailyrecord.com/2017/10/18/baltimore-workers-remove-fatberg-of-grease-from-sewer-pipe/">Baltimore workers remove fatberg of grease from sewer pipe</a> <span class="pub">AP via The Daily Record, 18 Oct 2017</span></li>
+      <li id="s47"><a href="https://www.thinkspain.com/news-spain/29801/valencia-shifts-kilometre-long-fatberg-at-cost-of-2m">Valencia shifts kilometre-long fatberg at cost of €2m</a> <span class="pub">Think Spain, c. 2017</span></li>
+      <li id="s48"><a href="https://valenciaplaza.com/valencia-extrae-5000-toneladas-de-toallitas-del-colector-norte-y-gasta-8-millones-en-desatascarlo">València extrae 5.000 toneladas de toallitas del Colector Norte</a> <span class="pub">Valencia Plaza, 27 Mar 2019</span></li>
+      <li id="s49"><a href="https://www.yahoo.com/news/articles/fatberg-size-four-buses-found-170205897.html">Fatberg the size of four buses found</a> <span class="pub">UPI via Yahoo News, 11 Feb 2026</span></li>
+      <li id="s50"><a href="https://www.epa.nsw.gov.au/news/epamedia/260223-sydney-water-required-to-undertake-preventative-works-on-debris-balls">Sydney Water required to undertake preventative works on debris balls</a> <span class="pub">NSW EPA, 23 Feb 2026</span></li>
+      <li id="s51"><a href="https://www.watercorporation.com.au/about-us/media-releases/2025/march/mega-fatberg-pulled-from-water-corporation-plant">Mega “fatberg” pulled from Water Corporation plant</a> <span class="pub">Water Corporation, Mar 2025</span></li>
+      <li id="s52"><a href="https://www.yvw.com.au/node/1664">42-tonne fatberg</a> <span class="pub">Yarra Valley Water, 2020</span></li>
+      <li id="s53"><a href="https://ncreview.com.au/2020/04/21/truck-sized-fatberg-found-in-wallan/">Truck-sized fatberg found in Wallan</a> <span class="pub">North Central Review, 21 Apr 2020</span></li>
+      <li id="s54"><a href="https://www.nzherald.co.nz/the-country/news/half-tonne-fatberg-in-gisborne-blocks-the-wastewater-network/C7ZGHQ6I2VENGRVB2THIE6I4TU/">Half-tonne fatberg in Gisborne blocks the wastewater network</a> <span class="pub">NZ Herald, 18 Mar 2021</span></li>
+      <li id="s55"><a href="https://water.org.uk/news-item/new-proof-that-flushing-wipes-is-a-major-cause-of-sewer-blockages">New proof that flushing wipes is a major cause of sewer blockages</a> <span class="pub">Water UK, 12 Dec 2017</span></li>
+      <li id="s56"><a href="https://www.water.org.uk/sites/default/files/wp/2018/11/Wipes-in-sewer-blockage-study.pdf">Wipes in sewer blockage study, final report (21CDP.WS)</a> <span class="pub">WRc for Water UK</span></li>
+      <li id="s57"><a href="https://nacwa.org/docs/default-source/resources---public/executive-summary_cost_of_wipes.pdf">The cost of wipes on US wastewater utilities: executive summary</a> <span class="pub">NACWA, Sep 2020</span></li>
+      <li id="s58"><a href="https://www.nyc.gov/site/dep/whats-new/trash-it-dont-flush-it.page">Trash it, don’t flush it</a> <span class="pub">NYC Department of Environmental Protection</span></li>
+      <li id="s59"><a href="https://19january2021snapshot.epa.gov/sites/static/files/2020-02/documents/pretreatment_foodservice_fs1.pdf">Controlling fats, oils, and grease discharges from food service establishments (EPA-833-F-12-003)</a> <span class="pub">US EPA, Sep 2012</span></li>
+      <li id="s60"><a href="https://www.waterbriefing.org/home/water-issues/item/15768-uk-water-sector-launches-wet-wipes-flushability-standard">UK water sector launches wet wipes flushability standard</a> <span class="pub">WaterBriefing, 14 Jan 2019</span>; <a href="https://water.org.uk/news-views-publications/news/two-waitrose-products-join-fight-against-fatbergs-they-get-official">Two Waitrose products join fight against fatbergs</a> <span class="pub">Water UK</span></li>
+      <li id="s61"><a href="https://www.water.org.uk/sites/default/files/wp/2019/01/Fine-to-flush-WIS-4-02-06-January-2019.pdf">WIS 4-02-06 Fine to Flush, issue 1</a> <span class="pub">Water UK, Jan 2019</span></li>
+      <li id="s62"><a href="https://water.org.uk/news-views-publications/news/fine-flush-certification-end">Fine to Flush certification to end</a> <span class="pub">Water UK, 29 Sep 2023</span></li>
+      <li id="s63"><a href="https://www.gov.uk/government/news/producers-urged-to-address-flushable-wet-wipes-labelling">Producers urged to address flushable wet wipes labelling</a> <span class="pub">Defra, 29 May 2023</span></li>
+      <li id="s64"><a href="https://www.wrcgroup.com/headlines/bite-sized-views/after-fine-to-flush,-what-happens-next/">After Fine to Flush, what happens next?</a> <span class="pub">WRc, 18 Jun 2024</span></li>
+      <li id="s65"><a href="https://water.org.uk/news-views-publications/views/one-year-go-upcoming-ban-plastic-wet-wipes">One year to go until the upcoming ban on plastic wet wipes</a> <span class="pub">Water UK, 19 May 2026</span></li>
+      <li id="s66"><a href="https://nacwa.org/news-publications/press-release/2018/06/19/new-international-flushability-standards-released">New international flushability standards released</a> <span class="pub">NACWA, Jun 2018</span>; <a href="https://nacwa.org/news-publications/news-detail/2020/12/09/international-group-updates-flushability-specifications-for-wipes">International group updates flushability specifications</a> <span class="pub">NACWA, 9 Dec 2020</span></li>
+      <li id="s67"><a href="https://www.iwsfg.org/wp-content/uploads/2021/06/IWSFG-PAS-1-Criteria-for-Recognition-as-a-Flushable-Product-2.pdf">IWSFG PAS 1:2020 Criteria for recognition as a flushable product</a> <span class="pub">IWSFG</span></li>
+      <li id="s68"><a href="https://www.edana.org/how-we-take-action/topics/flushability">Flushability</a> <span class="pub">EDANA</span></li>
+      <li id="s69"><a href="https://www.inda.org/wp-content/uploads/2019/04/Guidelines-for-Assessing-the-Flushability-of-Disposable-Nonwoven-Products-Edition-4-Final.pdf">Guidelines for assessing the flushability of disposable nonwoven products, edition 4</a> <span class="pub">INDA/EDANA, 2018</span></li>
+      <li id="s70"><a href="https://www.nacwa.org/docs/default-source/resources---public/2019-04-23dcwipes.pdf?sfvrsn=4">Letter to DC Department of Energy and Environment on wipes</a> <span class="pub">NACWA, 15 Apr 2019</span></li>
+      <li id="s71"><a href="https://www.iso.org/fr/standard/85341.html">ISO/TS 18671:2026</a> <span class="pub">ISO</span></li>
+      <li id="s72"><a href="https://www.standards.org.au/news/flushable-products-standard-now-available">Flushable products standard now available</a> <span class="pub">Standards Australia, May 2022</span></li>
+      <li id="s73"><a href="https://wsaa.asn.au/sites/default/files/paragraphs/attachments/FAQ%20for%20Utilities%20October%202024.pdf">AS/NZS 5328 FAQ for utilities</a> <span class="pub">Water Services Association of Australia, Oct 2024</span></li>
+      <li id="s74"><a href="https://www.accc.gov.au/media-release/pental-to-pay-700000-in-penalties-for-flushable-wipes-claims">Pental to pay $700,000 in penalties for flushable wipes claims</a> <span class="pub">ACCC, 12 Apr 2018</span></li>
+      <li id="s75"><a href="https://www.accc.gov.au/media-release/court-finds-kimberly-clark-did-not-mislead-consumers-with-flushable-claims">Court finds Kimberly-Clark did not mislead consumers with flushable claims</a> <span class="pub">ACCC, 28 Jun 2019</span></li>
+      <li id="s76"><a href="https://accc.gov.au/media-release/appeal-on-kleenex-flushable-wipes-claim-dismissed">Appeal on Kleenex flushable wipes claim dismissed</a> <span class="pub">ACCC, 15 Jun 2020</span></li>
+      <li id="s77"><a href="https://www.accc.gov.au/media-release/penalty-for-kimberly-clark-for-false-claims-flushable-wipes-were-made-in-australia">Penalty for Kimberly-Clark for false claims flushable wipes were made in Australia</a> <span class="pub">ACCC, 16 Feb 2021</span></li>
+      <li id="s78"><a href="https://www.legislation.gov.uk/uksi/2025/1218/made">The Environmental Protection (Wet Wipes Containing Plastic) (England) Regulations 2025</a> <span class="pub">legislation.gov.uk</span></li>
+      <li id="s79"><a href="https://www.gov.uk/government/news/new-law-bans-plastic-wet-wipes-to-protect-rivers-and-seas">New law bans plastic wet wipes to protect rivers and seas</a> <span class="pub">Defra, 18 Nov 2025</span></li>
+      <li id="s80"><a href="https://www.gov.wales/ban-wet-wipes-containing-plastic-guidance-businesses">Ban on wet wipes containing plastic: guidance for businesses</a> <span class="pub">Welsh Government</span></li>
+      <li id="s81"><a href="https://www.gov.scot/news/wet-wipes-containing-plastic-to-be-banned/">Wet wipes containing plastic to be banned</a> <span class="pub">Scottish Government, 13 Feb 2026</span></li>
+      <li id="s82"><a href="https://www.daera-ni.gov.uk/sites/default/files/2026-06/Wet%20Wipes%20Containing%20Plastic%20FAQ%20s%2001.06.26%20v2.pdf">Wet wipes containing plastic: FAQs</a> <span class="pub">DAERA, 1 Jun 2026</span></li>
+      <li id="s83"><a href="https://www.legislation.gov.uk/eur/2020/2151/data.htm">Commission Implementing Regulation (EU) 2020/2151</a> <span class="pub">legislation.gov.uk</span></li>
+      <li id="s84"><a href="https://www.ctpa.org.uk/news/new-eu-requirement-to-mark-wet-wipes-5061">New EU requirement to mark wet wipes</a> <span class="pub">CTPA</span></li>
+      <li id="s85"><a href="https://lawfilesext.leg.wa.gov/biennium/2019-20/Htm/Bill%20Reports/House/2565-S.E%20HBR%20FBR%2020.htm">Final bill report, ESHB 2565</a> <span class="pub">Washington State Legislature, 2020</span></li>
+      <li id="s86"><a href="https://nacwa.org/news-publications/news-detail/2021/10/14/california-wipes-labeling-bill-becomes-law">California wipes labeling bill becomes law</a> <span class="pub">NACWA, 14 Oct 2021</span></li>
+      <li id="s87"><a href="https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1092.xml">Bill status, S. 1092 (WIPPES Act)</a> <span class="pub">GovInfo</span></li>
+      <li id="s88"><a href="https://www.wwdmag.com/utility-management/news/55425264/wippes-act-passes-house-advances-to-president">WIPPES Act passes House, advances to president</a> <span class="pub">Water &amp; Wastes Digest, 15 Dec 2026</span></li>
+      <li id="s89"><a href="https://flushsmart.org/state-and-federal-legislation/">State and federal legislation</a> <span class="pub">Responsible Flushing Alliance (industry group)</span></li>
+      <li id="s90"><a href="https://nacwa.org/news-publications/news-detail/2022/02/16/court-approves-charleston-wipes-settlement-agreement">Court approves Charleston wipes settlement agreement</a> <span class="pub">NACWA, 16 Feb 2022</span></li>
+      <li id="s91"><a href="https://rgrdlaw.com/news-item-Court-Grants-Approval-of-Game-Changing-Flushable-Wipes-Settlements-on-Behalf-of-Charleston-Water-System.html">Court grants approval of flushable wipes settlements on behalf of Charleston Water System</a> <span class="pub">Robbins Geller (plaintiff’s counsel), Mar 2024</span></li>
+      <li id="s92"><a href="https://cwwa.ca/ryerson_flushable_report2019">Defining “flushability” for sewer use, final report</a> <span class="pub">Ryerson University for MESUG, 31 Mar 2019</span></li>
+      <li id="s93"><a href="https://www.torontomu.ca/media/releases/2019/04/defining-flushability/">Defining flushability</a> <span class="pub">Toronto Metropolitan University, 4 Apr 2019</span></li>
+      <li id="s94"><a href="https://www.choice.com.au/health-and-body/beauty-and-personal-care/skin-care-and-cosmetics/articles/flushable-wipes">Flushable wipes</a> <span class="pub">CHOICE, 12 Dec 2016</span></li>
+      <li id="s95"><a href="https://www.consumer.org.nz/articles/flushable-wipes">Flushable wipes</a> <span class="pub">Consumer NZ</span></li>
+      <li id="s96"><a href="https://www.consumerreports.org/home-garden/are-flushable-wipes-really-flushable-a1736074350/">Are flushable wipes really flushable?</a> <span class="pub">Consumer Reports</span></li>
+      <li id="s97"><a href="https://www.castanet.net/edition/news-story-389724-4-.htm">Competition Bureau closes flushable wipes inquiry</a> <span class="pub">Canadian Press via Castanet, 10 Oct 2022</span></li>
+      <li id="s98"><a href="https://www.paris.fr/lieux/musee-des-egouts-de-paris-5059">Musée des égouts de Paris</a> <span class="pub">Ville de Paris</span>; <a href="https://www.paris.fr/pages/les-egouts-a-paris-2367/">Les égouts à Paris</a> <span class="pub">Ville de Paris</span></li>
+      <li id="s99"><a href="https://musee-egouts.paris.fr/venir/">Venir</a> and <a href="https://musee-egouts.paris.fr/preparer/">Préparer sa visite</a> <span class="pub">Musée des égouts de Paris</span></li>
+      <li id="s100"><a href="https://www.paris.fr/pages/le-musee-des-egouts-retrouve-la-lumiere-19500">Le musée des égouts retrouve la lumière</a> <span class="pub">Ville de Paris</span></li>
+      <li id="s101"><a href="https://sewermuseum.brussels/en/accueil-english/your-visit">Your visit</a> <span class="pub">Brussels Sewer Museum</span></li>
+      <li id="s102"><a href="https://sewermuseum.brussels/rates/">Rates</a> <span class="pub">Brussels Sewer Museum</span></li>
+      <li id="s103"><a href="https://www.wien.gv.at/english/environment/sewer-system/third-man">Third Man Tour</a> <span class="pub">City of Vienna</span></li>
+      <li id="s104"><a href="https://drittemanntour.at/en/ticket-info">Ticket info</a> <span class="pub">Dritte Mann Tour</span></li>
+      <li id="s105"><a href="https://crossness.org.uk/visit/">Visit</a> <span class="pub">Crossness Engines Trust</span>; <a href="https://bexley.gov.uk/bexley-magazine-spring/all-our-yesterdays">All our yesterdays</a> <span class="pub">London Borough of Bexley</span></li>
+      <li id="s106"><a href="https://www.thameswater.co.uk/media-library/zmohpsub/abbey-mills-information.pdf">Abbey Mills information sheet</a> <span class="pub">Thames Water</span></li>
+      <li id="s107"><a href="https://openhouselondon.open-city.org.uk/listings/803">Abbey Mills Pumping Station</a> <span class="pub">Open House London</span></li>
+      <li id="s108"><a href="https://nijinogesuidoukan.jp/en">Tokyo Sewerage Museum “Rainbow”</a> <span class="pub">Bureau of Sewerage, Tokyo Metropolitan Government</span></li>
+      <li id="s109"><a href="https://www.ktr.mlit.go.jp/edogawa/edogawa_index045.html">Overview of facilities</a> <span class="pub">MLIT Kanto Regional Bureau</span></li>
+      <li id="s110"><a href="https://www.mlit.go.jp/sogoseisaku/region/infratourism/en/infralist/saitama/index01.html">Metropolitan Area Outer Underground Discharge Channel</a> <span class="pub">MLIT infrastructure tourism</span></li>
+      <li id="s111"><a href="https://claymills.org.uk/events.html">Events</a> <span class="pub">Claymills Pumping Engines Trust</span></li>
+      <li id="s112"><a href="https://visitleicester.info/point-of-interest/abbey-pumping-station/">Abbey Pumping Station</a> <span class="pub">Visit Leicester</span></li>
+      <li id="s113"><a href="https://storyofleicester.info/a-working-town/abbey-pumping-station/">Abbey Pumping Station</a> <span class="pub">Story of Leicester, Leicester City Council</span></li>
+      <li id="s114"><a href="https://www.visitportsmouth.co.uk/things-to-do/eastney-engine-houses-p221351">Eastney Engine Houses</a> <span class="pub">Visit Portsmouth</span></li>
+      <li id="s115"><a href="https://historicengland.org.uk/listing/the-list/list-entry/1104341">List entry 1104341</a> <span class="pub">Historic England</span>; <a href="https://waterprojectsonline.com/wp-content/uploads/case_studies/2010/Eastney-Pumping-Station-2010.pdf">Eastney Pumping Station case study</a> <span class="pub">Water Projects Online, 2010</span></li>
+      <li id="s116"><a href="https://museumsvictoria.com.au/scienceworks/whats-on/pumping-station-tour/">Pumping Station tour</a> <span class="pub">Museums Victoria</span></li>
+      <li id="s117"><a href="https://museumsvictoria.com.au/scienceworks/whats-on/spotswood-pumping-station/">Spotswood Pumping Station</a> <span class="pub">Museums Victoria</span>; <a href="https://museumsvictoria.com.au/longform/pumping-station">The pumping station</a> <span class="pub">Museums Victoria</span></li>
+      <li id="s118"><a href="https://www.mwra.com/node/1336">Facility tours</a> <span class="pub">MWRA</span></li>
+      <li id="s119"><a href="https://www.mwra.com/03sewer/html/sewditp.htm">Deer Island Treatment Plant</a> <span class="pub">MWRA</span></li>
+      <li id="s120"><a href="https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218">Euro foreign exchange reference rates as of 18 Dec 2026 (ECB rates)</a> <span class="pub">Banca d’Italia</span>; ECB table: <a href="https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf">eurofxref.pdf</a> <span class="pub">European Central Bank</span></li>
+      <li id="s121"><a href="https://www.live5news.com/2018/10/15/massive-collection-baby-wipes-clog-pipes-lowcountry-wastewater-treatment-plant/">Massive collection of baby wipes clog pipes at Lowcountry wastewater treatment plant</a> <span class="pub">Live 5 News, 15 Oct 2018</span></li>
+      <li id="s122"><a href="https://fox5dc.com/news/non-disposable-wipes-clog-pumps-cause-more-sewer-overflow-potomac">Non-disposable wipes clog pumps, cause more sewer overflow into Potomac</a> <span class="pub">FOX 5 DC, 11 Feb 2026</span></li>
+      <li id="s123"><a href="https://www.1news.co.nz/2026/11/24/aucklanders-asked-to-do-their-part-to-prevent-fatbergs/">Aucklanders asked to do their part to prevent fatbergs</a> <span class="pub">1News, 24 Nov 2026</span></li>
+      <li id="s124"><a href="https://www.sydneywater.com.au/education/programs-resources/sydney-water-campaigns/toilet-blockers-anonymous.html">Toilet Blockers Anonymous</a> <span class="pub">Sydney Water</span></li>
+      <li id="s125"><a href="https://hlli.org/kurtz-v-kimberly-clark-corp/">Kurtz v. Kimberly-Clark Corp.</a> <span class="pub">Hamilton Lincoln Law Institute (objector’s counsel)</span>; <a href="https://news.bloomberglaw.com/class-action/kimberly-clark-flushable-wipe-settlement-rejected-by-2d-circuit">Kimberly-Clark flushable wipe settlement rejected by 2d Circuit</a> <span class="pub">Bloomberg Law, Jul 2025</span></li>
+      <li id="s126"><a href="https://turismoroma.it/it/luoghi/cloaca-maxima">Cloaca Maxima</a> <span class="pub">Turismo Roma</span></li>
+      <li id="s127"><a href="https://tideway.london/news/press-releases/2026/january/brand-new-15-acre-riverside-park-opens-in-the-heart-of-london-following-super-sewer-works/">Brand new 1.5-acre riverside park opens following super sewer works</a> <span class="pub">Tideway, 13 Jan 2026</span></li>
+      <li id="s128"><a href="https://www.thameswater.co.uk/news/2025/oct/thames-water-removes-100-tonne-fatberg">Thames Water removes 100 tonne fatberg</a> <span class="pub">Thames Water, 6 Oct 2025</span></li>
+      <li id="s129"><a href="https://www.collins.senate.gov/newsroom/signed-into-law-wastewater-infrastructure-pollution-prevention-and-environmental-safety-act-co-authored-by-senator-collins">Signed into law: Wastewater Infrastructure Pollution Prevention and Environmental Safety Act</a> <span class="pub">Office of Senator Susan Collins, 23 Dec 2026</span>; republished by <a href="https://barharborstory.substack.com/p/signed-into-law-wastewater-infrastructure">Bar Harbor Story</a></li>
+      <li id="s130"><a href="https://gaikaku.jp/information_list/1352/">料金案内 (fees)</a> <span class="pub">Metropolitan Area Outer Underground Discharge Channel, Dec 2026</span></li>
+      <li id="s131"><a href="https://sewermuseum.brussels/en/accueil-english/the-museum">The museum</a> <span class="pub">Brussels Sewer Museum</span></li>
+      <li id="s132"><a href="https://www.leicestermuseums.org/abbey-pumping-station/">Abbey Pumping Station</a> <span class="pub">Leicester Museums</span></li>
+    </ol>
+  </section>
+</main>
+
+<footer>
+  <div class="in">
+    <div>Published 24 December 2026 in Daily by Nick Carbone · Researched and designed with Claude</div>
+    <div><a href="/daily/">← Back to Daily</a></div>
+    <div><a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20Fatberg&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-24-fatberg%2F">Spot an error? Suggest a correction</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* sorting */
+  var tb=document.querySelector('#logtable tbody'), tools=document.getElementById('sorttools');
+  if(tb&&tools){
+    tools.hidden=false;
+    var rows=[].slice.call(tb.rows);
+    tools.addEventListener('click',function(e){
+      var b=e.target.closest('button'); if(!b)return;
+      var k=b.getAttribute('data-sort');
+      [].forEach.call(tools.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+      var s=rows.slice();
+      if(k==='no') s.sort(function(a,b){return a.dataset.no-b.dataset.no});
+      if(k==='date') s.sort(function(a,b){return a.dataset.date<b.dataset.date?-1:a.dataset.date>b.dataset.date?1:0});
+      if(k==='tonnes') s.sort(function(a,b){var x=parseFloat(a.dataset.t),y=parseFloat(b.dataset.t);x=isNaN(x)?-1:x;y=isNaN(y)?-1:y;return y-x});
+      s.forEach(function(r){tb.appendChild(r)});
+    });
+  }
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+(function(){
+  var W=document.getElementById('mapWorld'), E=document.getElementById('mapEurope'), tip=document.getElementById('maptip');
+  function fail(){var n=W.querySelector('.nomap'); if(n) n.textContent='The map could not load. Every place is listed below it.';}
+  if(!window.d3||!window.topojson){fail();return;}
+  var P=[
+    ['F1–F6','London: Whitechapel 2017 and 2025, Kingston, Chelsea, Greenwich, Belgravia',51.50,-0.12,'f'],['F22','Feltham, west London, 2025',51.45,-0.41,'f'],
+    ['F8','Poyle Road, near Heathrow, 2026',51.47,-0.51,'f'],['F7','Oxford, 2025',51.75,-1.26,'f'],
+    ['F9','Sidmouth, Devon, 2018',50.68,-3.24,'f'],['F10','Cardiff Bay, 2018',51.46,-3.16,'f'],
+    ['F11–F12','Liverpool, 2019 and 2021',53.43,-2.98,'f'],['F13','Leeds, 2020',53.80,-1.55,'f'],['F15','Belfast, 2017',54.60,-5.93,'f'],
+    ['F14','Clinton Township, Michigan, 2018',42.59,-82.92,'f'],['F16','Baltimore, 2017',39.31,-76.62,'f'],['F17','Valencia, 2017–19',39.47,-0.38,'f'],
+    ['F18','Woodman Point, Perth, 2025',-32.14,115.76,'f'],['F19','Wallan, Victoria, 2020',-37.42,144.98,'f'],['F20','Malabar outfall, Sydney, 2026',-33.96,151.25,'f'],
+    ['F21','Gisborne, New Zealand, 2020',-38.66,178.02,'f']
+  ];
+  [].forEach.call(document.querySelectorAll('.visit'),function(v){P.push([v.dataset.id,v.querySelector('h3').textContent,+v.dataset.lat,+v.dataset.lon,'v'])});
+  function show(p){tip.textContent=p[0]+' · '+p[1];}
+  function draw(el,feat,proj,w,h,filter,r){
+    var svg=d3.select(el).append('svg').attr('viewBox','0 0 '+w+' '+h).attr('role','img').attr('aria-label',el.id==='mapWorld'?'World map of fatbergs and sewer sites':'Map of Britain, Ireland and western Europe with fatbergs and sewer sites');
+    var path=d3.geoPath(proj);
+    svg.append('rect').attr('width',w).attr('height',h).attr('fill','#163b36');
+    svg.append('path').datum(d3.geoGraticule10()).attr('d',path).attr('fill','none').attr('stroke','rgba(255,255,255,.07)');
+    svg.append('path').datum(feat.land).attr('d',path).attr('fill','#c9bc9c').attr('stroke','#9c8f70').attr('stroke-width',.6);
+    svg.append('path').datum(feat.borders).attr('d',path).attr('fill','none').attr('stroke','#9c8f70').attr('stroke-width',.5);
+    var pts=P.filter(filter);
+    var g=svg.selectAll('g.pt').data(pts).enter().append('g').attr('class','pt').attr('tabindex',0)
+      .attr('transform',function(d){var xy=proj([d[3],d[2]]);return 'translate('+xy[0]+','+xy[1]+')'})
+      .style('cursor','pointer').on('mouseenter',function(e,d){show(d)}).on('click',function(e,d){show(d)}).on('focus',function(e,d){show(d)});
+    g.append('circle').attr('r',r+8).attr('fill','transparent');
+    g.append('circle').attr('r',r).attr('fill',function(d){return d[4]==='f'?'#d8b448':'#f6eedb'}).attr('stroke',function(d){return d[4]==='f'?'#1f1c16':'#24564f'}).attr('stroke-width',function(d){return d[4]==='f'?1.2:2.6});
+    g.append('title').text(function(d){return d[0]+' · '+d[1]});
+    return svg;
+  }
+  fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json').then(function(r){return r.json()}).then(function(w){
+    var n=W.querySelector('.nomap'); if(n) n.remove();
+    var feat={land:topojson.feature(w,w.objects.countries),borders:topojson.mesh(w,w.objects.countries,function(a,b){return a!==b})};
+    var pw=d3.geoNaturalEarth1().fitExtent([[6,26],[714,370]],{type:'Sphere'});
+    draw(W,feat,pw,720,380,function(){return true},4.5);
+    var box={type:'Feature',geometry:{type:'MultiPoint',coordinates:[[-10.6,49.8],[2.2,49.8],[-10.6,56.2],[2.2,56.2]]}};
+    var pe=d3.geoConicConformal().rotate([4,0]).parallels([50,56]).fitExtent([[10,30],[430,470]],box);
+    var se=draw(E,feat,pe,440,480,function(d){return d[3]>-11&&d[3]<2.5&&d[2]>49.5&&d[2]<57},6);
+    function ldn(d){return d[3]>-0.6&&d[3]<0.2&&d[2]>51.3&&d[2]<51.7}
+    var lx=pe([2.1,54.9]);
+    se.append('text').attr('x',lx[0]).attr('y',lx[1]).attr('text-anchor','end').attr('font-family','JetBrains Mono, monospace').attr('font-size',11).attr('fill','#f6eedb').attr('paint-order','stroke').attr('stroke','#163b36').attr('stroke-width',3).text('London: F1–F6, F8, F22, V4–V6');
+    se.selectAll('g.pt').filter(function(d){return !ldn(d)}).append('text').text(function(d){return d[0]}).attr('x',9).attr('y',4).attr('font-family','JetBrains Mono, monospace').attr('font-size',11).attr('fill','#f6eedb').attr('paint-order','stroke').attr('stroke','#163b36').attr('stroke-width',3);
+  }).catch(fail);
+})();
+</script>
+</body>
+</html>

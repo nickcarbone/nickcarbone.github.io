@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 68,
+      "slug": "2026-12-24-fatberg",
+      "date": "2026-12-24",
+      "title": "Fatberg",
+      "dek": "How cooking fat and wet wipes set into sewer rock, a log of the biggest blockages on record, the long fight over the word “flushable”, and where to go underground to see the pipes.",
+      "kind": "Field guide",
+      "readingMinutes": 25,
+      "design": "Zilla Slab, Literata, JetBrains Mono; glazed sewer-tile cream, ox-blood brick, tallow yellow, sewer teal; egg-section hero, CCTV-dark map, observation-log table, manhole-cover visit entries.",
+      "source": "queue",
+      "brief": "Fatberg\nThe geology of sewers: Whitechapel's 130-tonne, 250-metre monster of 2017, the chunk the Museum of London put on display, the fatberg genre since, and the \"flushable\" claim that feeds it. Spine: water-company releases and blockage figures, museum accession records, the Water UK \"Fine to Flush\" standard (check whether it's still running — that's the decay risk), the wet-wipe industry's own flushability criteria and the testing gaps. Finish: a fatberg log with composition and removal cost, the wipe-standard comparison, sewerage museum and tour guide. Low decay, except the standard.",
+      "factcheck": {
+        "claims": 230,
+        "fixed": 30
+      },
+      "corrections": []
+    },
+    {
       "no": 67,
       "slug": "2026-12-23-the-wires",
       "date": "2026-12-23",
