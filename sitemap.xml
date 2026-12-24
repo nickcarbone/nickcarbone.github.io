@@ -351,6 +351,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://nickcarbone.github.io/radio-hour/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://nickcarbone.github.io/long-wire/</loc>
     <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
@@ -567,7 +572,7 @@
   </url>
   <url>
     <loc>https://nickcarbone.github.io/world-in-motion/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
