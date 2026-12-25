@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-Dry Towns
-Blue laws, alcohol-free municipalities, the exemption categories that hollow them out (members' clubs, resort licences, bring-your-own), the bootlegger geography, and how residents actually drink. Spine: state alcohol-control boards, county option elections, the Bournville Trust's historic no-pub rule, Alaskan dry villages and local option. Finish: 20 places, legal instrument, nearest legal drink, what a visitor does. Medium decay.
-
 The Loo
 Public toilet provision as a municipal competence contest: the Loo of the Year Awards, Tokyo's transparent Shibuya toilets and the designer list behind them, Paris's sanisettes, the Great British Public Toilet Map, and the long council retreat from provision. Spine: award records, council budgets, closure notices, access-and-changing-places campaigns. Finish: 20 cities, provision per 100,000, opening rules, charges. Medium decay.
 
