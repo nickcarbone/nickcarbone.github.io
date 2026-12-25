@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T15:00:53.330Z",
+  "generated": "2026-12-25T20:42:49.149Z",
   "count": 121,
   "pages": [
     {
@@ -125,9 +125,9 @@
     {
       "slug": "outliers",
       "url": "https://nickcarbone.github.io/outliers/",
-      "title": "Outliers",
+      "title": "Outliers: the world's oddest live radio",
       "description": "",
-      "updated": "2026-12-14T04:07:28Z",
+      "updated": "2026-12-25T15:25:07Z",
       "created": "2026-12-14T03:14:03Z",
       "category": "Unsorted",
       "tags": []
@@ -595,7 +595,7 @@
       "url": "https://nickcarbone.github.io/evening-edition/",
       "title": "Evening Edition",
       "description": "",
-      "updated": "2026-12-25T06:58:00Z",
+      "updated": "2026-12-25T15:12:01Z",
       "created": "2026-10-20T14:56:45Z",
       "category": "Live",
       "tags": [
@@ -872,7 +872,7 @@
       "slug": "provenance",
       "url": "https://nickcarbone.github.io/provenance/",
       "title": "PROVENANCE",
-      "description": "�� nickcarbone.github.io/provenance/",
+      "description": "",
       "updated": "2026-07-28T23:46:44Z",
       "created": "2026-07-28T23:46:29Z",
       "category": "News",
@@ -1003,7 +1003,7 @@
       "url": "https://nickcarbone.github.io/scoop-tracker/",
       "title": "Scoop Tracker",
       "description": "",
-      "updated": "2026-12-25T11:16:56Z",
+      "updated": "2026-12-25T18:08:08Z",
       "created": "2026-07-10T01:19:16Z",
       "category": "Live",
       "tags": [
