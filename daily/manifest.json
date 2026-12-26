@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 70,
+      "slug": "2026-12-26-the-loo",
+      "date": "2026-12-26",
+      "title": "The Loo",
+      "dek": "Twenty cities measured on how many public toilets they run, what they charge and when they lock up, with the awards, maps and architect-designed cubicles that try to shame or charm councils into doing better.",
+      "kind": "Field guide",
+      "readingMinutes": 18,
+      "design": "Josefin Sans, Source Serif 4, Red Hat Mono; terrazzo floor, cubicle-door slate, vacant-green and engaged-red lock inks; row-of-stalls hero, numbered cubicle sections.",
+      "source": "queue",
+      "brief": "The Loo\nPublic toilet provision as a municipal competence contest: the Loo of the Year Awards, Tokyo's transparent Shibuya toilets and the designer list behind them, Paris's sanisettes, the Great British Public Toilet Map, and the long council retreat from provision. Spine: award records, council budgets, closure notices, access-and-changing-places campaigns. Finish: 20 cities, provision per 100,000, opening rules, charges. Medium decay.",
+      "factcheck": {
+        "claims": 125,
+        "fixed": 16
+      },
+      "corrections": []
+    },
+    {
       "no": 69,
       "slug": "2026-12-25-dry-towns",
       "date": "2026-12-25",

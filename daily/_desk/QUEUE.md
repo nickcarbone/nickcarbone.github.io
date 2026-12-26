@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The Loo
-Public toilet provision as a municipal competence contest: the Loo of the Year Awards, Tokyo's transparent Shibuya toilets and the designer list behind them, Paris's sanisettes, the Great British Public Toilet Map, and the long council retreat from provision. Spine: award records, council budgets, closure notices, access-and-changing-places campaigns. Finish: 20 cities, provision per 100,000, opening rules, charges. Medium decay.
-
 Naming Rights and the Locals Who Refuse
 St James' Park becoming Sports Direct Arena, Vienna's sponsored station renamings, Enron Field's two successors, Dubai's Burj Khalifa station. The deal, the term, the money, and whether the public ever used the name. Spine: contract announcements, transit authority releases, fan campaigns, the eventual reversion. Finish: 30 deals, value, term, uptake, plus the distinction between clean and dirty naming. Medium-high decay.
 

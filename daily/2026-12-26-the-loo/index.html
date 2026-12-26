@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Loo · Daily</title>
+<meta name="description" content="Twenty cities measured on how many public toilets they run, what they charge and when they lock up, with the awards, maps and architect-designed cubicles that try to shame or charm councils into doing better.">
+<meta property="og:title" content="The Loo">
+<meta property="og:description" content="Twenty cities measured on how many public toilets they run, what they charge and when they lock up, with the awards, maps and architect-designed cubicles that try to shame or charm councils into doing better.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-26-the-loo/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-26-the-loo/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Red+Hat+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+ --terr:#d9d2c7; --chip1:#b8a993; --chip2:#8c8a86; --chip3:#c9a29a;
+ --sheet:#fbfaf6; --ink:#1e2430; --soft:#4a5260; --rule:#b9b2a6;
+ --vac:#1d6b45; --eng:#a3271f; --brass:#7d5f16; --door:#3e5a63; --doorL:#557680;
+ --c1:#0f7fa6; --c2:#c8642a; --c3:#7a5bb5;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;font-size:17px}
+body{margin:0;color:var(--ink);font:1rem/1.65 "Source Serif 4",Georgia,serif;
+ background-color:var(--terr);
+ background-image:radial-gradient(circle at 12% 18%,var(--chip1) 0 2px,transparent 3px),radial-gradient(circle at 63% 41%,var(--chip2) 0 1.5px,transparent 2.5px),radial-gradient(circle at 37% 77%,var(--chip3) 0 2.5px,transparent 3.5px),radial-gradient(circle at 85% 88%,var(--chip1) 0 1.5px,transparent 2.5px),radial-gradient(circle at 78% 12%,#efe9df 0 2px,transparent 3px);
+ background-size:61px 67px,43px 47px,71px 59px,37px 41px,53px 49px}
+a{color:#0b5f80}
+a:focus-visible,button:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.strip{display:flex;justify-content:space-between;align-items:center;gap:.6rem 1rem;flex-wrap:wrap;padding:.3rem 1.1rem;background:var(--ink);color:#f0ece4;font:600 .9rem/1.2 "Josefin Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.strip a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:40px}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.1rem}
+.wide{max-width:74rem;margin:0 auto;padding:0 1.1rem}
+.sheet{background:var(--sheet);border:1px solid var(--rule);box-shadow:0 2px 0 rgba(0,0,0,.08);padding:1.4rem 1.4rem 1.6rem;margin:1.6rem 0}
+@media(max-width:600px){.sheet{padding:1.1rem 1rem 1.3rem}}
+/* hero */
+.hero{padding:2rem 0 1rem}
+.stalls{display:grid;grid-template-columns:1fr 2.2fr 1fr;gap:.6rem;align-items:end;max-width:60rem;margin:0 auto}
+.door{background:linear-gradient(90deg,var(--door),var(--doorL) 55%,var(--door));border:3px solid #26383e;border-bottom:0;border-radius:3px 3px 0 0;position:relative;min-height:15rem;padding:1.2rem 1rem 2.4rem;color:#f4f1ea}
+.door.side{min-height:12rem}
+.door .lock{position:absolute;right:.7rem;top:50%;}
+.door.main .lock{top:auto;bottom:.7rem}
+.door .lock{display:flex;align-items:center;gap:.35rem;background:#d9d4c8;border:2px solid #7f7a70;border-radius:999px;padding:.15rem .55rem .15rem .2rem;font:700 .72rem/1 "Josefin Sans",sans-serif;letter-spacing:.1em;color:#fff}
+.door .lock span{display:inline-block;padding:.3rem .45rem;border-radius:999px}
+.lock .v{background:var(--vac)} .lock .e{background:var(--eng)}
+.door .gap{position:absolute;left:0;right:0;bottom:-1.6rem;height:1.6rem;background:repeating-linear-gradient(90deg,transparent 0 22px,rgba(0,0,0,.08) 22px 23px)}
+.door .pict{width:2.6rem;height:2.6rem;margin:0 auto .8rem;display:block}
+.kicker{font:700 .82rem/1.3 "Josefin Sans",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#e8e1d2;margin:0 0 .4rem}
+h1{font:700 clamp(3.2rem,11vw,6.4rem)/.9 "Josefin Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase;margin:.2rem 0 .6rem;color:#fff}
+.dek{font:400 1.12rem/1.5 "Source Serif 4",serif;max-width:30rem;margin:0;color:#f4f1ea}
+.plate{display:block;text-align:center;font:700 .8rem/1.2 "Josefin Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;background:#efe8d6;color:var(--ink);border:2px solid var(--brass);padding:.4rem .2rem;margin:.4rem auto 0;max-width:9rem}
+.floor{height:1.6rem;max-width:60rem;margin:0 auto;background:repeating-linear-gradient(90deg,#c4bcae 0 46px,#b3aa9a 46px 48px);border-top:2px solid #8f8778}
+@media(max-width:700px){.stalls{grid-template-columns:1fr}.door.side{display:none}.door{min-height:auto;padding-bottom:3rem}.door .lock{top:auto;bottom:.7rem}}
+.byline{font:600 .82rem/1.4 "Red Hat Mono",monospace;color:var(--soft);text-align:center;margin:1rem 0 0}
+/* text */
+h2{font:700 1.55rem/1.15 "Josefin Sans",sans-serif;letter-spacing:.04em;text-transform:uppercase;margin:2.2rem 0 .7rem;display:flex;gap:.6rem;align-items:baseline;flex-wrap:wrap}
+h2 .no{font:600 .8rem/1 "Red Hat Mono",monospace;letter-spacing:.05em;background:var(--vac);color:#fff;padding:.35rem .5rem;border-radius:999px;text-transform:none}
+h3{font:700 1.08rem/1.25 "Josefin Sans",sans-serif;letter-spacing:.05em;text-transform:uppercase;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+sup.r{font:600 .68rem/0 "Red Hat Mono",monospace;margin-left:1px}
+sup.r a{text-decoration:none;padding:0 1px}
+.note{font:.95rem/1.5 "Red Hat Mono",monospace;color:var(--soft);border-left:3px solid var(--brass);padding:.3rem 0 .3rem .8rem;margin:1rem 0}
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:.7rem;margin:1.2rem 0}
+.stat{border:2px solid var(--ink);background:#fff;padding:.8rem .8rem .7rem}
+.stat b{display:block;font:700 1.9rem/1 "Josefin Sans",sans-serif;color:var(--eng)}
+.stat span{display:block;font:.8rem/1.4 "Red Hat Mono",monospace;color:var(--soft);margin-top:.35rem}
+/* tables */
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--rule);background:#fff;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font:.86rem/1.45 "Source Serif 4",serif}
+th,td{text-align:left;vertical-align:top;padding:.5rem .6rem;border-bottom:1px solid #e4dfd5}
+th{font:700 .72rem/1.3 "Josefin Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;background:#efe9dc;position:sticky;top:0}
+td.num{font-family:"Red Hat Mono",monospace;white-space:nowrap}
+table.tt{min-width:36rem} table.big{min-width:62rem}
+.tag{display:inline-block;font:600 .7rem/1.2 "Red Hat Mono",monospace;padding:.15rem .4rem;border-radius:3px;color:#fff;white-space:nowrap}
+.t1{background:var(--c1)} .t2{background:var(--c2)} .t3{background:var(--c3)}
+/* ladder */
+.ladder{margin:1rem 0;font:.8rem/1.2 "Red Hat Mono",monospace}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin:.4rem 0 .9rem;font:.8rem/1.3 "Red Hat Mono",monospace}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:.35rem;vertical-align:-1px}
+.lg1{background:var(--c1);border-radius:50%} .lg2{background:var(--c2)} .lg3{background:var(--c3);transform:rotate(45deg)}
+.lrow{display:grid;grid-template-columns:8.2rem 1fr 3rem;align-items:center;gap:.5rem;min-height:40px;position:relative}
+.lrow .bar{position:relative;height:22px;border-left:1px solid #9c968b;background:repeating-linear-gradient(90deg,transparent 0 calc(10% - 1px),#ebe6dc calc(10% - 1px) 10%)}
+.lrow .stem{position:absolute;left:0;top:10px;height:2px;background:#c9c2b5}
+.lrow .dot{position:absolute;top:3px;width:16px;height:16px;margin-left:-8px;border:2px solid var(--sheet)}
+.d1{background:var(--c1);border-radius:50%} .d2{background:var(--c2)} .d3{background:var(--c3);transform:rotate(45deg) scale(.9)}
+.lrow .v{text-align:right}
+.lrow:hover .bar,.lrow:focus-within .bar{background-color:#f3efe6}
+.lrow .tip{display:none;position:absolute;right:0;top:100%;z-index:3;background:var(--ink);color:#fff;padding:.4rem .55rem;max-width:20rem;font:.75rem/1.4 "Red Hat Mono",monospace}
+.lrow:hover .tip,.lrow:focus-within .tip{display:block}
+.axis{display:grid;grid-template-columns:8.2rem 1fr 3rem;gap:.5rem;color:var(--soft);font-size:.72rem}
+.axis div{display:flex;justify-content:space-between}
+@media(max-width:600px){.lrow,.axis{grid-template-columns:6.4rem 1fr 2.6rem}}
+/* map */
+.map{background:#e9edee;border:1px solid var(--rule);margin:.6rem 0}
+.map svg{display:block;width:100%;height:auto}
+.maps2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+@media(max-width:700px){.maps2{grid-template-columns:1fr}}
+.cap{font:.78rem/1.4 "Red Hat Mono",monospace;color:var(--soft);margin:.2rem 0 .8rem}
+ol.places{columns:2 15rem;font:.85rem/1.5 "Source Serif 4",serif;padding-left:1.6rem}
+/* tokyo list */
+.tokyo td:first-child{font-family:"Red Hat Mono",monospace}
+/* sources */
+ol.src{font:.82rem/1.5 "Source Serif 4",serif;padding-left:2.2rem}
+ol.src li{margin-bottom:.35rem;word-break:break-word}
+ol.src li:target{background:#fff3c4}
+footer{background:var(--ink);color:#e9e5dc;padding:1.6rem 0 2rem;margin-top:2rem;font:.9rem/1.6 "Red Hat Mono",monospace}
+footer a{color:#fff;display:inline-block;min-height:40px;padding:.55rem 0}
+.cleanlog{font:.78rem/1.5 "Red Hat Mono",monospace;color:var(--soft);display:flex;flex-wrap:wrap;gap:.3rem .9rem;justify-content:center;margin:.6rem 0 0}
+@media(prefers-reduced-motion:no-preference){.lock .v{transition:background .3s}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="strip"><a href="/daily/">← Daily</a><span>No. 070 · Saturday 26 December 2026</span></div>
+
+<header class="hero wide">
+ <div class="stalls">
+  <div class="door side" aria-hidden="true">
+   <svg class="pict" viewBox="0 0 40 40"><circle cx="20" cy="7" r="5" fill="#f4f1ea"/><path d="M13 15h14l-2 13h-3v10h-4V28h-3z" fill="#f4f1ea"/></svg>
+   <div class="lock"><span class="e">ENGAGED</span></div><div class="gap"></div>
+  </div>
+  <div class="door main">
+   <p class="kicker">Field guide · public conveniences</p>
+   <h1>The Loo</h1>
+   <p class="dek">Twenty cities measured on how many public toilets they run, what they charge and when they lock up, with the awards, maps and architect-designed cubicles that try to shame or charm councils into doing better.</p>
+   <span class="plate">Public Conveniences</span>
+   <div class="lock" aria-hidden="true"><span class="v">VACANT</span></div><div class="gap" aria-hidden="true"></div>
+  </div>
+  <div class="door side" aria-hidden="true">
+   <svg class="pict" viewBox="0 0 40 40"><circle cx="20" cy="7" r="5" fill="#f4f1ea"/><path d="M14 15h12v13h-3v10h-6V28h-3z" fill="#f4f1ea"/></svg>
+   <div class="lock"><span class="v">VACANT</span></div><div class="gap"></div>
+  </div>
+ </div>
+ <div class="floor" aria-hidden="true"></div>
+ <p class="byline">About 18 minutes · 101 sources · figures as of the dates given</p>
+</header>
+
+<main>
+<div class="wrap">
+<section class="sheet">
+<p>Britain has no law that makes a council provide a public toilet. Councils in England have a power to do so, which goes back to the Public Health Act 1936, and no duty.<sup class="r"><a href="#s5">5</a>,<a href="#s1">1</a></sup> When budgets shrank after 2010, the lavatory was one of the easiest things to stop paying for. A BBC freedom-of-information investigation in 2016 found that 1,782 council-run public toilets had closed since 2006, that ten areas had none at all on their streets or in their public spaces, and that four out of five councils had cut spending on toilets since 2011.<sup class="r"><a href="#s2">2</a></sup> A follow-up two years later counted 5,159 toilets run by major UK councils in 2010 and 4,486 in 2018, with 37 areas left with no council toilets.<sup class="r"><a href="#s1">1</a></sup></p>
+<p>The Royal Society for Public Health, which has campaigned on the subject since its 2019 report <i>Taking the P***</i>, published new figures in April 2026 from more than 200 freedom-of-information requests: England now has 15,481 people for every public toilet, against roughly 8,500 in Scotland and 6,748 in Wales, and provision in England has fallen 14% since 2016.<sup class="r"><a href="#s3">3</a></sup> The King's Fund, the health think tank, found that council spending on public toilets in England had halved in the decade to 2019.<sup class="r"><a href="#s4">4</a></sup></p>
+
+<div class="stat-row">
+ <div class="stat"><b>1,782</b><span>council toilets closed in the UK since 2006 (BBC FOI, 2016)</span></div>
+ <div class="stat"><b>15,481</b><span>people per public toilet in England (RSPH, 2026)</span></div>
+ <div class="stat"><b>56%</b><span>of UK adults restrict what they drink before going out (Populus for RSPH, 2018)</span></div>
+</div>
+
+<p>That last figure is why public-health people care. In a Populus survey of 2,089 UK adults for the RSPH in September 2018, 56% said they cut down on fluids before going out, 20% said they did not feel able to go out as often as they would like, and among people with a medical condition that means frequent toilet use, that rose to 43%.<sup class="r"><a href="#s1">1</a></sup> The RSPH calls the effect the "loo leash": the distance someone will travel from home is set by where they know they can find a toilet.</p>
+<p>Only one part of the UK has moved from power to plan. Part 8 of the Public Health (Wales) Act 2017 obliges every Welsh local authority to publish a local toilets strategy, assessing local need and setting out the steps it proposes to meet it, and to review it after each council election. Even there, the act keeps actual provision as a power: a Welsh council "may provide toilets", and may charge for them.<sup class="r"><a href="#s7">7</a></sup></p>
+</section>
+
+<h2><span class="no">Cubicle 1</span> The people keeping score</h2>
+<section class="sheet">
+<h3>Loo of the Year</h3>
+<p>The Loo of the Year Awards began in 1987 and have run every year since except 1993.<sup class="r"><a href="#s9">9</a></sup> Entrants receive an unannounced visit from an inspector who scores the facility against 101 criteria, and are graded on a scale that runs from bronze to diamond.<sup class="r"><a href="#s9">9</a>,<a href="#s10">10</a></sup> The awards, run by Becky Wall, are entered mostly by businesses, along with some councils: in the 2024 cycle 1,556 entered, and the grades handed out were 64 diamond, 478 platinum plus, 988 platinum, 25 gold and one silver.<sup class="r"><a href="#s10">10</a></sup> When nearly every entrant gets platinum or better, the scheme works more as a standard to sign up to than a contest, and it rewards the people who choose to enter. It says nothing about the towns whose toilets were closed and so never entered. Recent overall winners have been shopping centres: The Centre, Livingston, in 2024 and St David's Dewi Sant in Cardiff in 2025.<sup class="r"><a href="#s9">9</a></sup></p>
+
+<h3>The Great British Public Toilet Map</h3>
+<p>The map came out of research at the Royal College of Art's Helen Hamlyn Centre, where Gail Ramster and Professor Jo-Anne Bichard had studied toilet design and access, and was built with the developers Neontribe. The RCA describes it as listing more than 10,000 facilities, and the map's own site now says more than 14,000,<sup class="r"><a href="#s100">100</a></sup> gathered from councils' answers to freedom-of-information requests, National Rail Enquiries, OpenStreetMap and contributions from the public. In 2018 the project was spun out as a company, Public Convenience Ltd, co-directed by Bichard and Ramster, and Domestos, the Unilever bleach brand, sponsored it from 2018.<sup class="r"><a href="#s11">11</a></sup> Its quiet achievement is to make provision countable: a council that closes a toilet now shows up as a gap on a public map.</p>
+
+<h3>Changing Places</h3>
+<p>The standard accessible toilet does not work for many severely disabled people, who need a hoist, an adult-sized changing bench and room for one or two carers. Campaigners have pushed for these larger rooms, called Changing Places toilets, for years. In July 2020 the government announced that they would become compulsory in new large public buildings in England, including places of assembly holding 350 or more people, shopping centres of 30,000m² or more and stadiums with capacity over 2,000, with the rules expected to take effect the following year.<sup class="r"><a href="#s8">8</a></sup> Wales folded them into its definition of a toilet in the 2017 act.<sup class="r"><a href="#s7">7</a></sup></p>
+</section>
+
+<h2><span class="no">Cubicle 2</span> Tokyo: seventeen toilets by sixteen designers</h2>
+<section class="sheet">
+<p>In 2020 the Nippon Foundation, a large Japanese philanthropic organisation, began rebuilding public toilets in Shibuya, the Tokyo ward that contains some of the city's busiest streets, working with Shibuya City and the Shibuya City Tourism Association. Daiwa House built them and the bathroom maker TOTO advised on equipment and layout.<sup class="r"><a href="#s13">13</a></sup> Sixteen creators redesigned seventeen toilets, among them four winners of the Pritzker Prize, architecture's highest award: Tadao Ando, Toyo Ito, Fumihiko Maki and Shigeru Ban.<sup class="r"><a href="#s15">15</a>,<a href="#s18">18</a></sup> The first three opened on 5 August 2020 and the last in March 2023. The toilets are cleaned two or three times a day by staff in uniforms designed by the fashion designer NIGO, and the ward government took over the project on 1 April 2024.<sup class="r"><a href="#s12">12</a>,<a href="#s13">13</a></sup></p>
+<p>Ban's two toilets, in Yoyogi Fukamachi Mini Park and Haru-no-Ogawa Community Park, made the project famous. Their outer walls are coloured glass that you can see straight through when a cubicle is free, so a user can check it is clean and empty before going in. Locking the door turns the glass opaque.<sup class="r"><a href="#s13">13</a>,<a href="#s15">15</a></sup> Ban had used the same switchable glass for room partitions in the Swatch and Omega building in Switzerland.<sup class="r"><a href="#s14">14</a></sup></p>
+<p>The project also produced a feature film. Yanai Kōji, the Fast Retailing and Uniqlo executive who had initiated the toilet project, and the creative director Takasaki Takuma offered Wim Wenders funding for a film on the one condition that it be about Tokyo's public toilets and the people who clean them. The result, <i>Perfect Days</i>, follows a Shibuya toilet cleaner called Hirayama; Yakusho Kōji won best actor for the role at Cannes in 2023, and the film opened in Japan on 22 December that year.<sup class="r"><a href="#s16">16</a></sup></p>
+<div class="tscroll"><table class="tt tokyo">
+<caption class="cap" style="text-align:left;padding:.5rem .6rem">The seventeen Tokyo Toilet sites, by opening date. Source: Nippon Foundation project page.<sup class="r"><a href="#s12">12</a></sup></caption>
+<thead><tr><th>Opened</th><th>Site</th><th>Designer</th></tr></thead>
+<tbody>
+<tr><td>5 Aug 2020</td><td>Ebisu Park</td><td>Masamichi Katayama / Wonderwall</td></tr>
+<tr><td>5 Aug 2020</td><td>Yoyogi Fukamachi Mini Park</td><td>Shigeru Ban</td></tr>
+<tr><td>5 Aug 2020</td><td>Haru-no-Ogawa Community Park</td><td>Shigeru Ban</td></tr>
+<tr><td>7 Aug 2020</td><td>Higashi Sanchome</td><td>Nao Tamura</td></tr>
+<tr><td>7 Aug 2020</td><td>Ebisu East Park</td><td>Fumihiko Maki</td></tr>
+<tr><td>31 Aug 2020</td><td>Nishihara Itchome Park</td><td>Takenosuke Sakakura</td></tr>
+<tr><td>7 Sep 2020</td><td>Jingu-Dori Park</td><td>Tadao Ando</td></tr>
+<tr><td>31 May 2021</td><td>Jingumae</td><td>NIGO</td></tr>
+<tr><td>24 Jun 2021</td><td>Nabeshima Shoto Park</td><td>Kengo Kuma</td></tr>
+<tr><td>15 Jul 2021</td><td>Ebisu Station, West Exit</td><td>Kashiwa Sato</td></tr>
+<tr><td>16 Jul 2021</td><td>Yoyogi-Hachiman</td><td>Toyo Ito</td></tr>
+<tr><td>12 Aug 2021</td><td>Nanago Dori Park</td><td>Kazoo Sato</td></tr>
+<tr><td>22 Jul 2022</td><td>Hiroo East Park</td><td>Tomohito Ushiro</td></tr>
+<tr><td>20 Jan 2023</td><td>Urasando</td><td>Marc Newson</td></tr>
+<tr><td>22 Feb 2023</td><td>Hatagaya</td><td>Miles Pennington / UTokyo DLX Design Lab</td></tr>
+<tr><td>10 Mar 2023</td><td>Sasazuka Greenway</td><td>Junko Kobayashi</td></tr>
+<tr><td>24 Mar 2023</td><td>Nishisando</td><td>Sou Fujimoto</td></tr>
+</tbody></table></div>
+<p>The ward's own list of street lavatories (公衆便所, as distinct from park toilets) runs to twelve sites, all with barrier-free stalls.<sup class="r"><a href="#s17">17</a></sup> Shibuya City says the seventeen Tokyo Toilets are ten park toilets and seven of those street lavatories.<sup class="r"><a href="#s18">18</a></sup></p>
+</section>
+
+<h2><span class="no">Cubicle 3</span> Paris and the street-furniture deal</h2>
+<section class="sheet">
+<p>Paris has had sanisettes, self-cleaning street cabins, for more than four decades. The first opened to the public on 10 November 1981, with a 1-franc entry fee (about 16 cents at today's rate, via the fixed euro conversion rate) set by the city council the previous month and collected by the city's parking authority. They were made free in 2006.<sup class="r"><a href="#s20">20</a></sup></p>
+<p class="note">Money: conversions to US dollars use the European Central Bank euro reference rates of 24 December 2026, the latest published on the day of writing, cross-converted through the euro.<sup class="r"><a href="#s96">96</a></sup> Older sums are not adjusted for the exchange rate at the time or for inflation.</p>
+<p>From March 2024 Paris replaced its cabins with a new model designed by Patrick Jouin and installed by JCDecaux, the outdoor-advertising company that has long supplied the city's street furniture. The plan was for 435; in November 2025 JCDecaux said 417 had been replaced and 18 more sites were to follow.<sup class="r"><a href="#s97">97</a></sup> The city says the new cabins use almost two-thirds less water and a third less electricity, run on renewable electricity, have a separate urinal cubicle disinfected between uses, and clean themselves in about thirty seconds between users.<sup class="r"><a href="#s20">20</a></sup> The city's open-data register, updated on 25 December 2026, lists 582 facilities in service: 423 sanisettes, 144 toilets in parks and other places, eight urinals, one women's urinal and six attendant-run lavatories. Of the sanisettes, 222 are listed as open from 06:00 to 22:00 and 151 round the clock.<sup class="r"><a href="#s21">21</a></sup></p>
+<p>The Paris model, in which an advertising company supplies and maintains toilets in return for advertising rights or a fee, spread round the world, with uneven results. Los Angeles signed a street-furniture deal in 2001 that envisaged up to 150 self-cleaning toilets; fourteen were built, and by November 2026 city documents showed four working, all on Skid Row.<sup class="r"><a href="#s75">75</a></sup> Sydney abolished the fees on its JCDecaux automatic toilets in 2013.<sup class="r"><a href="#s86">86</a></sup> Chicago opened its first self-cleaning automated sidewalk toilet, also a JCDecaux unit, on 11 November 2026 near the Division Blue Line station: free, open 7am to 7pm, with a 15-minute limit. Reports put its cost at more than $400,000 or about $500,000.<sup class="r"><a href="#s72">72</a>,<a href="#s73">73</a></sup></p>
+</section>
+
+<h2><span class="no">Cubicle 4</span> Other ways to run a lavatory</h2>
+<section class="sheet">
+<h3>Pay at the cabin, walk into the urinal: Berlin and Vienna</h3>
+<p>Berlin owns its automatic "Berliner Toiletten" and pays the company Wall GmbH to run them under a 15-year contract signed in 2018, with payments cut if cleanliness falls short. The Senate counts 485 public toilets, 324 of them run by Wall. The 107 Berliner Toiletten with a urinal are entirely free; the others charge 50 cents (about 53 cents US), paid without cash, and holders of the Euro-key, the master key issued to disabled people, get in free.<sup class="r"><a href="#s23">23</a></sup> Vienna's waste department, MA 48, runs 167 sites. At 27 busy, staffed ones a cabin costs 50 cents while the urinal is free, and more than 80% of sites never charge.<sup class="r"><a href="#s26">26</a></sup> Austria's ombudsman board called the paid-cabin, free-urinal split discriminatory in 2025, and as of August 2026 the city said it was examining free use for everyone, as its coalition agreement promises.<sup class="r"><a href="#s27">27</a>,<a href="#s26">26</a></sup></p>
+<h3>Amsterdam and the urinal problem</h3>
+<p>Amsterdam's open map of public toilets has 112 entries, and 54 of them are urinals, including the curled <i>krul</i> and retractable "sinking" urinals. The rest are 43 public toilets, 14 toilets in car parks and one care toilet.<sup class="r"><a href="#s29">29</a></sup> The imbalance became national news when Geerte Piening was fined €140 (about $150) for urinating in public after a night out. In September 2017 a court upheld the fine, reduced to €90 (about $96) for delay, and the judge remarked that she could have used a men's urinal. <i>Het Parool</i> counted 35 public urinals for men and four public toilets for women in the centre at the time.<sup class="r"><a href="#s31">31</a></sup> In 2020 the city's audit office reported that the city itself counted only twelve wheelchair-accessible public toilets, while the auditors found 50. In April 2024 the city announced €4 million (about $4.3 million) for new toilets, including toilets for women.<sup class="r"><a href="#s30">30</a>,<a href="#s32">32</a></sup></p>
+<h3>Free, staffed and open late: Copenhagen and Zurich</h3>
+<p>Copenhagen runs 177 public toilets in parks, cemeteries, staffed playgrounds and streets, all free. Seventy-eight are open around the clock; seven have attendants who clean throughout opening hours. The city lists 106 as accessible, and its toilet at Vester Søgade 2A was Denmark's first certified Changing Places toilet.<sup class="r"><a href="#s34">34</a></sup> Zurich's municipal network, branded ZüriWC, has more than 100 sites. The unattended ones are free; attended ones, and wheelchair-accessible toilets, charge CHF 1 (about $1).<sup class="r"><a href="#s36">36</a></sup> In 2021 the city said its 107 facilities had more than 3.5 million users a year and cost about CHF 5 million (about $5.8 million) a year to run.<sup class="r"><a href="#s37">37</a></sup></p>
+<h3>Attendants and open doors: San Francisco, Hong Kong, Seoul, Singapore</h3>
+<p>San Francisco's Pit Stop programme puts paid attendants, employed through non-profits, at its public toilets.<sup class="r"><a href="#s52">52</a></sup> The network had 30 sites in April 2025, before budget cuts; the city's own page lists sixteen locations.<sup class="r"><a href="#s54">54</a>,<a href="#s52">52</a></sup> Hong Kong's Food and Environmental Hygiene Department manages more than 810 public toilets, open 24 hours, free, cleaned at least twice a day, and about 280 of them have attendants.<sup class="r"><a href="#s77">77</a></sup> In November 2026 the government said refurbishment had been rolled out at nearly 85% of about 700 toilets in its programme.<sup class="r"><a href="#s79">79</a></sup> Seoul takes a different route, paying private building owners' running costs or supplies so that their toilets can be opened to the public.<sup class="r"><a href="#s83">83</a></sup> In December 2026 it said it would raise the number of these "open toilets" in its eight tourist zones from 148 to 200 by 2027.<sup class="r"><a href="#s84">84</a></sup> Singapore grades toilets instead: the Restroom Association (Singapore) has run its Happy Toilet star scheme since 1 July 2003.<sup class="r"><a href="#s81">81</a></sup> Some hawker centres still charge 10 or 20 Singapore cents (about 8 or 15 cents US); Whampoa and Bendemeer dropped their 10-cent charge in August 2026.<sup class="r"><a href="#s82">82</a></sup></p>
+<h3>A patented toilet: Portland</h3>
+<p>The Portland Loo is a stainless-steel kiosk with an anti-graffiti coating, louvres at the top and bottom that let police see whether someone is inside without seeing what they are doing, and a hand-washing tap on the outside.<sup class="r"><a href="#s65">65</a>,<a href="#s98">98</a></sup> The city holds US design patent D622,408 for it, granted on 24 August 2010; the <i>Portland Tribune</i> called it the first patent the city had ever received.<sup class="r"><a href="#s64">64</a>,<a href="#s66">66</a></sup> Five downtown Loos are generally open 24 hours; others follow park hours and may close for the season.<sup class="r"><a href="#s62">62</a></sup></p>
+<h3>Firsts in the southern hemisphere</h3>
+<p>Melbourne's first underground public toilet opened in Russell Street on 23 June 1902 and was also the city's first public toilet for women; the Flinders Street men's underground toilet followed in 1918. Both are on the Victorian Heritage Register.<sup class="r"><a href="#s91">91</a>,<a href="#s99">99</a>,<a href="#s92">92</a></sup> Wellington City Council says the city had women's public toilets by 1906, ahead of Dunedin (1908) and Auckland (1910).<sup class="r"><a href="#s94">94</a></sup></p>
+</section>
+</div>
+
+<div class="wide">
+<h2><span class="no">Cubicle 5</span> The inspection sheet: twenty cities</h2>
+<section class="sheet">
+<p>No two cities count public toilets the same way. Some count sites, some count cabins, some include toilets in libraries and town halls, some count urinals, and some publish only what one department manages. The table below gives each city's own count, says exactly what it covers and works out a rate per 100,000 residents <em>on that basis</em>. For four US cities (San Francisco, Portland, Los Angeles and Chicago) where no comparable city-wide count was found, the rate is the Trust for Public Land's 2026 ParkScore count of permanent park restrooms, the one like-for-like US series. Read the colour of the scope tag before comparing any two rows.</p>
+<p class="note">Tags: <span class="tag t1">City-wide</span> the city's street, park and civic toilets · <span class="tag t2">Parks only</span> park restrooms · <span class="tag t3">Partial</span> one department, some councils, or street lavatories only.</p>
+
+<div class="ladder" role="img" aria-label="Public toilets per 100,000 residents by city, on each city's own counting basis. Full figures are in the table below.">
+ <div class="legend" aria-hidden="true"><span><i class="lg1"></i>City-wide count</span><span><i class="lg2"></i>Parks only</span><span><i class="lg3"></i>Partial count</span></div>
+ <div id="ladder"></div>
+ <div class="axis" aria-hidden="true"><span></span><div><span>0</span><span>10</span><span>20</span><span>30</span><span>40</span></div><span></span></div>
+ <p class="cap">Per 100,000 residents, on each city's own counting basis; hover or tap a row for what is counted. Not a league table: a blue dot and an orange square measure different things.</p>
+</div>
+
+<div class="tscroll"><table class="big" id="cities">
+<thead><tr><th>#</th><th>City</th><th>Scope</th><th>Count and what it covers</th><th>Residents</th><th>Per 100k</th><th>Charge</th><th>Hours</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td>Wellington</td><td><span class="tag t1">City-wide</span></td><td>83 public toilets, city council (April 2024)<sup class="r"><a href="#s93">93</a></sup>. The council has also said "over 70" (2022)<sup class="r"><a href="#s94">94</a></sup></td><td class="num">≈210,000 (2025)<sup class="r"><a href="#s95">95</a></sup></td><td class="num">≈39.5</td><td>Not found</td><td>Not found</td></tr>
+<tr><td class="num">2</td><td>Melbourne</td><td><span class="tag t1">City-wide</span></td><td>74 toilets listed as known about or operated by the council, City of Melbourne open data (last modified 2021)<sup class="r"><a href="#s89">89</a></sup></td><td class="num">189,000+ (2025)<sup class="r"><a href="#s90">90</a></sup></td><td class="num">≤39.2</td><td>Not found</td><td>Not found</td></tr>
+<tr><td class="num">3</td><td>San Francisco</td><td><span class="tag t2">Parks only</span></td><td>331 permanent park restrooms, 3.82 per 10,000 (TPL 2026)<sup class="r"><a href="#s56">56</a></sup>. On the street: 25 JCDecaux automatic toilets<sup class="r"><a href="#s53">53</a></sup> and the staffed Pit Stops (16 listed by the city; 30 in April 2025)<sup class="r"><a href="#s52">52</a>,<a href="#s54">54</a></sup></td><td class="num">—</td><td class="num">38.2</td><td>Not stated on city pages</td><td>Varies; some Pit Stops 24h; 20-minute limit<sup class="r"><a href="#s55">55</a></sup></td></tr>
+<tr><td class="num">4</td><td>Paris</td><td><span class="tag t1">City-wide</span></td><td>582 in service: 423 sanisettes, 144 park and other toilets, urinals and staffed lavatories (open data, 25 Dec 2026)<sup class="r"><a href="#s21">21</a></sup></td><td class="num">2,103,778 (2023)<sup class="r"><a href="#s22">22</a></sup></td><td class="num">27.7</td><td>Free since 2006<sup class="r"><a href="#s20">20</a></sup></td><td>222 sanisettes 06:00–22:00; 151 round the clock<sup class="r"><a href="#s21">21</a></sup></td></tr>
+<tr><td class="num">5</td><td>Portland</td><td><span class="tag t2">Parks only</span></td><td>178 permanent park restrooms, 2.68 per 10,000 (TPL 2026)<sup class="r"><a href="#s61">61</a></sup>. Portland Parks gives 414 "restrooms (permanent)" without defining the unit<sup class="r"><a href="#s63">63</a></sup></td><td class="num">—</td><td class="num">26.8</td><td>Not stated</td><td>Downtown Loos generally 24/7; most park restrooms close about 10pm and many shut from 15 Nov to spring<sup class="r"><a href="#s62">62</a>,<a href="#s63">63</a></sup></td></tr>
+<tr><td class="num">6</td><td>Copenhagen</td><td><span class="tag t1">City-wide</span></td><td>177 in parks, cemeteries, staffed playgrounds and streets<sup class="r"><a href="#s34">34</a></sup></td><td class="num">671,673 (end 2025)<sup class="r"><a href="#s35">35</a></sup></td><td class="num">26.4</td><td>Free<sup class="r"><a href="#s34">34</a></sup></td><td>78 open 24h; night-locked ones open from 04:30 and lock from 19:00 (winter) or 21:00 (summer); staffed ones keep their own hours<sup class="r"><a href="#s34">34</a></sup></td></tr>
+<tr><td class="num">7</td><td>Zurich</td><td><span class="tag t1">City-wide</span></td><td>"More than 100" ZüriWC sites (107 in 2021)<sup class="r"><a href="#s36">36</a>,<a href="#s37">37</a></sup></td><td class="num">452,421 (end 2025)<sup class="r"><a href="#s38">38</a></sup></td><td class="num">22+</td><td>Unattended free; CHF 1 (about $1) where attended and for wheelchair-accessible toilets<sup class="r"><a href="#s36">36</a></sup></td><td>24h is the standard under the 2015 masterplan; staffed and some winter sites close<sup class="r"><a href="#s39">39</a></sup></td></tr>
+<tr><td class="num">8</td><td>Sydney</td><td><span class="tag t1">City-wide</span></td><td>"50+" toilets provided by the City of Sydney, standalone and in community buildings (2025)<sup class="r"><a href="#s85">85</a></sup>; in 2014 the City owned 54 of 117 in its area<sup class="r"><a href="#s86">86</a></sup></td><td class="num">241,797 (2025)<sup class="r"><a href="#s88">88</a></sup></td><td class="num">20.7+</td><td>Fees on automatic toilets abolished 2013<sup class="r"><a href="#s86">86</a></sup></td><td>Automatic toilets 24h; park toilets generally closed sunset to sunrise (2014)<sup class="r"><a href="#s87">87</a>,<a href="#s86">86</a></sup></td></tr>
+<tr><td class="num">9</td><td>Seattle</td><td><span class="tag t2">Parks only</span></td><td>129 park restrooms across 97 parks (city auditor, Feb 2025)<sup class="r"><a href="#s67">67</a></sup>; TPL counts 106<sup class="r"><a href="#s59">59</a></sup></td><td class="num">784,777 (2025)<sup class="r"><a href="#s51">51</a></sup></td><td class="num">16.4</td><td>Not found</td><td>Close with the park, typically 10–11.30pm; 98 open for winter 2026–27<sup class="r"><a href="#s67">67</a>,<a href="#s68">68</a></sup></td></tr>
+<tr><td class="num">10</td><td>Toronto</td><td><span class="tag t1">City-wide</span></td><td>City washrooms "at over 500 locations", incl. 186 in parks (staff report, April 2026)<sup class="r"><a href="#s70">70</a></sup></td><td class="num">≈3.27m (2024 est.)<sup class="r"><a href="#s71">71</a></sup></td><td class="num">15+</td><td>Not found</td><td>Parks 9am–10pm summer, 9am–8pm winter; only 60 of 186 park washrooms year-round<sup class="r"><a href="#s70">70</a></sup></td></tr>
+<tr><td class="num">11</td><td>Los Angeles</td><td><span class="tag t2">Parks only</span></td><td>548 permanent park restrooms, 1.44 per 10,000 (TPL 2026)<sup class="r"><a href="#s60">60</a></sup>; 4 of 14 sidewalk toilets working (Nov 2026)<sup class="r"><a href="#s75">75</a></sup></td><td class="num">—</td><td class="num">14.4</td><td>California banned pay toilets in public buildings in 1974<sup class="r"><a href="#s76">76</a></sup></td><td>Varies by site</td></tr>
+<tr><td class="num">12</td><td>Berlin</td><td><span class="tag t1">City-wide</span></td><td>485 public toilets, 324 run by Wall (Senate, 2026)<sup class="r"><a href="#s23">23</a></sup></td><td class="num">3,700,577 (end 2025)<sup class="r"><a href="#s25">25</a></sup></td><td class="num">13.1</td><td>50 cents (about 53 cents US) cashless; 107 urinal units free<sup class="r"><a href="#s23">23</a></sup></td><td>In 2022, 94 free facilities open 24h all year; park and building toilets close at night<sup class="r"><a href="#s24">24</a></sup></td></tr>
+<tr><td class="num">13</td><td>Chicago</td><td><span class="tag t2">Parks only</span></td><td>339 permanent park restrooms, 1.29 per 10,000 (TPL 2026)<sup class="r"><a href="#s58">58</a></sup>; no official city-wide count found</td><td class="num">—</td><td class="num">12.9</td><td>New automated toilet free<sup class="r"><a href="#s72">72</a></sup></td><td>Comfort stations close in winter; 7am–10pm in season (2021)<sup class="r"><a href="#s74">74</a></sup></td></tr>
+<tr><td class="num">14</td><td>Amsterdam</td><td><span class="tag t1">City-wide</span></td><td>112 entries on the city map: 43 toilets, 54 urinals, 14 car-park toilets, 1 care toilet<sup class="r"><a href="#s29">29</a></sup>. Public toilets alone: 4.6 per 100k</td><td class="num">941,873 (2026)<sup class="r"><a href="#s33">33</a></sup></td><td class="num">11.9</td><td>Mostly free; a few €0.50–€1 (about 53 cents–$1)<sup class="r"><a href="#s29">29</a></sup></td><td>About six of the 43 toilets listed as 24h; park toilets seasonal<sup class="r"><a href="#s29">29</a></sup></td></tr>
+<tr><td class="num">15</td><td>New York City</td><td><span class="tag t1">City-wide</span></td><td>975 operational public restrooms in parks, libraries and other public sites (June 2025)<sup class="r"><a href="#s47">47</a></sup>; TPL parks rate 9.4 per 100k<sup class="r"><a href="#s57">57</a></sup></td><td class="num">8,584,629 (2025)<sup class="r"><a href="#s51">51</a></sup></td><td class="num">11.4</td><td>No charge found; a 1975 state law barred pay toilets<sup class="r"><a href="#s47">47</a></sup></td><td>Park restrooms 8am–4pm daily as a baseline, later in season; 8 sites 24/7<sup class="r"><a href="#s47">47</a>,<a href="#s48">48</a></sup></td></tr>
+<tr><td class="num">16</td><td>Hong Kong</td><td><span class="tag t3">Partial</span></td><td>More than 810 toilets managed by the FEHD only (2026); leisure venues hold about 1,100 more and no consolidated list exists<sup class="r"><a href="#s77">77</a>,<a href="#s78">78</a></sup></td><td class="num">7,518,300 (2026)<sup class="r"><a href="#s80">80</a></sup></td><td class="num">10.8+</td><td>Free<sup class="r"><a href="#s77">77</a></sup></td><td>24 hours<sup class="r"><a href="#s77">77</a></sup></td></tr>
+<tr><td class="num">17</td><td>Vienna</td><td><span class="tag t1">City-wide</span></td><td>167 sites run by MA 48 (Aug 2026)<sup class="r"><a href="#s26">26</a></sup></td><td class="num">2,042,036 (2026)<sup class="r"><a href="#s28">28</a></sup></td><td class="num">8.2</td><td>Cabins 50 cents (about 53 cents US) at 27 staffed sites; urinals free; 80%+ of sites never charge<sup class="r"><a href="#s26">26</a></sup></td><td>No city-wide rule found</td></tr>
+<tr><td class="num">18</td><td>London</td><td><span class="tag t3">Partial</span></td><td>650 council-maintained facilities reported by 30 of 33 councils, incl. toilets in libraries and town halls (Age UK London, FOI July 2024)<sup class="r"><a href="#s6">6</a></sup></td><td class="num">9.12m (2025)<sup class="r"><a href="#s46">46</a></sup></td><td class="num">7.1</td><td>Varies: City of London 50p (about 64 cents) at two staffed sites; Camden free<sup class="r"><a href="#s44">44</a>,<a href="#s45">45</a></sup></td><td>Varies: Camden 9am–5.45pm in winter, to 7.45pm in summer<sup class="r"><a href="#s45">45</a></sup></td></tr>
+<tr><td class="num">19</td><td>Shibuya (Tokyo)</td><td><span class="tag t3">Partial</span></td><td>12 street lavatories listed by the ward, excluding park toilets<sup class="r"><a href="#s17">17</a></sup>; no ward or Tokyo-wide total found</td><td class="num">230,257 (Dec 2026)<sup class="r"><a href="#s19">19</a></sup></td><td class="num">5.2</td><td>Not found</td><td>Not found; Tokyo Toilets cleaned 2–3 times a day<sup class="r"><a href="#s12">12</a></sup></td></tr>
+<tr><td class="num">20</td><td>Edinburgh</td><td><span class="tag t3">Partial</span></td><td>20 entries on the council's public toilets page (desk count, December 2026)<sup class="r"><a href="#s40">40</a></sup>; 11 closed in 2015 to save money<sup class="r"><a href="#s43">43</a></sup></td><td class="num">531,370 (2025)<sup class="r"><a href="#s42">42</a></sup></td><td class="num">3.8</td><td>New park toilets free<sup class="r"><a href="#s41">41</a></sup>; others not found</td><td>Winter mostly 10am to 7–8pm<sup class="r"><a href="#s40">40</a></sup></td></tr>
+</tbody></table></div>
+<p class="cap">Rates are the desk's arithmetic: count ÷ residents × 100,000, using the figures shown. For San Francisco, Portland, Chicago and Los Angeles the rate is TPL's published per-10,000 figure × 10. "+" means the count is a floor ("more than", "over"); "≤" means the population is a floor, so the rate is a ceiling. City-centre local government areas such as Melbourne and Sydney have small resident populations and very large daytime ones, which flatters their rates.</p>
+<p>New York shows how far a city can fall behind its own ambitions. In 2019 the city comptroller, using TPL data, ranked New York 93rd of the 100 largest US cities for park restrooms, at 16 per 100,000 residents.<sup class="r"><a href="#s50">50</a></sup> In 2025 the City Council passed a law setting a goal of at least 2,120 public restrooms by 2035, roughly double the number now operating.<sup class="r"><a href="#s49">49</a>,<a href="#s47">47</a></sup> Seattle's 2025 audit is a reminder that a count is not the same as an open door: the city auditor found park restrooms locked inconsistently and hours posted wrongly, and in 50 visits found 26 restrooms visibly dirty and five closed while the city's dashboard showed them open.<sup class="r"><a href="#s67">67</a>,<a href="#s69">69</a></sup></p>
+</section>
+
+<h2><span class="no">Cubicle 6</span> Where the twenty are</h2>
+<section class="sheet">
+<div class="map" id="map-world"></div>
+<p class="cap">World map: Natural Earth country outlines (public domain). Points mark city centres; numbers match the table. Europe and North America are enlarged below.</p>
+<div class="maps2">
+ <div><div class="map" id="map-eu"></div><p class="cap">Europe: 4 Paris, 6 Copenhagen, 7 Zurich, 12 Berlin, 14 Amsterdam, 17 Vienna, 18 London, 20 Edinburgh.</p></div>
+ <div><div class="map" id="map-na"></div><p class="cap">North America: 3 San Francisco, 5 Portland, 9 Seattle, 10 Toronto, 11 Los Angeles, 13 Chicago, 15 New York.</p></div>
+</div>
+<ol class="places">
+<li>Wellington, New Zealand</li><li>Melbourne, Australia</li><li>San Francisco, US</li><li>Paris, France</li><li>Portland, Oregon, US</li><li>Copenhagen, Denmark</li><li>Zurich, Switzerland</li><li>Sydney, Australia</li><li>Seattle, US</li><li>Toronto, Canada</li><li>Los Angeles, US</li><li>Berlin, Germany</li><li>Chicago, US</li><li>Amsterdam, Netherlands</li><li>New York City, US</li><li>Hong Kong, China</li><li>Vienna, Austria</li><li>London, UK</li><li>Shibuya, Tokyo, Japan</li><li>Edinburgh, UK</li>
+</ol>
+</section>
+</div>
+
+<div class="wrap">
+<h2><span class="no">Cubicle 7</span> What we could not pin down</h2>
+<section class="sheet">
+<p>Singapore and Seoul are left out of the table because neither publishes a city-wide total that the desk could find. The often-quoted figure of 2,600 Singapore toilets is the sample size of a 2024 university cleanliness study, and a press figure of 5,703 for Seoul, which includes private buildings opened to the public, has no official source behind it.<sup class="r"><a href="#s101">101</a></sup> Tokyo as a whole has no official count either. San Francisco's current number of Pit Stops is unclear after the 2025 cuts. Wellington, Melbourne and Shibuya publish nothing the desk could find on charges or hours, and Melbourne's open data has not been updated since 2021. Edinburgh's count is the desk's own tally of the council's list.</p>
+<p>The UK series are not continuous either. The BBC's 2016 total of closures runs from 2006, the RSPH's 2026 figure measures change since 2016, and the London Assembly's older counts of council toilets (486 in 2000, 393 in 2011) used a different basis from Age UK London's 650.<sup class="r"><a href="#s5">5</a>,<a href="#s6">6</a></sup> Running costs vary widely: the RSPH put them at about £15,000 to £60,000 (about $19,000 to $77,000) a year per toilet in 2019, which is why closures save councils real money and why the RSPH has suggested alternative funding such as a "spend a penny" levy.<sup class="r"><a href="#s1">1</a></sup> Edinburgh says it is spending more than £1 million (about $1.3 million) on new accessible permanent toilets.<sup class="r"><a href="#s40">40</a></sup></p>
+</section>
+
+<h2><span class="no">Log</span> Sources</h2>
+<section class="sheet">
+<ol class="src">
+<li id="s1">Royal Society for Public Health. <a href="https://www.rsph.org.uk/static/uploaded/459f4802-ae43-40b8-b5a006f6ead373e6.pdf">Taking the P***: The decline of the Great British public toilet</a> (2019).</li>
+<li id="s2">LocalGov. <a href="https://www.localgov.co.uk/Budget-cuts-wiping-out-public-toilets/40958">Budget cuts wiping out public toilets</a> (31 May 2016), reporting a BBC freedom-of-information investigation.</li>
+<li id="s3">Royal Society for Public Health. <a href="https://www.rsph.org.uk/news/public-toilet-deserts-widespread-across-england/">Public toilet 'deserts' widespread across England</a> (April 2026).</li>
+<li id="s4">The King's Fund. <a href="https://www.kingsfund.org.uk/blog/2019/04/do-we-care-enough-public-toilets">A lav affair: do we care enough about public toilets?</a> (26 April 2019).</li>
+<li id="s5">London Assembly Health Committee. <a href="https://www.london.gov.uk/sites/default/files/the_toilet_paper_-_london_assembly_health_committee.pdf">The Toilet Paper</a> (November 2021).</li>
+<li id="s6">Age UK London. <a href="https://www.ageuk.org.uk/bp-assets/globalassets/london/campaigns/out-and-about/ageuk_lifting-the-lid_final-17march-25--.pdf">Lifting the lid</a> (2025).</li>
+<li id="s7">legislation.gov.uk. <a href="https://www.legislation.gov.uk/anaw/2017/2/part/8/enacted">Public Health (Wales) Act 2017, Part 8: Provision of toilets</a>.</li>
+<li id="s8">GOV.UK, Ministry of Housing, Communities &amp; Local Government. <a href="https://www.gov.uk/government/news/changing-places-toilets-for-severely-disabled-people-to-be-compulsory-in-new-public-buildings">Changing Places toilets for severely disabled people to be compulsory in new public buildings</a> (19 July 2020).</li>
+<li id="s9">Wikipedia. <a href="https://en.wikipedia.org/wiki/Loo_of_the_Year_Awards">Loo of the Year Awards</a>.</li>
+<li id="s10">journalism.co.uk press release. <a href="https://www.journalism.co.uk/press-releases/more-than-1-500-businesses-have-stepped-up-to-take-part-in-the-loo-of-the-year-awards/">More than 1,500 businesses have stepped up to take part in the Loo of the Year Awards</a> (3 December 2024).</li>
+<li id="s11">Royal College of Art. <a href="https://rca.ac.uk/research-innovation/projects/great-british-public-toilet-map">The Great British Public Toilet Map</a>.</li>
+<li id="s12">The Nippon Foundation. <a href="https://en.nippon-foundation.or.jp/what/projects/thetokyotoilet">THE TOKYO TOILET</a>.</li>
+<li id="s13">The Nippon Foundation. <a href="https://en.nippon-foundation.or.jp/news/articles/2020/20200805-47312.html">THE TOKYO TOILET Project: Pritzker Prize winners among 16 creators transforming 17 public toilets in Shibuya</a> (5 August 2020).</li>
+<li id="s14">The Nippon Foundation. <a href="https://en.nippon-foundation.or.jp/en/what/projects/thetokyotoilet/creators-comments">THE TOKYO TOILET: Creators discuss their thoughts on each public toilet</a>.</li>
+<li id="s15">NPR. <a href="https://www.npr.org/2020/08/19/903840575/transparent-public-toilets-unveiled-in-tokyo-parks-but-they-also-offer-privacy">Transparent public toilets unveiled in Tokyo parks, but they also offer privacy</a> (19 August 2020).</li>
+<li id="s16">Nippon.com. <a href="https://www.nippon.com/en/japan-topics/c030250/wim-wenders-and-yakusho-koji-take-film-to-the-toilet-with-perfect-days.html">Wim Wenders and Yakusho Kōji take film to the toilet with "Perfect Days"</a> (8 February 2024).</li>
+<li id="s17">Shibuya City. <a href="https://www.city.shibuya.tokyo.jp/shisetsu/koen/koshu-toilet/toilet.html">公衆便所 (Public lavatories)</a>.</li>
+<li id="s18">Shibuya City. <a href="https://www.city.shibuya.tokyo.jp/kusei/hodo/hodo-2025/hodo_20250703.html">Press release, 3 July 2025</a>; and <a href="https://www.city.shibuya.tokyo.jp/shisetsu/koen/koshu-toilet/thetokyotoilet_list.html">THE TOKYO TOILET list</a>.</li>
+<li id="s19">Shibuya City. <a href="https://www.city.shibuya.tokyo.jp/kusei/tokei_shibuya/jinko/jumin_toroku.html">住民登録人口 (Registered population)</a>.</li>
+<li id="s20">Ville de Paris. <a href="https://www.paris.fr/en/pages/paris-modernizes-its-435-public-toilets-27250">Paris modernizes its 435 public toilets</a> (updated 22 May 2024).</li>
+<li id="s21">Ville de Paris open data. <a href="https://opendata.paris.fr/explore/dataset/sanisettesparis/">Toilettes publiques</a> (dataset updated 25 December 2026).</li>
+<li id="s22">INSEE. <a href="https://insee.fr/fr/statistiques/fichier/8680740/PopRef2023_dep75_PARIS.pdf">Populations de référence 2023: Paris</a>.</li>
+<li id="s23">Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt, Berlin. <a href="https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/oeffentliche-toiletten/fragen-und-antworten/">Fragen und Antworten zu öffentlichen Toiletten in Berlin</a>.</li>
+<li id="s24">Abgeordnetenhaus Berlin. <a href="https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-13705.pdf">Schriftliche Anfrage, Drucksache 19/13705</a> (November 2022).</li>
+<li id="s25">Amt für Statistik Berlin-Brandenburg. <a href="https://www.statistik-berlin-brandenburg.de/presse/2026/73-bevoelkerungsfortschreibung-2025-berlin">Bevölkerungsfortschreibung 2025 Berlin</a>.</li>
+<li id="s26">ORF Wien. <a href="https://wien.orf.at/stories/3368834/">Report on Vienna's public toilets</a> (28 August 2026).</li>
+<li id="s27">ORF Wien. <a href="https://wien.orf.at/stories/3318582/">Volksanwaltschaft on toilet charges</a> (22 August 2025).</li>
+<li id="s28">Statistik Austria. <a href="https://www.statistik.at/fileadmin/announcement/2026/02/20260209Bevoelkerung1.1.2026.pdf">Bevölkerung am 1.1.2026</a>.</li>
+<li id="s29">Gemeente Amsterdam. <a href="https://maps.amsterdam.nl/open_geodata/geojson_lnglat.php?KAARTLAAG=OPENBARE_TOILETTEN&amp;THEMA=openbare_toiletten">Openbare toiletten map layer</a> (queried 26 December 2026).</li>
+<li id="s30">Rekenkamer Amsterdam. <a href="https://publicaties.rekenkamer.amsterdam.nl/toegankelijkheid-van-openbare-toilettenbestuurlijk-rapport/">Toegankelijkheid van openbare toiletten</a> (30 June 2020).</li>
+<li id="s31">DutchNews.nl. <a href="https://www.dutchnews.nl/2017/09/you-could-have-used-a-urinal-judge-tells-woman-caught-peeing-in-public/">You could have used a urinal, judge tells woman caught peeing in public</a> (September 2017).</li>
+<li id="s32">NOS. <a href="https://nos.nl/artikel/2516875-na-jaren-van-discussie-komen-er-nieuwe-openbare-toiletten-in-amsterdam">Na jaren van discussie komen er nieuwe openbare toiletten in Amsterdam</a> (April 2024).</li>
+<li id="s33">Gemeente Amsterdam, Onderzoek en Statistiek. <a href="https://onderzoek.amsterdam.nl/publicatie/ontwikkelingen-in-amsterdam-2026">Ontwikkelingen in Amsterdam 2026</a>.</li>
+<li id="s34">Københavns Kommune. <a href="https://www.kk.dk/toiletter">Offentlige toiletter</a>.</li>
+<li id="s35">Københavns Kommune. <a href="https://www.kk.dk/sites/default/files/2026-05/K%C3%B8benhavns%20Kommunes%20%C3%A5rsrapport%202025.pdf">Københavns Kommunes årsrapport 2025</a>.</li>
+<li id="s36">Stadt Zürich. <a href="https://www.stadt-zuerich.ch/de/stadtleben/zusammenleben/oeffentlicher-raum/zueriwc.html">ZüriWC</a>.</li>
+<li id="s37">Stadt Zürich. <a href="https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2021/04/210419a.html">Media release, 19 April 2021</a>.</li>
+<li id="s38">Stadt Zürich. <a href="https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/02/bevoelkerungswachstum-weniger-vorschulkinder.html">Bevölkerungswachstum, weniger Vorschulkinder</a> (February 2026).</li>
+<li id="s39">Stadt Zürich. <a href="https://disco-legacy-data.s3.eu-central-1.amazonaws.com/public/upload/5/6/56987.pdf">Masterplan ZüriWC</a> (approved 8 July 2015; archived copy).</li>
+<li id="s40">City of Edinburgh Council. <a href="https://www.edinburgh.gov.uk/leisure-sport-culture/public-toilets">Public toilets</a>.</li>
+<li id="s41">City of Edinburgh Council. <a href="https://www.edinburgh.gov.uk/news/article/14189/work-underway-on-new-public-toilets-in-edinburgh-parks">Work underway on new public toilets in Edinburgh parks</a> (10 April 2025).</li>
+<li id="s42">National Records of Scotland. <a href="https://www.nrscotland.gov.uk/statistics-and-data/council-area-profiles/edinburgh-city">City of Edinburgh council area profile</a>.</li>
+<li id="s43">The Edinburgh Reporter. <a href="https://theedinburghreporter.co.uk/2025/09/proposal-to-open-more-public-toilets-in-edinburgh/">Proposal to open more public toilets in Edinburgh</a> (September 2025).</li>
+<li id="s44">City of London Corporation. <a href="https://democracy.cityoflondon.gov.uk/documents/s223578/Public%20Convenience%20Provision%202025%20October%2025%20PHES.pdf">Public Convenience Provision 2025</a> (October 2025).</li>
+<li id="s45">London Borough of Camden. <a href="https://prod-web-assets.camden.gov.uk/public-toilets">Public toilets</a>.</li>
+<li id="s46">Greater London Authority. <a href="https://data.london.gov.uk/download/24rpx/6te/Housing%20in%20London%202026%20report.pdf">Housing in London 2026</a>.</li>
+<li id="s47">New York City Independent Budget Office. <a href="https://www.ibo.nyc.gov/assets/ibo/downloads/pdf/infrastructure/2026/2026-january-public-restroom-access-in-nyc.pdf">Public Restrooms in New York City</a> (January 2026).</li>
+<li id="s48">New York City Council. <a href="https://council.nyc.gov/data/public-restroom-analysis/">Public restroom analysis</a>.</li>
+<li id="s49">New York City Council. <a href="https://council.nyc.gov/press/new-york-city-council-votes-to-establish-a-citywide-strategy-for-public-bathrooms-with-goal-of-over-2100-by-2035">Council votes to establish a citywide strategy for public bathrooms</a> (10 April 2025).</li>
+<li id="s50">New York City Comptroller. <a href="https://comptroller.nyc.gov/reports/discomfort-stations-the-conditions-and-availability-of-nyc-parks-bathrooms">Discomfort Stations: The Conditions and Availability of NYC Parks Bathrooms</a> (27 June 2019).</li>
+<li id="s51">US Census Bureau. <a href="https://www.census.gov/newsroom/press-releases/2026/vintage-2025-city-town-pop-estimates.html">Vintage 2025 city and town population estimates</a>.</li>
+<li id="s52">San Francisco Public Works. <a href="https://sfpublicworks.org/pitstop">Pit Stop Public Toilet Program</a>.</li>
+<li id="s53">San Francisco Public Works. <a href="https://sfpublicworks.org/services/public-toilets">Public toilets</a>.</li>
+<li id="s54">The San Francisco Standard. <a href="https://sfstandard.com/2025/04/07/public-works-pit-stop-public-toilets-face-cuts/">Pit Stop public toilets face cuts</a> (7 April 2025).</li>
+<li id="s55">ABC7 News. <a href="https://abc7news.com/post/san-francisco-public-toilets-pit-stops-could-flushed-budget-cuts-heres-look-impact/16141658/">San Francisco public toilets could be flushed in budget cuts</a> (8 April 2025).</li>
+<li id="s56">Trust for Public Land. <a href="https://parkserve.tpl.org/downloads/pdfs/San%20Francisco_CA.pdf">2026 ParkScore Index: San Francisco, CA</a>; and <a href="https://tpl.org/city/san-francisco-california">city page</a>.</li>
+<li id="s57">Trust for Public Land. <a href="https://parkserve.tpl.org/downloads/pdfs/New%20York_NY.pdf">2026 ParkScore Index: New York, NY</a>.</li>
+<li id="s58">Trust for Public Land. <a href="https://parkserve.tpl.org/downloads/pdfs/Chicago_IL.pdf">2026 ParkScore Index: Chicago, IL</a>.</li>
+<li id="s59">Trust for Public Land. <a href="https://parkserve.tpl.org/downloads/pdfs/Seattle_WA.pdf">2026 ParkScore Index: Seattle, WA</a>.</li>
+<li id="s60">Trust for Public Land. <a href="https://parkserve.tpl.org/downloads/pdfs/Los%20Angeles_CA.pdf">2026 ParkScore Index: Los Angeles, CA</a>.</li>
+<li id="s61">Trust for Public Land. <a href="https://parkserve.tpl.org/downloads/pdfs/Portland_OR.pdf">2026 ParkScore Index: Portland, OR</a>.</li>
+<li id="s62">City of Portland. <a href="https://www.portland.gov/parks/loo">Portland Loo</a>.</li>
+<li id="s63">City of Portland. <a href="https://www.portland.gov/parks/restrooms">Park restrooms</a>; and <a href="https://www.portland.gov/parks/park-system-numbers">Park system by the numbers</a>.</li>
+<li id="s64">Justia Patents. <a href="https://patents.justia.com/patent/D622408">US Design Patent D622,408: Public restroom</a> (24 August 2010).</li>
+<li id="s65">Portland State University. <a href="https://www.pdx.edu/news/origins-portland-loo">The origins of the Portland Loo</a>.</li>
+<li id="s66">Portland Tribune. <a href="https://portlandtribune.com/2018/02/01/portland-loos-making-a-splash-beyond-city/">Portland Loos making a splash beyond city</a> (1 February 2018).</li>
+<li id="s67">Seattle Office of City Auditor. <a href="https://www.seattle.gov/documents/departments/cityauditor/auditreports/2025/parkrestroomsauditfinalreport.pdf">Park restrooms audit</a> (4 February 2025).</li>
+<li id="s68">Seattle Parks and Recreation. <a href="https://parkways.seattle.gov/2026/12/14/seattle-parks-and-recreation-2026-winterization-of-park-restrooms-and-drinking-fountains/">2026 winterization of park restrooms and drinking fountains</a> (14 December 2026).</li>
+<li id="s69">Axios Seattle. <a href="https://www.axios.com/local/seattle/2025/02/06/park-bathroom-audit-dirty-closed">Park bathroom audit</a> (6 February 2025).</li>
+<li id="s70">City of Toronto. <a href="https://www.toronto.ca/legdocs/mmis/2026/ie/bgrd/backgroundfile-286352.pdf">Improving Toronto's Public Washrooms</a> (staff report, April 2026).</li>
+<li id="s71">City Population (Statistics Canada estimates). <a href="https://www.citypopulation.de/en/canada/ontario/admin/3520__toronto/">Toronto</a>.</li>
+<li id="s72">Chicago Sun-Times. <a href="https://chicago.suntimes.com/news/2026/11/11/self-clearning-public-toilet-free-division-street-cta-blue-line-laspata-jcdecaux">Self-cleaning public toilet opens on Division Street</a> (11 November 2026).</li>
+<li id="s73">WTTW News. <a href="https://news.wttw.com/node/55416">Chicago's first automated public toilet</a> (November 2026).</li>
+<li id="s74">Chicago Tribune, via Yahoo Finance. <a href="https://finance.yahoo.com/news/chicago-public-bathrooms-one-near-100000722.html">Chicago public bathrooms</a> (October 2021).</li>
+<li id="s75">LAist. <a href="https://laist.com/news/politics/la-used-to-have-14-toilets-on-sidewalks-across-the-city-now-its-down-to-four-what-happened">LA used to have 14 toilets on sidewalks across the city. Now it's down to four</a> (20 November 2026).</li>
+<li id="s76">LAist. <a href="https://laist.com/news/la-los-angeles-bathroom-access-pay-toilet-march-fong-eu-ceptia-outfront-jcdecaux">March Fong Eu and the pay toilet ban</a>.</li>
+<li id="s77">Legislative Council of Hong Kong. <a href="https://www.legco.gov.hk/yr2026/english/panels/fseh/papers/fseh260210cb2-162-4-e.pdf">Enhancing Public Toilet Services with the Use of New Technologies</a> (10 February 2026).</li>
+<li id="s78">Hong Kong Government. <a href="https://www.info.gov.hk/gia/general/202504/16/P2025041600300.htm">LegCo question on public toilets</a> (16 April 2025).</li>
+<li id="s79">Hong Kong Government. <a href="https://www.info.gov.hk/gia/general/202611/18/P2026111800770.htm">Press release on public toilet refurbishment</a> (18 November 2026).</li>
+<li id="s80">Hong Kong Government. <a href="https://www.info.gov.hk/gia/general/202608/18/P2026081800255.htm">Provisional mid-2026 population</a> (18 August 2026).</li>
+<li id="s81">Restroom Association (Singapore). <a href="https://www.toilet.org.sg/docs/HTPBrochure2024.pdf">Happy Toilet Programme brochure</a> (2024).</li>
+<li id="s82">The Independent Singapore. <a href="https://theindependent.sg/no-more-10-charge-diners-can-now-use-the-toilets-at-whampoa-and-bendemeer-hawker-centres-for-free/">No more 10¢ charge at Whampoa and Bendemeer hawker centres</a> (19 August 2026).</li>
+<li id="s83">Seoul Metropolitan Government. <a href="https://news.seoul.go.kr/welfare/archives/229701">개방화장실 (Open toilets)</a>.</li>
+<li id="s84">The Korea Herald. <a href="https://www.koreaherald.com/article/10962360">Seoul to expand open toilets in tourist zones</a> (8 December 2026).</li>
+<li id="s85">City of Sydney. <a href="https://www.parliament.nsw.gov.au/lcdocs/submissions/89562/0070%20City%20of%20Sydney.pdf">Submission to the NSW Parliament inquiry into public toilets</a> (April 2025).</li>
+<li id="s86">City of Sydney. <a href="https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_2/2013-460160-02-policy-attachment-c-public-toilet-strategy-adopted.pdf?download=true">Public Toilet Strategy</a> (adopted 2014).</li>
+<li id="s87">City of Sydney. <a href="https://www.cityofsydney.nsw.gov.au/public-health-safety-programs/public-toilets">Public toilets</a>.</li>
+<li id="s88">City Population (Australian Bureau of Statistics estimates). <a href="https://www.citypopulation.de/en/australia/admin/new_south_wales/17200__sydney/">Sydney local government area</a>.</li>
+<li id="s89">City of Melbourne Open Data. <a href="https://data.melbourne.vic.gov.au/explore/dataset/public-toilets/">Public toilets</a>.</li>
+<li id="s90">City of Melbourne. <a href="https://mvga-prod-files.s3.ap-southeast-4.amazonaws.com/public/2025-12/council-plan-2025-29.pdf">Council Plan 2025–29</a>.</li>
+<li id="s91">Victorian Heritage Database. <a href="https://vhd.heritagecouncil.vic.gov.au/places/23089/download-report">Underground public toilets, H2148</a>.</li>
+<li id="s92">Heritage Victoria. <a href="https://www.heritage.vic.gov.au/about-us/news/flush-with-history">Flush with history</a> (May 2021).</li>
+<li id="s93">Wellington City Council. <a href="https://wellington.govt.nz/news-and-events/news-and-information/our-wellington/2024/04/by-the-numbers-wellingtons-key-infrastructure">By the numbers: Wellington's key infrastructure</a> (April 2024).</li>
+<li id="s94">Wellington City Council. <a href="https://wellington.govt.nz/news-and-events/news-and-information/our-wellington/2022/07/history-of-toilets">History of toilets</a> (July 2022).</li>
+<li id="s95">Stats NZ. <a href="https://www.stats.govt.nz/information-releases/subnational-population-estimates-at-30-june-2025/">Subnational population estimates: at 30 June 2025</a> (provisional 210,800; a later Stats NZ series gives 209,500).</li>
+<li id="s96">European Central Bank. <a href="https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf">Euro foreign exchange reference rates</a> (24 December 2026).</li>
+<li id="s97">JCDecaux, via GlobeNewswire. <a href="https://www.globenewswire.com/fr/news-release/2025/11/18/3190342/0/en/World-Toilet-Day-JCDecaux-completes-the-roll-out-of-the-World-s-largest-network-of-self-cleaning-public-toilets-in-Paris.html">World Toilet Day: JCDecaux completes the roll-out of the world's largest network of self-cleaning public toilets in Paris</a> (18 November 2025).</li>
+<li id="s98">Mental Floss. <a href="https://www.mentalfloss.com/geography/cities/why-portlands-public-toilets-offer-little-privacy">Why Portland's public toilets offer little privacy</a>.</li>
+<li id="s99">Victorian Heritage Database. <a href="https://vhd.heritagecouncil.vic.gov.au/places/23058">Underground public toilets, Russell Street, H2108</a>.</li>
+<li id="s100">Public Convenience Ltd. <a href="https://www.toiletmap.org.uk/about">About the Great British Public Toilet Map</a>.</li>
+<li id="s101">재경일보 (JKN). <a href="https://news.jkn.co.kr/post/1035697">Report on public toilets in Seoul and Tokyo</a> (20 October 2026).</li>
+</ol>
+<p class="cap">Map data: <a href="https://www.naturalearthdata.com/">Natural Earth</a>, public domain, via the world-atlas package.</p>
+</section>
+</div>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>Published 26 December 2026 in <a href="/daily/">Daily</a> by Nick Carbone · Researched and designed with Claude</p>
+  <p><a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20The%20Loo&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-26-the-loo%2F">Spot an error? Suggest a correction</a></p>
+  <p><a href="/daily/">← Back to Daily</a></p>
+ </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+(function(){
+ // n, name, lat, lon, per100k, scope(1 city-wide, 2 parks, 3 partial), note
+ var P=[
+ [1,"Wellington",-41.2865,174.7762,39.5,1,"83 council toilets (2024); approximate population"],
+ [2,"Melbourne",-37.8136,144.9631,"≤39.2",1,"74 council-listed toilets (2021 data)"],
+ [3,"San Francisco",37.7749,-122.4194,38.2,2,"331 TPL park restrooms"],
+ [4,"Paris",48.8566,2.3522,27.7,1,"582 in service, incl. 423 sanisettes"],
+ [5,"Portland",45.5152,-122.6784,26.8,2,"178 TPL park restrooms"],
+ [6,"Copenhagen",55.6761,12.5683,26.4,1,"177 city toilets, all free"],
+ [7,"Zurich",47.3769,8.5417,"22+",1,"More than 100 ZüriWC sites (floor)"],
+ [8,"Sydney",-33.8688,151.2093,"20.7+",1,"50+ City of Sydney toilets (floor)"],
+ [9,"Seattle",47.6062,-122.3321,16.4,2,"129 park restrooms (2025 audit)"],
+ [10,"Toronto",43.6532,-79.3832,"15+",1,"Washrooms at over 500 locations (floor)"],
+ [11,"Los Angeles",34.0522,-118.2437,14.4,2,"548 TPL park restrooms"],
+ [12,"Berlin",52.52,13.405,13.1,1,"485 public toilets"],
+ [13,"Chicago",41.8781,-87.6298,12.9,2,"339 TPL park restrooms"],
+ [14,"Amsterdam",52.3676,4.9041,11.9,1,"112 map entries, 54 of them urinals"],
+ [15,"New York",40.7128,-74.006,11.4,1,"975 operational restrooms (2025)"],
+ [16,"Hong Kong",22.3193,114.1694,"10.8+",3,"FEHD toilets only, 810+"],
+ [17,"Vienna",48.2082,16.3738,8.2,1,"167 MA 48 sites"],
+ [18,"London",51.5074,-0.1278,7.1,3,"650, from 30 of 33 councils"],
+ [19,"Shibuya",35.664,139.6982,5.2,3,"12 street lavatories, parks excluded"],
+ [20,"Edinburgh",55.9533,-3.1883,3.8,3,"20 on the council list"]];
+ var COL={1:'#0f7fa6',2:'#c8642a',3:'#7a5bb5'};
+ var SC={1:'City-wide',2:'Parks only',3:'Partial'};
+ var L=document.getElementById('ladder');
+ if(L){P.forEach(function(p){
+  var pct=Math.min(parseFloat(String(p[4]).replace(/[^0-9.]/g,""))/40*100,100);
+  var r=document.createElement('div');r.className='lrow';r.tabIndex=0;
+  r.innerHTML='<span>'+p[0]+' '+p[1]+'</span><div class="bar"><div class="stem" style="width:'+pct+'%"></div><div class="dot d'+p[5]+'" style="left:'+pct+'%"></div></div><span class="v">'+p[4]+'</span><div class="tip">'+p[1]+': '+p[4]+' per 100,000 · '+SC[p[5]]+' · '+p[6]+'</div>';
+  L.appendChild(r);
+ });}
+ if(!window.d3||!window.topojson)return;
+ fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then(function(r){return r.json()}).then(function(w){
+  var land=topojson.feature(w,w.objects.countries);
+  var borders=topojson.mesh(w,w.objects.countries,function(a,b){return a!==b});
+  function draw(sel,W,H,proj,pts,opts){
+   var svg=d3.select(sel).append('svg').attr('viewBox','0 0 '+W+' '+H).attr('aria-hidden','true');
+   var path=d3.geoPath(proj);
+   svg.append('path').datum({type:'Sphere'}).attr('d',path).attr('fill','#dfe7ea');
+   svg.append('path').datum(land).attr('d',path).attr('fill','#f7f4ee').attr('stroke','#a9a397').attr('stroke-width',.6);
+   svg.append('path').datum(borders).attr('d',path).attr('fill','none').attr('stroke','#a9a397').attr('stroke-width',.5);
+   pts.forEach(function(p){
+    var xy=proj([p[3],p[2]]);if(!xy)return;
+    var g=svg.append('g').attr('class','mk');
+    g.append('circle').attr('cx',xy[0]).attr('cy',xy[1]).attr('r',opts.r||3.5).attr('fill','#1e2430');
+    if(opts.dotsOnly&&opts.dotsOnly(p))return;
+    var o=(opts.off&&opts.off[p[0]])||[0,-24],bx=xy[0]+o[0],by=xy[1]+o[1];
+    g.append('line').attr('x1',xy[0]).attr('y1',xy[1]).attr('x2',bx).attr('y2',by).attr('stroke','#1e2430').attr('stroke-width',1);
+    g.append('rect').attr('x',bx-13).attr('y',by-11).attr('width',26).attr('height',22).attr('rx',11).attr('fill',COL[p[5]]).attr('stroke','#1e2430');
+    g.append('text').attr('x',bx).attr('y',by+5).attr('text-anchor','middle').attr('font-family','Red Hat Mono,monospace').attr('font-weight',600).attr('font-size',opts.fs||13).attr('fill','#fff').text(p[0]);
+   });
+   if(opts.boxes)opts.boxes.forEach(function(b){var a=proj(b[0]),c=proj(b[1]);
+    svg.append('rect').attr('x',Math.min(a[0],c[0])).attr('y',Math.min(a[1],c[1])).attr('width',Math.abs(c[0]-a[0])).attr('height',Math.abs(c[1]-a[1])).attr('fill','none').attr('stroke','#1e2430').attr('stroke-dasharray','4 3');});
+  }
+  var EU=[4,6,7,12,14,17,18,20],NA=[3,5,9,10,11,13,15];
+  var inEU=function(p){return EU.indexOf(p[0])>-1},inNA=function(p){return NA.indexOf(p[0])>-1};
+  var pw=d3.geoEqualEarth().fitExtent([[8,8],[992,512]],{type:'Sphere'});
+  draw('#map-world',1000,520,pw,P,{dotsOnly:function(p){return inEU(p)||inNA(p)},off:{1:[22,-14],2:[-28,10],8:[26,6],16:[-26,-12],19:[24,-14]},boxes:[[[-10,45],[20,58]],[[-128,30],[-70,50]]]});
+  var pe=d3.geoConicConformal().parallels([45,56]).rotate([-8,0]).fitExtent([[30,30],[570,450]],{type:'MultiPoint',coordinates:[[-4,58],[18,58],[-4,46],[18,46]]});
+  draw('#map-eu',600,480,pe,P.filter(inEU),{fs:14,off:{4:[-20,26],6:[0,-26],7:[-26,18],12:[26,-6],14:[-8,-28],17:[24,20],18:[-30,-6],20:[-26,-14]}});
+  var pn=d3.geoConicConformal().parallels([33,45]).rotate([100,0]).fitExtent([[30,30],[570,450]],{type:'MultiPoint',coordinates:[[-125,50],[-72,50],[-125,32],[-72,32]]});
+  draw('#map-na',600,480,pn,P.filter(inNA),{fs:14,off:{3:[-26,8],5:[-28,0],9:[-26,-14],10:[0,-26],11:[0,26],13:[-4,26],15:[26,10]}});
+ }).catch(function(){});
+})();
+</script>
+</body>
+</html>
