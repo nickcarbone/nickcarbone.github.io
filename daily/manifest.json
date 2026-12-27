@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 71,
+      "slug": "2026-12-27-the-old-name",
+      "date": "2026-12-27",
+      "title": "The Old Name",
+      "dek": "Thirty stadiums, stations and crossings whose names were sold: who paid, for how long, and whether anyone actually said the new name.",
+      "kind": "Field guide",
+      "readingMinutes": 32,
+      "design": "Anton, Spectral, Space Mono, Permanent Marker; concrete-speckle grey, gloss-black sponsor plates, claret-and-sky scarf-stripe banners; sponsor-gantry hero, two-sign entries.",
+      "source": "queue",
+      "brief": "Naming Rights and the Locals Who Refuse\nSt James' Park becoming Sports Direct Arena, Vienna's sponsored station renamings, Enron Field's two successors, Dubai's Burj Khalifa station. The deal, the term, the money, and whether the public ever used the name. Spine: contract announcements, transit authority releases, fan campaigns, the eventual reversion. Finish: 30 deals, value, term, uptake, plus the distinction between clean and dirty naming. Medium-high decay.",
+      "factcheck": {
+        "claims": 330,
+        "fixed": 38
+      },
+      "corrections": []
+    },
+    {
       "no": 70,
       "slug": "2026-12-26-the-loo",
       "date": "2026-12-26",

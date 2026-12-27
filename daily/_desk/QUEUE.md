@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-Naming Rights and the Locals Who Refuse
-St James' Park becoming Sports Direct Arena, Vienna's sponsored station renamings, Enron Field's two successors, Dubai's Burj Khalifa station. The deal, the term, the money, and whether the public ever used the name. Spine: contract announcements, transit authority releases, fan campaigns, the eventual reversion. Finish: 30 deals, value, term, uptake, plus the distinction between clean and dirty naming. Medium-high decay.
-
 Bum Guns and Paper
 Who washes and who wipes: the Japanese washlet, the Finnish bidet shower, the Thai bum gun, the French bidet's rise and abandonment, and the 2020 run on toilet paper that made Americans buy bidets. Then the plumbing problem — which paper is compatible with which system, and what the manufacturers actually say. Spine: fixture-penetration data, the 2020 sales reporting, installation guides. Finish: 20 countries, the fixture, the paper convention, the hotel etiquette. Low decay.
 
