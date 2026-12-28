@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 72,
+      "slug": "2026-12-28-bum-guns-and-paper",
+      "date": "2026-12-28",
+      "title": "Bum Guns and Paper",
+      "dek": "Who washes and who wipes in twenty countries: the Japanese Washlet, the Finnish hand shower, the Thai bum gun, the bidet's retreat from France, America's 2020 bidet rush, and where the used paper is meant to go.",
+      "kind": "Field guide",
+      "readingMinutes": 20,
+      "design": "Bricolage Grotesque, Merriweather, Spline Sans Mono; 1970s sanitaryware avocado, harvest gold, pampas and bahama on porcelain; trade-catalogue fixture plates, fitting-schedule table.",
+      "source": "queue",
+      "brief": "Bum Guns and Paper\nWho washes and who wipes: the Japanese washlet, the Finnish bidet shower, the Thai bum gun, the French bidet's rise and abandonment, and the 2020 run on toilet paper that made Americans buy bidets. Then the plumbing problem — which paper is compatible with which system, and what the manufacturers actually say. Spine: fixture-penetration data, the 2020 sales reporting, installation guides. Finish: 20 countries, the fixture, the paper convention, the hotel etiquette. Low decay.",
+      "factcheck": {
+        "claims": 204,
+        "fixed": 40
+      },
+      "corrections": []
+    },
+    {
       "no": 71,
       "slug": "2026-12-27-the-old-name",
       "date": "2026-12-27",

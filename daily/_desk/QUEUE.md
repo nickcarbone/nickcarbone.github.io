@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-Bum Guns and Paper
-Who washes and who wipes: the Japanese washlet, the Finnish bidet shower, the Thai bum gun, the French bidet's rise and abandonment, and the 2020 run on toilet paper that made Americans buy bidets. Then the plumbing problem — which paper is compatible with which system, and what the manufacturers actually say. Spine: fixture-penetration data, the 2020 sales reporting, installation guides. Finish: 20 countries, the fixture, the paper convention, the hotel etiquette. Low decay.
-
 No Fixed Address
 Places that never had addresses and the systems fighting over them — Eircode, what3words, lat/long, rural route numbering, Navajo Nation addressing, and the courier and ambulance reality. Spine: procurement documents, emergency-service adoption, the documented what3words misidentifications, disability and pronunciation critiques. Finish: system comparison, failure log, glossary. Low decay.
 
