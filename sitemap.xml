@@ -7,8 +7,13 @@
   </url>
   <url>
     <loc>https://nickcarbone.github.io/daily/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://nickcarbone.github.io/daily/2026-12-29-no-fixed-address/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nickcarbone.github.io/daily/2026-12-28-bum-guns-and-paper/</loc>
@@ -607,7 +612,7 @@
   </url>
   <url>
     <loc>https://nickcarbone.github.io/evening-edition/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
