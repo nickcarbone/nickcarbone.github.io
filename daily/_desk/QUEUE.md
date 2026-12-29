@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-No Fixed Address
-Places that never had addresses and the systems fighting over them — Eircode, what3words, lat/long, rural route numbering, Navajo Nation addressing, and the courier and ambulance reality. Spine: procurement documents, emergency-service adoption, the documented what3words misidentifications, disability and pronunciation critiques. Finish: system comparison, failure log, glossary. Low decay.
-
 Slipping and Falling
 Liability-heavy local sport: Cooper's Hill cheese rolling, Sonkajärvi wife carrying, Llanwrtyd Wells bog snorkelling, shin kicking at Robert Dover's Games. Rules, entry, injury record, ambulance cover, and the insurer's position on each. Spine: event rules and waivers, first-aid provision, local reporting, the years events were cancelled for insurance or access. Finish: 15 events with the rules verbatim and the risk notes. Medium decay.
 

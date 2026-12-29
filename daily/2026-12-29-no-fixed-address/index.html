@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No Fixed Address · Daily</title>
+<meta name="description" content="How you find a door that has no street address: rural route boxes, Eircode, coordinates, Plus Codes, what3words and the phone's own location, with a log of the times each one sent help to the wrong place.">
+<meta property="og:title" content="No Fixed Address">
+<meta property="og:description" content="How you find a door that has no street address: rural route boxes, Eircode, coordinates, Plus Codes, what3words and the phone's own location, with a log of the times each one sent help to the wrong place.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-29-no-fixed-address/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-29-no-fixed-address/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;600;700&family=Piazzolla:ital,opsz,wght@0,8..30,400;0,8..30,600;1,8..30,400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{
+  --env:#f7f4ec; --env2:#ece6d6; --ink:#1c2230; --ink2:#4a5263;
+  --stamp:#b8321b; --geo:#24508f; --grid:#d9e3f1; --rule:#c9c0aa; --ok:#2f6b3f;
+  --mono:"Courier Prime",ui-monospace,monospace; --serif:"Piazzolla",Georgia,serif; --sans:"Familjen Grotesk",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--env);color:var(--ink);font:400 18px/1.62 var(--serif);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:48px 48px;background-attachment:local}
+a{color:var(--geo);text-underline-offset:2px}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--stamp);outline-offset:2px}
+.strip{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 18px;background:var(--ink);color:#e9e6dc;font:400 14px/1.3 var(--mono);letter-spacing:.03em}
+.strip a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:40px;font-weight:700}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.wide{max-width:1080px;margin:0 auto;padding:0 20px}
+/* hero */
+.hero{padding:40px 0 24px}
+.envelope{position:relative;background:#fffdf7;border:1px solid var(--rule);box-shadow:0 2px 0 var(--env2),0 14px 30px rgba(28,34,48,.12);padding:28px 26px 30px;overflow:hidden}
+.envelope:before{content:"";position:absolute;inset:0 0 auto 0;height:10px;background:repeating-linear-gradient(-45deg,var(--stamp) 0 14px,#fffdf7 14px 22px,var(--geo) 22px 36px,#fffdf7 36px 44px);opacity:.85}
+.post{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.from{font:400 13px/1.45 var(--mono);color:var(--ink2);margin-top:8px}
+.stampbox{flex:0 0 auto;width:92px;height:108px;border:2px dashed var(--ink2);display:grid;place-items:center;font:700 11px/1.2 var(--mono);text-align:center;color:var(--ink2);padding:6px;background:var(--env)}
+.addr{margin:26px 0 0 auto;max-width:520px;font:400 19px/1.75 var(--mono)}
+.addr .line{display:block;border-bottom:1px solid var(--grid)}
+.addr s{color:var(--ink2);text-decoration-color:var(--stamp);text-decoration-thickness:2px}
+.addr .fwd{display:inline-block;margin:2px 0;padding:0 6px;background:#fff3b8;border:1px solid #d9c36b;font-size:16px;transform:rotate(-.6deg)}
+.rubber{position:absolute;right:18px;bottom:22px;transform:rotate(-11deg);border:3px solid var(--stamp);color:var(--stamp);font:700 15px/1.15 var(--mono);text-transform:uppercase;padding:6px 10px;text-align:center;letter-spacing:.06em;opacity:.88;mix-blend-mode:multiply;background:transparent}
+h1{font:700 clamp(44px,9vw,92px)/.95 var(--sans);letter-spacing:-.02em;margin:34px 0 12px}
+.dek{font:400 21px/1.5 var(--serif);color:var(--ink2);margin:0 0 14px;max-width:640px}
+.meta{font:400 14px/1.5 var(--mono);color:var(--ink2)}
+/* text */
+article p{margin:0 0 1.05em}
+h2{font:700 clamp(28px,5vw,40px)/1.08 var(--sans);margin:56px 0 14px;letter-spacing:-.01em}
+h3{font:700 22px/1.25 var(--sans);margin:30px 0 8px}
+.attempt{display:inline-flex;align-items:center;gap:10px;font:700 13px/1 var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--stamp);border:2px solid var(--stamp);padding:6px 10px;margin-top:50px;transform:rotate(-1.2deg);background:var(--env)}
+.attempt + h2{margin-top:14px}
+sup a{font:700 12px var(--mono);text-decoration:none;padding:0 1px}
+.code{font:700 .95em var(--mono);background:#fffdf7;border:1px solid var(--rule);padding:0 4px;white-space:nowrap}
+.note{font:400 15px/1.5 var(--mono);color:var(--ink2);border-left:3px solid var(--geo);padding:4px 0 4px 12px;margin:18px 0}
+.pull{font:600 24px/1.35 var(--sans);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:14px 0;margin:28px 0}
+figure{margin:28px 0}
+figcaption{font:400 14px/1.5 var(--mono);color:var(--ink2);margin-top:8px}
+.panel{background:#fffdf7;border:1px solid var(--rule);padding:18px}
+/* tables */
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--rule);background:#fffdf7}
+table{border-collapse:collapse;width:100%;font:400 15px/1.45 var(--serif)}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--env2)}
+th{font:700 13px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.05em;background:var(--env2);position:sticky;top:0}
+.matrix{min-width:900px}
+.matrix th:first-child,.matrix td:first-child{position:sticky;left:0;background:#fffdf7;font-weight:600;min-width:150px;box-shadow:1px 0 0 var(--rule)}
+.matrix th:first-child{background:var(--env2)}
+.y{color:var(--ok);font-weight:600}.n{color:var(--stamp);font-weight:600}
+/* precision ladder */
+.ladder td:first-child{font:700 15px var(--mono);white-space:nowrap}
+/* plus code tool */
+.tool{background:#fffdf7;border:2px solid var(--ink);padding:18px;margin:26px 0}
+.tool h3{margin-top:0}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin:10px 0}
+.row label{display:flex;flex-direction:column;font:700 13px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.05em;gap:4px;flex:1 1 140px}
+input,select,button{font:400 17px var(--mono);min-height:44px;padding:6px 10px;border:1px solid var(--ink2);background:#fff;color:var(--ink);border-radius:0;width:100%}
+button{background:var(--ink);color:#fff;font-weight:700;cursor:pointer;width:auto;padding:6px 16px}
+button.alt{background:#fff;color:var(--ink)}
+.out{font:700 clamp(26px,6vw,40px)/1.1 var(--mono);letter-spacing:.04em;margin:14px 0 4px;color:var(--geo);word-break:break-all}
+.outnote{font:400 15px/1.5 var(--mono);color:var(--ink2);margin:0}
+.cell{display:block;width:100%;max-width:420px;margin-top:12px}
+/* log */
+.log{list-style:none;padding:0;margin:20px 0;counter-reset:log}
+.log li{position:relative;background:#fffdf7;border:1px solid var(--rule);border-left:6px solid var(--stamp);padding:14px 16px 14px 18px;margin:0 0 12px}
+.log .when{font:700 13px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--stamp)}
+.log .what{font:700 19px/1.3 var(--sans);margin:4px 0 6px}
+.log .sys{display:inline-block;font:700 12px var(--mono);border:1px solid var(--ink2);padding:1px 6px;margin-right:6px;text-transform:uppercase;letter-spacing:.05em}
+.log p{margin:0;font-size:16px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.filters button{font-size:14px;min-height:40px;background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.filters button[aria-pressed="true"]{background:var(--ink);color:#fff}
+/* maps */
+#worldmap{width:100%;height:auto;display:block;background:#eef3fa;border:1px solid var(--rule)}
+#lakemap{height:420px;border:1px solid var(--rule);background:#e7ecf2}
+.placelist{columns:2 260px;column-gap:28px;font:400 15px/1.5 var(--serif);padding-left:20px;margin:12px 0}
+.placelist li{break-inside:avoid;margin-bottom:6px}
+.leaflet-container{font:400 14px var(--sans)}
+.leaflet-bar a{width:40px!important;height:40px!important;line-height:40px!important;font-size:20px!important}
+.maptip{font:400 14px/1.4 var(--mono);color:var(--ink2);margin:6px 0 0}
+/* glossary */
+dl.gloss{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:10px 22px;margin:18px 0}
+dl.gloss dt{font:700 15px/1.4 var(--mono);color:var(--geo)}
+dl.gloss dd{margin:0;font-size:17px}
+/* sources */
+.sources ol{padding-left:28px;font:400 15px/1.5 var(--serif)}
+.sources li{margin-bottom:8px;word-break:break-word}
+.sources .pub{color:var(--ink2)}
+footer{margin-top:60px;background:var(--ink);color:#e9e6dc;padding:26px 0 34px;font:400 15px/1.6 var(--mono)}
+footer a{color:#fff;display:inline-block;min-height:40px;padding:8px 0}
+@media (max-width:640px){
+  body{font-size:17px}
+  .post{flex-direction:column-reverse}
+  .stampbox{width:80px;height:92px;align-self:flex-end}
+  .addr{font-size:16px;margin-top:14px}
+  .rubber{position:relative;right:auto;bottom:auto;display:inline-block;margin-top:18px}
+  dl.gloss{grid-template-columns:1fr;gap:2px}
+  dl.gloss dd{margin-bottom:12px}
+  #lakemap{height:360px}
+  table{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="strip"><a href="/daily/">← Daily</a><span>No. 073 · Tuesday 29 December 2026</span></div>
+
+<header class="wrap hero">
+  <div class="envelope" role="img" aria-label="An envelope whose address has been crossed out and replaced in turn by a rural route box, an Eircode, a pair of coordinates, a Plus Code and a three-word address, stamped Insufficient address">
+    <div class="post">
+      <div class="from">From: the dispatch desk<br>Return if undeliverable</div>
+      <div class="stampbox" aria-hidden="true">PLACE<br>STAMP<br>HERE</div>
+    </div>
+    <div class="addr" aria-hidden="true">
+      <span class="line">The house with the blue door</span>
+      <span class="line"><s>Past the old fig tree, 100 m south</s></span>
+      <span class="line"><s>RR 2, Box 8</s> <span class="fwd">2601 Belmont Dr</span></span>
+      <span class="line"><s>Co. Meath</s> <span class="fwd">Eircode: 7 characters</span></span>
+      <span class="line"><s>54.59691, −3.14171</s> <span class="fwd">9C6RHVW5+Q8</span></span>
+      <span class="line"><span class="fwd">///three·word·name</span></span>
+    </div>
+    <div class="rubber" aria-hidden="true">Insufficient<br>address</div>
+  </div>
+  <h1>No Fixed Address</h1>
+  <p class="dek">How you find a door that has no street address: rural route boxes, Eircode, coordinates, Plus Codes, what3words and the phone's own location, with a log of the times each one sent help to the wrong place.</p>
+  <p class="meta">Explainer and reference · about 22 minutes · 39 sources</p>
+</header>
+
+<article class="wrap">
+
+<p>In 1950 the city of Gifu in central Japan, short of housing after the war, put up homes in the Sagiyama district without drawing individual lots. The whole neighbourhood, about 250 households across roughly ten acres, ended up with one address: <span class="code">1769-2, Sagiyama, Gifu City</span>. Letters went to the wrong house, pizza went missing and, CBS News reported, "ambulances and fire engines are often unable to find the right location".<sup><a href="#s37">37</a></sup> The shared address lasted until 2019.<sup><a href="#s36">36</a></sup></p>
+
+<p>Sagiyama is an extreme case of something ordinary. Large parts of the world were never given addresses that a stranger could use, and plenty of places that have addresses have ones that don't point anywhere. Over the past three decades governments, postal services and technology companies have tried to fix this in very different ways: renaming roads, issuing codes to every door, carving the planet into grid squares, or letting the phone say where it is. Each method has a constituency, a business model and a record of failure. This guide sets them side by side.</p>
+
+<h2>The house past the old fig tree</h2>
+
+<p>An address does two jobs that are easy to confuse. It <em>identifies</em> a place (this house, not the one next door) and it <em>locates</em> it (you can work out how to get there). A postal worker who has walked the same round for twenty years needs only the first. An ambulance crew from the next county needs both.</p>
+
+<p>Costa Rica is the best-known country that runs largely on the second job alone. Addresses there are relative: a landmark, then a distance and a compass direction. The Associated Press, reporting from San José in 2012, gave the National Theatre's location as "Left-hand turn 100 (meters) south of the People's Bank".<sup><a href="#s33">33</a></sup> A block is treated as about 100 metres, so "50 metres north" means half a block.<sup><a href="#s32">32</a></sup> The landmarks don't have to exist any more. The Tico Times, interviewing a Correos de Costa Rica spokesman in 2015, gave "where the old fig tree was" as the kind of direction that served a sleepier, more rural country and no longer does.<sup><a href="#s31">31</a></sup></p>
+
+<p>Costa Rica has tried to change. The country was divided into five-digit postal codes (province, canton, district) in a project that started with the Spanish postal service in 2002; sources date the formal start of the system to December 2005 or to 2007.<sup><a href="#s31">31</a>,<a href="#s32">32</a></sup> In 2012 San José began putting up 22,000 street signs in a project the AP put at $1 million, to bring back street names that had existed for decades but that nobody used.<sup><a href="#s33">33</a></sup> By 2015, Correos said, only 20 of the country's 81 cantons had street signs, and the Tico Times cited a 2010 World Bank study putting the cost of the address problem at $720 million a year in lost business and inefficiency.<sup><a href="#s31">31</a></sup> That figure is an estimate from one study and is best read as an order of magnitude.</p>
+
+<p>Japan shows a different arrangement. Most streets have no names in postal addresses; the address instead narrows down through prefecture, municipality, district (<em>chōme</em>), block and building, so <span class="code">Marunouchi 2-7-2</span> means block 7, building 2 in the second <em>chōme</em> of Marunouchi.<sup><a href="#s36">36</a></sup> Kyoto is the best-known exception, where street names and directions along them are part of the address.<sup><a href="#s36">36</a></sup> Blocks are often irregular in shape, so knowing the numbers is not the same as knowing the way.<sup><a href="#s36">36</a></sup></p>
+
+<p>Ireland had a quieter version of the same problem. Before Eircode, the Irish government estimated that more than 35% of addresses were shared with at least one other property, often a townland name with no house number, and called that the highest figure in the OECD.<sup><a href="#s1">1</a>,<a href="#s2">2</a></sup> Mongolia's problem was scale and movement: a postal service covering more than 1.5 million square kilometres, with a large share of the population nomadic (sources put it between about a quarter and 30%) and, in Ulaanbaatar's ger districts, informal settlements without named streets.<sup><a href="#s29">29</a>,<a href="#s30">30</a></sup></p>
+
+<p>The Universal Postal Union, the UN agency for the post, has treated this as a development issue since at least 2009, when it launched an initiative called "Addressing the world – An address for everyone". Its 2012 white paper argues that address infrastructure is "an essential public good": without an address it is harder to register as a legal resident, to vote, or to receive post at all.<sup><a href="#s34">34</a></sup> Figures circulate for how many people lack a usable address worldwide, often put in the billions; the UPU paper's own headline figure, four billion, is a UNDP estimate of people "excluded from the rule of law", which is a different thing.<sup><a href="#s34">34</a></sup> No one has a reliable global count.</p>
+
+<figure>
+  <svg id="worldmap" viewBox="0 0 960 470" role="img" aria-labelledby="wmTitle">
+    <title id="wmTitle">World map showing the places discussed in this guide</title>
+    <text x="480" y="240" text-anchor="middle" font-family="Courier Prime, monospace" font-size="16" fill="#4a5263">Map loading…</text>
+  </svg>
+  <figcaption>Where the cases in this guide happened. Country outlines from Natural Earth via world-atlas; markers are at town or district level and are approximate.<sup><a href="#s39">39</a></sup></figcaption>
+  <ol class="placelist" id="worldlist">
+    <li><strong>Gifu, Japan</strong>: Sagiyama, 250 households on one address, 1950–2019</li>
+    <li><strong>San José, Costa Rica</strong>: landmark-and-distance directions</li>
+    <li><strong>Dublin, Ireland</strong>: Eircode, national postcode, 2015</li>
+    <li><strong>Lake District and North Pennines, England</strong>: mountain-rescue callouts (detailed map below)</li>
+    <li><strong>Jasper, Newton County, Arkansas</strong>: last county in the state on rural route addresses, 2011</li>
+    <li><strong>Bluff and Montezuma Creek, Utah</strong>: Plus Code addressing on the Navajo Nation<sup><a href="#s11">11</a>,<a href="#s15">15</a></sup></li>
+    <li><strong>Ulaanbaatar, Mongolia</strong>: Mongol Post adopts what3words, 2016</li>
+  </ol>
+</figure>
+
+<div class="attempt">Delivery attempt 1</div>
+<h2>Number the roads</h2>
+
+<p>In the United States the address gap was created by the post office itself. Rural Free Delivery began as an experiment in 1896 with routes in Jefferson County, West Virginia, and became a permanent service in 1902.<sup><a href="#s5">5</a></sup> Mail was addressed to a person, a route and a box number. The UNT Libraries' history of rural North Texas gives "Dennis Star Route", abbreviated DSR, as an example, and the directions that went with such addresses as "the brick house with a basset hound out front, about three miles south of the old cemetery".<sup><a href="#s8">8</a></sup></p>
+
+<p>A route and box number identifies a mailbox, not a place. As Arkansas's geographic information officer put it in 2009, it is "not a locatable sequence".<sup><a href="#s7">7</a></sup> That mattered once 911 dispatch moved to computers. Enhanced 911 looks up the caller's address in a table and matches it to a street with a known range of house numbers; Utah's 911 GIS guidance puts the rule bluntly: "EVERYTHING needs an address that perfectly matches" a road centreline record.<sup><a href="#s10">10</a></sup> A box on Route 2 matches nothing.</p>
+
+<p>The fix was physical and slow. Counties named every road, measured it, assigned number ranges by length, and gave each building a number based on its distance along the road. Newton County in the Ozarks, the last county in Arkansas still on postal routes in 2011, numbered by the foot: a house 3,205 feet down County Road 40 became <span class="code">3205 Newton County Road 40</span>.<sup><a href="#s6">6</a>,<a href="#s7">7</a></sup> The conversion was budgeted at $277,000 and had begun in August 2009. The trigger had been practical. After an ice storm in January 2009, EMS1 reported, FEMA would not deliver generators without physical addresses, so county workers guessed addresses for the water pump stations, wrote them on cardboard and spiked them into the frozen ground.<sup><a href="#s7">7</a></sup> UPS drivers had been working from hand-drawn maps.</p>
+
+<p>The postal side of the change runs through the Locatable Address Conversion System, a US Postal Service product that maps old rural-style addresses to their new 911 forms, so that <span class="code">RR 2 BOX 8</span> becomes something like <span class="code">2601 BELMONT DR</span>. Mailers license the file and update their lists from it.<sup><a href="#s9">9</a></sup> Newton County kept old addresses linked to the new ones for three years.<sup><a href="#s6">6</a></sup></p>
+
+<p>This approach works. It is expensive, it needs local government to do the measuring and sign-posting, and it depends on roads. The Navajo Nation, at more than 27,000 square miles, shows where it stalls.</p>
+
+<h3>The Navajo Nation</h3>
+
+<p>Stateline reported in 2019 that the Navajo Nation had about 50,000 unaddressed homes and businesses, and that the Navajo Nation Addressing Authority, with a three-person staff, had set addresses for fewer than 1,000 buildings.<sup><a href="#s11">11</a></sup> Roads have to be named by resolution, through 110 chapter houses.<sup><a href="#s11">11</a></sup> In 2015 NPR described directions such as "drive a mile and turn left at the school bus stop".<sup><a href="#s12">12</a></sup></p>
+
+<p>The consequences are documented in two areas, medical and electoral. Dalene Redhorse, a field organiser for the Rural Utah Project, told Stateline that when her mother had a stroke an ambulance couldn't find exactly where she lived, and the family drove almost an hour to Blanding instead.<sup><a href="#s11">11</a></sup> On voting, Stateline reported that in San Juan County, Utah, the Rural Utah Project found in 2018, while registering new voters, that one-fifth of Navajo voters in the county had been filed in the wrong precinct, and cited a Native American Rights Fund field study saying Apache County, Arizona, had purged about 500 Navajo voters in 2012 on the grounds that their addresses were "too obscure".<sup><a href="#s11">11</a></sup> Redhorse herself was put in the wrong district in 2018: "I was pinned to be north of Bluff, but I live south of Bluff."<sup><a href="#s15">15</a></sup></p>
+
+<p>The Rural Utah Project's answer skipped road-naming entirely. Working with Google from 2019, its staff identified about 2,500 addressable buildings in San Juan County using satellite imagery and gave each a Plus Code (described below), then went door to door with signs.<sup><a href="#s11">11</a>,<a href="#s13">13</a></sup> During the pandemic a mutual-aid group led by the project used the codes to deliver food boxes.<sup><a href="#s14">14</a></sup> By 2023, KZMU reported, Redhorse had finished a project giving new addresses to more than 3,000 homes.<sup><a href="#s15">15</a></sup> Monument Valley's fire chief, Herman Chee, told KZMU he encourages callers to give their Plus Code; one resident who had a seizure gave hers to the 911 dispatcher.<sup><a href="#s15">15</a></sup> The Recapture Lodge in Bluff, Stateline noted, can now be written <span class="code">7CMR+2M Bluff, UT</span>.<sup><a href="#s11">11</a></sup></p>
+
+<div class="attempt">Delivery attempt 2</div>
+<h2>Give every door a code</h2>
+
+<p>Ireland chose a national code. Eircode was officially launched in April 2014, and codes went out to all of the country's roughly 2.2 million residential and business addresses by letter in July 2015.<sup><a href="#s1">1</a>,<a href="#s3">3</a></sup> Each Eircode has seven characters: a three-character routing key for one of 139 districts or post towns, then a four-character unique identifier for the individual address.<sup><a href="#s3">3</a>,<a href="#s4">4</a></sup> The identifiers are deliberately non-sequential, and, according to the Irish Times account of the design, every identifier differs by at least two characters from any other address within 300 metres, which makes neighbouring codes hard to confuse.<sup><a href="#s1">1</a>,<a href="#s4">4</a></sup></p>
+
+<p class="note">Euro sums are converted at the European Central Bank reference rate for 28 December 2026 (€1 = $1.0677). Older sums are not adjusted for the exchange rate at the time or for inflation.<sup><a href="#s38">38</a></sup></p>
+
+<p>The project was slow and its costs grew. A 2006 cost-benefit analysis had shown a net cost of €96 million (about $102 million), which held things up; a 2009 estimate put the project at €18 million (about $19 million) over 18 months; the contract was signed in December 2013, 35 months after procurement began; and by August 2015 the Comptroller and Auditor General put the projected cost at €38 million (about $41 million).<sup><a href="#s1">1</a></sup> The auditor also found that some staffing and consultancy costs had been left out of the project's assessment, and that the cost-benefit documentation "does not fully support the projected amounts".<sup><a href="#s1">1</a></sup></p>
+
+<p>The main design criticism was the one the designers intended as a feature. Because codes are not in sequence, two neighbouring houses have unrelated codes, so an Eircode alone tells a driver nothing about where to go without a lookup. The Freight Transport Association has said it was useful as an identifier but "not capable of performing in the manner expected of a 'modern postcode'".<sup><a href="#s1">1</a></sup> Take-up was patchy at first: a 2019 government survey found 30% of people had never quoted their Eircode.<sup><a href="#s3">3</a></sup></p>
+
+<p>The case for it rests on emergency dispatch and on lookups. The government says the National Ambulance Service integrated Eircodes into its computer-aided dispatch system soon after launch, and that the public Eircode Finder had recorded 197.3 million look-ups by July 2025.<sup><a href="#s2">2</a></sup> Google Maps accepts Eircodes, and the Irish Times reported in 2020 that most use happens there.<sup><a href="#s4">4</a></sup> These figures come from the government and from the consortium's own account; no independent evaluation of Eircode's effect on ambulance response times turned up in research for this guide.</p>
+
+<div class="attempt">Delivery attempt 3</div>
+<h2>Grid the planet</h2>
+
+<p>The third approach ignores roads and buildings and labels the ground itself. Three systems dominate: plain latitude and longitude, Google's Plus Codes, and what3words. All three can name a spot in a field, on a fell or in a ger district. They differ in who owns them, how long the label is, and what happens when someone gets it slightly wrong.</p>
+
+<h3>Latitude and longitude</h3>
+
+<p>Coordinates are free, universal and supported by every GPS device ever made. They are also long and easy to garble. One degree of latitude is roughly 111 kilometres, so each decimal place divides the uncertainty by ten. A degree of longitude shrinks towards the poles, by the cosine of the latitude; at the latitude of the Lake District it is about 64 kilometres.</p>
+
+<div class="tscroll">
+<table class="ladder">
+  <thead><tr><th>Decimal places</th><th>Example (latitude)</th><th>Precision, north–south</th><th>Roughly</th></tr></thead>
+  <tbody>
+    <tr><td>0</td><td>55</td><td>about 111 km</td><td>a region</td></tr>
+    <tr><td>1</td><td>54.6</td><td>about 11 km</td><td>a town and its hinterland</td></tr>
+    <tr><td>2</td><td>54.60</td><td>about 1.1 km</td><td>a village</td></tr>
+    <tr><td>3</td><td>54.597</td><td>about 110 m</td><td>a field</td></tr>
+    <tr><td>4</td><td>54.5969</td><td>about 11 m</td><td>a house</td></tr>
+    <tr><td>5</td><td>54.59691</td><td>about 1.1 m</td><td>a doorway</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="maptip">Arithmetic from the Earth's meridian (about 40,000 km ÷ 360°). Figures are rounded.</p>
+
+<p>The failure modes are well known to dispatchers. A dropped minus sign moves Crow Park in Keswick (54.597, −3.142) to the middle of the North Sea. Degrees-minutes-seconds and decimal degrees look alike when read aloud: 54°35′ is 54.583°, not 54.35°, and the difference is about 26 kilometres. Latitude and longitude get swapped. None of these errors is detectable from the numbers alone, because almost every pair of numbers in range is a real place. Several British rescue teams have said they prefer Ordnance Survey grid references, which share some of these weaknesses but are what their maps and training use.<sup><a href="#s21">21</a>,<a href="#s26">26</a></sup></p>
+
+<h3>Plus Codes</h3>
+
+<p>Plus Codes, formally the Open Location Code, were developed at Google's Zurich office, published in 2014 and announced on Google's open-source blog in April 2015.<sup><a href="#s16">16</a>,<a href="#s17">17</a></sup> They are coordinates rewritten in base 20, interleaving latitude and longitude so that each pair of characters narrows the area by a factor of 20 in both directions. The alphabet is <span class="code">23456789CFGHJMPQRVWX</span>: no vowels, and none of the characters most easily confused with each other, which Google said was chosen to avoid spelling words in more than 30 languages.<sup><a href="#s16">16</a>,<a href="#s17">17</a></sup></p>
+
+<p>A full ten-character code such as <span class="code">849VCWC8+R9</span> describes a box about 14 by 14 metres at the equator (narrower east–west further from it); an eleventh character narrows it to about 3.5 by 2.8 metres.<sup><a href="#s16">16</a>,<a href="#s18">18</a></sup> The first four characters can be dropped and replaced with a nearby town name, so <span class="code">CWC8+R9, Mountain View, California</span> works, provided the reference is within roughly 40 kilometres.<sup><a href="#s16">16</a></sup> The code and the algorithm are open, licensed under Apache 2.0, and a full code can be converted to a location offline, with no lookup table or network connection.<sup><a href="#s18">18</a></sup> Neighbouring places share prefixes, so a code that is wrong in its last character points somewhere nearby rather than somewhere unrelated, and a mangled prefix points a long way off, which is at least more noticeable.</p>
+
+<p>The weakness is the reading aloud. "Seven C M R plus two M" is less memorable than three words, and a string of letters and digits read over a bad line can still be misheard.</p>
+
+<div class="tool" id="olc">
+  <h3>Try it: make and read a Plus Code</h3>
+  <p class="outnote">This runs the published Open Location Code algorithm in your browser. Nothing is sent anywhere.</p>
+  <div class="row">
+    <label>Preset place
+      <select id="preset">
+        <option value="54.59691,-3.14171">Crow Park, Keswick</option>
+        <option value="37.2825625,-109.5583125">Recapture Lodge, Bluff (decoded from 7CMR+2M)</option>
+        <option value="53.34938,-6.26056">Dublin city centre</option>
+        <option value="35.44940,136.75084">Sagiyama, Gifu</option>
+        <option value="9.93277,-84.07961">San José, Costa Rica</option>
+        <option value="47.91847,106.91770">Ulaanbaatar</option>
+      </select>
+    </label>
+  </div>
+  <div class="row">
+    <label>Latitude <input id="lat" inputmode="decimal" value="54.59691"></label>
+    <label>Longitude <input id="lng" inputmode="decimal" value="-3.14171"></label>
+    <label>Length
+      <select id="len"><option value="10">10 characters (≈14 m)</option><option value="11">11 characters (≈3 m)</option></select>
+    </label>
+    <button type="button" id="go">Encode</button>
+  </div>
+  <div class="out" id="code" aria-live="polite">9C6RHVW5+Q8</div>
+  <p class="outnote" id="codenote">Box about 14 m × 14 m.</p>
+  <div class="row">
+    <label>Or decode a full code <input id="decin" value="859G7CMR+2M" autocapitalize="characters" spellcheck="false"></label>
+    <button type="button" class="alt" id="dec">Decode</button>
+  </div>
+  <p class="outnote" id="decout" aria-live="polite"></p>
+  <svg class="cell" id="cellsvg" viewBox="0 0 400 210" aria-hidden="true"></svg>
+</div>
+
+<h3>what3words</h3>
+
+<p>what3words, a British company founded in 2013, divides the world into 57 trillion squares of three by three metres and gives each a fixed three-word name, such as <span class="code">///jump.legend.warblers</span>, which is in Vietnam.<sup><a href="#s19">19</a>,<a href="#s21">21</a></sup> It is available in 60 languages, each using 25,000 words except English, which uses 40,000 to cover the sea as well as land.<sup><a href="#s19">19</a></sup> Words are memorable and easy to read out, which is the whole pitch, and it has been very successful. Since 2019 police, fire and ambulance services have been able to use it free.<sup><a href="#s19">19</a></sup> The company says it is used by 85% of UK emergency services, a figure the BBC repeated in 2021.<sup><a href="#s21">21</a></sup> Mongol Post announced in 2016 that it would use the system for deliveries, citing too few named streets.<sup><a href="#s28">28</a>,<a href="#s29">29</a>,<a href="#s30">30</a></sup></p>
+
+<p>Unlike Plus Codes, what3words is proprietary. The word list and the full mapping are not public, the number of free lookups is limited,<sup><a href="#s23">23</a></sup> and the company has used copyright claims against unofficial implementations: a free reimplementation called WhatFreeWords was taken down after a takedown notice, and in April 2021 a security researcher who had offered to share it received a legal threat.<sup><a href="#s19">19</a></sup> Converting a three-word address back to a location requires what3words' software, usually online.</p>
+
+<p>The design choice at the centre of the argument is the shuffle. To stop a one-word slip from producing a neighbouring square, the algorithm scatters similar combinations across the globe. The theory is that an error will be so far off, in another country, that it is obviously wrong. The company also says it removes homophones and spelling variants where it can, and that its AutoSuggest feature "actively intercepts possible errors".<sup><a href="#s20">20</a>,<a href="#s21">21</a></sup></p>
+
+<p>Critics argue that the shuffle does not go far enough. In April 2021 the security consultant Andrew Tierney published an analysis showing that about 7,697 of the 40,000 English words also appear in plural form, and that pairs such as <span class="code">likely.stage.sock</span> and <span class="code">likely.stages.sock</span> sat about 1.5 kilometres apart on either side of the Clyde.<sup><a href="#s22">22</a>,<a href="#s27">27</a></sup> He gave the BBC <span class="code">circle.goal.leader</span> and a plural variant less than 2 kilometres apart on the Thames.<sup><a href="#s20">20</a>,<a href="#s21">21</a></sup> In 2023 Rudy Arthur of the University of Exeter, working from the algorithm described in the company's patent and a substitute word list (the real one is not public), estimated in PLOS ONE that 20 to 25% of addresses have more than three others they could be confused with, counting only typing errors and simple homophones.<sup><a href="#s23">23</a></sup> He also found that AutoSuggest, which favours populated places near the user, may not show the right answer for a hiker reporting from a remote spot to a dispatcher far away.<sup><a href="#s23">23</a></sup> Accent is a problem the company cannot fully design out: what is a homophone in one region is not in another.<sup><a href="#s21">21</a>,<a href="#s23">23</a></sup></p>
+
+<p class="pull">How often this happens is disputed. what3words' co-founder Chris Sheldrick told the BBC that nearby similar-sounding combinations are a "one in 2.5 million" occurrence; Tierney estimated that "about one in 30 squares would be confused".<sup><a href="#s20">20</a>,<a href="#s21">21</a></sup></p>
+
+<p>Those two numbers measure different things (how many confusable pairs are close together, against how many squares have a confusable twin anywhere), and neither has been tested against a full record of real calls. Arthur's simulations suggest nearby confusable pairs are far more common than the company's figure, but he notes his work "does not show that they will be confused" in practice.<sup><a href="#s23">23</a></sup> Sheldrick acknowledged to the BBC that "there will still be cases where similar sounding word combinations are nearby", and the company says grid references and coordinates also cause communication errors.<sup><a href="#s20">20</a></sup> Mountain Rescue England and Wales's view, as its head of ICT put it, is that "a tool is better than no tool, but people are being sent to the wrong location".<sup><a href="#s21">21</a></sup></p>
+
+<div class="attempt">Delivery attempt 4</div>
+<h2>Let the phone say where it is</h2>
+
+<p>Every system above shares one weak point: a frightened person has to read a label off a screen and say it correctly to someone who writes it down correctly. Advanced Mobile Location removes that step. Developed in the UK in 2014 by BT, EE and the handset maker HTC, it makes a smartphone send its best available position, from satellite positioning or Wi-Fi, by text message or data to the emergency service automatically when an emergency number is dialled.<sup><a href="#s35">35</a></sup> It "does not require any action from the caller". iPhones have supported it since iOS 11.3 in March 2018, Android phones through Google's Emergency Location Service, and EU states were required to implement it by December 2020.<sup><a href="#s35">35</a></sup></p>
+
+<p>AML is the reason many rescue teams treat three-word addresses and spoken coordinates as a back-up rather than the primary fix. British mountain rescue teams also use tools developed by their own members, SARLOC and PhoneFind, to get an accurate position from the caller's phone.<sup><a href="#s20">20</a>,<a href="#s21">21</a></sup> These only work where the emergency service receives the data and the phone has some signal. The BBC reported that when a location is relayed through the emergency services it is not always possible to call back and check it, which is where a spoken label gets mangled and stays mangled.<sup><a href="#s21">21</a></sup></p>
+
+<h2>The failure log</h2>
+
+<p>Documented cases in which an address or location label sent people to the wrong place or excluded them, drawn from official statements, rescue-team reports and news coverage. This is a record of reported incidents, not a rate: no system publishes its own error statistics, and successes are rarely written up. Causes are as reported; in several what3words cases the teams themselves said the cause was unclear.</p>
+
+<div class="filters" role="group" aria-label="Filter the log by system">
+  <button type="button" aria-pressed="true" data-f="all">All</button>
+  <button type="button" aria-pressed="false" data-f="w3w">what3words</button>
+  <button type="button" aria-pressed="false" data-f="none">No usable address</button>
+  <button type="button" aria-pressed="false" data-f="route">Rural routes</button>
+</div>
+
+<ol class="log" id="log">
+  <li data-sys="none"><div class="when">1950 – 2019 · Gifu, Japan</div><div class="what">One address for a whole neighbourhood</div><p><span class="sys">Shared address</span>About 250 households in Sagiyama shared 1769-2, Sagiyama after the city failed to draw residential lots; CBS News reported that ambulances and fire engines were often unable to find the right house.<sup><a href="#s36">36</a>,<a href="#s37">37</a></sup></p></li>
+  <li data-sys="route"><div class="when">January 2009 · Newton County, Arkansas</div><div class="what">No generators without a street address</div><p><span class="sys">Rural route</span>After an ice storm, FEMA would not deliver generators without physical addresses, EMS1 reported; county workers guessed addresses for water pump stations, wrote them on cardboard and spiked them into the frozen ground.<sup><a href="#s7">7</a></sup></p></li>
+  <li data-sys="none"><div class="when">2012 · Apache County, Arizona</div><div class="what">Voters purged as "too obscure"</div><p><span class="sys">No usable address</span>A Native American Rights Fund field study, cited by Stateline, said about 500 Navajo voters were purged because their addresses were deemed too obscure.<sup><a href="#s11">11</a></sup></p></li>
+  <li data-sys="none"><div class="when">2018 · San Juan County, Utah</div><div class="what">A fifth of Navajo voters in the wrong precinct</div><p><span class="sys">No usable address</span>Stateline reported that the Rural Utah Project, registering new voters, found one-fifth of Navajo voters in the county filed in the wrong precinct, and at least 70% filed under PO boxes.<sup><a href="#s11">11</a></sup></p></li>
+  <li data-sys="w3w"><div class="when">December 2019 · Lake District</div><div class="what">Rescuers warn of misheard words</div><p><span class="sys">what3words</span>The Lake District Search and Mountain Rescue Association said mishearing or misspelling words tended to cause problems, as reported by The Times and summarised by Wikipedia.<sup><a href="#s19">19</a></sup></p></li>
+  <li data-sys="w3w"><div class="when">September 2020 · Upper Eskdale, Lake District</div><div class="what">A second call put the walkers outside the UK</div><p><span class="sys">what3words</span>A party of eight called 999. The first three-word location put them at Green Hole near Lingcove Beck; after the call cut out, a second "put them outside the UK". A Wasdale team member experimented with the words and found a location 50 metres up the hill towards Three Tarns. The incident took just over five hours.<sup><a href="#s24">24</a></sup></p></li>
+  <li data-sys="w3w"><div class="when">Spring 2021 · Borrowdale, Lake District</div><div class="what">"Many miles" from the casualty</div><p><span class="sys">what3words</span>Keswick Mountain Rescue Team reported that a three-word reference placed an injured walker near the A66 at Braithwaite; PhoneFind showed they were on a path between Green Gable and Base Brown. The cause was not established.<sup><a href="#s20">20</a></sup></p></li>
+  <li data-sys="w3w"><div class="when">June 2021 · England and Wales</div><div class="what">45 wrong locations in 12 months</div><p><span class="sys">what3words</span>Mountain Rescue England and Wales gave the BBC a list of 45 locations received over a year that turned out to be wrong, including jump.legend.warblers (in Vietnam) and demand.heave.surprise (in Canada). Spelling and local accents were cited as problems.<sup><a href="#s21">21</a></sup></p></li>
+  <li data-sys="w3w"><div class="when">August 2022 · Derwent Water, Keswick</div><div class="what">"Close enough to be believable but wrong enough to be useless"</div><p><span class="sys">what3words</span>An 83-year-old woman collapsed in Crow Park, near the rescue team's base, but the location passed to the team put her near Hawse End on the far shore. A Land Rover sent there found nobody. The team said it was the second such callout in three days.<sup><a href="#s25">25</a></sup></p></li>
+  <li data-sys="w3w"><div class="when">September 2022 · London</div><div class="what">The Queen's lying-in-state queue</div><p><span class="sys">what3words</span>The Department for Culture, Media and Sport published three-word addresses for the end of the queue; according to Wikipedia's summary of contemporary reports, four of the first five led to the wrong place, one about 15 miles away.<sup><a href="#s19">19</a></sup></p></li>
+  <li data-sys="w3w"><div class="when">2 December 2023 · North Pennines</div><div class="what">Yad Moss instead of Cross Fell, 10 km apart</div><p><span class="sys">what3words</span>Teesdale and Weardale Search and Mountain Rescue Team arrived at a three-word location on Yad Moss to find no one; neighbouring Penrith MRT had been called to the same incident on Cross Fell, some 10 km away.<sup><a href="#s26">26</a></sup></p></li>
+  <li data-sys="w3w"><div class="when">2023 · Wiltshire</div><div class="what">8 km out because the app hadn't refreshed</div><p><span class="sys">what3words</span>Wiltshire Search and Rescue said resources had been sent to a location 8 km from a very serious incident "due to the app not refreshing", and said it preferred OS grid references and paper maps. This was a stale position on the caller's phone rather than a misheard word.<sup><a href="#s26">26</a></sup></p></li>
+</ol>
+
+<h3>The rescue callouts on the map</h3>
+<div id="lakemap" role="region" aria-label="Map of the Lake District and North Pennines showing where callers were and where three-word locations sent rescuers"></div>
+<p class="maptip">Red: where the location sent rescuers. Blue: where the casualty was. Positions approximate, from OpenStreetMap place names<sup><a href="#s39">39</a></sup>; the Upper Eskdale case shows only the first reported location, as no confirmed position was published. On a touchscreen, use two fingers to move the map.</p>
+<ol class="placelist">
+  <li><strong>Keswick, 2022</strong>: sent to Hawse End (west shore of Derwent Water); casualty in Crow Park (north-east shore)</li>
+  <li><strong>Borrowdale, 2021</strong>: sent to the A66 near Braithwaite; casualty on the path between Green Gable and Base Brown</li>
+  <li><strong>North Pennines, 2023</strong>: sent to Yad Moss; incident on Cross Fell</li>
+  <li><strong>Upper Eskdale, 2020</strong>: first fix at Green Hole, in the upper reaches of Lingcove Beck; a corrected guess put the walkers about 50 m further up the hill towards Three Tarns</li>
+</ol>
+
+<h2>The systems compared</h2>
+
+<p>The table scrolls sideways on narrow screens; the first column stays put.</p>
+<div class="tscroll">
+<table class="matrix">
+  <thead><tr><th>System</th><th>Who runs it</th><th>Open?</th><th>Precision</th><th>Works offline?</th><th>Catches typos?</th><th>Read aloud</th><th>Best at</th><th>Main documented weakness</th></tr></thead>
+  <tbody>
+    <tr><td>Landmark directions</td><td>Nobody; local custom</td><td class="y">Yes</td><td>As good as local knowledge</td><td class="y">Yes</td><td class="n">No</td><td>Easy, if you know the place</td><td>Locals, taxis, regular rounds</td><td>Useless to strangers; landmarks vanish<sup><a href="#s31">31</a>,<a href="#s33">33</a></sup></td></tr>
+    <tr><td>Rural route and box (US)</td><td>US Postal Service</td><td>n/a</td><td>A mailbox, not a place</td><td>n/a</td><td class="n">No</td><td>Easy</td><td>Mail on a fixed round</td><td>"Not a locatable sequence" for 911<sup><a href="#s7">7</a></sup></td></tr>
+    <tr><td>911 street address</td><td>Counties and municipalities</td><td class="y">Yes</td><td>A building</td><td class="y">Yes</td><td>Partly (must match a street)</td><td>Easy</td><td>Dispatch, delivery, sat-nav</td><td>Slow, costly; needs named roads<sup><a href="#s6">6</a>,<a href="#s11">11</a></sup></td></tr>
+    <tr><td>Eircode</td><td>Irish state, run under licence</td><td>Look-up free; database licensed</td><td>An address point</td><td class="n">Needs database</td><td>Partly (≥2 characters differ within 300 m)</td><td>Seven characters</td><td>Shared rural addresses</td><td>Non-sequential, so no navigation without a look-up<sup><a href="#s1">1</a></sup></td></tr>
+    <tr><td>Latitude and longitude</td><td>Nobody</td><td class="y">Yes</td><td>To the decimal place given</td><td class="y">Yes</td><td class="n">No</td><td>Long; signs and formats confused</td><td>Anything with GPS</td><td>Errors produce valid but wrong places</td></tr>
+    <tr><td>OS grid reference (GB)</td><td>Ordnance Survey</td><td class="y">Published standard</td><td>10 m to 1 m at 8–10 digits</td><td class="y">Yes</td><td class="n">No</td><td>Digit string</td><td>Mountain rescue, paper maps</td><td>Great Britain only</td></tr>
+    <tr><td>Plus Codes</td><td>Google; open standard</td><td class="y">Yes, Apache 2.0</td><td>≈14 m (10 chars), ≈3 m (11)</td><td class="y">Yes</td><td>Partly (errors land nearby or far, not random)</td><td>Characters, plus a town</td><td>Unaddressed homes, signs</td><td>Awkward to say and memorise<sup><a href="#s16">16</a>,<a href="#s18">18</a></sup></td></tr>
+    <tr><td>what3words</td><td>what3words Ltd</td><td class="n">No; proprietary</td><td>3 m squares</td><td class="n">Needs the company's software</td><td>AutoSuggest; disputed</td><td>Easy to say, easy to mishear</td><td>Memorable, multilingual labels</td><td>Confusable words, some nearby<sup><a href="#s21">21</a>,<a href="#s22">22</a>,<a href="#s23">23</a></sup></td></tr>
+    <tr><td>Advanced Mobile Location</td><td>Phone makers and emergency services</td><td>Standard (ETSI)</td><td>The phone's best fix</td><td>Needs a signal to send</td><td class="y">No human step</td><td>Nothing to say</td><td>Emergency calls</td><td>Only for emergency numbers; needs network support<sup><a href="#s35">35</a></sup></td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Glossary</h2>
+<dl class="gloss">
+  <dt>AML</dt><dd>Advanced Mobile Location: a smartphone automatically sends its position to the emergency service when an emergency number is dialled.<sup><a href="#s35">35</a></sup></dd>
+  <dt>Address point</dt><dd>A recorded coordinate for a single address, as opposed to a position estimated from a street's number range.<sup><a href="#s10">10</a></sup></dd>
+  <dt>AutoSuggest</dt><dd>what3words' feature that proposes alternative three-word addresses when an entered one looks unlikely.<sup><a href="#s21">21</a></sup></dd>
+  <dt>Banchi, gō</dt><dd>Block and building numbers in a Japanese address, below the district (chōme).<sup><a href="#s36">36</a></sup></dd>
+  <dt>CAD</dt><dd>Computer-aided dispatch: the system an emergency control room uses to log calls and send crews.</dd>
+  <dt>Chōme</dt><dd>A numbered district of a Japanese town, the unit above the block.<sup><a href="#s36">36</a></sup></dd>
+  <dt>E911</dt><dd>Enhanced 911: the US system that passes a caller's number and location to the dispatcher, originally by matching to an address table.<sup><a href="#s10">10</a></sup></dd>
+  <dt>Eircode</dt><dd>Ireland's seven-character postcode, unique to each address.<sup><a href="#s1">1</a></sup></dd>
+  <dt>Ger district</dt><dd>The informal settlements around Ulaanbaatar.<sup><a href="#s30">30</a></sup></dd>
+  <dt>LACS</dt><dd>Locatable Address Conversion System: the US Postal Service file linking old rural addresses to their new 911 forms.<sup><a href="#s9">9</a></sup></dd>
+  <dt>Open Location Code</dt><dd>The formal name of Plus Codes.<sup><a href="#s16">16</a></sup></dd>
+  <dt>PSAP</dt><dd>Public safety answering point: the US term for a 911 call centre.<sup><a href="#s10">10</a></sup></dd>
+  <dt>RFD</dt><dd>Rural Free Delivery, the US rural mail service begun in 1896.<sup><a href="#s5">5</a></sup></dd>
+  <dt>Routing key</dt><dd>The first three characters of an Eircode, naming one of 139 districts.<sup><a href="#s3">3</a></sup></dd>
+  <dt>Short code</dt><dd>A Plus Code with its first four characters replaced by a nearby place name.<sup><a href="#s16">16</a></sup></dd>
+  <dt>Townland</dt><dd>A small traditional land division in Ireland, often the only locality in a rural address.</dd>
+</dl>
+
+<section class="sources" id="sources">
+<h2>Sources</h2>
+<ol>
+  <li id="s1">Comptroller and Auditor General, <a href="https://www.audit.gov.ie/media/j5tkb52z/13-the-development-of-eircode-the-national-postcode-system.pdf">"The development of Eircode, the national postcode system"</a>, Report on the Accounts of the Public Services 2014, chapter 13 <span class="pub">(Office of the Comptroller and Auditor General, Ireland, 2015)</span></li>
+  <li id="s2"><a href="https://www.gov.ie/en/department-of-culture-communications-and-sport/press-releases/irelands-national-postcode-system-eircode-celebrates-10th-anniversary">"Ireland's National Postcode System 'Eircode' celebrates 10th anniversary"</a> <span class="pub">(Department of Culture, Communications and Sport, gov.ie, July 2025)</span></li>
+  <li id="s3"><a href="https://en.wikipedia.org/wiki/Postal_addresses_in_the_Republic_of_Ireland">"Postal addresses in the Republic of Ireland"</a> <span class="pub">(Wikipedia)</span></li>
+  <li id="s4">Brian Hutton, <a href="https://www.irishtimes.com/news/ireland/irish-news/eircode-comes-good-and-find-its-true-direction-1.4434094">"Eircode comes good and find its true direction"</a> <span class="pub">(The Irish Times, 11 December 2020)</span></li>
+  <li id="s5"><a href="https://about.usps.com/who/profile/history/rural-free-delivery.htm">"Rural Free Delivery"</a> <span class="pub">(United States Postal Service, Postal History)</span>; see also <a href="https://en.wikipedia.org/wiki/Rural_Free_Delivery">"Rural Free Delivery"</a> <span class="pub">(Wikipedia)</span></li>
+  <li id="s6"><a href="https://www.arkansasonline.com/news/2011/oct/23/newton-county-last-using-postal-routes-20111023/">"Newton County last using postal routes"</a> <span class="pub">(Arkansas Democrat-Gazette, 23 October 2011)</span></li>
+  <li id="s7"><a href="https://www.ems1.com/ems-products/communications/articles/ark-route-system-not-detailed-enough-for-enhanced-emergency-calls-7NJlnWKyCAl14bEd">"Ark. route system not detailed enough for enhanced emergency calls"</a> <span class="pub">(EMS1, 28 November 2009)</span></li>
+  <li id="s8"><a href="https://blogs.library.unt.edu/southwest-metroplex/2015/07/27/how-911-addressing-changed-rural-north-texas/">"How 911 addressing changed rural North Texas"</a> <span class="pub">(UNT Libraries, 27 July 2015)</span></li>
+  <li id="s9"><a href="https://en.wikipedia.org/wiki/Locatable_Address_Conversion_System">"Locatable Address Conversion System"</a> <span class="pub">(Wikipedia)</span></li>
+  <li id="s10">Erik Neemann, <a href="https://gis.utah.gov/_astro/911addressing.MvlRLWTr.pdf">"Addressing and its impacts on 911 call routing and dispatching"</a> <span class="pub">(Utah Geospatial Resource Center, November 2021)</span></li>
+  <li id="s11"><a href="https://www.route-fifty.com/management/2019/10/some-native-americans-no-home-address-might-mean-no-voting/160369">"For some Native Americans, no home address might mean no voting"</a> <span class="pub">(Stateline, republished by Route Fifty, October 2019)</span></li>
+  <li id="s12"><a href="https://www.npr.org/2015/11/02/452824825/navigating-navajo-nation-soon-to-be-easier-for-amazon-ambulances">"Navigating Navajo Nation soon to be easier for Amazon, ambulances"</a> <span class="pub">(NPR, 2 November 2015)</span></li>
+  <li id="s13"><a href="https://www.knau.org/knau-and-arizona-news/2020-01-24/navajo-nation-homes-get-addresses-from-google-mapping-project">"Navajo Nation homes get addresses from Google mapping project"</a> <span class="pub">(KNAU Arizona Public Radio, 24 January 2020)</span></li>
+  <li id="s14"><a href="https://blog.google/products/maps/plus-codes-navajo-nation/">"The Navajo Nation addresses its residents with Plus Codes"</a> <span class="pub">(Google, The Keyword, 12 October 2020)</span></li>
+  <li id="s15">Emily Arntsen, <a href="https://www.ksut.org/news/2024-03-20/more-than-3-000-homes-in-the-navajo-nation-receive-official-addresses">"More than 3,000 homes in the Navajo Nation receive official addresses"</a> <span class="pub">(KZMU / Rocky Mountain Community Radio, via KSUT, 20 March 2024)</span></li>
+  <li id="s16"><a href="https://en.wikipedia.org/wiki/Open_Location_Code">"Open Location Code"</a> <span class="pub">(Wikipedia)</span></li>
+  <li id="s17">Doug Rinckes, <a href="https://opensource.googleblog.com/2015/04/open-location-code-addresses-for.html">"Open Location Code: addresses for everything, everywhere"</a> <span class="pub">(Google Open Source Blog, 30 April 2015)</span></li>
+  <li id="s18"><a href="https://github.com/google/open-location-code">google/open-location-code</a>, specification and reference code <span class="pub">(Google, GitHub)</span></li>
+  <li id="s19"><a href="https://en.wikipedia.org/wiki/What3words">"What3words"</a> <span class="pub">(Wikipedia)</span></li>
+  <li id="s20">Jane Wakefield, <a href="https://www.bbc.co.uk/news/technology-56901363">"App used by emergency services under scrutiny"</a> <span class="pub">(BBC News, 29 April 2021)</span></li>
+  <li id="s21"><a href="https://www.bbc.co.uk/news/technology-57156797">"Rescuers question what3words' use in emergencies"</a> <span class="pub">(BBC News, 1 June 2021)</span></li>
+  <li id="s22">Andrew Tierney, <a href="https://cybergibbons.com/security-2/why-what3words-is-not-suitable-for-safety-critical-applications/">"Why What3Words is not suitable for safety critical applications"</a> <span class="pub">(cybergibbons, 29 April 2021)</span></li>
+  <li id="s23">Rudy Arthur, <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0292491">"A critical analysis of the What3Words geocoding algorithm"</a> <span class="pub">(PLOS ONE 18(10), 2023; preprint <a href="https://arxiv.org/pdf/2308.16025">arXiv:2308.16025</a>)</span></li>
+  <li id="s24"><a href="https://www.grough.co.uk/magazine/2020/09/13/lost-lakeland-walkers-what3words-message-put-them-outside-the-uk">"Lost Lakeland walkers' What3words message put them outside the UK"</a> <span class="pub">(grough, 13 September 2020)</span></li>
+  <li id="s25"><a href="https://www.grough.co.uk/magazine/2022/08/31/dont-rely-solely-on-what3words-app-say-lakeland-rescuers-sent-to-wrong-side-of-lake">"Don't rely solely on What3words app, say Lakeland rescuers sent to wrong side of lake"</a> <span class="pub">(grough, 31 August 2022)</span></li>
+  <li id="s26"><a href="https://www.swindonadvertiser.co.uk/news/23966207.search-rescue-warn-dangers-what3words-app-incident/">"Search and rescue warn about dangers of What3words app after incident"</a> <span class="pub">(Swindon Advertiser, December 2023)</span></li>
+  <li id="s27"><a href="https://www.itpro.com/business-strategy/startups/360335/what3words-startup-under-fire">"What3Words: startup under fire"</a> <span class="pub">(ITPro, 23 July 2021)</span></li>
+  <li id="s28">Nomin Chinbat, <a href="https://www.weforum.org/stories/2024/01/mongolia-address-post-what3words-innovation/">"New innovations are bringing a robust addressing system to Mongolia"</a> <span class="pub">(World Economic Forum, 15 January 2024)</span></li>
+  <li id="s29">Alex Tabarrok, <a href="https://marginalrevolution.com/marginalrevolution/2016/06/what3words-mongolia.html">"What3Words Mongolia"</a> <span class="pub">(Marginal Revolution, 14 June 2016)</span></li>
+  <li id="s30"><a href="https://www.gim-international.com/content/news/mongolian-post-adopts-what3words-as-national-addressing-system">"Mongolian Post adopts what3words as national addressing system"</a> <span class="pub">(GIM International)</span></li>
+  <li id="s31"><a href="https://ticotimes.net/2015/11/16/yes-costa-rica-postal-codes">"Yes, Costa Rica has postal codes"</a> <span class="pub">(The Tico Times, 16 November 2015)</span></li>
+  <li id="s32">Sarah Jordan, <a href="https://ticotimes.net/2021/11/07/what-does-a-street-address-look-like-in-costa-rica">"What does a street address look like in Costa Rica?"</a> <span class="pub">(The Tico Times, 7 November 2021)</span></li>
+  <li id="s33">Cesar Barrantes, <a href="https://www.claimsjournal.com/news/international/2012/10/01/214489.htm">"How do you find the National Theater in San Jose?"</a> <span class="pub">(Associated Press, via Claims Journal, 1 October 2012)</span></li>
+  <li id="s34"><a href="https://www.upu.int/UPU/media/upu/publications/whitePaperAddressingTheWorldEn.pdf">"Addressing the world – An address for everyone"</a>, white paper <span class="pub">(Universal Postal Union, 2012)</span></li>
+  <li id="s35"><a href="https://en.wikipedia.org/wiki/Advanced_Mobile_Location">"Advanced Mobile Location"</a> <span class="pub">(Wikipedia)</span></li>
+  <li id="s36"><a href="https://en.wikipedia.org/wiki/Japanese_addressing_system">"Japanese addressing system"</a> <span class="pub">(Wikipedia)</span></li>
+  <li id="s37"><a href="https://www.cbsnews.com/news/hundreds-homes-same-address-gifu-japan-own-street-numbers-decades-confusion/">"Hundreds of homes in Gifu, Japan to stop sharing single address after 7 confusing decades"</a> <span class="pub">(CBS News)</span></li>
+  <li id="s38"><a href="https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf">Euro foreign exchange reference rates, 28 December 2026</a> <span class="pub">(European Central Bank)</span></li>
+  <li id="s39"><a href="https://nominatim.openstreetmap.org/">Nominatim place search</a>, used for map positions <span class="pub">(OpenStreetMap contributors)</span></li>
+</ol>
+</section>
+
+</article>
+
+<footer>
+  <div class="wrap">
+    <p>Published 29 December 2026 in <a href="/daily/">Daily</a> by Nick Carbone · Researched and designed with Claude</p>
+    <p><a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20No%20Fixed%20Address&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-29-no-fixed-address%2F">Spot an error? Suggest a correction</a> · <a href="/daily/">Back to Daily</a></p>
+  </div>
+</footer>
+
+<script>
+/* ---------- Open Location Code (published algorithm, Apache 2.0) ---------- */
+var A="23456789CFGHJMPQRVWX";
+function olcEnc(lat,lng,len){
+  lat=Math.min(Math.max(lat,-90),90); if(lat===90)lat-=1e-9;
+  lng=((lng+180)%360+360)%360-180;
+  var la=Math.round((lat+90)*2.5e7), ln=Math.round((lng+180)*8.192e6);
+  var latR=5e8, lngR=163840000, c="";
+  for(var i=0;i<5;i++){var d=Math.floor(la/latR), e=Math.floor(ln/lngR); la-=d*latR; ln-=e*lngR; c+=A[d]+A[e]; if(i===3)c+="+"; latR/=20; lngR/=20;}
+  if(len===11){var r=Math.floor(la/625), col=Math.floor(ln/256); c+=A[Math.min(r,4)*4+Math.min(col,3)];}
+  return c;
+}
+function olcDec(code){
+  code=String(code).toUpperCase().replace(/\s/g,"");
+  if(!/^[23456789CFGHJMPQRVWX]{8}\+[23456789CFGHJMPQRVWX]{2,3}$/.test(code))return null;
+  code=code.replace("+","");
+  var lat=-90,lng=-180,r=20;
+  for(var i=0;i<10;i+=2){lat+=A.indexOf(code[i])*r; lng+=A.indexOf(code[i+1])*r; if(i<8)r/=20;}
+  var h=r,w=r;
+  if(code.length>10){var k=A.indexOf(code[10]); h=r/5; w=r/4; lat+=Math.floor(k/4)*h; lng+=(k%4)*w;}
+  if(lat>=90||lng>=180)return null;
+  return {s:lat,w:lng,n:lat+h,e:lng+w,lat:lat+h/2,lng:lng+w/2};
+}
+function size(b){var mLat=(b.n-b.s)*111320, mLng=(b.e-b.w)*111320*Math.cos((b.s+b.n)/2*Math.PI/180);return [mLng,mLat];}
+function drawCell(b,label){
+  var svg=document.getElementById("cellsvg"); if(!svg)return;
+  var s=size(b), W=Math.max(s[0],0.1), H=Math.max(s[1],0.1), k=Math.min(300/W,150/H);
+  var w=W*k, h=H*k, x=(400-w)/2, y=(170-h)/2+10;
+  svg.innerHTML='<rect x="0" y="0" width="400" height="210" fill="#eef3fa"/>'+
+    '<g stroke="#d9e3f1">'+Array.from({length:9},function(_,i){return '<line x1="'+(i*50)+'" y1="0" x2="'+(i*50)+'" y2="210"/>';}).join("")+'</g>'+
+    '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="rgba(36,80,143,.15)" stroke="#24508f" stroke-width="2"/>'+
+    '<text x="200" y="'+(y+h+20)+'" text-anchor="middle" font-family="Courier Prime,monospace" font-size="14" fill="#1c2230">'+Math.round(s[0]*10)/10+' m wide × '+Math.round(s[1]*10)/10+' m tall</text>'+
+    '<text x="200" y="'+(y-8)+'" text-anchor="middle" font-family="Courier Prime,monospace" font-size="14" font-weight="700" fill="#24508f">'+label+'</text>';
+}
+(function(){
+  var $=function(id){return document.getElementById(id);};
+  function encode(){
+    var lat=parseFloat($("lat").value), lng=parseFloat($("lng").value), len=parseInt($("len").value,10);
+    if(!isFinite(lat)||!isFinite(lng)||Math.abs(lat)>90){$("code").textContent="—";$("codenote").textContent="Enter a latitude between −90 and 90 and a longitude.";return;}
+    var c=olcEnc(lat,lng,len), b=olcDec(c), s=size(b);
+    $("code").textContent=c;
+    $("codenote").textContent="Box about "+Math.round(s[0]*10)/10+" m × "+Math.round(s[1]*10)/10+" m. Short form: "+c.slice(4)+" plus a town within about 40 km.";
+    drawCell(b,c);
+  }
+  $("preset").addEventListener("change",function(){var p=this.value.split(",");$("lat").value=p[0];$("lng").value=p[1];encode();});
+  $("go").addEventListener("click",encode);
+  $("len").addEventListener("change",encode);
+  $("dec").addEventListener("click",function(){
+    var b=olcDec($("decin").value);
+    if(!b){$("decout").textContent="That isn't a full code. A full code has eight characters, a plus sign, then two or three more, all from 23456789CFGHJMPQRVWX.";return;}
+    $("decout").textContent="Centre "+b.lat.toFixed(6)+", "+b.lng.toFixed(6)+" · box from "+b.s.toFixed(6)+", "+b.w.toFixed(6)+" to "+b.n.toFixed(6)+", "+b.e.toFixed(6)+".";
+    drawCell(b,$("decin").value.toUpperCase());
+  });
+  encode();
+})();
+
+/* ---------- Failure-log filters ---------- */
+(function(){
+  var btns=document.querySelectorAll(".filters button"), items=document.querySelectorAll("#log li");
+  btns.forEach(function(b){b.addEventListener("click",function(){
+    btns.forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});
+    var f=b.getAttribute("data-f");
+    items.forEach(function(li){li.hidden=!(f==="all"||li.getAttribute("data-sys")===f);});
+  });});
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+/* ---------- World map ---------- */
+(function(){
+  var svg=document.getElementById("worldmap");
+  if(!window.d3||!window.topojson){svg.querySelector("text").textContent="Map unavailable: see the list below.";return;}
+  var places=[
+    {n:"Gifu",lat:35.4494,lng:136.7508,dx:8,dy:-8},
+    {n:"San José",lat:9.9328,lng:-84.0796,dx:8,dy:14},
+    {n:"Dublin",lat:53.3494,lng:-6.2606,dx:-56,dy:-4},
+    {n:"Lake District",lat:54.5969,lng:-3.1417,dx:8,dy:-10},
+    {n:"Jasper, Ark.",lat:36.0081,lng:-93.1869,dx:8,dy:4},
+    {n:"Bluff, Utah",lat:37.2942,lng:-109.5512,dx:-82,dy:14},
+    {n:"Ulaanbaatar",lat:47.9185,lng:106.9177,dx:8,dy:-8}
+  ];
+  fetch("https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json").then(function(r){return r.json();}).then(function(w){
+    var land=topojson.feature(w,w.objects.countries);
+    var proj=d3.geoNaturalEarth1().fitExtent([[10,10],[950,460]],{type:"Sphere"});
+    var path=d3.geoPath(proj), s=d3.select(svg); s.selectAll("*").remove();
+    s.append("title").text("World map showing the places discussed in this guide");
+    s.append("path").attr("d",path({type:"Sphere"})).attr("fill","#eef3fa").attr("stroke","#9fb3cf");
+    s.append("path").attr("d",path(d3.geoGraticule10())).attr("fill","none").attr("stroke","#d0dcec").attr("stroke-width",.6);
+    s.append("g").selectAll("path").data(land.features).join("path").attr("d",path).attr("fill","#f7f4ec").attr("stroke","#a99f88").attr("stroke-width",.5);
+    var g=s.append("g").selectAll("g").data(places).join("g").attr("transform",function(d){var p=proj([d.lng,d.lat]);return "translate("+p[0]+","+p[1]+")";}).attr("class","pin");
+    g.append("circle").attr("r",6).attr("fill","#b8321b").attr("stroke","#fff").attr("stroke-width",1.5);
+    g.append("text").attr("x",function(d){return d.dx;}).attr("y",function(d){return d.dy;}).text(function(d){return d.n;}).attr("font-family","Courier Prime, monospace").attr("font-size",15).attr("font-weight",700).attr("fill","#1c2230").attr("paint-order","stroke").attr("stroke","#f7f4ec").attr("stroke-width",4);
+  }).catch(function(){svg.querySelector("text")&&(svg.querySelector("text").textContent="Map unavailable: see the list below.");});
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+/* ---------- Lake District / Pennines rescue map ---------- */
+(function(){
+  var el=document.getElementById("lakemap");
+  if(!window.L){el.innerHTML='<p style="padding:16px;font-family:Courier Prime,monospace">Map unavailable: see the list below.</p>';return;}
+  var touch=("ontouchstart" in window)||navigator.maxTouchPoints>0;
+  var map=L.map(el,{scrollWheelZoom:false,dragging:!touch,tap:false}).setView([54.58,-2.85],9);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:17,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'}).addTo(map);
+  if(touch){
+    el.addEventListener("touchstart",function(e){if(e.touches.length>1)map.dragging.enable();},{passive:true});
+    el.addEventListener("touchend",function(e){if(e.touches.length<2)map.dragging.disable();},{passive:true});
+  }
+  var red="#b8321b", blue="#24508f";
+  function pt(ll,col,txt){return L.circleMarker(ll,{radius:8,color:"#fff",weight:2,fillColor:col,fillOpacity:1}).bindTooltip(txt).addTo(map);}
+  var cases=[
+    {sent:[54.5813,-3.1597],sentN:"Hawse End: where the 2022 location pointed",real:[54.5969,-3.1417],realN:"Crow Park, Keswick: where the casualty was (2022)"},
+    {sent:[54.6019,-3.1903],sentN:"A66 near Braithwaite: where the 2021 location pointed",real:[54.4880,-3.2060],realN:"Path between Green Gable and Base Brown: casualty (2021)"},
+    {sent:[54.7342,-2.3525],sentN:"Yad Moss: where the 2023 location pointed",real:[54.7029,-2.4867],realN:"Cross Fell: the incident (2023)"}
+  ];
+  cases.forEach(function(c){
+    L.polyline([c.sent,c.real],{color:red,weight:2,dashArray:"6 6"}).addTo(map);
+    pt(c.sent,red,c.sentN); pt(c.real,blue,c.realN);
+  });
+  pt([54.4376,-3.1720],red,"Green Hole, upper Lingcove Beck: first 2020 location (approximate)");
+  var all=[]; cases.forEach(function(c){all.push(c.sent,c.real);}); all.push([54.4376,-3.1720]);
+  map.fitBounds(all,{padding:[24,24]});
+})();
+</script>
+</body>
+</html>

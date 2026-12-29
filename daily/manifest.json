@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 73,
+      "slug": "2026-12-29-no-fixed-address",
+      "date": "2026-12-29",
+      "title": "No Fixed Address",
+      "dek": "How you find a door that has no street address: rural route boxes, Eircode, coordinates, Plus Codes, what3words and the phone's own location, with a log of the times each one sent help to the wrong place.",
+      "kind": "Explainer and reference",
+      "readingMinutes": 22,
+      "design": "Familjen Grotesk, Piazzolla, Courier Prime; envelope white on geodetic graph-blue grid, rubber-stamp vermilion; readdressed-envelope hero, delivery-attempt sections, failure log.",
+      "source": "queue",
+      "brief": "No Fixed Address\nPlaces that never had addresses and the systems fighting over them — Eircode, what3words, lat/long, rural route numbering, Navajo Nation addressing, and the courier and ambulance reality. Spine: procurement documents, emergency-service adoption, the documented what3words misidentifications, disability and pronunciation critiques. Finish: system comparison, failure log, glossary. Low decay.",
+      "factcheck": {
+        "claims": 105,
+        "fixed": 17
+      },
+      "corrections": []
+    },
+    {
       "no": 72,
       "slug": "2026-12-28-bum-guns-and-paper",
       "date": "2026-12-28",
