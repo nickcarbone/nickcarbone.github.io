@@ -24,9 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-Slipping and Falling
-Liability-heavy local sport: Cooper's Hill cheese rolling, Sonkajärvi wife carrying, Llanwrtyd Wells bog snorkelling, shin kicking at Robert Dover's Games. Rules, entry, injury record, ambulance cover, and the insurer's position on each. Spine: event rules and waivers, first-aid provision, local reporting, the years events were cancelled for insurance or access. Finish: 15 events with the rules verbatim and the risk notes. Medium decay.
-
 The Lie Detector’s Evidence Problem
 Create an interactive HTML guide examining polygraphs and other methods used to detect deception, from physiological stress measurements to voice analysis, eye tracking, and newer AI-based approaches.
 Explain what each method actually measures, what researchers can reasonably infer, and why stress, fear, memory, and truthfulness are difficult to separate.

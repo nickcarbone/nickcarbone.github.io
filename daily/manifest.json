@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 74,
+      "slug": "2026-12-30-slipping-and-falling",
+      "date": "2026-12-30",
+      "title": "Slipping and Falling",
+      "dek": "Fifteen traditional contests in which people get hurt more or less on purpose: their rules as written, their injury records, who brings the ambulance and who, if anyone, carries the risk.",
+      "kind": "Field guide",
+      "readingMinutes": 30,
+      "design": "Archivo (width axis), PT Serif, Sometype Mono; form-paper cream, policy green, hi-vis yellow, hazard orange; hazard-tape strip, gradient-diagram hero, numbered insurance-schedule entries.",
+      "source": "queue",
+      "brief": "Slipping and Falling\nLiability-heavy local sport: Cooper's Hill cheese rolling, Sonkajärvi wife carrying, Llanwrtyd Wells bog snorkelling, shin kicking at Robert Dover's Games. Rules, entry, injury record, ambulance cover, and the insurer's position on each. Spine: event rules and waivers, first-aid provision, local reporting, the years events were cancelled for insurance or access. Finish: 15 events with the rules verbatim and the risk notes. Medium decay.",
+      "factcheck": {
+        "claims": 585,
+        "fixed": 40
+      },
+      "corrections": []
+    },
+    {
       "no": 73,
       "slug": "2026-12-29-no-fixed-address",
       "date": "2026-12-29",

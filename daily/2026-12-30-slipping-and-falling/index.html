@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slipping and Falling · Daily</title>
+<meta name="description" content="Fifteen traditional contests in which people get hurt more or less on purpose: their rules as written, their injury records, who brings the ambulance and who, if anyone, carries the risk.">
+<meta property="og:title" content="Slipping and Falling">
+<meta property="og:description" content="Fifteen traditional contests in which people get hurt more or less on purpose: their rules as written, their injury records, who brings the ambulance and who, if anyone, carries the risk.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-30-slipping-and-falling/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-30-slipping-and-falling/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Sometype+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f2efe6; --card:#fbfaf5; --ink:#1b2220; --ink2:#46504c; --rule:#c8c3b4;
+  --green:#1d5646; --green2:#e1ebe5; --hivis:#d8ef3a; --orange:#e2581d; --orange-t:#a63c0d; --mud:#6d4c2e;
+  --sans:"Archivo",system-ui,sans-serif; --serif:"PT Serif",Georgia,serif; --mono:"Sometype Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.62 var(--serif)}
+a{color:var(--green);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.tape{height:14px;background:repeating-linear-gradient(-45deg,var(--ink) 0 14px,var(--hivis) 14px 28px)}
+.strip{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:4px 18px;background:var(--ink);color:#e8ece6;font:400 14px/1.3 var(--mono)}
+.strip a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:40px;font-weight:600}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.wide{max-width:1120px;margin:0 auto;padding:0 20px}
+/* hero */
+.hero{padding:34px 0 10px}
+.formhead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:600 13px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);border-bottom:2px solid var(--ink);padding-bottom:8px}
+h1{font-family:var(--sans);font-weight:900;font-stretch:125%;font-size:clamp(44px,10vw,112px);line-height:.9;letter-spacing:-.02em;margin:22px 0 14px;text-transform:uppercase}
+h1 span{display:block;font-stretch:62%;font-weight:800;color:var(--green)}
+.dek{font:400 21px/1.5 var(--serif);color:var(--ink2);margin:0 0 14px;max-width:700px}
+.meta{font:400 14px/1.5 var(--mono);color:var(--ink2)}
+.slope{margin:26px 0 0;background:var(--card);border:1px solid var(--rule);padding:12px 12px 4px}
+.slope svg{display:block;width:100%;height:auto}
+.slope figcaption{font:400 13px/1.45 var(--mono);color:var(--ink2);padding:6px 2px 8px}
+/* text */
+article p{margin:0 0 1.05em}
+h2{font-family:var(--sans);font-weight:800;font-stretch:100%;font-size:clamp(28px,5vw,42px);line-height:1.05;margin:60px 0 14px;letter-spacing:-.01em}
+h2 .k{display:block;font:600 13px/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--orange-t);margin-bottom:8px}
+a.ref{font:600 12px var(--mono);text-decoration:none;vertical-align:super;line-height:0;padding:0 1px;white-space:nowrap}
+.pull{font-family:var(--sans);font-weight:700;font-stretch:87%;font-size:26px;line-height:1.3;border-left:8px solid var(--hivis);background:var(--ink);color:#f4f6f0;padding:16px 18px;margin:28px 0}
+.pull small{display:block;font:400 13px/1.4 var(--mono);color:#c9d1cc;margin-top:8px}
+.note{font:400 15px/1.55 var(--mono);color:var(--ink2);border:1px dashed var(--rule);background:var(--card);padding:10px 14px;margin:18px 0}
+/* matrix */
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--rule);background:var(--card);margin:18px 0}
+table{border-collapse:collapse;width:100%;font:400 14px/1.4 var(--mono)}
+th,td{padding:9px 10px;border-bottom:1px solid #e2ded2;text-align:left;vertical-align:top}
+thead th{background:var(--green);color:#fff;font-weight:600;position:sticky;top:0;white-space:nowrap}
+tbody th{font-weight:600;white-space:nowrap}
+.m{min-width:980px}
+.y{background:var(--green2)}
+.n{color:var(--ink2)}
+.w{background:#fde6da}
+.keyrow{display:flex;flex-wrap:wrap;gap:8px 16px;font:400 13px/1.4 var(--mono);color:var(--ink2)}
+.keyrow i{display:inline-block;width:14px;height:14px;border:1px solid var(--rule);vertical-align:-2px;margin-right:6px}
+/* map */
+.mapgrid{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;align-items:start}
+.mapbox{background:var(--card);border:1px solid var(--rule);padding:8px}
+.mapbox svg{display:block;width:100%;height:auto}
+.mapbox h4{margin:2px 4px 6px;font:600 13px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ink2)}
+.placelist{columns:2;column-gap:24px;font:400 14px/1.5 var(--mono);padding-left:0;list-style:none;margin:16px 0}
+.placelist li{break-inside:avoid;margin:0 0 6px;padding-left:30px;position:relative}
+.placelist b{position:absolute;left:0;top:0;width:24px;height:22px;display:grid;place-items:center;background:var(--orange);color:#fff;font-size:12px;border-radius:2px}
+/* jump nav */
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0;padding:0;list-style:none}
+.jump a{display:inline-flex;align-items:center;min-height:40px;padding:4px 10px;border:1px solid var(--ink);background:var(--card);text-decoration:none;color:var(--ink);font:600 13px/1.2 var(--mono)}
+.jump a:hover{background:var(--hivis)}
+/* schedules */
+.sched{background:var(--card);border:1px solid var(--rule);border-top:6px solid var(--green);margin:34px 0;box-shadow:0 1px 0 var(--rule)}
+.sh{display:grid;grid-template-columns:auto 1fr auto;gap:4px 16px;align-items:end;padding:16px 18px 12px;border-bottom:2px solid var(--ink)}
+.sh .no{grid-row:span 2;font-family:var(--sans);font-weight:900;font-stretch:62%;font-size:64px;line-height:.8;color:var(--orange)}
+.sh h3{margin:0;font-family:var(--sans);font-weight:800;font-stretch:90%;font-size:clamp(24px,4vw,32px);line-height:1.05}
+.sh .where{margin:0;font:400 14px/1.35 var(--mono);color:var(--ink2);grid-column:2}
+.sh .when{grid-row:1 / span 2;grid-column:3;align-self:center;font:600 12px/1.25 var(--mono);text-transform:uppercase;letter-spacing:.06em;background:var(--hivis);color:var(--ink);padding:6px 8px;text-align:center;max-width:150px}
+.sched dl{margin:0;display:grid;grid-template-columns:1fr 1fr}
+.sched dl>div{padding:12px 18px;border-bottom:1px solid #e4e0d4}
+.sched dl>div:nth-child(odd){border-right:1px solid #e4e0d4}
+.sched dl>div.full{grid-column:1 / -1;border-right:0}
+.sched dt{font:600 12px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--green);margin-bottom:4px}
+.sched dd{margin:0;font-size:16.5px;line-height:1.55}
+.sched dd p{margin:0 0 .6em}
+.sched dd p:last-child{margin:0}
+q.rule{quotes:none;font:400 15px/1.5 var(--mono);background:#eef2e6;padding:1px 4px;border-left:3px solid var(--green)}
+.risk{margin:0;padding:12px 18px 14px;background:linear-gradient(90deg,var(--hivis) 0 8px,#f7f9e4 8px);font-size:16.5px}
+.risk b{font:600 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.1em;margin-right:6px}
+.flag{font:600 11px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--orange-t);border:1px solid var(--orange-t);padding:2px 4px;white-space:nowrap}
+/* ledger */
+.ledger{list-style:none;padding:0;margin:18px 0;font:400 15px/1.5 var(--mono)}
+.ledger li{display:grid;grid-template-columns:190px 1fr;gap:12px;border-bottom:1px solid var(--rule);padding:8px 0}
+.ledger li span:first-child{font-weight:600}
+/* sources */
+.sources ol{font:400 14px/1.5 var(--mono);padding-left:44px}
+.sources li{margin:0 0 6px;overflow-wrap:anywhere}
+.sources li:target{background:var(--hivis)}
+footer{margin-top:60px;background:var(--ink);color:#e8ece6;padding:24px 0 36px;font:400 15px/1.6 var(--mono)}
+footer a{color:#fff;display:inline-block;min-height:40px;line-height:40px}
+footer p{margin:0 0 6px}
+@media (max-width:760px){
+  body{font-size:17px}
+  .mapgrid{grid-template-columns:1fr}
+  .sched dl{grid-template-columns:1fr}
+  .sched dl>div:nth-child(odd){border-right:0}
+  .sh{grid-template-columns:auto 1fr}
+  .sh .when{grid-column:1 / -1;grid-row:auto;max-width:none;text-align:left;justify-self:start}
+  .sh .no{font-size:52px}
+  .placelist{columns:1}
+  .ledger li{grid-template-columns:1fr;gap:2px}
+  .sched dd,.risk{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:no-preference){
+  .wheel{animation:roll 9s linear infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes roll{to{transform:rotate(360deg)}}
+}
+</style>
+</head>
+<body>
+<div class="tape" aria-hidden="true"></div>
+<div class="strip"><a href="/daily/">← Daily</a><span>No. 074 · Wednesday 30 December 2026</span></div>
+
+<header class="wrap hero">
+  <div class="formhead"><span>Schedule of events · 15 risks</span><span>Information as of 30 Dec 2026</span></div>
+  <h1>Slipping <span>and falling</span></h1>
+  <p class="dek">Fifteen traditional contests in which people get hurt more or less on purpose: their rules as written, their injury records, who brings the ambulance and who, if anyone, carries the risk.</p>
+  <p class="meta">Field guide · about 30 minutes · 15 events in Britain, Finland and Italy</p>
+  <figure class="slope">
+    <svg viewBox="0 0 1000 400" role="img" aria-labelledby="slt">
+      <title id="slt">Gradient diagram comparing a 1-in-2 slope, given for Cooper's Hill, with a 1-in-4 slope, given for Gumstool Hill in Tetbury, drawn to the same scale from a common starting point.</title>
+      <defs>
+        <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#6d4c2e" stroke-width="2" opacity=".35"/></pattern>
+      </defs>
+      <rect x="0" y="0" width="1000" height="400" fill="#fbfaf5"/>
+      <g stroke="#d6d2c4" stroke-width="1">
+        <line x1="60" y1="40" x2="60" y2="380"/><line x1="210" y1="40" x2="210" y2="380"/><line x1="360" y1="40" x2="360" y2="380"/><line x1="510" y1="40" x2="510" y2="380"/><line x1="660" y1="40" x2="660" y2="380"/>
+        <line x1="60" y1="60" x2="700" y2="60"/><line x1="60" y1="135" x2="700" y2="135"/><line x1="60" y1="210" x2="700" y2="210"/><line x1="60" y1="285" x2="700" y2="285"/><line x1="60" y1="360" x2="700" y2="360"/>
+      </g>
+      <polygon points="60,60 660,360 660,380 60,380" fill="url(#hatch)"/>
+      <line x1="60" y1="60" x2="660" y2="360" stroke="#6d4c2e" stroke-width="6" stroke-linecap="round"/>
+      <line x1="60" y1="60" x2="660" y2="210" stroke="#1d5646" stroke-width="4" stroke-dasharray="14 8" stroke-linecap="round"/>
+      <g transform="translate(443,218)">
+        <g class="wheel"><circle r="30" fill="#f2c14e" stroke="#1b2220" stroke-width="3"/><path d="M0 0 L30 0 A30 30 0 0 0 21.2 -21.2 Z" fill="#fbfaf5" stroke="#1b2220" stroke-width="2"/><circle r="4" fill="#1b2220"/></g>
+      </g>
+      <text x="676" y="356" font-family="Sometype Mono, monospace" font-size="26" fill="#1b2220" font-weight="600">1 in 2</text>
+      <text x="676" y="384" font-family="Sometype Mono, monospace" font-size="17" fill="#46504c">Cooper's Hill, as reported</text>
+      <text x="676" y="206" font-family="Sometype Mono, monospace" font-size="26" fill="#1d5646" font-weight="600">1 in 4</text>
+      <text x="676" y="234" font-family="Sometype Mono, monospace" font-size="17" fill="#46504c">Gumstool Hill, Tetbury</text>
+      <g transform="translate(860,70)">
+        <polygon points="0,-46 52,44 -52,44" fill="#d8ef3a" stroke="#1b2220" stroke-width="5" stroke-linejoin="round"/>
+        <rect x="-4" y="-18" width="8" height="38" fill="#1b2220"/><rect x="-4" y="26" width="8" height="8" fill="#1b2220"/>
+      </g>
+      <text x="60" y="30" font-family="Sometype Mono, monospace" font-size="17" fill="#46504c">Same scale: every square is one unit along and half a unit down</text>
+    </svg>
+    <figcaption>Schematic. Gradients as given by local reporting and organisers: about 1 in 2 for Cooper's Hill<a class="ref" href="#s-1">1</a> and 1 in 4 for the woolsack course<a class="ref" href="#s-2">2</a>. Real hills are steeper in places and gentler in others.</figcaption>
+  </figure>
+</header>
+
+<article class="wrap">
+<p>In 1602 Richard Carew watched Cornish hurlers walk home "as from a pitched battaile, with bloody pates, bones broken, and out of ioynt", and he noted, with something like approval, that "neuer Attourney nor Crowner troubled for the matter".<a class="ref" href="#s-3">3</a> Four centuries later the attorney and the coroner are still mostly absent. Their place has been taken by a different set of officials: the insurer who quotes the public liability premium, the council's safety advisory group, the police inspector writing a risk assessment and the ambulance trust deciding whether it can get a vehicle up the lane.</p>
+<p>This guide takes fifteen contests that still run, or still try to, and reads each one the way that second set of officials would. For every event it gives the rules in the organisers' own words where they exist, who may enter and on what terms, what injuries have been publicly recorded, who provides medical cover and what is documented about insurance, liability and the years the event was lost. The order follows the calendar, starting with Orkney's ba' games, which bracket New Year.</p>
+<p>The records are uneven, and that is a finding in itself. Ivrea publishes a casualty count from the regional emergency service every year. For most English events there is no injury figure at all, only anecdotes from players and the occasional newspaper report of a bad year. Insurance is rarely discussed in public except when it becomes a crisis, as happened most clearly in Ottery St Mary around 2010, when the chairman of the town's carnival committee, which runs the barrels, said the premium had gone "from £2,000 to £25,500 in five years" (about $2,560 to $32,600).<a class="ref" href="#s-4">4</a> Where we could not find something, the entry says so.</p>
+<p class="note">Money: sums in pounds and euros carry an approximate US dollar figure converted at the European Central Bank reference rates of 29 December 2026 (US$1.0662 and £0.83415 to the euro, so about $1.28 to the pound).<a class="ref" href="#s-5">5</a> Older prices are converted at that same rate and are not adjusted for the exchange rate at the time or for inflation.</p>
+
+<h2><span class="k">The pattern</span>Three ways to live with the risk</h2>
+<p><b>Write it down.</b> The events with a formal organiser have turned custom into paperwork. Florence's Calcio Storico is run under a municipal regulation that requires players to hold a medical certificate and have no recent serious conviction, obliges the organiser to provide a full medical service, and commits the city to buy an additional accident policy on top of the insurance each team must carry for its members.<a class="ref" href="#s-6">6</a> Tetbury makes every woolsack runner sign a liability waiver.<a class="ref" href="#s-7">7</a> Gawthorpe's coal race tells entrants they take part "entirely at your own risk" and must consent to first aid.<a class="ref" href="#s-8">8</a></p>
+<p><b>Have no organiser.</b> Cooper's Hill went the other way. After the official cheese-rolling was called off in 2010 over crowd safety and emergency access,<a class="ref" href="#s-9">9</a> the race carried on without an organiser, and so without anyone to file a safety plan or buy cover. In 2023 the local safety advisory group, which includes police, fire and ambulance services, was unable to declare it safe, and in each year since it has declared it unsafe.<a class="ref" href="#s-10">10</a> In 2013 police went as far as advising the 86-year-old woman who supplied the cheese that she could be held liable for injuries.<a class="ref" href="#s-11">11</a></p>
+<p><b>Board up.</b> The street games of Kirkwall, St Columb Major and Ashbourne push much of the risk on to property owners, who nail boards over their windows. In St Columb a gallery owner told ITV that boarding up is cheaper than replacing glass,<a class="ref" href="#s-12">12</a> and an old account of the game, reprinted by the Cornish Times in 2025, says no one thought of making a claim for the damage.<a class="ref" href="#s-13">13</a> In Kirkwall the metal fittings that hold the barricades stay on some shop fronts all year.<a class="ref" href="#s-14">14</a></p>
+<div class="pull">"It is only a matter of time until somebody receives fatal or life changing injuries."<small>Warwickshire Police on the Atherstone Ball Game, January 2024<a class="ref" href="#s-15" style="color:#fff">15</a></small></div>
+</article>
+
+<section class="wide" aria-labelledby="mx">
+  <h2 id="mx"><span class="k">At a glance</span>Who carries the risk</h2>
+  <p style="max-width:760px">What is publicly documented for each event, as of 30 December 2026. "Not found" means we searched and found no public record. It does not mean the thing does not exist: many organisers hold insurance and book first aid without saying so in public.</p>
+  <div class="keyrow"><span><i class="y"></i>documented</span><span><i class="w"></i>documented problem or official warning</span><span><i style="background:var(--card)"></i>not found</span></div>
+  <div class="tablewrap" tabindex="0" role="region" aria-label="Risk matrix, scrolls sideways">
+  <table class="m">
+    <thead><tr><th scope="col">Event</th><th scope="col">Organiser</th><th scope="col">Written rules</th><th scope="col">Risk wording to entrants</th><th scope="col">Medical cover</th><th scope="col">Insurance</th><th scope="col">Authorities</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Kirkwall Ba'</th><td class="y">Ba' Committee</td><td class="n">None; "code of honour"</td><td class="n">Not found</td><td class="y">Ambulance attended 2017</td><td class="n">Not found</td><td class="n">Not found</td></tr>
+      <tr><th scope="row">Haxey Hood</th><td class="y">Lord, Fool and 11 Boggins</td><td class="n">Unwritten</td><td class="n">Not found</td><td class="n">Not found</td><td class="n">Not found</td><td class="n">Not found</td></tr>
+      <tr><th scope="row">Ivrea oranges</th><td class="y">Fondazione</td><td class="y">Regulations; safety map</td><td class="y">"May be struck by oranges"</td><td class="y">118 field medical post</td><td class="n">Not found</td><td class="y">Published safety plan</td></tr>
+      <tr><th scope="row">Atherstone</th><td class="y">Committee (since 1986)</td><td class="n">Minimal</td><td class="n">Not found</td><td class="y">Ambulance standby; own responders</td><td class="n">Not found</td><td class="w">Police warning, 2024</td></tr>
+      <tr><th scope="row">Ashbourne</th><td class="y">Shrovetide Committee</td><td class="y">Committee rules</td><td class="n">Not found</td><td class="y">"Medical personnel"; provider not named</td><td class="n">Not found</td><td class="n">Not found</td></tr>
+      <tr><th scope="row">St Columb</th><td class="n">Informal</td><td class="n">Unwritten</td><td class="n">Not found</td><td class="n">Not found</td><td class="n">Not found</td><td class="n">Not found</td></tr>
+      <tr><th scope="row">Hallaton</th><td class="y">Committee</td><td class="n">Three bans</td><td class="y">No liability accepted (reported)</td><td class="y">Emergency services on standby</td><td class="n">Not found</td><td class="n">Not found</td></tr>
+      <tr><th scope="row">Gawthorpe coal</th><td class="y">Maypole Committee</td><td class="y">Published</td><td class="y">"Entirely at your own risk"</td><td class="y">First-aid consent only</td><td class="n">Not found</td><td class="n">Not found</td></tr>
+      <tr><th scope="row">Cooper's Hill</th><td class="w">None since 2010</td><td class="n">None published</td><td class="y">"At their own risk" (police)</td><td class="w">Emergency services not attending (2023)</td><td class="w">Uninsured since 2010</td><td class="w">Not declared safe 2023; unsafe 2024–26</td></tr>
+      <tr><th scope="row">Tetbury woolsack</th><td class="y">Woolsack Races Ltd</td><td class="y">Published</td><td class="y">Signed waiver</td><td class="n">Not found</td><td class="n">Not found</td><td class="n">Not found</td></tr>
+      <tr><th scope="row">Shin-kicking</th><td class="y">Olimpick Games</td><td class="y">Published</td><td class="n">Not found</td><td class="n">Not found</td><td class="w">Rising costs, 2017</td><td class="n">Not found</td></tr>
+      <tr><th scope="row">Calcio Storico</th><td class="y">Comune di Firenze</td><td class="y">Municipal regulation</td><td class="y">Medical certificate</td><td class="y">Required by regulation</td><td class="y">City accident policy</td><td class="w">Suspended 2007</td></tr>
+      <tr><th scope="row">Wife carrying</th><td class="y">Sonkajärven Eukonkanto Oy</td><td class="y">Published</td><td class="y">Own safety and insurance (reported)</td><td class="n">Not found</td><td class="n">Not found</td><td class="n">Not found</td></tr>
+      <tr><th scope="row">Bog snorkelling</th><td class="y">Green Events</td><td class="y">Published</td><td class="y">Parental consent under 16</td><td class="n">Not found</td><td class="n">Not found</td><td class="n">Not found</td></tr>
+      <tr><th scope="row">Ottery tar barrels</th><td class="y">Tar Barrels Committee</td><td class="n">Custom</td><td class="y">"At your own risk"</td><td class="y">St John, police, fire, ambulance</td><td class="w">Premium crisis c. 2010</td><td class="y">Multi-agency planning</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="wide" aria-labelledby="mp">
+  <h2 id="mp"><span class="k">Where</span>The fifteen grounds</h2>
+  <div class="mapgrid">
+    <div class="mapbox"><h4>Europe</h4><div id="map-eu"><svg viewBox="0 0 560 600" aria-hidden="true"></svg></div></div>
+    <div class="mapbox"><h4>Great Britain</h4><div id="map-gb"><svg viewBox="0 0 420 600" aria-hidden="true"></svg></div></div>
+  </div>
+  <p class="meta">Natural Earth country outlines.<a class="ref" href="#s-16">16</a> Each point is the start, venue or landmark named in the list below; for St Columb Major, Ottery St Mary and Gawthorpe it is the town itself.</p>
+  <ul class="placelist" id="places">
+    <li><b>1</b>Kirkwall Ba': Mercat Cross by St Magnus Cathedral, Kirkwall (58.982, −2.959)<a class="ref" href="#s-17">17</a></li>
+    <li><b>2</b>Haxey Hood: St Nicholas' Church, Haxey (53.490, −0.849)<a class="ref" href="#s-18">18</a></li>
+    <li><b>3</b>Battle of the Oranges: Piazza Ottinetti, Ivrea (45.468, 7.878)<a class="ref" href="#s-19">19</a></li>
+    <li><b>4</b>Atherstone Ball Game: Conservative Club, Long Street (52.576, −1.544)<a class="ref" href="#s-20">20</a></li>
+    <li><b>5</b>Royal Shrovetide: Shaw Croft, Ashbourne (53.017, −1.730)<a class="ref" href="#s-21">21</a></li>
+    <li><b>6</b>Hurling the Silver Ball: St Columb Major (50.434, −4.940)<a class="ref" href="#s-19">19</a></li>
+    <li><b>7</b>Bottle kicking: Butter Cross, Hallaton (52.561, −0.839)<a class="ref" href="#s-22">22</a></li>
+    <li><b>8</b>Coal carrying: Gawthorpe, Ossett (53.696, −1.587)<a class="ref" href="#s-23">23</a></li>
+    <li><b>9</b>Cheese rolling: Cooper's Hill, Brockworth (51.830, −2.158)<a class="ref" href="#s-24">24</a></li>
+    <li><b>10</b>Woolsack races: Gumstool Hill, Tetbury (51.637, −2.158)<a class="ref" href="#s-25">25</a></li>
+    <li><b>11</b>Shin-kicking: Dover's Hill, Chipping Campden (52.055, −1.802)<a class="ref" href="#s-26">26</a></li>
+    <li><b>12</b>Calcio Storico: Piazza Santa Croce, Florence (43.769, 11.261)<a class="ref" href="#s-19">19</a></li>
+    <li><b>13</b>Wife carrying: Urheilutie, Sonkajärvi (63.671, 27.517)<a class="ref" href="#s-19">19</a></li>
+    <li><b>14</b>Bog snorkelling: Waen Rhydd bog, Llanwrtyd Wells (52.104, −3.628)<a class="ref" href="#s-27">27</a></li>
+    <li><b>15</b>Tar barrels: Ottery St Mary (50.752, −3.279)<a class="ref" href="#s-28">28</a></li>
+  </ul>
+</section>
+
+<section class="wrap" aria-labelledby="sch">
+  <h2 id="sch"><span class="k">The schedules</span>Fifteen events, in calendar order</h2>
+  <ul class="jump">
+    <li><a href="#e01">01 Kirkwall</a></li><li><a href="#e02">02 Haxey</a></li><li><a href="#e03">03 Ivrea</a></li><li><a href="#e04">04 Atherstone</a></li><li><a href="#e05">05 Ashbourne</a></li><li><a href="#e06">06 St Columb</a></li><li><a href="#e07">07 Hallaton</a></li><li><a href="#e08">08 Gawthorpe</a></li><li><a href="#e09">09 Cooper's Hill</a></li><li><a href="#e10">10 Tetbury</a></li><li><a href="#e11">11 Dover's Hill</a></li><li><a href="#e12">12 Florence</a></li><li><a href="#e13">13 Sonkajärvi</a></li><li><a href="#e14">14 Llanwrtyd</a></li><li><a href="#e15">15 Ottery</a></li>
+  </ul>
+  <p class="note">Quoted rules are short extracts, reproduced as written (including any slips), from the sources cited. A <span class="flag">single source</span> tag marks a fact we found in only one place.</p>
+
+<!-- 01 -->
+<article class="sched" id="e01">
+  <header class="sh"><span class="no">01</span><h3>Kirkwall Ba'</h3><p class="where">Kirkwall, Orkney, Scotland</p><span class="when">25 Dec &amp; 1 Jan</span></header>
+  <dl>
+    <div><dt>Held</dt><dd>Christmas Day and New Year's Day, moved to the next day if either falls on a Sunday. The men's ba' is thrown up from the Mercat Cross in front of St Magnus Cathedral when the cathedral clock strikes one; the boys' game is played in the morning.<a class="ref" href="#s-29">29</a><a class="ref" href="#s-30">30</a></dd></div>
+    <div><dt>First recorded</dt><dd>Orkney Museums dates football in Kirkwall to about 1650, played on the Ba' Lea east of the cathedral; the game moved into the streets around 1800 and became a scrum in the 1850s.<a class="ref" href="#s-14">14</a> Wikipedia cites a record from 1797.<a class="ref" href="#s-31">31</a> The dates do not fully agree.</dd></div>
+    <div class="full"><dt>Rules as written</dt><dd><p>There are none on paper. The game has <q class="rule">no official rules, but there is a code of honour</q>.<a class="ref" href="#s-31">31</a> The Uppies try to carry the ba' to Mackinson's Corner at the top of the town; the Doonies try to get it into the sea in the harbour basin. Which side you play for is now mostly a matter of family tradition.<a class="ref" href="#s-14">14</a><a class="ref" href="#s-30">30</a></p></dd></div>
+    <div><dt>Who can enter</dt><dd>No published entry process and no limit on numbers. The boys' game is for those under 16, and visitors are discouraged from playing, for their own safety.<a class="ref" href="#s-31">31</a><a class="ref" href="#s-30">30</a> Women played in 1945 and 1946, after which the women's game was dropped; a Women's Ba' and the first recorded Girls' Ba' were played on Boxing Day 2026.<a class="ref" href="#s-14">14</a><a class="ref" href="#s-32">32</a></dd></div>
+    <div><dt>Injury record</dt><dd>Broken and cracked ribs are described as "not uncommon".<a class="ref" href="#s-31">31</a> NorthLink's guide records one death, a Doonie who had a heart attack in 1903 <span class="flag">single source</span>.<a class="ref" href="#s-30">30</a> On Christmas Day 2017 play stopped while an ambulance came through the crowd on Broad Street for a player.<a class="ref" href="#s-33">33</a></dd></div>
+    <div><dt>Medical cover</dt><dd>No standing arrangement is published. The scrum stops so that an injured player can be lifted out.<a class="ref" href="#s-30">30</a></dd></div>
+    <div><dt>Insurance and liability</dt><dd>Nothing published. Shops on the route are boarded up before each game.<a class="ref" href="#s-30">30</a> The neighbouring Stromness game ended in the 1920s after the council banned it over the cost of broken windows.<a class="ref" href="#s-14">14</a></dd></div>
+    <div class="full"><dt>Years lost</dt><dd>Not played during either world war. The 2020–21 season was called off because "the risk of the Ba' games facilitating an outbreak in Orkney is too great", and the 2021–22 season followed under new isolation rules.<a class="ref" href="#s-34">34</a><a class="ref" href="#s-35">35</a> Recorded extremes: a men's game of seven hours in 1975 and one of four minutes in 1952; the boys' game on New Year's Day 2026 lasted about eight and a half hours.<a class="ref" href="#s-30">30</a><a class="ref" href="#s-36">36</a></dd></div>
+  </dl>
+  <p class="risk"><b>Risk note</b>The event with no paperwork at all puts its costs on the high street. A council ban has killed a ba' game once before, in Stromness.</p>
+</article>
+
+<!-- 02 -->
+<article class="sched" id="e02">
+  <header class="sh"><span class="no">02</span><h3>Haxey Hood</h3><p class="where">Haxey and Westwoodside, North Lincolnshire, England</p><span class="when">6 January</span></header>
+  <dl>
+    <div><dt>Held</dt><dd>6 January, or the 5th if the 6th is a Sunday. The Fool speaks from the Mowbray Stone by St Nicholas' Church and play starts at about 3pm, with no time limit.<a class="ref" href="#s-37">37</a><a class="ref" href="#s-38">38</a></dd></div>
+    <div><dt>First recorded</dt><dd>The founding story, Lady de Mowbray losing her hood to the wind, is set in the 14th century and is legend. The earliest scholarly account we found is Mabel Peacock's in <i>Folk-Lore</i>, 1896.<a class="ref" href="#s-37">37</a></dd></div>
+    <div class="full"><dt>Rules as written</dt><dd><p>The Hood is a leather tube that may not be thrown or run with. A scrum called the sway pushes it toward one of four pubs (the Carpenters Arms, the Duke William, the Loco and the Kings Arms), and the game ends when the landlord touches it from his front step. Thirteen officials, the Lord, the Fool and eleven Boggins, run the day and watch for safety.<a class="ref" href="#s-37">37</a><a class="ref" href="#s-38">38</a> The Fool's traditional closing words amount to the only rule of conduct: <q class="rule">Hoose agen hoose, toon agen toon, if a man meets a man knock 'im doon, but doan't 'ot 'im</q>.<a class="ref" href="#s-38">38</a><a class="ref" href="#s-39">39</a></p></dd></div>
+    <div><dt>Who can enter</dt><dd>There are no official teams.<a class="ref" href="#s-38">38</a> We found no written entry rule, age limit or waiver. Twelve hessian "sack hoods" are thrown first, mainly for children.<a class="ref" href="#s-37">37</a></dd></div>
+    <div><dt>Injury record</dt><dd>No figures. A Boggin told PRI's The World, "I've cracked ribs down there."<a class="ref" href="#s-40">40</a> The Sheffield Tribune reported in 2023 that the sway collapses about every 30 seconds and that the danger is being crushed as it falls.<a class="ref" href="#s-41">41</a> In 2002 the sway pushed a parked car ten feet into another, and in 2005 it sheared off the Loco's side door.<a class="ref" href="#s-37">37</a></dd></div>
+    <div><dt>Medical cover</dt><dd>Not found.</dd></div>
+    <div><dt>Insurance and liability</dt><dd>Not found.</dd></div>
+    <div><dt>Years lost</dt><dd>None from 1915 until 1920 because of the First World War; it continued through the Second.<a class="ref" href="#s-42">42</a> Cancelled in 2021, "the first time in over 100 years", and again in 2022, both for Covid.<a class="ref" href="#s-42">42</a><a class="ref" href="#s-43">43</a></dd></div>
+  </dl>
+  <p class="risk"><b>Risk note</b>Safety rests on the Boggins, unpaid locals whose job includes pulling people out of the mud. Nothing about the arrangement is written down in public.</p>
+</article>
+
+<!-- 03 -->
+<article class="sched" id="e03">
+  <header class="sh"><span class="no">03</span><h3>Battle of the Oranges</h3><p class="where">Ivrea, Piedmont, Italy</p><span class="when">Carnival Sun–Tue</span></header>
+  <dl>
+    <div><dt>Held</dt><dd>The afternoons of Carnival Sunday, Monday and Shrove Tuesday, in squares across the old town. In 2026 the battle days were 15 to 17 February.<a class="ref" href="#s-44">44</a><a class="ref" href="#s-45">45</a></dd></div>
+    <div><dt>First recorded</dt><dd>A carnival is mentioned in a 1246 document; the district carnivals were merged into one in 1808. An 1854 poster banned throwing oranges "con veemenza" (violently), and the first foot team, Asso di Picche, was founded in 1947.<a class="ref" href="#s-46">46</a><a class="ref" href="#s-45">45</a> National Geographic dates orange throwing to after the Second World War, which the official guide's documents contradict.<a class="ref" href="#s-47">47</a> The tyrant-slaying miller's daughter is legend.</dd></div>
+    <div class="full"><dt>Rules as written</dt><dd><p>Nine teams of aranceri on foot throw at riders on horse-drawn carts, who throw back; there were 54 carts in 2023.<a class="ref" href="#s-46">46</a><a class="ref" href="#s-48">48</a> Spectators who do not want to be targets wear a red Phrygian cap; the official guide warns that without one you risk <q class="rule">un gentile e moderato getto d'arance</q> (a gentle and moderate shower of oranges).<a class="ref" href="#s-46">46</a> The 2026 safety map says <q class="rule">Always wear your Phrygian Cap</q> and <q class="rule">Do not lean on safety nets - they are flexible and may bend</q>, bans throwing at horses, and warns that people may be struck by oranges outside the throwing zones too.<a class="ref" href="#s-49">49</a></p></dd></div>
+    <div><dt>Who can enter</dt><dd>A Carnival Sunday ticket cost €15 (about $16) plus a booking fee in 2026; residents, children under 12, disabled visitors and registered aranceri went free.<a class="ref" href="#s-50">50</a> We could not read the official regulations page and found no published age or insurance rule for throwers.</dd></div>
+    <div><dt>Injury record</dt><dd>Counted every year from emergency-service figures. 2026: 424 injured over the three battle days, 52 of them taken to the emergency department at Ivrea hospital, mostly with face and eye injuries, none serious.<a class="ref" href="#s-51">51</a><a class="ref" href="#s-52">52</a> 2025: 533 injured. 2024: 439.<a class="ref" href="#s-52">52</a> 2023: 469, which Il Post said was 102 fewer than in 2019.<a class="ref" href="#s-48">48</a> No deaths reported in the sources we read.</dd></div>
+    <div><dt>Medical cover</dt><dd>The 118 emergency service runs a field medical post for the carnival; the 2026 map marks first-aid posts and the hospital.<a class="ref" href="#s-51">51</a><a class="ref" href="#s-49">49</a></dd></div>
+    <div><dt>Insurance and liability</dt><dd>Not found.</dd></div>
+    <div class="full"><dt>Years lost</dt><dd>1960, in mourning for Adriano Olivetti; the 2020 carnival was halted in its final days by Covid, and 2021 and 2022 were cancelled.<a class="ref" href="#s-45">45</a><a class="ref" href="#s-48">48</a> In 2023 the carnival used about 1,000 tonnes of oranges, mostly from Calabria, at about €0.60 a kilo (about 64 cents); suppliers must hold anti-mafia certification under a code drawn up in 2015 with the group Libera.<a class="ref" href="#s-48">48</a></dd></div>
+  </dl>
+  <p class="risk"><b>Risk note</b>The only event here that publishes its own casualty count, and the one with the highest numbers. Several hundred injuries a year are treated as the normal cost of the game.</p>
+</article>
+
+<!-- 04 -->
+<article class="sched" id="e04">
+  <header class="sh"><span class="no">04</span><h3>Atherstone Ball Game</h3><p class="where">Long Street, Atherstone, Warwickshire, England</p><span class="when">Shrove Tuesday</span></header>
+  <dl>
+    <div><dt>Held</dt><dd>Shrove Tuesday. The ball is thrown from an upstairs window at 3pm, and whoever holds it when the klaxon sounds at 5pm wins.<a class="ref" href="#s-53">53</a><a class="ref" href="#s-54">54</a> The 2026 game was billed as the 826th.<a class="ref" href="#s-54">54</a></dd></div>
+    <div><dt>First recorded</dt><dd>Tradition places the first game in 1199, a match between Warwickshire and Leicestershire for a bag of gold put up by King John,<a class="ref" href="#s-53">53</a> and the borough council says the game has been played since the 12th century and marked an 800th anniversary in 1999.<a class="ref" href="#s-55">55</a> We found no document from 1199.</dd></div>
+    <div class="full"><dt>Rules as written</dt><dd><p>Almost none: the ball must stay on Long Street, and players must not kill anyone. There are no teams and no goals.<a class="ref" href="#s-53">53</a><a class="ref" href="#s-54">54</a> The game was played across the whole town until 1970, when it was confined to Long Street because the ball kept ending up in the Coventry Canal.<a class="ref" href="#s-56">56</a></p></dd></div>
+    <div><dt>Who can enter</dt><dd>Anyone; the council describes "hundreds of players of all ages".<a class="ref" href="#s-55">55</a> We found no waiver.</dd></div>
+    <div><dt>Injury record</dt><dd>2012: an 18-year-old was knocked unconscious and treated in hospital <span class="flag">single source</span>.<a class="ref" href="#s-53">53</a> 2020: the game was abandoned at about the halfway point when a steward collapsed with a suspected heart attack; he was airlifted to hospital in Coventry.<a class="ref" href="#s-57">57</a><a class="ref" href="#s-58">58</a> 2024: police released CCTV images of six men they wanted to identify over "off the ball violence".<a class="ref" href="#s-59">59</a></dd></div>
+    <div><dt>Medical cover</dt><dd>West Midlands Ambulance Service stands by, and in 2020 the event had its own first responders.<a class="ref" href="#s-53">53</a><a class="ref" href="#s-58">58</a></dd></div>
+    <div class="full"><dt>Insurance and liability</dt><dd><p>The committee was formed after a public meeting following a chaotic game in 1986.<a class="ref" href="#s-56">56</a> In 2007 a risk assessment was carried out and stewards were issued with a safety klaxon for the first time.<a class="ref" href="#s-60">60</a> In January 2024 Warwickshire Police said that because the event is privately run it needed "significant improvements" to its management; the committee replied that "823 years of tradition could be lost if we do not follow what we are being instructed to put into place".<a class="ref" href="#s-15">15</a> No insurance figures are public.</p></dd></div>
+    <div class="full"><dt>Years lost</dt><dd>2020, abandoned midway; 2021, cancelled for Covid, the first full cancellation in the game's recorded history. It returned in 2022.<a class="ref" href="#s-53">53</a><a class="ref" href="#s-56">56</a></dd></div>
+  </dl>
+  <p class="risk"><b>Risk note</b>The clearest case here of the police setting the terms. The threat to the game in 2024 came from the violence on its fringes, not from the scrum itself.</p>
+</article>
+
+<!-- 05 -->
+<article class="sched" id="e05">
+  <header class="sh"><span class="no">05</span><h3>Royal Shrovetide Football</h3><p class="where">Ashbourne, Derbyshire, England</p><span class="when">Shrove Tue &amp; Ash Wed</span></header>
+  <dl>
+    <div><dt>Held</dt><dd>Shrove Tuesday and Ash Wednesday, 2pm to 10pm each day. The ball is "turned up" from a plinth on Shaw Croft car park; a new sandstone plinth in the middle of the car park was first used in 2024.<a class="ref" href="#s-61">61</a><a class="ref" href="#s-62">62</a></dd></div>
+    <div><dt>First recorded</dt><dd>Often dated to Charles Cotton's poem of 1683, but a University of Derby historian says its location is uncertain and that firm evidence of regular play is hard to find before the 1810s.<a class="ref" href="#s-63">63</a> The committee's early records were lost in a fire in the 1890s.<a class="ref" href="#s-61">61</a></dd></div>
+    <div class="full"><dt>Rules as written</dt><dd><p>The goals are millstones on the banks of the Henmore Brook at Sturston Mill and Clifton Mill, about three miles apart; a goal is scored by tapping the ball three times against the stone. Among the listed rules: <q class="rule">Committing murder or manslaughter is prohibited.</q> <q class="rule">Cemeteries, churchyards and the town memorial gardens are strictly out of bounds.</q><a class="ref" href="#s-61">61</a> The committee's 2022 rules add that a shout of "back off" from the scrum means letting players get back on their feet, keep play away from the hospital and doctors' surgery, and provide back-up goals if the water is dangerously high.<a class="ref" href="#s-64">64</a></p></dd></div>
+    <div><dt>Who can enter</dt><dd>Anyone, though your side is set by birthplace: north of the Henmore makes you an Up'ard, south a Down'ard.<a class="ref" href="#s-63">63</a> The district council advises residents to "steer clear of the town on both days unless you're involved in the game or spectating".<a class="ref" href="#s-65">65</a></dd></div>
+    <div><dt>Injury record</dt><dd>In 1878 a man drowned in the Henmore and the game was briefly stopped when landowners refused the use of their land.<a class="ref" href="#s-66">66</a><a class="ref" href="#s-67">67</a> The local paper reports a drowning at Clifton mill pool in 1906, which it calls the only death during play <span class="flag">single source</span>.<a class="ref" href="#s-68">68</a> The Prince of Wales got a bloody nose in 1928.<a class="ref" href="#s-61">61</a> Vice reported in 2023 that broken bones occur most years and that one player had broken his leg in both 2009 and 2019.<a class="ref" href="#s-69">69</a></dd></div>
+    <div><dt>Medical cover</dt><dd>The rules tell players to follow "medical personnel", marshals and police.<a class="ref" href="#s-64">64</a> We did not find the provider named in public.</dd></div>
+    <div><dt>Insurance and liability</dt><dd>Not found. Shops board their windows.<a class="ref" href="#s-67">67</a> In 2023 a town-centre wall was demolished within an hour of the start.<a class="ref" href="#s-69">69</a></dd></div>
+    <div><dt>Years lost</dt><dd>Played through both world wars. Cancelled in 2001 for foot-and-mouth and in 2021 for Covid. Wikipedia lists 1968 as cancelled for foot-and-mouth, while Staffordshire Live says a "mini" game was held that year.<a class="ref" href="#s-61">61</a><a class="ref" href="#s-70">70</a></dd></div>
+  </dl>
+  <p class="risk"><b>Risk note</b>The Henmore is the hazard: both deaths we found are drownings, and the rules now provide alternative goals when the water is high.</p>
+</article>
+
+<!-- 06 -->
+<article class="sched" id="e06">
+  <header class="sh"><span class="no">06</span><h3>Hurling the Silver Ball</h3><p class="where">St Columb Major, Cornwall, England</p><span class="when">Shrove Tuesday</span></header>
+  <dl>
+    <div><dt>Held</dt><dd>Shrove Tuesday and again on the second Saturday after it, with the ball thrown up in Market Square at 4.30pm.<a class="ref" href="#s-71">71</a><a class="ref" href="#s-72">72</a></dd></div>
+    <div><dt>First recorded</dt><dd>The town's Green Book mentions a silver ball in 1595, without describing a game.<a class="ref" href="#s-71">71</a> Carew's account of Cornish hurling in 1602 is general rather than about St Columb.<a class="ref" href="#s-3">3</a></dd></div>
+    <div class="full"><dt>Rules as written</dt><dd><p>No referee, rulebook or governing body. Townsmen play Countrymen; a goal is scored by taking the ball to one of two goals, each about a mile from the square, or by carrying it over the parish boundary.<a class="ref" href="#s-71">71</a> The ball-maker told ITV there are no rules beyond not riding on a vehicle and handing over the ball when told to.<a class="ref" href="#s-12">12</a> The ball, silver over an applewood core, bears the line <q class="rule">Town and Country, do your best</q>.<a class="ref" href="#s-71">71</a><a class="ref" href="#s-12">12</a> Its reported weight varies by source.</p></dd></div>
+    <div><dt>Who can enter</dt><dd>Anyone may play, but only a parishioner can win the ball.<a class="ref" href="#s-71">71</a> Michael Weldhen won it 17 times for the Country between 1953 and 1982.<a class="ref" href="#s-71">71</a></dd></div>
+    <div><dt>Injury record</dt><dd>Black eyes and bloody noses, according to a local gallery owner in 2024.<a class="ref" href="#s-12">12</a> In 2026 a Countryman retired after a tackle sent him into a tree and was treated at hospital in Truro <span class="flag">single source</span>.<a class="ref" href="#s-73">73</a> No deaths found.</dd></div>
+    <div><dt>Medical cover</dt><dd>Not found.</dd></div>
+    <div><dt>Insurance and liability</dt><dd>Shopkeepers board up, which one told ITV is cheaper than paying for new glass,<a class="ref" href="#s-12">12</a> and an old account reprinted in the Cornish Times says no one thought of making a money claim for damage.<a class="ref" href="#s-13">13</a> We do not know whether that still holds.</dd></div>
+    <div><dt>Years lost</dt><dd>None found; we could not confirm whether the game ran during the pandemic.</dd></div>
+  </dl>
+  <p class="risk"><b>Risk note</b>A liability system that runs on convention: shopkeepers board up and absorb the cost themselves, and no committee exists to send a bill to.</p>
+</article>
+
+<!-- 07 -->
+<article class="sched" id="e07">
+  <header class="sh"><span class="no">07</span><h3>Bottle Kicking and Hare Pie Scramble</h3><p class="where">Hallaton, Leicestershire, England</p><span class="when">Easter Monday</span></header>
+  <dl>
+    <div><dt>Held</dt><dd>Easter Monday, Hallaton against neighbouring Medbourne. The hare pie is blessed and scrambled at the church gate in the early afternoon before the game.<a class="ref" href="#s-74">74</a><a class="ref" href="#s-75">75</a></dd></div>
+    <div><dt>First recorded</dt><dd>Records go back to the late 18th century.<a class="ref" href="#s-76">76</a> The story of a rector who tried to ban it in 1790 and relented after "No pie, no parson" appeared on the vicarage wall is legend, as are claims of pagan origins.<a class="ref" href="#s-76">76</a></dd></div>
+    <div class="full"><dt>Rules as written</dt><dd><p>Three small wooden casks, two filled with beer and one a solid dummy, are fought over best of three; a side scores by getting a bottle across the opposing village's stream, the two streams being about a mile apart.<a class="ref" href="#s-76">76</a> There are said to be virtually no rules apart from <q class="rule">no eye-gouging, no strangling, and no use of weapons</q>.<a class="ref" href="#s-76">76</a><a class="ref" href="#s-77">77</a></p></dd></div>
+    <div><dt>Who can enter</dt><dd>We found no entry rules or age limits. The committee chairman told CBC that roughly 1,500 to 2,000 people take part and about 7,000 watch.<a class="ref" href="#s-77">77</a> The Drinks Business reported in 2024 that the organisers cannot accept liability for injuries.<a class="ref" href="#s-78">78</a></dd></div>
+    <div><dt>Injury record</dt><dd>"Broken bones are not unheard-of".<a class="ref" href="#s-76">76</a> Several broken bones were reported in 2024 <span class="flag">single source</span>.<a class="ref" href="#s-78">78</a> No deaths found.</dd></div>
+    <div><dt>Medical cover</dt><dd>Emergency services are "generally on standby".<a class="ref" href="#s-76">76</a> No provider is named in public.</dd></div>
+    <div><dt>Insurance and liability</dt><dd>Not found, beyond the reported refusal of liability above.</dd></div>
+    <div><dt>Years lost</dt><dd>2001 for foot-and-mouth and 2020 for Covid.<a class="ref" href="#s-76">76</a><a class="ref" href="#s-79">79</a> Reports also describe a 2021 cancellation, which we could not confirm from an original source.</dd></div>
+  </dl>
+  <p class="risk"><b>Risk note</b>Thousands play on open farmland with few rules and no published medical plan. The bans on gouging, strangling and weapons are the whole of the written safety code.</p>
+</article>
+
+<!-- 08 -->
+<article class="sched" id="e08">
+  <header class="sh"><span class="no">08</span><h3>World Coal Carrying Championship</h3><p class="where">Gawthorpe, Ossett, West Yorkshire, England</p><span class="when">Easter Monday</span></header>
+  <dl>
+    <div><dt>Held</dt><dd>Easter Monday, from outside the Royal Oak pub up to the Maypole Green in Gawthorpe.<a class="ref" href="#s-80">80</a></dd></div>
+    <div><dt>First recorded</dt><dd>1963, from an argument in a pub about who was fittest; accounts disagree on how many men were involved.<a class="ref" href="#s-81">81</a><a class="ref" href="#s-82">82</a></dd></div>
+    <div class="full"><dt>Rules as written</dt><dd><p>The course is 1,013.38 metres, "kerb to kerb", finishing when the sack is dropped on the green. No outside help or pacing; a dropped sack may be picked up <q class="rule">provided no assistance is given</q>; a false start means disqualification.<a class="ref" href="#s-80">80</a> Men carry 50 kg and women 20 kg, according to the organisers;<a class="ref" href="#s-83">83</a> ITV gave the women's weight as 25 kg in 2019.<a class="ref" href="#s-84">84</a> Times are taken on a racing-pigeon clock, "as has been the tradition from the beginning".<a class="ref" href="#s-83">83</a></p></dd></div>
+    <div><dt>Who can enter</dt><dd>Adult racers must be 18 or over on the day; children aged 5 to 15 run fun runs. Entry is online only. In 2026 the open races cost £35 (about $45), veterans' races £30 ($38) and fun runs £7 ($9); an open winner takes £750 ($959), or £1,000 ($1,280) for a record.<a class="ref" href="#s-85">85</a> The terms say entrants take part <q class="rule">entirely at your own risk</q>, must confirm they are fit, must not be under the influence of alcohol or drugs, and consent to first aid and emergency treatment.<a class="ref" href="#s-8">8</a></dd></div>
+    <div><dt>Injury record</dt><dd>Nothing documented.</dd></div>
+    <div><dt>Medical cover</dt><dd>Only the first-aid consent clause in the entry terms; no provider named.<a class="ref" href="#s-8">8</a></dd></div>
+    <div><dt>Insurance and liability</dt><dd>Nothing published. The threat in 2026 came from the start line: a plan to turn the closed Royal Oak into a petrol station, which the committee's president said "placed this internationally recognised event at risk".<a class="ref" href="#s-86">86</a> We did not find a planning decision.</dd></div>
+    <div><dt>Years lost</dt><dd>2020 and 2021, for Covid.<a class="ref" href="#s-87">87</a> Records: David Jones, 4 min 6 sec (1991, equalled 1995); Catherine Foley, 4 min 25 sec (2011).<a class="ref" href="#s-88">88</a><a class="ref" href="#s-83">83</a></dd></div>
+  </dl>
+  <p class="risk"><b>Risk note</b>The most conventionally managed event here: paid entry, an age limit, written terms. Its main risk in recent years has been losing the pub it starts from.</p>
+</article>
+
+<!-- 09 -->
+<article class="sched" id="e09">
+  <header class="sh"><span class="no">09</span><h3>Cooper's Hill Cheese-Rolling</h3><p class="where">Brockworth, Gloucestershire, England</p><span class="when">Late-May bank holiday</span></header>
+  <dl>
+    <div><dt>Held</dt><dd>Spring bank holiday Monday, originally Whit Monday. In 2026 it fell on 25 May.<a class="ref" href="#s-24">24</a><a class="ref" href="#s-1">1</a></dd></div>
+    <div><dt>First recorded</dt><dd>1826, in a message to the Gloucester town crier.<a class="ref" href="#s-24">24</a><a class="ref" href="#s-89">89</a> It is believed to be older, but earlier records have not been found.</dd></div>
+    <div class="full"><dt>Rules as written</dt><dd><p>No rulebook is published. A Double Gloucester, reported at between 7 and 9 lb (about 3 to 4 kg), is sent down the roughly 200-yard slope with about a second's start, and the first person over the line behind it keeps it.<a class="ref" href="#s-90">90</a><a class="ref" href="#s-89">89</a> Children race uphill.<a class="ref" href="#s-89">89</a></p></dd></div>
+    <div><dt>Who can enter</dt><dd>Whoever turns up. There has been no official organiser since 2010, so no entry terms exist.<a class="ref" href="#s-91">91</a> Gloucestershire Police said in 2023 that anyone who attends does so "at their own risk".<a class="ref" href="#s-92">92</a></dd></div>
+    <div><dt>Injury record</dt><dd>1996: more than 20 injured, two racers taken to hospital.<a class="ref" href="#s-93">93</a> 1997: 33 injuries <span class="flag">single source</span>.<a class="ref" href="#s-24">24</a> 2009: 19 spectators hurt.<a class="ref" href="#s-94">94</a> 2023: the women's winner was knocked unconscious and woke up in the medical tent.<a class="ref" href="#s-95">95</a> No deaths found.</dd></div>
+    <div><dt>Medical cover</dt><dd>St John Ambulance once gave first aid at the bottom of the hill, and in 2003 the race was abandoned because its volunteer safety team had gone to help after the Algerian earthquake <span class="flag">single source</span>.<a class="ref" href="#s-24">24</a> By 2023 ITV reported that emergency services "will not be in attendance".<a class="ref" href="#s-92">92</a> The council says ambulances "struggled to gain access to the site for a prolonged period of time".<a class="ref" href="#s-91">91</a></dd></div>
+    <div class="full"><dt>Insurance and liability</dt><dd><p>In 2010 the official event's public liability cover was for 5,000 people; police estimated 15,000 came in 2009. The organisers called it off that March over crowd safety, emergency access and damage to residents' property.<a class="ref" href="#s-9">9</a><a class="ref" href="#s-94">94</a> By 2013 the race was running "without proper medical cover or insurance". That year police advised Diana Smart, who had supplied the cheese since 1988, that she could be held liable for injuries; she said she did not "have the will or the cash to fight any lawsuits", and a foam replica was rolled instead.<a class="ref" href="#s-96">96</a><a class="ref" href="#s-11">11</a> In 2023 the Tewkesbury Borough safety advisory group said it could not declare the event safe; it declared it unsafe in 2024, 2025 and 2026.<a class="ref" href="#s-97">97</a> A councillor said in 2025 that the group had "no alternative other than to declare the event unsafe" and that the council had "no desire to stop it".<a class="ref" href="#s-98">98</a><a class="ref" href="#s-91">91</a><a class="ref" href="#s-10">10</a></p></dd></div>
+    <div class="full"><dt>Years lost</dt><dd>Two races abandoned in 1998 and disruption by foot-and-mouth in 2001 <span class="flag">single source</span>; the earthquake call-out in 2003; the official event ended in 2010; Covid in 2020 and 2021, when a cheese was still rolled in both years.<a class="ref" href="#s-24">24</a> Chris Anderson holds the men's record with 23 wins.<a class="ref" href="#s-24">24</a> Tom Kopke won in 2026.<a class="ref" href="#s-1">1</a></dd></div>
+  </dl>
+  <p class="risk"><b>Risk note</b>The textbook case of an event that outlived its insurance. The organisation went away and the crowd did not. Nobody is responsible for the event now, so the authorities can only issue warnings.</p>
+</article>
+
+<!-- 10 -->
+<article class="sched" id="e10">
+  <header class="sh"><span class="no">10</span><h3>Tetbury Woolsack Races</h3><p class="where">Gumstool Hill, Tetbury, Gloucestershire, England</p><span class="when">Late-May bank holiday</span></header>
+  <dl>
+    <div><dt>Held</dt><dd>Spring bank holiday Monday, on Gumstool Hill between the Royal Oak at the bottom and The Crown at the top.<a class="ref" href="#s-99">99</a><a class="ref" href="#s-2">2</a> The street takes its name from a ducking stool recorded at its foot in 1502.<a class="ref" href="#s-100">100</a></dd></div>
+    <div><dt>First recorded</dt><dd>The origin story of 17th-century drovers carrying wool up the hill is presented by the organisers as "the story goes". The modern race has been held officially since 1972.<a class="ref" href="#s-99">99</a></dd></div>
+    <div class="full"><dt>Rules as written</dt><dd><p>A 240-yard course (280 yards before 1999) on a 1-in-4 gradient. Men carry a 60 lb sack and women 35 lb, according to the organisers; Guinness lists 30 lb for its women's record.<a class="ref" href="#s-99">99</a><a class="ref" href="#s-7">7</a><a class="ref" href="#s-101">101</a> The 2026 entry page states: <q class="rule">All entrants run at their own risk and MUST be have the relevant level of fitness</q> and <q class="rule">Every competitor MUST individually sign and return the liability waiver form</q>.<a class="ref" href="#s-7">7</a></p></dd></div>
+    <div><dt>Who can enter</dt><dd>Teams, individuals and a youth relay for 14 to 17-year-olds. 2026 fees: £40 (about $51) a team, £20 ($26) an individual, £30 ($38) for youth teams. No entries on the day.<a class="ref" href="#s-7">7</a></dd></div>
+    <div><dt>Injury record</dt><dd>Nothing documented.</dd></div>
+    <div><dt>Medical cover</dt><dd>Not found.</dd></div>
+    <div><dt>Insurance and liability</dt><dd>Run by a limited company, Tetbury Woolsack Races Ltd.<a class="ref" href="#s-2">2</a> No insurance details are published.</dd></div>
+    <div class="full"><dt>Years lost</dt><dd>No race from 2020 to 2023; it returned in 2024 after a new committee was formed.<a class="ref" href="#s-102">102</a> Guinness records: Pete Roberts, 45.94 seconds (2007); Zoe Dixon, 1 min 6.3 sec (2009).<a class="ref" href="#s-103">103</a><a class="ref" href="#s-101">101</a> The organisers' own 2026 results list a time labelled a world record that do not match Guinness, possibly because the format differs; we have not relied on them.</dd></div>
+  </dl>
+  <p class="risk"><b>Risk note</b>The one event here that makes every competitor sign a waiver, and one of the few organised through a limited company.</p>
+</article>
+
+<!-- 11 -->
+<article class="sched" id="e11">
+  <header class="sh"><span class="no">11</span><h3>Shin-kicking, Cotswold Olimpicks</h3><p class="where">Dover's Hill, Chipping Campden, Gloucestershire, England</p><span class="when">Friday after late-May bank holiday</span></header>
+  <dl>
+    <div><dt>Held</dt><dd>The first Friday after the spring bank holiday, on National Trust land, with the landowners' permission.<a class="ref" href="#s-104">104</a><a class="ref" href="#s-105">105</a></dd></div>
+    <div><dt>First recorded</dt><dd>The Games were started by the lawyer Robert Dover around 1612 and are celebrated in the 1636 anthology <i>Annalia Dubrensia</i>, with verses by Ben Jonson and Michael Drayton.<a class="ref" href="#s-105">105</a> They ended in the mid-19th century after the land was enclosed (1852 or 1862, depending on the source), were revived in 1951 and have run most years since the 1960s.<a class="ref" href="#s-105">105</a><a class="ref" href="#s-106">106</a></dd></div>
+    <div class="full"><dt>Rules as written</dt><dd><p><q class="rule">The bout starts with the competitors putting their hands on each other's shoulders with their arms straight.</q> A referee, the Stickler, must see a genuine kick to the shin before a throw counts, and <q class="rule">Whoever achieves the most throws over three rounds is declared the winner.</q> Shins may be padded with straw supplied by the organisers. <q class="rule">Any form of metal-reinforced toe on footwear is expressly forbidden</q>, on pain of exclusion.<a class="ref" href="#s-107">107</a></p></dd></div>
+    <div><dt>Who can enter</dt><dd><q class="rule">Entry is free and registration takes place on the night, from 6.30pm.</q><a class="ref" href="#s-107">107</a> We found no age limit or waiver for shin-kicking.</dd></div>
+    <div><dt>Injury record</dt><dd>No hospitalisations found. The Games' chairman said in 2013: "It is painful, injuries are not unknown… Possibly sprains and strains."<a class="ref" href="#s-108">108</a></dd></div>
+    <div><dt>Medical cover</dt><dd>Not found.</dd></div>
+    <div><dt>Insurance and liability</dt><dd>The 2017 Games were cancelled for lack of money and volunteers. The chairman said health and safety costs, including security and "general insurance", had risen, and that it "probably costs three times as much to run as it did 20 years ago".<a class="ref" href="#s-109">109</a></dd></div>
+    <div><dt>Years lost</dt><dd>1952 and the early 2000s (foot-and-mouth), 1977 (washed out), 2017 (money), 2020 (lockdown) and 2021, when organisers said gate money was "our main source of income for what is already a loss-making event".<a class="ref" href="#s-105">105</a><a class="ref" href="#s-110">110</a><a class="ref" href="#s-111">111</a> In 2026 Andrew Bailey won without straw padding in front of more than 2,500 spectators.<a class="ref" href="#s-112">112</a></dd></div>
+  </dl>
+  <p class="risk"><b>Risk note</b>The danger to the event has come from its accounts more than from injuries. Rising insurance and security costs cost it a year in 2017.</p>
+</article>
+
+<!-- 12 -->
+<article class="sched" id="e12">
+  <header class="sh"><span class="no">12</span><h3>Calcio Storico Fiorentino</h3><p class="where">Piazza Santa Croce, Florence, Italy</p><span class="when">June; final 24 June</span></header>
+  <dl>
+    <div><dt>Held</dt><dd>Two semi-finals in June and a final <q class="rule">tradizionalmente nella giornata del 24 Giugno</q> (traditionally on 24 June), the feast of St John, on sand at least 20 cm deep, with temporary stands for up to 5,521 people.<a class="ref" href="#s-6">6</a><a class="ref" href="#s-113">113</a></dd></div>
+    <div><dt>First recorded</dt><dd>A famous match was played on 17 February 1530 during the siege of Florence, and Giovanni de' Bardi published rules in 1580. The game was revived in 1930.<a class="ref" href="#s-114">114</a><a class="ref" href="#s-115">115</a></dd></div>
+    <div class="full"><dt>Rules as written</dt><dd><p>The city regulation sets <q class="rule">ventisette giocatori per parte</q> (27 players a side) and <q class="rule">un tempo unico della durata di 50 minuti</q> (a single 50-minute period). Outside a consensual one-against-one bout, in which punches are allowed, deliberately hitting an opponent's head or neck is forbidden, and fighting between more than two players at once is banned, as are blows from behind and kicking a player who is down. Sanctions run from warnings to fines of €2,500 to €5,000 (about $2,700 to $5,300) on the team association, suspensions and lifetime bans.<a class="ref" href="#s-6">6</a> A 2025 change barred the ball carrier from striking anyone above the neck.<a class="ref" href="#s-116">116</a></p></dd></div>
+    <div><dt>Who can enter</dt><dd>Adults born in Florence or resident for at least ten years in the city or its metropolitan area, with a valid medical fitness certificate and no final conviction of more than six months for an intentional crime in the past ten years. At least three players per team are drug-tested after each match.<a class="ref" href="#s-6">6</a></dd></div>
+    <div><dt>Injury record</dt><dd>National Geographic lists concussions, cuts, fractures and a removed spleen, and says it is not uncommon for stretchers to come out six or more times a game; it and The Local say no one has died in a modern match.<a class="ref" href="#s-114">114</a><a class="ref" href="#s-117">117</a> No yearly injury count is published.</dd></div>
+    <div><dt>Medical cover</dt><dd>The regulation requires the organiser to provide a full medical service.<a class="ref" href="#s-6">6</a> In the 2026 semi-final the Misericordia di Firenze carried a player off to hospital.<a class="ref" href="#s-118">118</a></dd></div>
+    <div class="full"><dt>Insurance and liability</dt><dd><p>The only event here whose rules require someone to buy accident cover: <q class="rule">il Comune di Firenze provvede a stipulare una polizza infortuni aggiuntiva a copertura dei rischi</q> (the City of Florence takes out an additional accident policy to cover the risks), on top of the teams' duty to insure their own members.<a class="ref" href="#s-6">6</a></p></dd></div>
+    <div class="full"><dt>Years lost</dt><dd>The 2006 tournament broke down in brawling; in 2007 the police chief ruled out any match that year, citing 43 arrests and 12 injured members of the public at the previous edition. Residency and clean-record rules followed.<a class="ref" href="#s-119">119</a><a class="ref" href="#s-115">115</a> No tournament in 2020; in 2021 a single match was played in September without stands.<a class="ref" href="#s-120">120</a> The Azzurri beat the Rossi 19–18 in the 2026 final.<a class="ref" href="#s-121">121</a></dd></div>
+  </dl>
+  <p class="risk"><b>Risk note</b>The most regulated contest in this guide is also one of the most violent. Florence handled the risk by screening players and buying cover, and left the fighting in.</p>
+</article>
+
+<!-- 13 -->
+<article class="sched" id="e13">
+  <header class="sh"><span class="no">13</span><h3>Wife Carrying World Championships</h3><p class="where">Sonkajärvi, Finland</p><span class="when">Early July</span></header>
+  <dl>
+    <div><dt>Held</dt><dd>Early July at the Eukonkanto Arena; the 2027 championship is set for Saturday 3 July.<a class="ref" href="#s-122">122</a></dd></div>
+    <div><dt>First recorded</dt><dd>The tale of the 19th-century robber Ronkainen testing recruits by making them carry loads is, by the organisers' own admission, "largely a figment of the author's imagination".<a class="ref" href="#s-123">123</a> Races have been held since 1992; the official list of world champions starts in 1996.<a class="ref" href="#s-124">124</a><a class="ref" href="#s-125">125</a></dd></div>
+    <div class="full"><dt>Rules as written</dt><dd><p><q class="rule">The official track is 253.5 metres long and its surface is Mondo and sand</q>, with two dry obstacles and a water obstacle about a metre deep. <q class="rule">The wife must weigh at least 49 kg</q>; a lighter one carries a weighted rucksack. <q class="rule">There is no penalty for dropping the wife</q>, but she must be picked up at once. The wife must wear a helmet; spikes and football boots are banned, as are straps. The winners receive the wife's weight in drink.<a class="ref" href="#s-126">126</a></p></dd></div>
+    <div><dt>Who can enter</dt><dd>Carrier at least 18, wife at least 17, and she may be the carrier's own or someone else's. €55 (about $59) a pair; team entry €160 ($171).<a class="ref" href="#s-126">126</a><a class="ref" href="#s-127">127</a></dd></div>
+    <div><dt>Injury record</dt><dd>None documented. A 2011 paper in the <i>Medical Journal of Australia</i> noted "the potential for injury" and said the sport is not for everyone.<a class="ref" href="#s-124">124</a></dd></div>
+    <div><dt>Medical cover</dt><dd>The official safety page covers security checks and banned items and says nothing about first aid.<a class="ref" href="#s-128">128</a></dd></div>
+    <div><dt>Insurance and liability</dt><dd>Euronews reported in 2025 that each competitor is responsible for their own safety and insurance <span class="flag">single source</span>; the current official rules do not mention insurance.<a class="ref" href="#s-127">127</a><a class="ref" href="#s-126">126</a></dd></div>
+    <div class="full"><dt>Years lost</dt><dd>2020 and 2021, both for Covid; in 2020 the organisers said the company's finances could not absorb a late cancellation.<a class="ref" href="#s-129">129</a><a class="ref" href="#s-130">130</a> The world record, 56.9 seconds, was set by Margo Uusorg and Sandra Kullas of Estonia in 2006, before the track was renewed in 2024. Taisto Miettinen won his ninth title in 2026, aged 61.<a class="ref" href="#s-125">125</a><a class="ref" href="#s-131">131</a></dd></div>
+  </dl>
+  <p class="risk"><b>Risk note</b>A comic event with a commercial organiser and modern rules: helmets, footwear rules, a measured track. In public, the risk appears to sit with the competitors.</p>
+</article>
+
+<!-- 14 -->
+<article class="sched" id="e14">
+  <header class="sh"><span class="no">14</span><h3>World Bog Snorkelling Championships</h3><p class="where">Waen Rhydd bog, Llanwrtyd Wells, Powys, Wales</p><span class="when">August bank holiday Sunday</span></header>
+  <dl>
+    <div><dt>Held</dt><dd>The Sunday of the August bank holiday weekend, in a trench cut through a peat bog about a mile outside town.<a class="ref" href="#s-132">132</a><a class="ref" href="#s-27">27</a></dd></div>
+    <div><dt>First recorded</dt><dd>Sources disagree: 1985 according to Guinness and Advnture, 1988 according to Wikipedia.<a class="ref" href="#s-133">133</a><a class="ref" href="#s-134">134</a><a class="ref" href="#s-135">135</a></dd></div>
+    <div class="full"><dt>Rules as written</dt><dd><p>Two lengths of a trench of about 55 metres, touching both turn posts. <q class="rule">No recognized swimming stroke is permitted other than doggy paddle with hands and arms kept below the waterline.</q> Snorkel and mask are compulsory; fins are allowed, mono-fins and webbed gloves are not. Ties are within 0.2 seconds, and organisers may bar anyone <q class="rule">under the influence of alcohol or other substances</q>.<a class="ref" href="#s-136">136</a> The trench is about four feet deep at its deepest.<a class="ref" href="#s-137">137</a></p></dd></div>
+    <div><dt>Who can enter</dt><dd><q class="rule">Juniors 14-15 years must have parental presence and consent.</q><a class="ref" href="#s-136">136</a> Entry was £20 (about $26) in 2024, online or on the day.<a class="ref" href="#s-138">138</a><a class="ref" href="#s-132">132</a></dd></div>
+    <div><dt>Injury record</dt><dd>Nothing documented. Advnture says the water is "occasionally" tested.<a class="ref" href="#s-134">134</a></dd></div>
+    <div><dt>Medical cover</dt><dd>Not found.</dd></div>
+    <div><dt>Insurance and liability</dt><dd>Not found.</dd></div>
+    <div class="full"><dt>Years lost</dt><dd>Not held in 2020 or 2021.<a class="ref" href="#s-133">133</a> Neil Rutter set the record of 1 min 12.34 sec in 2023 and won again in 2025; Kirsty Johnson's 1 min 22.56 sec (2014) is the women's best.<a class="ref" href="#s-133">133</a><a class="ref" href="#s-139">139</a></dd></div>
+  </dl>
+  <p class="risk"><b>Risk note</b>Cold, dirty water and a face held down in it, though the trench is shallow enough to stand up in. Beyond that, nothing published covers medical cover or rescue.</p>
+</article>
+
+<!-- 15 -->
+<article class="sched" id="e15">
+  <header class="sh"><span class="no">15</span><h3>Ottery St Mary Tar Barrels</h3><p class="where">Ottery St Mary, Devon, England</p><span class="when">5 November</span></header>
+  <dl>
+    <div><dt>Held</dt><dd>5 November, or the Saturday before if the 5th is a Sunday. The junior barrels start in the afternoon and the evening's barrels at 7pm, ending with the midnight barrel.<a class="ref" href="#s-140">140</a><a class="ref" href="#s-141">141</a></dd></div>
+    <div><dt>First recorded</dt><dd>Probably after the Gunpowder Plot of 1605, but no dated early record survives; Countryfile says the detailed history has "gone up in smoke".<a class="ref" href="#s-140">140</a><a class="ref" href="#s-142">142</a></dd></div>
+    <div class="full"><dt>Rules as written</dt><dd><p>Custom rather than a rulebook. Barrels lined with tar are lit and carried on the shoulders through the streets, each sponsored by a pub; 17 are used in the men's event, and a barrel can weigh up to about 30 kg.<a class="ref" href="#s-28">28</a><a class="ref" href="#s-143">143</a> Carriers must be born in the town or have lived there most of their lives (sources word this differently).<a class="ref" href="#s-28">28</a><a class="ref" href="#s-143">143</a> Visit Devon advises spectators that if a barrel heads toward them they should not run but lean away and step aside, and says the event is not suitable for small children or animals.<a class="ref" href="#s-140">140</a></p></dd></div>
+    <div><dt>Who can enter</dt><dd>Residents only, as carriers; spectators attend "at your own risk".<a class="ref" href="#s-142">142</a> In 2025 the youngest carrier was 7 and the oldest 69.<a class="ref" href="#s-141">141</a></dd></div>
+    <div><dt>Injury record</dt><dd>In 2009 an aerosol can put into a lit barrel caused a fireball; one man was burned on the face and 11 others went to hospital, and police opened an investigation.<a class="ref" href="#s-144">144</a> A West Hill man told the local paper his wife suffered brain damage after being hit by a barrel in 2005; the organisers declined to comment.<a class="ref" href="#s-145">145</a> In 2025 the fire service reported no incidents involving the barrels.<a class="ref" href="#s-141">141</a></dd></div>
+    <div><dt>Medical cover</dt><dd>Planning around 2010 involved police, fire, ambulance, St John Ambulance and the county council, with a 33-page contingency plan and designated helicopter landing sites.<a class="ref" href="#s-146">146</a> Police, fire, ambulance and St John Ambulance all supported the event in 2025.<a class="ref" href="#s-141">141</a></dd></div>
+    <div class="full"><dt>Insurance and liability</dt><dd><p>After 2009 one spectator, with a burned hand, claimed compensation. The chairman said the premium had gone "from £2,000 to £25,500 in five years" (about $2,560 to $32,600), and warned that year's event "could be the final one".<a class="ref" href="#s-4">4</a><a class="ref" href="#s-147">147</a> The committee moved from its insurer, Brit, to a new provider, Broadsure, which offered the same cover for £8,000 ($10,200) less, a £17,000 ($21,700) deal; "We couldn't have raised £25,000 in a small rural area," the chairman said.<a class="ref" href="#s-148">148</a><a class="ref" href="#s-149">149</a> A public appeal raised £5,600 ($7,160), and wire mesh was fitted inside the barrels for the first time.<a class="ref" href="#s-150">150</a><a class="ref" href="#s-147">147</a> The newspaper reports are undated; their contents place them around 2010.</p></dd></div>
+    <div class="full"><dt>Years lost</dt><dd>2020, for Covid: organisers said they "would not be able to run any event without creating a mass gathering".<a class="ref" href="#s-151">151</a> It returned in 2021 to larger than usual crowds.<a class="ref" href="#s-152">152</a> In 2025 the town expected about 20,000 visitors and closed to further arrivals once car parks filled.<a class="ref" href="#s-141">141</a></dd></div>
+  </dl>
+  <p class="risk"><b>Risk note</b>The best-documented insurance crisis in this guide, set off by a single compensation claim, and the only one with prices attached. The event survived by changing insurer and changing the barrel.</p>
+</article>
+</section>
+
+<section class="wrap" aria-labelledby="led">
+  <h2 id="led"><span class="k">Ledger</span>The years they lost</h2>
+  <p>Cancellations and abandonments that are documented in the sources above. Covid accounts for many of them; war, foot-and-mouth disease, money and safety account for the rest. Cooper's Hill is the one event here that lost its official status over safety and liability.</p>
+  <ul class="ledger">
+    <li><span>Kirkwall Ba'</span><span>World wars · 2020–21 · 2021–22</span></li>
+    <li><span>Haxey Hood</span><span>1915–1919 · 2021 · 2022</span></li>
+    <li><span>Ivrea</span><span>1960 · 2020 (cut short) · 2021 · 2022</span></li>
+    <li><span>Atherstone</span><span>2020 (abandoned) · 2021</span></li>
+    <li><span>Ashbourne</span><span>1878 (briefly stopped) · 1968 (disputed) · 2001 · 2021</span></li>
+    <li><span>St Columb</span><span>None found</span></li>
+    <li><span>Hallaton</span><span>2001 · 2020 · 2021 (reported, not confirmed)</span></li>
+    <li><span>Gawthorpe</span><span>2020 · 2021</span></li>
+    <li><span>Cooper's Hill</span><span>1998 (two races) · 2001 · 2003 · 2010 (official event ended) · 2020 · 2021</span></li>
+    <li><span>Tetbury</span><span>2020 · 2021 · 2022 · 2023</span></li>
+    <li><span>Dover's Hill</span><span>1952 · 1977 · early 2000s · 2017 · 2020 · 2021</span></li>
+    <li><span>Florence</span><span>2006 (broke down in brawls) · 2007 · 2020 · 2021 (one match only)</span></li>
+    <li><span>Sonkajärvi</span><span>2020 · 2021</span></li>
+    <li><span>Llanwrtyd Wells</span><span>2020 · 2021</span></li>
+    <li><span>Ottery St Mary</span><span>2020</span></li>
+  </ul>
+
+  <h2><span class="k">Gaps</span>What we could not pin down</h2>
+  <p><b>Insurers' positions.</b> No insurer has said anything in public about any of these events. The only figures we found are the Ottery premiums, and the only insurers named are Ottery's. Florence's accident policy is written into the city's rules, but the insurer and terms are not published.</p>
+  <p><b>Injury totals.</b> Apart from Ivrea, no event or ambulance trust publishes yearly injury figures. The British totals given here come from newspaper reports of individual years, which are more likely to cover the bad ones.</p>
+  <p><b>Medical providers.</b> Only Ottery, Atherstone, Ivrea and Florence name who provides medical cover. For Ashbourne and Hallaton the provider is referred to but not named.</p>
+  <p><b>Dates of origin.</b> Several founding dates rest on tradition rather than documents: Atherstone's 1199, Haxey's 14th-century hood, Hallaton's pagan origins, Ottery's 1605. We have labelled them as tradition.</p>
+  <p><b>Wikipedia-only facts.</b> Some details, including the Cooper's Hill injury count for 1997 and the 2003 earthquake call-out, are sourced only to Wikipedia articles we could read through mirror copies. Where we relied on them alone, we have marked them single-source.</p>
+</section>
+
+<section class="wrap sources" aria-labelledby="src">
+  <h2 id="src"><span class="k">Sources</span>Sources</h2>
+  <ol>
+    <li id="s-1"><a href="https://www.hellorayo.co.uk/hits-radio/gloucestershire/news/german-youtuber-pips-local-man-to-win-gloucestershire-cheese-rolling-contest">German YouTuber pips local man to win Gloucestershire cheese rolling contest (26 May 2026)</a>. Hits Radio Gloucestershire.</li>
+    <li id="s-2"><a href="https://tetburywoolsack.co.uk">Tetbury Woolsack Races (home page)</a>. Tetbury Woolsack Races Ltd.</li>
+    <li id="s-3"><a href="https://www.gutenberg.org/cache/epub/9878/pg9878.txt">The Survey of Cornwall (1602), Richard Carew</a>. Project Gutenberg.</li>
+    <li id="s-4"><a href="https://www.sidmouthherald.co.uk/news/20471556.compensation-britain-end-ottery-tar-barrels/">Compensation Britain could end Ottery tar barrels (c. 2010)</a>. Sidmouth Herald.</li>
+    <li id="s-5"><a href="https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf">Euro foreign exchange reference rates, 29 December 2026</a>. European Central Bank.</li>
+    <li id="s-6"><a href="https://amministrazionetrasparente.comune.fi.it/system/files/2024-03/Calcio%20Storico21032024.pdf">Regolamento della Rievocazione Storica del Gioco del Calcio Fiorentino (amended 12 Feb 2024, PDF)</a>. Comune di Firenze.</li>
+    <li id="s-7"><a href="https://tetburywoolsack.co.uk/races/">Races</a>. Tetbury Woolsack Races.</li>
+    <li id="s-8"><a href="https://gawthorpemaypole.org/?p=661">Terms and Conditions of Entry</a>. Gawthorpe Maypole Committee.</li>
+    <li id="s-9"><a href="https://countrylife.co.uk/news/safety-fears-cancel-gloucestershire-cheese-rolling-24549">Safety fears cancel Gloucestershire cheese rolling (12 Mar 2010)</a>. Country Life.</li>
+    <li id="s-10"><a href="https://www.localgov.co.uk/Safety-chiefs-declare-iconic-Gloucester-cheese-rolling-event-unsafe/64350">Safety chiefs declare iconic Gloucester cheese rolling event unsafe (12 May 2026)</a>. LocalGov.</li>
+    <li id="s-11"><a href="https://www.specialityfoodmagazine.com/content/news/cheesemaker_banned_from_supplying_cheese_rolling_contest">Cheesemaker banned from supplying cheese rolling contest (27 May 2013)</a>. Speciality Food Magazine.</li>
+    <li id="s-12"><a href="https://itv.com/news/westcountry/2024-02-16/everything-you-need-to-know-about-the-sport-cornish-hurling">Inside one of the world's weirdest sports (16 Feb 2024)</a>. ITV News West Country.</li>
+    <li id="s-13"><a href="https://cornish-times.co.uk/news/hurling-history-historian-barry-west-traces-the-origins-of-the-ancient-sport-771312">Hurling history: Barry West traces the origins of the ancient sport (8 Mar 2025)</a>. Cornish Times.</li>
+    <li id="s-14"><a href="https://orkneymuseums.co.uk/75th-anniversary-womens-ba/">Barbara Yule's Ba': 75th anniversary of the Women's Ba'</a>. Orkney Museums, Orkney Islands Council.</li>
+    <li id="s-15"><a href="https://www.coventrytelegraph.net/news/local-news/atherstone-ball-games-future-risk-28409692">Atherstone Ball Game's future at risk (2024)</a>. Coventry Telegraph.</li>
+    <li id="s-16"><a href="https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json">world-atlas 2.0.2 (Natural Earth 1:50m country boundaries, public domain)</a>. Natural Earth / jsDelivr.</li>
+    <li id="s-17"><a href="https://en.wikipedia.org/wiki/St_Magnus_Cathedral">St Magnus Cathedral (coordinates)</a>. Wikipedia.</li>
+    <li id="s-18"><a href="https://britishlistedbuildings.co.uk/101241103-church-of-st-nicholas-haxey/maps">Church of St Nicholas, Haxey (listing and map)</a>. British Listed Buildings.</li>
+    <li id="s-19"><a href="https://nominatim.openstreetmap.org">Nominatim geocoder (Sonkajärvi, Ivrea, Florence and St Columb Major positions)</a>. OpenStreetMap.</li>
+    <li id="s-20"><a href="https://britishlistedbuildings.co.uk/101034734-the-conservative-club-atherstone/maps">The Conservative Club, Atherstone (listing and map)</a>. British Listed Buildings.</li>
+    <li id="s-21"><a href="https://www.geograph.org.uk/photo/7230213">The rostrum for the Ashbourne Royal Shrovetide Football (photo and position)</a>. Geograph.</li>
+    <li id="s-22"><a href="https://britishlistedbuildings.co.uk/101061688-butter-cross-hallaton/maps">Butter Cross, Hallaton (listing and map)</a>. British Listed Buildings.</li>
+    <li id="s-23"><a href="https://britishplacenames.uk/gawthorpe-wakefield-se274222/maps">Gawthorpe, Wakefield (map)</a>. British Place Names.</li>
+    <li id="s-24"><a href="https://www.wikiwand.com/en/articles/Cheese_rolling">Cooper's Hill Cheese-Rolling and Wake</a>. Wikipedia (via Wikiwand).</li>
+    <li id="s-25"><a href="https://www.geograph.org.uk/photo/5451352">Gumstool Hill, Tetbury (photo and position)</a>. Geograph.</li>
+    <li id="s-26"><a href="https://www.geograph.org.uk/photo/8065048">Olimpick Games, Dover's Hill, 30 May 2025 (photo and position)</a>. Geograph.</li>
+    <li id="s-27"><a href="https://www.visitwales.com/event/sporting-event/world-bogsnorkelling-championships-603021">World Bogsnorkelling Championships (listing and position)</a>. Visit Wales.</li>
+    <li id="s-28"><a href="https://wikiwand.com/en/articles/Ottery_St_Mary">Ottery St Mary</a>. Wikipedia (via Wikiwand).</li>
+    <li id="s-29"><a href="https://www.orkney.com/events/christmas-day-ba">Christmas Day Ba'</a>. VisitOrkney (orkney.com).</li>
+    <li id="s-30"><a href="https://www.northlinkferries.co.uk/orkney-blog/beginners-guide-to-the-ba/">A beginner's guide to the Ba'</a>. NorthLink Ferries.</li>
+    <li id="s-31"><a href="https://en.wikipedia.org/wiki/Kirkwall_Ba%27_Game">Kirkwall Ba' Game</a>. Wikipedia.</li>
+    <li id="s-32"><a href="https://orcadian.co.uk/ba-history-makers-the-real-heroes/">Ba' history-makers 'the real heroes' (30 Dec 2026)</a>. The Orcadian.</li>
+    <li id="s-33"><a href="https://orcadian.co.uk/doonies-claim-mens-christmas-day-ba/">Doonies claim men's Christmas Day Ba' (25 Dec 2017)</a>. The Orcadian.</li>
+    <li id="s-34"><a href="https://orcadian.co.uk/ba-games-cancelled-due-to-covid-19-pandemic/">Ba' games cancelled due to Covid-19 pandemic (2 Sep 2020)</a>. The Orcadian.</li>
+    <li id="s-35"><a href="https://orcadian.co.uk/kirkwall-ba-cancelled-amid-rising-restrictions/">Kirkwall Ba' cancelled amid rising restrictions (12 Dec 2021)</a>. The Orcadian.</li>
+    <li id="s-36"><a href="https://orcadian.co.uk/uppies-revenge-as-both-new-year-bas-hit-the-wall/">Uppies' revenge as both New Year ba's hit the wall (1 Jan 2026)</a>. The Orcadian.</li>
+    <li id="s-37"><a href="https://en.wikipedia.org/wiki/Haxey_Hood">Haxey Hood</a>. Wikipedia.</li>
+    <li id="s-38"><a href="https://itv.com/news/calendar/2023-01-06/the-haxey-hood-what-are-the-rules-of-englands-oldest-game">The Haxey Hood: what are the rules of England's oldest game? (6 Jan 2023)</a>. ITV News Calendar.</li>
+    <li id="s-39"><a href="https://www.lincolnshirelife.co.uk/heritage/the-haxey-hood/">The Haxey Hood</a>. Lincolnshire Life.</li>
+    <li id="s-40"><a href="https://theworld.org/stories/2016/07/30/small-british-town-has-bizarre-tradition-involving-booze-cracked-ribs-hood-and-more-booze">This small British town has a bizarre tradition involving booze, cracked ribs, a hood (30 Jul 2016)</a>. PRI The World.</li>
+    <li id="s-41"><a href="https://sheffieldtribune.co.uk/tonight-were-going-to-party-and-fight">Tonight we're going to party and fight (7 Jan 2023)</a>. Sheffield Tribune.</li>
+    <li id="s-42"><a href="https://thelincolnite.co.uk/2020/11/ancient-haxey-hood-game-cancelled-for-the-first-time-in-a-century">Ancient Haxey Hood game cancelled for the first time in a century (Nov 2020)</a>. The Lincolnite.</li>
+    <li id="s-43"><a href="https://itv.com/news/calendar/2021-12-29/north-lincolnshires-haxey-hood-cancelled-for-second-year-due-to-covid">North Lincolnshire's Haxey Hood cancelled for second year due to Covid (29 Dec 2021)</a>. ITV News Calendar.</li>
+    <li id="s-44"><a href="https://www.storicocarnevaleivrea.it/it/chi-siamo/il-carnevale/momenti/">Momenti del Carnevale</a>. Fondazione dello Storico Carnevale di Ivrea.</li>
+    <li id="s-45"><a href="https://www.open.online/2026/02/07/carnevale-ivrea-storia-battaglia-arance/">Carnevale di Ivrea, la storia della battaglia delle arance (7 Feb 2026)</a>. Open.</li>
+    <li id="s-46"><a href="https://www.ari-ivrea.it/public/dps/filemanager/190603_carnevalediivrea_guida_ITA_LOW.pdf">Lo Storico Carnevale di Ivrea: la guida ufficiale (PDF)</a>. Storico Carnevale di Ivrea / ARI Ivrea.</li>
+    <li id="s-47"><a href="https://www.nationalgeographic.com/travel/article/carnevale-di-ivrea-la-tomatina-alternative">Europe's most underrated 'food fight' (27 Feb 2025)</a>. National Geographic.</li>
+    <li id="s-48"><a href="https://www.ilpost.it/2023/02/24/arance-carnevale-di-ivrea/">Le arance del carnevale di Ivrea (24 Feb 2023)</a>. Il Post.</li>
+    <li id="s-49"><a href="https://www.storicocarnevaleivrea.it/media/fm/source/Piano%20sicurezza/2026/Mappa-Storico-Carnevale-Ivrea-2026-new.pdf">Safety map, Storico Carnevale di Ivrea 2026 (PDF)</a>. Fondazione dello Storico Carnevale di Ivrea.</li>
+    <li id="s-50"><a href="https://turismotorino.org/en/visit/events/historic-carnival-of-ivrea-2026">Historic Carnival of Ivrea 2026</a>. Turismo Torino e Provincia.</li>
+    <li id="s-51"><a href="https://www.ansa.it/piemonte/notizie/2026/02/18/la-battaglia-delle-arance-del-carnevale-di-ivrea-si-e-conclusa-con-424-feriti_d436ebad-c656-425e-8db7-7b5c5ef48cea.html">La battaglia delle arance del Carnevale di Ivrea si è conclusa con 424 feriti (18 Feb 2026)</a>. ANSA.</li>
+    <li id="s-52"><a href="https://www.quotidianocanavese.it/cronaca/ivrea-storico-carnevale-battaglia-arance-feriti-59148">Storico Carnevale di Ivrea, battaglia delle arance: feriti (17 Feb 2026)</a>. Quotidiano Canavese.</li>
+    <li id="s-53"><a href="https://en.wikipedia.org/wiki/Atherstone_Ball_Game">Atherstone Ball Game</a>. Wikipedia.</li>
+    <li id="s-54"><a href="https://www.ibtimes.co.uk/atherstone-ball-game-englands-most-brutal-football-tradition-1780121">What is the 'Atherstone Ball Game'? (19 Feb 2026)</a>. IBTimes UK.</li>
+    <li id="s-55"><a href="https://www.northwarks.gov.uk/jobs/atherstone/2">Annual Shrove Tuesday Ball Game</a>. North Warwickshire Borough Council.</li>
+    <li id="s-56"><a href="https://www.coventrytelegraph.net/news/history/look-back-atherstone-ball-game-23178425.amp">Look back at the Atherstone Ball Game (2022)</a>. Coventry Telegraph.</li>
+    <li id="s-57"><a href="https://itv.com/news/central/2020-02-27/821st-atherstone-ball-game-cancelled-after-steward-taken-to-hospital-in-critical-condition">821st Atherstone Ball Game cancelled after steward taken to hospital in critical condition (27 Feb 2020)</a>. ITV News Central.</li>
+    <li id="s-58"><a href="https://atherstone.nub.news/news/local-news/steward-airlifted-to-hospital-in-medical-drama-so-looking-forward-to-his-day-at-atherstone-ball-game">Steward airlifted to hospital in medical drama (2020)</a>. Atherstone Nub News.</li>
+    <li id="s-59"><a href="https://uk.news.yahoo.com/cctv-images-released-off-ball-154931219.html">CCTV images released after 'off the ball violence' at Atherstone Ball Game 2024</a>. Yahoo News UK.</li>
+    <li id="s-60"><a href="https://www.coventrytelegraph.net/news/local-news/warning-klaxon-help-play-safe-3115754.amp">Warning klaxon to help play safe (2007)</a>. Coventry Telegraph.</li>
+    <li id="s-61"><a href="https://en.wikipedia.org/wiki/Royal_Shrovetide_Football">Royal Shrovetide Football</a>. Wikipedia.</li>
+    <li id="s-62"><a href="https://www.discoverashbourne.com/heritage-and-history/shrovetide-plinth">Shrovetide plinth</a>. Discover Ashbourne.</li>
+    <li id="s-63"><a href="https://derby.ac.uk/blog/shrovetide-football-history-behind-famous-game">Shrovetide football: the history behind the famous game</a>. University of Derby.</li>
+    <li id="s-64"><a href="https://www.pressreader.com/uk/ashbourne-news-telegraph/20220302/281638193660272">Rules aimed to keep all the players safe (2 Mar 2022)</a>. Ashbourne News Telegraph (via PressReader).</li>
+    <li id="s-65"><a href="https://derbyshiredales.gov.uk/your-council/news-and-social-media/latest-news/all-set-for-shrovetide">All set for Shrovetide</a>. Derbyshire Dales District Council.</li>
+    <li id="s-66"><a href="https://visitderbyshire.co.uk/news/Shrovetide-Football-Ashbourne-s-Spirited-Tradition-Unleashed?id=17">Shrovetide Football: Ashbourne's spirited tradition</a>. Visit Derbyshire.</li>
+    <li id="s-67"><a href="https://vault.si.com/vault/2002/03/18/wild-in-the-streets-once-a-year-a-sleepy-derbyshire-town-awakens-to-two-days-of-licensed-mayhem">Wild in the streets (18 Mar 2002)</a>. Sports Illustrated Vault.</li>
+    <li id="s-68"><a href="https://www.pressreader.com/uk/ashbourne-news-telegraph/20210203/281762746936176">Ashbourne News Telegraph, 3 Feb 2021 (1906 drowning)</a>. Ashbourne News Telegraph (via PressReader).</li>
+    <li id="s-69"><a href="https://vice.com/en/article/inside-royal-shrovetide-football-ashbourne">Inside Royal Shrovetide Football (24 Feb 2023)</a>. Vice.</li>
+    <li id="s-70"><a href="https://www.staffordshire-live.co.uk/news/shrovetide-football-cancelled-next-year-4826009.amp">Shrovetide football cancelled next year</a>. Staffordshire Live.</li>
+    <li id="s-71"><a href="https://en.wikipedia.org/wiki/Cornish_hurling">Cornish hurling</a>. Wikipedia.</li>
+    <li id="s-72"><a href="https://www.voicenewspapers.co.uk/news/pushing-and-shoving-but-nobody-left-flat-as-a-pancake-at-historic-shrove-tuesday-hurl-771272">Pushing and shoving at historic Shrove Tuesday hurl (5 Mar 2025)</a>. Voice Newspapers.</li>
+    <li id="s-73"><a href="https://www.voicenewspapers.co.uk/news/teams-have-flipping-good-time-at-shrove-tuesday-hurl-880329">Teams have flipping good time at Shrove Tuesday hurl (19 Feb 2026)</a>. Voice Newspapers.</li>
+    <li id="s-74"><a href="https://calendarcustoms.com/?p=197">Hallaton Bottle Kicking</a>. Calendar Customs.</li>
+    <li id="s-75"><a href="https://www.aol.com/articles/ancient-sport-beer-barrels-hare-062948607.html">The ancient sport of beer barrels and a hare pie</a>. BBC Radio Leicester, syndicated by AOL.</li>
+    <li id="s-76"><a href="https://www.wikiwand.com/en/articles/Bottle-kicking">Bottle-kicking</a>. Wikipedia (via Wikiwand).</li>
+    <li id="s-77"><a href="https://amp.cbc.ca/radio/asithappens/tuesday-humpback-whale-protection-us-middle-class-shakespeare-dictionary-and-more-1.2903822/bottle-kicking-the-violent-beer-driven-british-tradition-that-draws-thousands-every-year-1.2903842">Bottle kicking: the violent, beer-driven British tradition</a>. CBC Radio, As It Happens.</li>
+    <li id="s-78"><a href="https://www.thedrinksbusiness.com/2024/04/hallaton-bottle-kicking-continues-easter-tradition/">Hallaton bottle kicking continues Easter tradition (2 Apr 2024)</a>. The Drinks Business.</li>
+    <li id="s-79"><a href="https://guernseypress.com/news/uk-news/2020/04/16/coronavirus-quirky-uk-events-cancelled-due-to-lockdown/">Coronavirus: quirky UK events cancelled due to lockdown (16 Apr 2020)</a>. Guernsey Press / PA.</li>
+    <li id="s-80"><a href="https://gawthorpemaypole.org/world-coal-carrying/rules-of-the-race/">Rules of the Race</a>. Gawthorpe Maypole Committee.</li>
+    <li id="s-81"><a href="https://itv.com/news/calendar/2023-04-10/runners-carry-sacks-of-coal-on-backs-in-easter-tradition">Runners carry sacks of coal on backs in Easter tradition (10 Apr 2023)</a>. ITV News Calendar.</li>
+    <li id="s-82"><a href="https://www.pressreader.com/uk/yorkshire-post/20200515/282222307942787">How a rich seam of world champions have emerged from Wakefield (15 May 2020)</a>. Yorkshire Post (via PressReader).</li>
+    <li id="s-83"><a href="https://gawthorpemaypole.org/world-coal-carrying/">World Coal Carrying</a>. Gawthorpe Maypole Committee.</li>
+    <li id="s-84"><a href="https://www.itv.com/news/2019-04-22/cheers-as-david-72-crosses-world-coal-carrying-championships-finish-line/">Cheers as David, 72, crosses World Coal Carrying Championships finish line (22 Apr 2019)</a>. ITV News.</li>
+    <li id="s-85"><a href="https://gawthorpemaypole.org/?p=540">Race Programme 2026</a>. Gawthorpe Maypole Committee.</li>
+    <li id="s-86"><a href="https://www.aol.com/articles/coal-race-risk-over-pub-094800316.html">Coal race 'at risk' over pub redevelopment plan (Feb 2026)</a>. BBC News, syndicated by AOL.</li>
+    <li id="s-87"><a href="https://gawthorpemaypole.org/world-coal-carrying/previous-winners/">Previous winners</a>. Gawthorpe Maypole Committee.</li>
+    <li id="s-88"><a href="https://www.guinnessworldrecords.com/world-records/68189-fastest-coal-bag-carrying-by-a-man">Fastest time to complete the World Coal Carrying Championship race (male)</a>. Guinness World Records.</li>
+    <li id="s-89"><a href="https://denver7.com/news/world/chasing-cheese-wheels-or-lugging-sacks-of-wool-uk-competitors-embrace-quirky-extreme-races">Chasing cheese wheels or lugging sacks of wool, UK competitors embrace quirky extreme races (27 May 2024)</a>. Associated Press, via Denver7.</li>
+    <li id="s-90"><a href="https://www.nationalgeographic.com/travel/article/why-people-risk-their-lives-chasing-cheese">Why people risk their lives chasing cheese</a>. National Geographic.</li>
+    <li id="s-91"><a href="https://tewkesbury.gov.uk/multi-agency-statement-ahead-of-gloucester-cheese-rolling-event">Multi-agency statement ahead of Gloucester cheese rolling event (22 May 2025)</a>. Tewkesbury Borough Council.</li>
+    <li id="s-92"><a href="https://itv.com/news/westcountry/2023-05-26/go-at-your-own-risk-warning-ahead-of-gloucester-cheese-rolling">'Go at your own risk': police warning ahead of Gloucester cheese rolling (26 May 2023)</a>. ITV News West Country.</li>
+    <li id="s-93"><a href="https://www.irishtimes.com/news/over-20-injured-chasing-cheese-1.53599">Over 20 injured chasing cheese (29 May 1996)</a>. The Irish Times.</li>
+    <li id="s-94"><a href="https://www.nbcnews.com/news/amp/wbna35835957">Organizers ax 200-year-old cheese chase (2010)</a>. NBC News / AP.</li>
+    <li id="s-95"><a href="https://www.cbsnews.com/news/delaney-irving-wins-cheese-race-knocked-unconscious-coopers-hill-gloucester">Delaney Irving wins cheese race after being knocked unconscious (30 May 2023)</a>. CBS News / AP.</li>
+    <li id="s-96"><a href="https://uk.news.yahoo.com/gloucester-cheese-rolling-2013--police-ban-cheese-wheel-cooper-s-hill-double-gloucester-diana-smart-133143758.html">'Heavy-handed' police ban grandmother from supplying cheese (23 May 2013)</a>. Yahoo News UK.</li>
+    <li id="s-97"><a href="https://itv.com/news/westcountry/2023-05-23/famous-cheese-rolling-race-allowed-to-go-ahead-despite-safety-concerns">Famous cheese rolling race allowed to go ahead despite safety concerns (23 May 2023)</a>. ITV News West Country.</li>
+    <li id="s-98"><a href="https://itv.com/news/westcountry/2024-05-24/warning-not-to-take-part-in-cheese-rolling-as-unofficial-event-declared-unsafe">Warning not to take part in cheese rolling as unofficial event declared unsafe (24 May 2024)</a>. ITV News West Country.</li>
+    <li id="s-99"><a href="https://tetburywoolsack.co.uk/history/">History</a>. Tetbury Woolsack Races.</li>
+    <li id="s-100"><a href="https://www.british-history.ac.uk/node/12430">Tetbury: growth of the town</a>. Victoria County History, British History Online.</li>
+    <li id="s-101"><a href="https://www.guinnessworldrecords.com/world-records/woolsack-race-fastest-female">Woolsack race: fastest (female)</a>. Guinness World Records.</li>
+    <li id="s-102"><a href="https://cotswoldjournal.co.uk/news/24356287.pictures-world-famous-event-near-cirencester">Pictures: world famous event near Cirencester (2024)</a>. Cotswold Journal.</li>
+    <li id="s-103"><a href="https://www.guinnessworldrecords.com/world-records/woolsack-race-fastest-male">Woolsack race: fastest (male)</a>. Guinness World Records.</li>
+    <li id="s-104"><a href="https://nationaltrust.org.uk/visit/gloucestershire-cotswolds/dovers-hill/the-cotswold-olimpicks-at-dovers-hill">The Cotswold Olimpicks at Dover's Hill</a>. National Trust.</li>
+    <li id="s-105"><a href="https://olimpickgames.co.uk/the-history/">The History</a>. Robert Dover's Cotswold Olimpick Games.</li>
+    <li id="s-106"><a href="https://www.guinnessworldrecords.com/world-records/83891-longest-running-shin-kicking-contest">Longest running shin-kicking contest</a>. Guinness World Records.</li>
+    <li id="s-107"><a href="https://olimpickgames.co.uk/shin-kicking/">Shin Kicking</a>. Robert Dover's Cotswold Olimpick Games.</li>
+    <li id="s-108"><a href="https://www.ibtimes.co.uk/401st-shin-kicking-championships-kick-off-in-england-2833">401st Shin Kicking Championships kick off in England (5 Jun 2013)</a>. IBTimes UK.</li>
+    <li id="s-109"><a href="https://www.cotswoldjournal.co.uk/news/15217479.unusual-cotswold-sport-shin-kicking-suspended-for-this-year-due-to-lack-of-funds-and-volunteers/">Unusual Cotswold sport shin kicking suspended for this year due to lack of funds and volunteers (2017)</a>. Cotswold Journal.</li>
+    <li id="s-110"><a href="https://olimpickgames.co.uk/2020/11/november-2020-newsletter/">November 2020 newsletter</a>. Robert Dover's Cotswold Olimpick Games.</li>
+    <li id="s-111"><a href="https://www.olimpickgames.co.uk/blog/archive/2021/02">Blog, February 2021 (cancellation of the 2021 Games)</a>. Robert Dover's Cotswold Olimpick Games.</li>
+    <li id="s-112"><a href="https://www.inkl.com/news/straw-flies-as-shin-kicking-champion-crowned-at-ancient-rural-games">Straw flies as shin kicking champion crowned at ancient rural games (May 2026)</a>. PA Media, via inkl.</li>
+    <li id="s-113"><a href="https://affidamenti.comune.fi.it/sites/affidamenti.comune.fi.it/files/profilo/documenti-di-gara/20260402/Calcio%20Storico%20ed%202026%20Relazione_Tecnica_Completa_signed.pdf">Relazione tecnica: tribune Calcio Storico, edizione 2026 (PDF)</a>. Comune di Firenze.</li>
+    <li id="s-114"><a href="https://www.nationalgeographic.com/travel/2020/06/in-florence-italy-centuries-old-tradition-fights-for-survival/">In Florence, Italy, a centuries-old tradition fights for survival (Jun 2020)</a>. National Geographic.</li>
+    <li id="s-115"><a href="https://en.wikipedia.org/wiki/Calcio_storico_fiorentino">Calcio storico fiorentino</a>. Wikipedia.</li>
+    <li id="s-116"><a href="https://www.055firenze.it/art/234759/Calcio-Storico-al-via-ledizione-2025-Magnifici-Messeri-Leggiadra-Madonna-le-modifiche-al-regolamento">Calcio Storico, al via l'edizione 2025: le modifiche al regolamento (13 Jun 2025)</a>. 055firenze.</li>
+    <li id="s-117"><a href="https://www.thelocal.it/20170622/what-is-florences-calcio-storico-the-strange-history-of-the-worlds-most-violent-sport">What is Florence's calcio storico? (22 Jun 2017)</a>. The Local Italy.</li>
+    <li id="s-118"><a href="https://www.lanazione.it/firenze/cronaca/calcio-storico-diretta-sxe4544d">Calcio storico, la diretta: Rossi–Verdi semifinal (13 Jun 2026)</a>. La Nazione.</li>
+    <li id="s-119"><a href="https://www.theflorentine.net/?p=13821">Pageant pays price for violent past (19 Apr 2007)</a>. The Florentine.</li>
+    <li id="s-120"><a href="https://www.gonews.it/2021/06/23/calcio-storico-fiorentino-si-gioca-l11-settembre/amp/">Calcio Storico Fiorentino, si gioca l'11 settembre (23 Jun 2021)</a>. gonews.it.</li>
+    <li id="s-121"><a href="https://www.lanazione.it/firenze/cronaca/diretta-calcio-storico-rossi-azzurri-oy3xmdrg">Calcio storico, la finale: Azzurri campioni 2026 (24 Jun 2026)</a>. La Nazione.</li>
+    <li id="s-122"><a href="https://eukonkanto.fi/en">Wife Carrying World Championships (home page)</a>. Eukonkanto.</li>
+    <li id="s-123"><a href="https://eukonkanto.fi/en/the-robber-ronkainen/">The Robber Ronkainen</a>. Eukonkanto.</li>
+    <li id="s-124"><a href="https://www.mja.com.au/journal/2011/195/11/wife-carrying-health">Wife carrying for health, Lee, Titze and Oja (2011)</a>. Medical Journal of Australia 195(11).</li>
+    <li id="s-125"><a href="https://eukonkanto.fi/en/results/champions-and-records/">Champions and records</a>. Eukonkanto.</li>
+    <li id="s-126"><a href="https://eukonkanto.fi/en/competition-track-and-rules/">Competition track and rules</a>. Eukonkanto (Wife Carrying World Championships).</li>
+    <li id="s-127"><a href="https://www.euronews.com/culture/2025/07/04/everything-you-need-to-know-about-the-wife-carrying-world-championship-in-finland">Everything you need to know about the wife carrying World Championship in Finland (4 Jul 2025)</a>. Euronews.</li>
+    <li id="s-128"><a href="https://eukonkanto.fi/en/sustainability/">Sustainability and safety</a>. Eukonkanto.</li>
+    <li id="s-129"><a href="https://yle.fi/a/3-11265086">Sonkajärven eukonkannon MM-kisat on peruttu (19 Mar 2020)</a>. Yle.</li>
+    <li id="s-130"><a href="https://yle.fi/a/3-11945935">Eukonkannon MM-kisat on siirretty kesälle 2022 (24 May 2021)</a>. Yle.</li>
+    <li id="s-131"><a href="https://eukonkanto.fi/?p=8867">Taisto Miettinen and Katja Kovanen become World Champions (Jul 2026)</a>. Eukonkanto.</li>
+    <li id="s-132"><a href="https://green-events.co.uk/world-bog-snorkelling-championships">World Bog Snorkelling Championships</a>. Green Events.</li>
+    <li id="s-133"><a href="https://www.guinnessworldrecords.com/world-records/760589-longest-running-bog-snorkelling-championship">Longest-running bog-snorkelling championship</a>. Guinness World Records.</li>
+    <li id="s-134"><a href="https://advnture.com/features/bog-snorkelling">Bog snorkelling: the history of this unlikely sport</a>. Advnture.</li>
+    <li id="s-135"><a href="https://www.wikiwand.com/en/articles/Bog_snorkelling">Bog snorkelling</a>. Wikipedia (via Wikiwand).</li>
+    <li id="s-136"><a href="https://green-events.co.uk/bog-snorkelling-rules">Bog Snorkelling Rules</a>. Green Events.</li>
+    <li id="s-137"><a href="https://www.brecon-radnor.co.uk/news/world-bog-snorkelling-championships-returns-this-bank-holiday-weekend-822796">World Bog Snorkelling Championships returns this bank holiday weekend (17 Aug 2025)</a>. Brecon &amp; Radnor Express.</li>
+    <li id="s-138"><a href="https://www.timeoutdoors.com/events/world-bog-snorkelling-championship">World Bog Snorkelling Championship 2024 (listing)</a>. TimeOutdoors.</li>
+    <li id="s-139"><a href="https://www.brecon-radnor.co.uk/news/world-bog-snorkelling-championships-2025-return-of-a-champion-fancy-dress-mud-and-more-825928">World Bog Snorkelling Championships 2025: return of a champion (26 Aug 2025)</a>. Brecon &amp; Radnor Express.</li>
+    <li id="s-140"><a href="https://www.visitdevon.co.uk/east-devon/areas-to-visit/ottery-st-mary/whats-on-in-ottery-st-mary/ottery-tar-barrels/">Ottery Tar Barrels</a>. Visit Devon.</li>
+    <li id="s-141"><a href="https://www.aol.com/news/thousands-flock-town-flaming-tar-223219051.html">Thousands flock to town for flaming tar barrels (Nov 2025)</a>. BBC News, syndicated by AOL.</li>
+    <li id="s-142"><a href="https://www.countryfile.com/culture/ottery-tar-barrels">Ottery tar barrels</a>. Countryfile.</li>
+    <li id="s-143"><a href="https://itv.com/news/westcountry/2018-11-06/devon-families-keeping-the-tar-barrelling-tradition-alive">Devon families keeping the tar barrelling tradition alive (6 Nov 2018)</a>. ITV News West Country.</li>
+    <li id="s-144"><a href="https://www.sidmouthherald.co.uk/news/ottery-tar-barrels-explosion-police-launch-investigation-6069712">Ottery tar barrels explosion: police launch investigation (Nov 2009)</a>. Sidmouth Herald.</li>
+    <li id="s-145"><a href="https://www.sidmouthherald.co.uk/news/tar-barrel-accident-caused-brain-damage-claims-west-hill-man-6069646">Tar barrel accident caused brain damage, claims West Hill man</a>. Sidmouth Herald.</li>
+    <li id="s-146"><a href="https://www.sidmouthherald.co.uk/news/20472837.ottery-tar-barrel-safety-record-better-ever-claim/">Ottery tar barrel safety record better than ever, claim</a>. Sidmouth Herald.</li>
+    <li id="s-147"><a href="https://www.sidmouthherald.co.uk/news/ottery-tar-barrels-the-end-fears-6072208">Ottery Tar Barrels: 'the end' fears (c. 2010)</a>. Sidmouth Herald.</li>
+    <li id="s-148"><a href="https://www.sidmouthherald.co.uk/news/ottery-tar-barrels-insurance-joy-6072700">Ottery tar barrels insurance joy (c. 2010)</a>. Sidmouth Herald.</li>
+    <li id="s-149"><a href="https://www.sidmouthherald.co.uk/news/20471267.hope-ottery-tar-barrels-future/">Hope for Ottery tar barrels future (c. 2010)</a>. Sidmouth Herald.</li>
+    <li id="s-150"><a href="https://www.sidmouthherald.co.uk/news/5k-ottery-tar-barrels-joy-6072554">£5k Ottery tar barrels joy (c. 2010)</a>. Sidmouth Herald.</li>
+    <li id="s-151"><a href="https://www.visitdevon.co.uk/sidmouth/blog/post/ottery-tar-barrels-and-carnival-cancelled-for-2020/">Ottery Tar Barrels and Carnival cancelled for 2020 (9 Sep 2020)</a>. Visit Devon.</li>
+    <li id="s-152"><a href="https://honiton.nub.news/news/local-news/ottery-st-mary-celebrates-the-return-of-tar-barrels">Ottery St Mary celebrates the return of Tar Barrels (11 Nov 2021)</a>. Honiton Nub News.</li>
+  </ol>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Published 30 December 2026 in <a href="/daily/">Daily</a> by Nick Carbone · Researched and designed with Claude</p>
+    <p><a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20Slipping%20and%20Falling&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-30-slipping-and-falling%2F">Spot an error? Suggest a correction</a> · <a href="/daily/">Back to Daily</a></p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+(function(){
+  var P=[[1,58.9822,-2.9589],[2,53.4897,-0.8489],[3,45.4675,7.8783],[4,52.5764,-1.5438],[5,53.0171,-1.7299],[6,50.4345,-4.9402],[7,52.5607,-0.839],[8,53.696,-1.5865],[9,51.83,-2.1581],[10,51.6374,-2.1576],[11,52.0552,-1.8022],[12,43.7689,11.2606],[13,63.671,27.5174],[14,52.1045,-3.6283],[15,50.752,-3.279]];
+  if(!window.d3||!window.topojson) return;
+  d3.json("https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json").then(function(w){
+    var land=topojson.feature(w,w.objects.countries);
+    var borders=topojson.mesh(w,w.objects.countries,function(a,b){return a!==b;});
+    function draw(sel,W,H,ext,pts,r,fs){
+      var svg=d3.select(sel).select("svg");
+      var proj=d3.geoConicConformal().parallels([45,62]).rotate([-8,0]).fitExtent([[8,8],[W-8,H-8]],{type:"MultiPoint",coordinates:ext});
+      var path=d3.geoPath(proj);
+      svg.append("rect").attr("width",W).attr("height",H).attr("fill","#dfe9e6");
+      svg.append("path").datum(land).attr("d",path).attr("fill","#f4f2ea").attr("stroke","none");
+      svg.append("path").datum(borders).attr("d",path).attr("fill","none").attr("stroke","#9aa49f").attr("stroke-width",.7);
+      var g=svg.selectAll("g.pt").data(pts).enter().append("g").attr("class","pt").attr("transform",function(d){var p=proj([d[2],d[1]]);return "translate("+p[0]+","+p[1]+")";});
+      g.append("circle").attr("r",r).attr("fill","#e2581d").attr("stroke","#1b2220").attr("stroke-width",1.2);
+      g.append("text").text(function(d){return d[0];}).attr("text-anchor","middle").attr("dy",fs*0.36).attr("font-family","Sometype Mono, monospace").attr("font-size",fs).attr("font-weight",600).attr("fill","#fff");
+      g.append("title").text(function(d){var li=typeof d[0]==="number"?document.querySelectorAll("#places li")[d[0]-1]:null;return li?li.textContent:"Great Britain: twelve events, see inset";});
+    }
+    draw("#map-eu",560,600,[[-11,49],[31,70],[-6,42],[18,40]],P.filter(function(d){return [3,12,13].indexOf(d[0])>=0;}).concat([[ "GB",54.2,-2.2]]),11,11);
+    draw("#map-gb",420,600,[[-6.2,49.9],[1.8,49.9],[-3.2,59.2],[-1.5,59.2]],P.filter(function(d){return [3,12,13].indexOf(d[0])<0;}),10,10);
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>
