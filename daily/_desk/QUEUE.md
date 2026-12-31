@@ -181,6 +181,11 @@ The sound identities of railways and metros: the short melody each Japanese stat
 Must include: where to hear each one officially; link out to recordings and don't embed any unless they're openly licensed.
 Avoid: running within a few days of The Sound on the Line.
 
+What the Scanner Reads
+What happens in the seconds a passport sits on a reader or an e-gate: what's printed, what's on the chip, what the machine checks and what it looks up. Cover what the chip holds under ICAO Doc 9303 (a copy of the printed data, the face image, fingerprints where a country stores them) and who is allowed to read which part; how a reader gets access and confirms the chip was issued by the state it claims; what an e-gate compares and its documented error rates; what the person and document are checked against (lost-and-stolen document databases such as Interpol's, watchlists, passenger data sent ahead by airlines, the EU Entry/Exit System); and what is kept afterwards, and for how long, country by country.
+Must include: a labelled diagram of the data page and chip, a step-by-step walk through one arrival at an e-gate, and a country table of what's collected and kept, all marked "as of". Say plainly where the public record stops.
+Avoid: anything that would help forge a passport or get past the checks. The printed code is covered in No. 51 Go, No-Go, OCR-B in No. 31 The Typeface Register and passport history in No. 19 The Secret Histories of Ordinary Life, so recap briefly and link to them.
+
 ---
 
 # Parked
