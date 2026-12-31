@@ -24,14 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-The Lie Detector’s Evidence Problem
-Create an interactive HTML guide examining polygraphs and other methods used to detect deception, from physiological stress measurements to voice analysis, eye tracking, and newer AI-based approaches.
-Explain what each method actually measures, what researchers can reasonably infer, and why stress, fear, memory, and truthfulness are difficult to separate.
-Compare real-world accuracy, false positives, false negatives, and the conditions under which each technique performs better or worse, including documented countermeasures and examiner errors.
-Explain why apparent “tells” such as gaze, fidgeting, pauses, or vocal changes are unreliable indicators of lying, and distinguish documented vulnerabilities from myths.
-Use landmark cases and controlled research, including what happens when subjects are truthful but anxious or deceptive but calm, and cover the use of lie detection in policing, intelligence, employment, and security screening.
-Build an interactive method comparison and a scenario explorer showing how the same signals can support competing interpretations, without presenting any method as a reliable way to identify lies.
-
 Two Prices for Money
 Countries with parallel exchange rates: what the gap means for travelers, prices and journalism.
 Builds on: your hawala and M-Pesa pages.

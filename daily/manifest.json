@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 75,
+      "slug": "2026-12-31-the-lie-detectors-evidence-problem",
+      "date": "2026-12-31",
+      "title": "The Lie Detector’s Evidence Problem",
+      "dek": "What polygraphs, voice analysers, eye trackers, brain scans and AI border kiosks actually measure, how often they are right, and why a nervous truth-teller and a calm liar can mislead nearly all of them.",
+      "kind": "Interactive guide",
+      "readingMinutes": 14,
+      "design": "Fraunces, Lora, Fragment Mono; chart-paper ivory, walnut instrument casing, pneumo navy, cardio madder, EDA moss; three-channel polygraph-trace hero, channel-labelled sections.",
+      "source": "queue",
+      "brief": "The Lie Detector’s Evidence Problem\nCreate an interactive HTML guide examining polygraphs and other methods used to detect deception, from physiological stress measurements to voice analysis, eye tracking, and newer AI-based approaches.\nExplain what each method actually measures, what researchers can reasonably infer, and why stress, fear, memory, and truthfulness are difficult to separate.\nCompare real-world accuracy, false positives, false negatives, and the conditions under which each technique performs better or worse, including documented countermeasures and examiner errors.\nExplain why apparent “tells” such as gaze, fidgeting, pauses, or vocal changes are unreliable indicators of lying, and distinguish documented vulnerabilities from myths.\nUse landmark cases and controlled research, including what happens when subjects are truthful but anxious or deceptive but calm, and cover the use of lie detection in policing, intelligence, employment, and security screening.\nBuild an interactive method comparison and a scenario explorer showing how the same signals can support competing interpretations, without presenting any method as a reliable way to identify lies.",
+      "factcheck": {
+        "claims": 134,
+        "fixed": 18
+      },
+      "corrections": []
+    },
+    {
       "no": 74,
       "slug": "2026-12-30-slipping-and-falling",
       "date": "2026-12-30",

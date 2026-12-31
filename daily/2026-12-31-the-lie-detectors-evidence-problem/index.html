@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lie Detector’s Evidence Problem · Daily</title>
+<meta name="description" content="What polygraphs, voice analysers, eye trackers, brain scans and AI border kiosks actually measure, how often they are right, and why a nervous truth-teller and a calm liar can mislead nearly all of them.">
+<meta property="og:title" content="The Lie Detector’s Evidence Problem">
+<meta property="og:description" content="What polygraphs, voice analysers, eye trackers, brain scans and AI border kiosks actually measure, how often they are right, and why a nervous truth-teller and a calm liar can mislead nearly all of them.">
+<meta property="og:url" content="https://nickcarbone.github.io/daily/2026-12-31-the-lie-detectors-evidence-problem/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nickcarbone.github.io/daily/2026-12-31-the-lie-detectors-evidence-problem/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Lora:ital,wght@0,400;0,600;1,400&family=Fragment+Mono&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f1ede2; --sheet:#faf8f1; --ink:#22201c; --ink2:#55504a; --rule:#cfc7b6; --faint:#e4ddcd;
+  --pneumo:#1f3a5f; --cardio:#a3312b; --eda:#4d6b2f; --walnut:#3b2a20; --walnut2:#5a4232; --brass:#8a6a2f;
+  --display:"Fraunces",Georgia,serif; --serif:"Lora",Georgia,serif; --mono:"Fragment Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.65 var(--serif)}
+a{color:var(--pneumo);text-underline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--cardio);outline-offset:2px}
+.strip{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:2px 18px;background:var(--walnut);color:#efe6d6;font:400 13px/1.3 var(--mono);border-bottom:3px solid var(--brass)}
+.strip a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:40px}
+.wrap{max-width:740px;margin:0 auto;padding:0 20px}
+.wide{max-width:1100px;margin:0 auto;padding:0 20px}
+/* hero */
+.hero{padding:30px 0 0}
+.chan{font:400 12px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+h1{font-family:var(--display);font-weight:700;font-variation-settings:"opsz" 144;font-size:clamp(42px,8.6vw,96px);line-height:.98;letter-spacing:-.02em;margin:14px 0 16px}
+h1 em{font-style:italic;font-weight:500;color:var(--cardio)}
+.dek{font:400 21px/1.5 var(--serif);color:var(--ink2);margin:0 0 12px;max-width:680px}
+.meta{font:400 13px/1.5 var(--mono);color:var(--ink2)}
+.chart{margin:26px 0 0;background:var(--sheet);border:1px solid var(--rule);border-left:10px solid var(--walnut);position:relative}
+.chart svg{display:block;width:100%;height:auto}
+.chart figcaption{font:400 13px/1.5 var(--mono);color:var(--ink2);padding:8px 14px 12px;border-top:1px solid var(--faint)}
+.trace{stroke-dasharray:3000;stroke-dashoffset:3000;animation:pen 5s ease-out forwards}
+.t2{animation-delay:.4s}.t3{animation-delay:.8s}
+@keyframes pen{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.trace{animation:none;stroke-dashoffset:0}}
+/* article */
+article p{margin:0 0 1.05em}
+h2{font-family:var(--display);font-weight:650;font-variation-settings:"opsz" 72;font-size:clamp(28px,5vw,40px);line-height:1.1;margin:64px 0 14px;letter-spacing:-.01em}
+h2 .k{display:flex;align-items:center;gap:10px;font:400 12px/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--cardio);margin-bottom:10px}
+h2 .k::after{content:"";flex:1;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='14'%3E%3Cpath d='M0 7 Q10 1 20 7 T40 7 T60 7 T80 7' fill='none' stroke='%23a3312b' stroke-width='1.2'/%3E%3C/svg%3E") repeat-x center;opacity:.55}
+h3{font-family:var(--display);font-weight:650;font-size:23px;line-height:1.2;margin:34px 0 8px}
+a.ref{font:400 12px var(--mono);text-decoration:none;vertical-align:super;line-height:0;padding:0 1px;white-space:nowrap}
+.pull{font-family:var(--display);font-style:italic;font-weight:500;font-size:clamp(24px,4vw,30px);line-height:1.3;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:18px 0;margin:32px 0;color:var(--walnut)}
+.pull small{display:block;font:normal 400 13px/1.5 var(--mono);color:var(--ink2);margin-top:10px}
+.note{font:400 16px/1.55 var(--mono);color:var(--ink2);border-left:3px solid var(--eda);background:var(--sheet);padding:10px 14px;margin:20px 0}
+/* channel legend */
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font:400 13px/1.4 var(--mono);color:var(--ink2);margin:12px 0 0}
+.legend span::before{content:"";display:inline-block;width:20px;height:3px;vertical-align:middle;margin-right:6px;background:currentColor}
+.lp{color:var(--pneumo)}.lc{color:var(--cardio)}.le{color:var(--eda)}
+/* method register */
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.controls button,.seg button,.sig button{font:400 14px/1.2 var(--mono);min-height:42px;padding:8px 14px;border:1px solid var(--ink);background:var(--sheet);color:var(--ink);cursor:pointer}
+.controls button[aria-pressed="true"],.seg button[aria-pressed="true"],.sig button[aria-pressed="true"]{background:var(--ink);color:var(--sheet)}
+.register{border-top:2px solid var(--ink)}
+.method{border-bottom:1px solid var(--rule);padding:16px 0 14px;display:grid;grid-template-columns:150px 1fr;gap:6px 22px}
+.method[hidden]{display:none}
+.method .tag{font:400 12px/1.5 var(--mono);color:var(--ink2);text-transform:uppercase;letter-spacing:.08em}
+.method h3{margin:0 0 6px;font-size:22px}
+.method dl{margin:0;display:grid;grid-template-columns:130px 1fr;gap:4px 14px;font-size:16px;line-height:1.5}
+.method dt{font:400 12px/1.9 var(--mono);color:var(--ink2);text-transform:uppercase;letter-spacing:.06em}
+.method dd{margin:0}
+.grade{display:inline-block;font:400 12px/1 var(--mono);padding:5px 8px;border:1px solid currentColor;margin-top:6px}
+.g1{color:var(--eda)}.g2{color:var(--brass)}.g3{color:var(--cardio)}
+/* table */
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--rule);background:var(--sheet);margin:18px 0}
+table{border-collapse:collapse;width:100%;font:400 14px/1.45 var(--mono);min-width:640px}
+th,td{padding:9px 11px;border-bottom:1px solid var(--faint);text-align:left;vertical-align:top}
+thead th{background:var(--walnut);color:#f6efe2;font-weight:400}
+td.num{text-align:right;white-space:nowrap}
+/* calculator */
+.calc{background:var(--sheet);border:1px solid var(--rule);border-top:4px solid var(--pneumo);padding:18px 18px 10px;margin:22px 0}
+.calc label{display:block;font:400 14px/1.4 var(--mono);margin:12px 0 2px}
+.calc input[type=range]{width:100%;height:40px;accent-color:var(--pneumo)}
+.calc output{font-weight:700}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 6px}
+.res{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0 8px}
+.res div{border:1px solid var(--rule);padding:10px 12px;background:#fff}
+.res b{display:block;font:700 28px/1.1 var(--display)}
+.res span{font:400 13px/1.35 var(--mono);color:var(--ink2)}
+.dots{display:flex;flex-wrap:wrap;gap:2px;margin:10px 0;min-height:20px}
+.dots i{width:9px;height:9px;display:block;background:var(--faint)}
+.dots i.tp{background:var(--cardio)}.dots i.fp{background:var(--brass)}.dots i.fn{background:var(--pneumo)}
+.verdict{font:400 16px/1.55 var(--serif);border-top:1px solid var(--rule);padding-top:10px}
+/* scenario */
+.scen{background:var(--sheet);border:1px solid var(--rule);border-top:4px solid var(--cardio);padding:18px;margin:22px 0}
+.sig{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+.readings{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.readings h4{margin:0 0 6px;font:400 13px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.08em}
+.readings ul{margin:0;padding-left:18px;font-size:16px;line-height:1.5}
+.readings .lie h4{color:var(--cardio)}.readings .truth h4{color:var(--eda)}
+.scen .out{font:400 16px/1.5 var(--mono);color:var(--ink2);margin-top:12px;border-top:1px solid var(--faint);padding-top:10px}
+/* timeline */
+.tl{list-style:none;margin:18px 0;padding:0;border-left:3px solid var(--walnut)}
+.tl li{position:relative;padding:0 0 18px 22px}
+.tl li::before{content:"";position:absolute;left:-8px;top:8px;width:13px;height:13px;background:var(--sheet);border:3px solid var(--cardio);border-radius:50%}
+.tl b{font:400 14px/1.4 var(--mono);color:var(--cardio);display:block}
+/* case pairs */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0}
+.pair section{background:var(--sheet);border:1px solid var(--rule);padding:16px}
+.pair h3{margin:0 0 6px;font-size:21px}
+.pair .chan{margin-bottom:6px}
+/* sources */
+.sources ol{padding-left:28px;font-size:15px;line-height:1.55}
+.sources li{margin-bottom:8px;overflow-wrap:anywhere}
+.sources .pub{color:var(--ink2)}
+footer{margin-top:60px;background:var(--walnut);color:#efe6d6;padding:24px 0 30px;font:400 14px/1.6 var(--mono)}
+footer a{color:#fff;display:inline-block;min-height:40px;line-height:40px}
+@media (max-width:640px){
+  body{font-size:17px}
+  .method{grid-template-columns:1fr}
+  .method dl{grid-template-columns:1fr}
+  .method dt{line-height:1.4;margin-top:6px}
+  .readings,.pair{grid-template-columns:1fr}
+  .res b{font-size:24px}
+}
+</style>
+</head>
+<body>
+<div class="strip"><a href="/daily/">← Daily</a><span>No. 075 · Thursday 31 December 2026</span></div>
+
+<header class="wrap hero">
+  <div class="chan">Examination record · Interactive guide</div>
+  <h1>The Lie Detector’s <em>Evidence Problem</em></h1>
+  <p class="dek">What polygraphs, voice analysers, eye trackers, brain scans and AI border kiosks actually measure, how often they are right, and why a nervous truth-teller and a calm liar can mislead nearly all of them.</p>
+  <p class="meta">About 14 minutes · 21 sources · Contains a base-rate calculator and a signal explorer</p>
+</header>
+
+<figure class="wide chart" aria-labelledby="chartcap">
+  <svg viewBox="0 0 1000 300" role="img" aria-label="A schematic polygraph chart with three traces: breathing, cardiovascular and skin conductance. At two questions the traces jump by the same amount; one is marked as a relevant question and one as a comparison question.">
+    <defs>
+      <pattern id="g" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0V25" stroke="#e4ddcd" stroke-width="1"/></pattern>
+    </defs>
+    <rect width="1000" height="300" fill="url(#g)"/>
+    <g font-family="Fragment Mono, monospace" font-size="12" fill="#55504a">
+      <text x="10" y="58">PNEUMO</text><text x="10" y="148">CARDIO</text><text x="10" y="238">EDA</text>
+    </g>
+    <g stroke="#22201c" stroke-width="1" stroke-dasharray="3 4">
+      <line x1="380" y1="15" x2="380" y2="285"/><line x1="720" y1="15" x2="720" y2="285"/>
+    </g>
+    <g font-family="Fragment Mono, monospace" font-size="12" fill="#22201c">
+      <text x="386" y="22">Q5 · relevant</text><text x="726" y="22">Q6 · comparison</text>
+    </g>
+    <path class="trace" fill="none" stroke="#1f3a5f" stroke-width="2" d="M80 55.0 L84 50.7 L88 46.8 L92 43.7 L96 41.7 L100 41.0 L104 41.7 L108 43.7 L112 46.8 L116 50.7 L120 55.0 L124 59.3 L128 63.2 L132 66.3 L136 68.3 L140 69.0 L144 68.3 L148 66.3 L152 63.2 L156 59.3 L160 55.0 L164 50.7 L168 46.8 L172 43.7 L176 41.7 L180 41.0 L184 41.7 L188 43.7 L192 46.8 L196 50.7 L200 55.0 L204 59.3 L208 63.2 L212 66.3 L216 68.3 L220 69.0 L224 68.3 L228 66.3 L232 63.2 L236 59.3 L240 55.0 L244 50.7 L248 46.8 L252 43.7 L256 41.7 L260 41.0 L264 41.7 L268 43.7 L272 46.8 L276 50.7 L280 55.0 L284 59.3 L288 63.2 L292 66.3 L296 68.3 L300 69.0 L304 68.3 L308 66.3 L312 63.2 L316 59.3 L320 55.0 L324 50.7 L328 46.8 L332 43.7 L336 41.7 L340 41.0 L344 41.7 L348 43.7 L352 46.8 L356 50.7 L360 55.0 L364 59.2 L368 62.8 L372 65.5 L376 67.1 L380 67.3 L384 66.3 L388 64.2 L392 61.4 L396 58.2 L400 55.0 L404 52.3 L408 50.2 L412 49.1 L416 48.7 L420 49.0 L424 49.9 L428 51.1 L432 52.4 L436 53.7 L440 55.0 L444 56.3 L448 57.6 L452 58.9 L456 60.1 L460 61.0 L464 61.3 L468 60.9 L472 59.8 L476 57.7 L480 55.0 L484 51.8 L488 48.6 L492 45.8 L496 43.7 L500 42.7 L504 42.9 L508 44.5 L512 47.2 L516 50.8 L520 55.0 L524 59.2 L528 63.1 L532 66.2 L536 68.2 L540 68.9 L544 68.3 L548 66.3 L552 63.2 L556 59.3 L560 55.0 L564 50.7 L568 46.8 L572 43.7 L576 41.7 L580 41.0 L584 41.7 L588 43.7 L592 46.8 L596 50.7 L600 55.0 L604 59.3 L608 63.2 L612 66.3 L616 68.3 L620 69.0 L624 68.3 L628 66.3 L632 63.2 L636 59.3 L640 55.0 L644 50.7 L648 46.8 L652 43.7 L656 41.7 L660 41.0 L664 41.7 L668 43.7 L672 46.8 L676 50.7 L680 55.0 L684 59.3 L688 63.2 L692 66.3 L696 68.3 L700 69.0 L704 67.8 L708 65.7 L712 62.6 L716 58.9 L720 55.0 L724 51.3 L728 48.3 L732 46.2 L736 45.3 L740 45.4 L744 46.6 L748 48.5 L752 50.7 L756 53.0 L760 55.0 L764 56.7 L768 57.9 L772 58.6 L776 59.1 L780 59.2 L784 59.1 L788 58.6 L792 57.9 L796 56.7 L800 55.0 L804 53.0 L808 50.7 L812 48.5 L816 46.6 L820 45.4 L824 45.3 L828 46.2 L832 48.3 L836 51.3 L840 55.0 L844 58.9 L848 62.6 L852 65.7 L856 67.8 L860 68.6 L864 68.0 L868 66.2 L872 63.1 L876 59.3 L880 55.0 L884 50.7 L888 46.8 L892 43.7 L896 41.7 L900 41.0 L904 41.7 L908 43.7 L912 46.8 L916 50.7 L920 55.0 L924 59.3 L928 63.2 L932 66.3 L936 68.3 L940 69.0 L944 68.3 L948 66.3 L952 63.2 L956 59.3 L960 55.0 L964 50.7 L968 46.8 L972 43.7 L976 41.7 L980 41.0 L984 41.7 L988 43.7 L992 46.8 L996 50.7"/>
+    <path class="trace t2" fill="none" stroke="#a3312b" stroke-width="1.6" stroke-linejoin="round" d="M80 150.0 L90 132.0 L96 150.0 L110 150.0 L120 132.0 L126 150.0 L140 150.0 L150 132.0 L156 150.0 L170 150.0 L180 132.0 L186 150.0 L200 150.0 L210 132.0 L216 150.0 L230 150.0 L240 132.0 L246 150.0 L260 150.0 L270 132.0 L276 150.0 L290 150.0 L300 132.0 L306 150.0 L320 150.0 L330 132.0 L336 150.0 L350 150.0 L360 132.0 L366 150.0 L380 147.3 L390 129.3 L396 147.3 L410 139.7 L420 121.7 L426 139.7 L440 134.0 L450 116.0 L456 134.0 L470 139.7 L480 121.7 L486 139.7 L500 147.3 L510 129.3 L516 147.3 L530 149.7 L540 131.7 L546 149.7 L560 150.0 L570 132.0 L576 150.0 L590 150.0 L600 132.0 L606 150.0 L620 150.0 L630 132.0 L636 150.0 L650 150.0 L660 132.0 L666 150.0 L680 150.0 L690 132.0 L696 150.0 L710 148.6 L720 130.6 L726 148.6 L740 142.7 L750 124.7 L756 142.7 L770 134.8 L780 116.8 L786 134.8 L800 136.9 L810 118.9 L816 136.9 L830 145.3 L840 127.3 L846 145.3 L860 149.3 L870 131.3 L876 149.3 L890 150.0 L900 132.0 L906 150.0 L920 150.0 L930 132.0 L936 150.0 L950 150.0 L960 132.0 L966 150.0 L980 150.0 L990 132.0 L996 150.0"/>
+    <path class="trace t3" fill="none" stroke="#4d6b2f" stroke-width="2.2" d="M80 240 C200 241 300 239 380 240 C410 238 420 200 450 196 C490 194 520 228 600 236 C650 240 690 240 720 240 C750 238 760 201 790 197 C830 195 860 228 940 236 L996 238"/>
+    <g font-family="Lora, serif" font-style="italic" font-size="15" fill="#3b2a20">
+      <text x="452" y="186">fear of being disbelieved?</text>
+      <text x="792" y="187">or a lie?</text>
+    </g>
+  </svg>
+  <figcaption id="chartcap">Schematic, not a real chart. A polygraph records breathing, blood pressure and pulse, and skin conductance. The two reactions drawn here are identical: the instrument cannot say whether either one came from deception.</figcaption>
+</figure>
+
+<article class="wrap">
+
+<h2 id="measure"><span class="k">Channel 1 · What gets measured</span>No machine records a lie</h2>
+
+<p>Every deception-detection method on the market measures something other than deception. The polygraph measures breathing, blood pressure and pulse, and the skin’s electrical conductance. Voice analysers measure features of the voice. Eye trackers measure where the pupils go and how wide they open. Brain scanners measure blood flow or electrical activity. Human observers watch faces, hands and pauses. The case for each method is an argument that lying reliably changes one of those signals, and that nothing else changes it in the same way.</p>
+
+<p>That second condition is where the evidence runs out. The most thorough review of the polygraph, by a committee of the US National Research Council chaired by the statistician Stephen Fienberg and published in 2003, put it plainly: the physiological states the test relies on, such as fear of being judged deceptive, “can arise in the absence of deception”.<a class="ref" href="#s1">[1]</a> Anxiety about being tested affects the responses too. The committee found that polygraph research had “not developed and tested theories” of what produces the responses it records, and that the basic science “provides little basis for the expectation that a polygraph test could have extremely high accuracy.”<a class="ref" href="#s1">[1]</a></p>
+
+<p>Stress, fear, memory and truthfulness travel together in an interview room. An innocent suspect has every reason to be frightened. A practised liar may have nothing to fear from a question he has rehearsed. A witness may hesitate because she is searching her memory, not inventing it. A method that reads arousal will treat all three the same way.</p>
+
+<div class="legend" aria-hidden="true"><span class="lp">Breathing</span><span class="lc">Cardiovascular</span><span class="le">Skin conductance</span></div>
+
+<h2 id="register"><span class="k">Channel 2 · The register</span>Nine methods, what they read and what they can show</h2>
+
+<p>Filter the register by what each method reads. The grade at the foot of each entry is this guide’s summary of the strongest independent evidence cited here, not a score from any official body.</p>
+
+<div class="controls" role="group" aria-label="Filter methods by signal type">
+  <button type="button" data-f="all" aria-pressed="true">All nine</button>
+  <button type="button" data-f="body" aria-pressed="false">Body</button>
+  <button type="button" data-f="voice" aria-pressed="false">Voice</button>
+  <button type="button" data-f="eyes" aria-pressed="false">Eyes</button>
+  <button type="button" data-f="brain" aria-pressed="false">Brain</button>
+  <button type="button" data-f="behaviour" aria-pressed="false">Behaviour</button>
+</div>
+
+<div class="register" id="register-list">
+  <div class="method" data-t="body">
+    <div class="tag">Body · instrument from 1921</div>
+    <div>
+      <h3>Comparison-question polygraph</h3>
+      <dl>
+        <dt>Reads</dt><dd>Breathing, blood pressure and pulse, skin conductance, compared between “relevant” questions about the matter and “comparison” questions meant to provoke a reaction in anyone.</dd>
+        <dt>Can show</dt><dd>That a person reacted more to some questions than others. Not why.</dd>
+        <dt>Evidence</dt><dd>For specific incidents, accuracy “well above chance, though well below perfection”, for people untrained in countermeasures, according to the 2003 National Research Council review. The panel judged the underlying studies to be of “relatively low” quality and their estimates “almost certainly higher” than accuracy in the field.<a class="ref" href="#s1">[1]</a></dd>
+      </dl>
+      <span class="grade g2">Better than chance; unsuited to screening</span>
+    </div>
+  </div>
+  <div class="method" data-t="body">
+    <div class="tag">Body · since 1959</div>
+    <div>
+      <h3>Concealed Information Test</h3>
+      <dl>
+        <dt>Reads</dt><dd>The same physiological channels, but the questions differ: a series of multiple-choice details about a crime (the weapon, the room), only one of them true. Someone who does not know the details should react to all of them alike.</dd>
+        <dt>Can show</dt><dd>Recognition of details only the perpetrator, the investigators and the witnesses should know. It tests memory, not honesty.</dd>
+        <dt>Evidence</dt><dd>A meta-analysis by Gershon Ben-Shakhar and Eitan Elaad of 80 laboratory studies (169 conditions) found a large average effect, strongest in mock-crime studies, and called for research in realistic settings. Psychologist David Lykken’s work from 1959 is among its earliest studies.<a class="ref" href="#s16">[16]</a> It only works when details have been kept out of the press and the interview.</dd>
+      </dl>
+      <span class="grade g1">Strongest lab record; narrow use</span>
+    </div>
+  </div>
+  <div class="method" data-t="voice">
+    <div class="tag">Voice</div>
+    <div>
+      <h3>Voice stress analysis</h3>
+      <dl>
+        <dt>Reads</dt><dd>Properties of recorded speech that vendors say change under stress.</dd>
+        <dt>Can show</dt><dd>In the main independent field test, very little.</dd>
+        <dt>Evidence</dt><dd>A study funded by the US National Institute of Justice tested two products, CVSA and Layered Voice Analysis, on 319 male arrestees in the Oklahoma County jail, checking their answers about recent drug use against urine tests. On average the programs flagged 15% of lies. The authors wrote that they “were not able to detect deception at a rate any better than chance.”<a class="ref" href="#s5">[5]</a><a class="ref" href="#s6">[6]</a></dd>
+      </dl>
+      <span class="grade g3">Field test near chance</span>
+    </div>
+  </div>
+  <div class="method" data-t="eyes">
+    <div class="tag">Eyes · research from 2004</div>
+    <div>
+      <h3>Ocular-motor deception test</h3>
+      <dl>
+        <dt>Reads</dt><dd>Eye movements and pupil size while a person reads and answers true-or-false statements on a screen: fixations, re-reading, pupil dilation, response times, errors.</dd>
+        <dt>Can show</dt><dd>That reading and answering some statements took more effort than others.</dd>
+        <dt>Evidence</dt><dd>Developed by University of Utah psychologists John Kircher, Doug Hacker and colleagues and sold commercially through Converus, whose product is called EyeDetect.<a class="ref" href="#s17">[17]</a> It has had no review on the scale of the 2003 polygraph study, and the base-rate arithmetic below applies to it as it does to any screening test.</dd>
+      </dl>
+      <span class="grade g2">Unreviewed at scale</span>
+    </div>
+  </div>
+  <div class="method" data-t="brain">
+    <div class="tag">Brain</div>
+    <div>
+      <h3>fMRI lie detection</h3>
+      <dl>
+        <dt>Reads</dt><dd>Changes in blood flow in the brain while a subject answers questions in a scanner.</dd>
+        <dt>Can show</dt><dd>Unproven outside the laboratory; the one appeal court ruling cited here would not admit it.</dd>
+        <dt>Evidence</dt><dd>In <i>United States v. Semrau</i> (2012) the US Court of Appeals for the Sixth Circuit upheld the exclusion of a defendant’s fMRI lie-detection report from the company Cephos, under the rules on scientific evidence and on unfair prejudice.<a class="ref" href="#s13">[13]</a></dd>
+      </dl>
+      <span class="grade g3">Kept out of court</span>
+    </div>
+  </div>
+  <div class="method" data-t="brain">
+    <div class="tag">Brain</div>
+    <div>
+      <h3>EEG “brain mapping” (BEAP)</h3>
+      <dl>
+        <dt>Reads</dt><dd>Electrical activity recorded from the scalp in response to words or images, looking for signs of recognition.</dd>
+        <dt>Can show</dt><dd>Like the Concealed Information Test, at most recognition, not lying.</dd>
+        <dt>Evidence</dt><dd>India’s Supreme Court ruled in <i>Selvi v. State of Karnataka</i> (2010) that narcoanalysis, polygraph tests and the Brain Electrical Activation Profile cannot be forced on anyone, holding that compulsory use breaches the constitutional protection against self-incrimination.<a class="ref" href="#s20">[20]</a></dd>
+      </dl>
+      <span class="grade g3">Compulsory use barred in India</span>
+    </div>
+  </div>
+  <div class="method" data-t="behaviour">
+    <div class="tag">Behaviour</div>
+    <div>
+      <h3>Human judgement of “tells”</h3>
+      <dl>
+        <dt>Reads</dt><dd>Faces, gaze, gestures, pauses, tone, the story itself.</dd>
+        <dt>Can show</dt><dd>Barely more than a coin toss.</dd>
+        <dt>Evidence</dt><dd>A meta-analysis by Charles Bond and Bella DePaulo covering 206 documents and 24,483 judges found people correct 54% of the time: 61% of truths were judged truthful, but only 47% of lies were caught.<a class="ref" href="#s3">[3]</a></dd>
+      </dl>
+      <span class="grade g3">Near chance</span>
+    </div>
+  </div>
+  <div class="method" data-t="behaviour">
+    <div class="tag">Behaviour · airports</div>
+    <div>
+      <h3>Behaviour detection screening</h3>
+      <dl>
+        <dt>Reads</dt><dd>Checklists of behaviours that officers observe in queues and conversations.</dd>
+        <dt>Can show</dt><dd>Who matched a checklist.</dd>
+        <dt>Evidence</dt><dd>The US Government Accountability Office reviewed the Transportation Security Administration’s SPOT programme in 2013. Four meta-analyses covering more than 400 studies, it reported, showed human ability to spot deception from behaviour to be “the same as or slightly better than chance.” TSA had spent about $900 million on the programme since 2007.<a class="ref" href="#s7">[7]</a></dd>
+      </dl>
+      <span class="grade g3">No validated evidence</span>
+    </div>
+  </div>
+  <div class="method" data-t="behaviour eyes">
+    <div class="tag">Behaviour · automated</div>
+    <div>
+      <h3>AI micro-gesture analysis</h3>
+      <dl>
+        <dt>Reads</dt><dd>Video of a face answering questions, analysed by software for small movements.</dd>
+        <dt>Can show</dt><dd>Unknown outside small trials.</dd>
+        <dt>Evidence</dt><dd>The EU-funded iBorderCtrl project piloted a virtual border-guard interview in Hungary, Greece and Latvia.<a class="ref" href="#s21">[21]</a> A Manchester Metropolitan University study reported 75% accuracy in a test on 32 people, a group The Intercept noted was unbalanced by ethnicity and gender. A reporter for The Intercept who answered all 16 questions truthfully was scored as lying on four.<a class="ref" href="#s21">[21]</a></dd>
+      </dl>
+      <span class="grade g3">Pilot only</span>
+    </div>
+  </div>
+</div>
+
+<h2 id="baserate"><span class="k">Channel 3 · The arithmetic</span>Why screening fails even a good test</h2>
+
+<p>Accuracy figures for lie detection usually come from studies in which half the subjects lie. Real screening is different. When a government agency tests thousands of loyal employees to find a handful of spies, almost everyone in the room is telling the truth, and the errors a test makes on that huge innocent majority swamp the few correct hits.</p>
+
+<p>The National Research Council worked through exactly this case. Imagine 10,000 employees, 10 of them spies, and a hypothetical test with an accuracy index of 0.90. Set the threshold to catch 8 of the 10 spies and about 1,598 loyal employees fail alongside them. Set it to spare the innocent and only 39 loyal staff fail, but 8 of the 10 spies pass.<a class="ref" href="#s1">[1]</a> The committee called that choice “unacceptable” and concluded that the polygraph’s accuracy was “insufficient to justify reliance on its use in employee security screening in federal agencies.”<a class="ref" href="#s1">[1]</a></p>
+
+<div class="calc" id="calc">
+  <div class="chan">Base-rate calculator · population of 10,000</div>
+  <div class="seg" role="group" aria-label="Presets">
+    <button type="button" data-p="nrcA" aria-pressed="true">NRC: catch most spies</button>
+    <button type="button" data-p="nrcB" aria-pressed="false">NRC: spare the innocent</button>
+    <button type="button" data-p="vsa" aria-pressed="false">Jail voice-stress study</button>
+  </div>
+  <label for="br">Share who are actually lying: <output id="brO">0.1%</output></label>
+  <input id="br" type="range" min="0" max="100" step="1" value="10">
+  <label for="se">Liars the test catches (sensitivity): <output id="seO">80%</output></label>
+  <input id="se" type="range" min="1" max="99" step="1" value="80">
+  <label for="sp">Truth-tellers the test clears (specificity): <output id="spO">84%</output></label>
+  <input id="sp" type="range" min="50" max="99.9" step="0.01" value="84">
+  <div class="res" aria-live="polite">
+    <div><b id="rTP">8</b><span>liars flagged</span></div>
+    <div><b id="rFP">1,598</b><span>truth-tellers flagged</span></div>
+    <div><b id="rFN">2</b><span>liars cleared</span></div>
+    <div><b id="rPPV">0.5%</b><span>chance a flagged person is lying</span></div>
+  </div>
+  <div class="dots" id="dots" aria-hidden="true"></div>
+  <p class="chan" style="margin:0 0 8px">About 400 squares, in proportion to those flagged or missed: <span style="color:var(--cardio)">■ liar caught</span> · <span style="color:var(--brass)">■ truth-teller flagged</span> · <span style="color:var(--pneumo)">■ liar cleared</span></p>
+  <p class="verdict" id="verdict">Of 1,606 people who fail, 8 are spies. A failed test here means roughly a 1-in-201 chance of guilt.</p>
+</div>
+<p class="note">The base-rate slider uses a logarithmic scale from 0.01% to 50%. The NRC presets use the committee’s hypothetical 10,000 employees and 10 spies; the voice-stress preset uses the Oklahoma study’s average sensitivity (15%) and specificity (91.5%) with an illustrative one-in-seven lying rate.<a class="ref" href="#s6">[6]</a></p>
+
+<p>The same arithmetic applies to every method in the register. The rarer the liars, the more a positive result means a false alarm. The panel’s recommendation for employee screening was that positive results be used “only as triggers for detailed follow-up investigation, not as a basis for personnel action.”<a class="ref" href="#s1">[1]</a></p>
+
+<h2 id="tells"><span class="k">Channel 4 · The tells</span>Gaze, fidgets and pauses</h2>
+
+<p>Ask people around the world how to spot a liar and the commonest answer is the same. The Global Deception Research Team, a group of researchers who surveyed people in 58 countries for one study and 63 for another, found that 63.66% of participants in the first, open-ended study mentioned gaze aversion; in the second, 71.5% worldwide said liars avoid eye contact.<a class="ref" href="#s4">[4]</a> The belief is close to universal. It is also wrong: the same team, summarising a large Western research literature, wrote that people “are nearly as likely to avert gaze when telling the truth as when lying.”<a class="ref" href="#s4">[4]</a></p>
+
+<p>The Bond and DePaulo meta-analysis explains part of the trap. People judged lies they could hear more accurately than lies they could only see.<a class="ref" href="#s3">[3]</a> Gaze aversion, the cue people name most, has little association with lying.<a class="ref" href="#s4">[4]</a> Meanwhile judges’ habit of believing most of what they hear produced the lopsided result: they cleared truthful people far more often than they caught liars.</p>
+
+<div class="pull">“People are nearly as likely to avert gaze when telling the truth as when lying.”<small>Global Deception Research Team, Journal of Cross-Cultural Psychology, 2006</small></div>
+
+<h3>Explore the signals</h3>
+<p>Pick a signal an interviewer might see or an instrument might record. Each one has an innocent reading as plausible as the guilty one.</p>
+
+<div class="scen" id="scen">
+  <div class="chan">Signal explorer</div>
+  <div class="sig" role="group" aria-label="Choose a signal">
+    <button type="button" data-s="gaze" aria-pressed="true">Looks away</button>
+    <button type="button" data-s="pulse" aria-pressed="false">Pulse and sweat rise</button>
+    <button type="button" data-s="pause" aria-pressed="false">Long pause</button>
+    <button type="button" data-s="voice" aria-pressed="false">Voice tightens</button>
+    <button type="button" data-s="calm" aria-pressed="false">Completely calm</button>
+    <button type="button" data-s="detail" aria-pressed="false">Knows a detail</button>
+  </div>
+  <div class="readings">
+    <div class="lie"><h4>Read as a lie</h4><ul id="lieL"><li>Discomfort at holding the gaze of someone being deceived.</li><li>Effort of keeping a false story straight.</li></ul></div>
+    <div class="truth"><h4>Read as the truth</h4><ul id="truL"><li>Looking away while trying to remember.</li><li>Shyness, deference or cultural habit.</li><li>Anxiety at being suspected at all.</li></ul></div>
+  </div>
+  <p class="out" id="scOut">What the research says: gaze aversion is almost universally believed to signal lying, and has little association with it.<a class="ref" href="#s4">[4]</a></p>
+</div>
+
+<h2 id="cases"><span class="k">Channel 5 · The cases</span>The anxious innocent and the calm liar</h2>
+
+<p>Two American cases from opposite ends show how the errors look in practice.</p>
+
+<div class="pair">
+  <section>
+    <div class="chan">Truthful, failed · Ohio, 1978</div>
+    <h3>Floyd “Buzz” Fay</h3>
+    <p>Fay was charged with the aggravated murder of Fred Ery, shot at a carry-out shop in Perrysburg, Ohio, in March 1978. Before he died, Ery said “Buzz did it”. Prosecutors offered a deal: pass a polygraph and the charges would be dropped; fail and the result could be used against him. He failed it, and a second one. A jury convicted him that August and he was sentenced to life. In 1980 a public defender found evidence pointing to three other men, who admitted the crime. Fay was released in October 1980 after more than two years behind bars.<a class="ref" href="#s9">[9]</a></p>
+  </section>
+  <section>
+    <div class="chan">Deceptive, passed · CIA, 1986 and 1991</div>
+    <h3>Aldrich Ames</h3>
+    <p>Ames began selling secrets to the KGB in April 1985. In a routine polygraph in May 1986 he gave “consistently deceptive responses” on whether he had been approached by a foreign service, yet the examiner deemed him truthful. In 1991 deception was indicated on a question about concealing foreign contacts; the test was called incomplete, and four days later he passed. He was arrested in February 1994.<a class="ref" href="#s8">[8]</a> Polygraph examiners quoted by the CIA’s inspector general, as reported by the Senate Intelligence Committee, said the failure lay in how the tests were run rather than in reading the charts; an FBI review in 1993 found the 1986 deception “was never resolved”.<a class="ref" href="#s8">[8]</a></p>
+  </section>
+</div>
+
+<p>Neither case proves the machine useless; both show that a test is only as good as the people running it and the weight they give the result. In Fay’s case the result helped decide a murder trial; the registry of exonerations says it “sealed his fate”. In Ames’s, it reassured an agency that had other reasons to worry: the first 1991 examiner wrote that he did not think Ames was a spy but was “not 100% convinced because of the money situation.”<a class="ref" href="#s8">[8]</a></p>
+
+<h3>Countermeasures</h3>
+<p>The 2003 review treated deliberate attempts to beat the test as a real weakness. “Countermeasures pose a potentially serious threat to the performance of polygraph testing,” it found, adding that whether a trained examiner could be fooled in practice was unknown.<a class="ref" href="#s1">[1]</a> That uncertainty cuts against the test’s main use in screening, where a determined spy has the most reason to prepare.</p>
+
+<h2 id="use"><span class="k">Channel 6 · Where it is used</span>Policing, intelligence, jobs and borders</h2>
+
+<div class="tablewrap" tabindex="0" role="region" aria-label="Uses of lie detection, scrollable">
+<table>
+<thead><tr><th scope="col">Setting</th><th scope="col">Where</th><th scope="col">Rule or practice</th><th scope="col">Source</th></tr></thead>
+<tbody>
+<tr><td>Courtrooms</td><td>US federal courts</td><td>Polygraph evidence has been contested since <i>Frye</i> (1923) excluded an early blood-pressure deception test for lack of “general acceptance”; in <i>Scheffer</i> (1998) the Supreme Court upheld a blanket ban in military trials, noting “there is simply no consensus that polygraph evidence is reliable.”</td><td><a href="#s11">[11]</a> <a href="#s10">[10]</a></td></tr>
+<tr><td>Employment</td><td>US private sector</td><td>The Employee Polygraph Protection Act of 1988 bars most private employers from requiring or even requesting a lie-detector test, with exemptions for some security firms, drug companies and investigations of specific losses. Government employers are excluded.</td><td><a href="#s12">[12]</a></td></tr>
+<tr><td>Security screening</td><td>US federal agencies</td><td>On employee screening, the 2003 review said it may yield admissions and deterrence but “should not be counted on for detection.”</td><td><a href="#s1">[1]</a></td></tr>
+<tr><td>Offender supervision</td><td>England and Wales</td><td>Probation can impose polygraph conditions on people convicted of offences including sexual and terrorist offences. Information from the examination may not be used in criminal proceedings against them, and the result alone cannot be the basis of recall to prison.</td><td><a href="#s19">[19]</a></td></tr>
+<tr><td>Interrogation</td><td>India</td><td>Polygraph, narcoanalysis and BEAP cannot be administered without consent (<i>Selvi</i>, 2010).</td><td><a href="#s20">[20]</a></td></tr>
+<tr><td>Borders and policing</td><td>European Union</td><td>The AI Act lists AI systems used by police or migration authorities “as polygraphs or similar tools” as high-risk.</td><td><a href="#s18">[18]</a></td></tr>
+<tr><td>Airports</td><td>United States</td><td>GAO recommended in 2013 that TSA limit funding for behaviour detection until it had scientifically validated evidence; GAO later recorded the recommendation as implemented after TSA cut funding, ended the standalone programme and shortened its list of behavioural indicators from 94 to 36.</td><td><a href="#s7">[7]</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="history"><span class="k">Channel 7 · A short record</span>A century of the same argument</h2>
+
+<ol class="tl">
+  <li><b>1921</b>John Larson, a Berkeley police officer with a doctorate, unveils an instrument recording pulse, breathing and blood pressure at once. His chief, August Vollmer, promotes it; the press calls it a “lie detector”. Larson later described it as a “Frankenstein’s monster” he had spent decades fighting.<a class="ref" href="#s14">[14]</a><a class="ref" href="#s15">[15]</a></li>
+  <li><b>1923</b><i>Frye v. United States</i>: a federal appeals court in Washington rejects a systolic blood-pressure deception test as evidence, setting the “general acceptance” test for scientific evidence.<a class="ref" href="#s11">[11]</a></li>
+  <li><b>1931</b>A former colleague of Larson’s patents an updated version of the instrument.<a class="ref" href="#s14">[14]</a></li>
+  <li><b>1959</b>Lykken publishes early work on what becomes the Concealed Information Test.<a class="ref" href="#s16">[16]</a></li>
+  <li><b>1978–80</b>Floyd Fay convicted after failing two polygraphs; exonerated in 1980.<a class="ref" href="#s9">[9]</a></li>
+  <li><b>1986, 1991</b>Aldrich Ames passes CIA polygraphs while spying for Moscow.<a class="ref" href="#s8">[8]</a></li>
+  <li><b>1988</b>US Employee Polygraph Protection Act signed.<a class="ref" href="#s12">[12]</a></li>
+  <li><b>1998</b><i>United States v. Scheffer</i> upholds the military’s ban on polygraph evidence.<a class="ref" href="#s10">[10]</a></li>
+  <li><b>2002–03</b>The National Research Council finds polygraph screening too flawed to rely on.<a class="ref" href="#s1">[1]</a><a class="ref" href="#s2">[2]</a></li>
+  <li><b>2007</b>Damphousse’s jail study finds voice stress analysis no better than chance.<a class="ref" href="#s6">[6]</a></li>
+  <li><b>2010</b><i>Selvi</i>: India bars compulsory polygraph, narcoanalysis and brain-mapping tests.<a class="ref" href="#s20">[20]</a></li>
+  <li><b>2012</b><i>Semrau</i>: fMRI lie detection kept out of a US federal trial.<a class="ref" href="#s13">[13]</a></li>
+  <li><b>2013</b>GAO reports no scientifically validated evidence for TSA’s behaviour detection.<a class="ref" href="#s7">[7]</a></li>
+  <li><b>2019</b>iBorderCtrl pilots its AI border interview; a reporter answering truthfully is flagged.<a class="ref" href="#s21">[21]</a></li>
+  <li><b>2024</b>The EU’s AI Act classes AI “polygraphs or similar tools” in policing and migration as high-risk.<a class="ref" href="#s18">[18]</a></li>
+</ol>
+
+<h2 id="infer"><span class="k">Channel 8 · Reading a result</span>What a result can reasonably support</h2>
+
+<p>The research points to a few working rules for anyone reporting on, or subjected to, one of these tests.</p>
+<p><b>A “deceptive” result is a reaction, not a finding.</b> It says the subject responded more strongly to some questions. For positive screening results, the National Research Council recommended treating them as a reason to investigate further, not as a basis for action.<a class="ref" href="#s1">[1]</a></p>
+<p><b>A pass is weak reassurance.</b> The Ames case and the panel’s countermeasures warning both cut this way.<a class="ref" href="#s8">[8]</a><a class="ref" href="#s1">[1]</a></p>
+<p><b>Ask for the base rate.</b> A vendor’s accuracy figure from a study where half the subjects lied tells you little about a screening programme where almost nobody does.</p>
+<p><b>Recognition tests answer a narrower question.</b> The Concealed Information Test asks whether someone knows something, which can be useful, but only where the details have stayed secret.<a class="ref" href="#s16">[16]</a></p>
+<p><b>Some effects come from the test, not the machine.</b> In the Oklahoma jail study, drug users questioned with the voice analysers were far less likely to deny it than users in an earlier survey of the same jail population: 14% against 40%, which the authors attributed to a “bogus pipeline” effect, people telling the truth because they believe a machine will catch them.<a class="ref" href="#s6">[6]</a> That suggests the devices may prompt admissions; it says nothing about their ability to detect lies.</p>
+
+<section class="sources" id="sources" aria-labelledby="srch">
+<h2 id="srch"><span class="k">Record</span>Sources</h2>
+<ol>
+<li id="s1"><a href="https://www.nationalacademies.org/read/10420/chapter/2">The Polygraph and Lie Detection, Executive Summary</a> <span class="pub">· National Research Council, National Academies Press, 2003</span></li>
+<li id="s2"><a href="https://www.nationalacademies.org/news/2002/10/polygraph-testing-too-flawed-for-security-screening">Polygraph Testing Too Flawed for Security Screening</a> <span class="pub">· National Academies news release, October 2002</span></li>
+<li id="s3"><a href="https://assets.aclu.org/live/uploads/document/foia/2006-Personality-and-Social-Psychology-Review-Accuracy-of-Deception-Judgements.pdf">Bond, C. F. &amp; DePaulo, B. M., “Accuracy of Deception Judgments”</a> <span class="pub">· Personality and Social Psychology Review 10(3), 2006 (copy released under FOIA, hosted by the ACLU)</span></li>
+<li id="s4"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2957901/">Global Deception Research Team, “A World of Lies”</a> <span class="pub">· Journal of Cross-Cultural Psychology 37(1), 2006, via PubMed Central</span></li>
+<li id="s5"><a href="https://nij.ojp.gov/topics/articles/voice-stress-analysis-only-15-percent-lies-about-drug-use-detected-field-test">Damphousse, K. R., “Voice Stress Analysis: Only 15 Percent of Lies About Drug Use Detected in Field Test”</a> <span class="pub">· NIJ Journal 260, National Institute of Justice, 2008</span></li>
+<li id="s6"><a href="https://www.ojp.gov/pdffiles1/nij/grants/219031.pdf">Damphousse, K. R. et al., Assessing the Validity of Voice Stress Analysis Tools in a Jail Setting</a> <span class="pub">· Report to the National Institute of Justice, 2007</span></li>
+<li id="s7"><a href="https://www.gao.gov/products/GAO-14-159">Aviation Security: TSA Should Limit Future Funding for Behavior Detection Activities (GAO-14-159)</a> <span class="pub">· US Government Accountability Office, 2013</span></li>
+<li id="s8"><a href="https://irp.fas.org/congress/1994_rpt/ssci_ames.htm">An Assessment of the Aldrich H. Ames Espionage Case and Its Implications for U.S. Intelligence</a> <span class="pub">· US Senate Select Committee on Intelligence, 1994, via Federation of American Scientists</span></li>
+<li id="s9"><a href="https://www.law.umich.edu/special/exoneration/Pages/casedetailpre1989.aspx?caseid=94">Floyd Fay</a> <span class="pub">· National Registry of Exonerations, University of Michigan Law School</span></li>
+<li id="s10"><a href="https://www.law.cornell.edu/supremecourt/text/96-1133">United States v. Scheffer, 523 U.S. 303 (1998)</a> <span class="pub">· Legal Information Institute, Cornell Law School</span></li>
+<li id="s11"><a href="https://en.wikipedia.org/wiki/Frye_standard">Frye standard</a> <span class="pub">· Wikipedia</span></li>
+<li id="s12"><a href="https://www.dol.gov/agencies/whd/fact-sheets/36-eppa">Fact Sheet #36: Employee Polygraph Protection Act of 1988</a> <span class="pub">· US Department of Labor, Wage and Hour Division</span></li>
+<li id="s13"><a href="https://law.stanford.edu/2012/09/07/hot-news-6th-circuit-affirms-in-us-v-semrau-says-no-to-fmri-lie-detection/">Greely, H., “6th Circuit Affirms in US v. Semrau – Says ‘No’ to fMRI Lie Detection”</a> <span class="pub">· Stanford Law School, 2012</span></li>
+<li id="s14"><a href="https://www.smithsonianmag.com/smithsonian-institution/why-creator-first-lie-detectors-regret-invention-polygraph-machine-inventor-180985222/">Why the Creator of the First Lie Detector Came to Regret His Invention</a> <span class="pub">· Smithsonian Magazine, 2024</span></li>
+<li id="s15"><a href="https://en.wikipedia.org/wiki/John_Augustus_Larson">John Augustus Larson</a> <span class="pub">· Wikipedia</span></li>
+<li id="s16"><a href="https://www.openu.ac.il/personal_sites/gershon-ben-shakhar/B&amp;EJAP03.pdf">Ben-Shakhar, G. &amp; Elaad, E., “The Validity of Psychophysiological Detection of Information with the Guilty Knowledge Test: A Meta-Analytic Review”</a> <span class="pub">· Journal of Applied Psychology, 2003 (author’s copy, Open University of Israel)</span></li>
+<li id="s17"><a href="https://attheu.utah.edu/facultystaff/your-lying-eyes/">Your lying eyes</a> <span class="pub">· @theU, University of Utah, 2017</span></li>
+<li id="s18"><a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3">AI Act, Annex III: High-risk AI systems</a> <span class="pub">· European Commission AI Act Service Desk</span></li>
+<li id="s19"><a href="https://assets.publishing.service.gov.uk/media/63c918f3d3bf7f24b0334ff1/polygraph-policy-framework.pdf">Polygraph Examinations Policy Framework</a> <span class="pub">· HM Prison and Probation Service, GOV.UK</span></li>
+<li id="s20"><a href="https://api.sci.gov.in/jonew/judis/36303.pdf">Smt. Selvi &amp; Ors v. State of Karnataka, judgment of 5 May 2010</a> <span class="pub">· Supreme Court of India; see also <a href="https://blog.ipleaders.in/right-remain-silent-case-commentary-smt-selvi-v-state-karnataka/">iPleaders case commentary</a></span></li>
+<li id="s21"><a href="https://theintercept.com/2019/07/26/europe-border-control-ai-lie-detector/">Gallagher, R. &amp; Jona, L., “We Tested Europe’s New Lie Detector for Travelers — and Immediately Triggered a False Positive”</a> <span class="pub">· The Intercept, 2019</span></li>
+</ol>
+</section>
+
+</article>
+
+<footer>
+  <div class="wrap">
+    <p>Published 31 December 2026 in <a href="/daily/">Daily</a> by Nick Carbone · Researched and designed with Claude</p>
+    <p><a href="https://github.com/nickcarbone/nickcarbone.github.io/issues/new?template=daily-correction.yml&amp;title=Correction%3A%20The%20Lie%20Detector%E2%80%99s%20Evidence%20Problem&amp;page=https%3A%2F%2Fnickcarbone.github.io%2Fdaily%2F2026-12-31-the-lie-detectors-evidence-problem%2F">Spot an error? Suggest a correction</a> · <a href="/daily/">Back to Daily</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // filter
+  var fb=document.querySelectorAll('.controls button'), ms=document.querySelectorAll('.method');
+  fb.forEach(function(b){b.addEventListener('click',function(){
+    var f=b.dataset.f; fb.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    ms.forEach(function(m){m.hidden=!(f==='all'||m.dataset.t.split(' ').indexOf(f)>-1)});
+  })});
+  // calculator
+  var N=10000, br=document.getElementById('br'), se=document.getElementById('se'), sp=document.getElementById('sp');
+  function rate(v){ // 0..100 -> 0.0001..0.5 log
+    return Math.pow(10, -4 + (Math.log10(0.5)+4)*v/100);
+  }
+  function inv(r){return Math.round(100*(Math.log10(r)+4)/(Math.log10(0.5)+4))}
+  function fmt(n){return Math.round(n).toLocaleString('en-GB')}
+  function pct(x){return x<0.01?(x*100).toFixed(2)+'%':x<0.1?(x*100).toFixed(1)+'%':Math.round(x*100)+'%'}
+  var forced=null;
+  function upd(){
+    var r=forced!==null?forced:rate(+br.value), s=+se.value/100, c=+sp.value/100;
+    var L=N*r, T=N-L, tp=L*s, fn=L-tp, fp=T*(1-c), ppv=(tp+fp)>0?tp/(tp+fp):0;
+    document.getElementById('brO').textContent=pct(r)+' ('+fmt(L)+' people)';
+    document.getElementById('seO').textContent=Math.round(s*100)+'%';
+    document.getElementById('spO').textContent=(Math.round(c*10000)/100)+'%';
+    document.getElementById('rTP').textContent=fmt(tp);
+    document.getElementById('rFP').textContent=fmt(fp);
+    document.getElementById('rFN').textContent=fmt(fn);
+    document.getElementById('rPPV').textContent=pct(ppv);
+    var d=document.getElementById('dots'), tot=Math.round(tp)+Math.round(fp)+Math.round(fn), k=Math.min(1,400/Math.max(tot,1)), h='';
+    var a=Math.round(tp*k), b=Math.round(fp*k), e=Math.round(fn*k);
+    if(tp>=0.5&&a===0)a=1; if(fn>=0.5&&e===0)e=1;
+    for(var i=0;i<a;i++)h+='<i class="tp"></i>'; for(i=0;i<b;i++)h+='<i class="fp"></i>'; for(i=0;i<e;i++)h+='<i class="fn"></i>';
+    d.innerHTML=h;
+    var fail=Math.round(tp)+Math.round(fp), odds=ppv>0?Math.round(1/ppv):0;
+    document.getElementById('verdict').textContent='Of '+fmt(fail)+' people who fail, '+fmt(tp)+' are actually lying'+(ppv>0&&ppv<0.5?': a failed test means roughly a 1-in-'+odds+' chance of deception.':': '+pct(ppv)+' of failures are correct.')+' '+fmt(fn)+' liars pass.';
+  }
+  var P={nrcA:[0.001,80,84],nrcB:[0.001,20,99.61],vsa:[0.14,15,91.5]};
+  document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){
+    var p=P[b.dataset.p]; forced=p[0]; br.value=inv(p[0]); se.value=p[1]; sp.value=p[2];
+    document.querySelectorAll('.seg button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')}); upd();
+  })});
+  [br,se,sp].forEach(function(el){el.addEventListener('input',function(){
+    if(el===br)forced=null;
+    document.querySelectorAll('.seg button').forEach(function(x){x.setAttribute('aria-pressed','false')}); upd();
+  })});
+  forced=0.001; br.value=inv(0.001); upd();
+  // signals
+  var S={
+    gaze:[["Discomfort at holding the gaze of someone being deceived.","Effort of keeping a false story straight."],["Looking away while trying to remember.","Shyness, deference or cultural habit.","Anxiety at being suspected at all."],'What the research says: gaze aversion is almost universally believed to signal lying, and has little association with it.',4],
+    pulse:[["Fear of being caught on a question that matters.","Arousal from the effort of lying."],["Fear of being disbelieved, especially on the question that could convict.","General anxiety about being tested.","The question touches something embarrassing but unrelated."],'What the research says: the states a polygraph records "can arise in the absence of deception", including fear of being judged deceptive.',1],
+    pause:[["Time to construct or check a false answer."],["Searching memory for a date or detail.","Choosing words carefully because the stakes are high.","Not understanding the question."],'What the research says: across 24,483 judges, people judging truth from lies unaided were right 54% of the time.',3],
+    voice:[["Stress from lying, as voice-analysis vendors claim."],["Stress from being arrested, questioned or recorded.","A dry mouth, a cold, a second language."],'What the research says: in a jail field test, two voice-stress programs caught 15% of lies on average, a result the authors judged no better than chance.',6],
+    calm:[["A rehearsed liar with nothing to fear from a familiar question.","Someone trained to manage their reactions."],["An innocent person with nothing to fear.","A naturally unreactive person."],'What the research says: calm is not proof of honesty. The 2003 review warned that countermeasures may let deceptive people "appear nondeceptive".',1],
+    detail:[["The subject was there: they recognise the real weapon, the real room."],["They read about it or heard it from police during questioning.","They were a witness, not the culprit."],'What the research says: recognition tests have the strongest laboratory record, but only measure knowledge, and only work if the details stayed secret.',16]
+  };
+  function li(a){return a.map(function(x){return '<li>'+x+'</li>'}).join('')}
+  document.querySelectorAll('.sig button').forEach(function(b){b.addEventListener('click',function(){
+    var s=S[b.dataset.s]; document.querySelectorAll('.sig button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    document.getElementById('lieL').innerHTML=li(s[0]); document.getElementById('truL').innerHTML=li(s[1]);
+    document.getElementById('scOut').innerHTML=s[2]+'<a class="ref" href="#s'+s[3]+'">['+s[3]+']</a>';
+  })});
+})();
+</script>
+</body>
+</html>
