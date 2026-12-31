@@ -54,6 +54,11 @@ Must include: a worked profit-and-loss for a small bar, down to what a single pi
 Interactive element: A venue economics simulator where users adjust rent, staffing, average spend, occupancy, opening hours, and customer turnover to see the effects on revenue and operating margin.
 Finish line: Six venue business models, a set of worked financial scenarios, and a practical framework for understanding what makes a social space commercially sustainable.
 
+What the Scanner Reads
+What happens in the seconds a passport sits on a reader or an e-gate: what's printed, what's on the chip, what the machine checks and what it looks up. Cover what the chip holds under ICAO Doc 9303 (a copy of the printed data, the face image, fingerprints where a country stores them) and who is allowed to read which part; how a reader gets access and confirms the chip was issued by the state it claims; what an e-gate compares and its documented error rates; what the person and document are checked against (lost-and-stolen document databases such as Interpol's, watchlists, passenger data sent ahead by airlines, the EU Entry/Exit System); and what is kept afterwards, and for how long, country by country.
+Must include: a labelled diagram of the data page and chip, a step-by-step walk through one arrival at an e-gate, and a country table of what's collected and kept, all marked "as of". Say plainly where the public record stops.
+Avoid: anything that would help forge a passport or get past the checks. The printed code is covered in No. 51 Go, No-Go, OCR-B in No. 31 The Typeface Register and passport history in No. 19 The Secret Histories of Ordinary Life, so recap briefly and link to them.
+
 The Architecture of Getting Lost
 How do some cities make wandering feel effortless while others leave pedestrians stranded between roads, private developments, dead ends, and disconnected districts? Compare the street patterns, passageways, arcades, courtyards, public staircases, mixed-use blocks, and informal shortcuts that determine whether a place rewards exploration. Include 15 cities, practical examples of routes that reveal hidden layers of each city, and original diagrams explaining how urban form creates or suppresses spontaneous discovery.
 Interactive element: A city-wandering scorecard comparing permeability, pedestrian continuity, interesting detours, and access to everyday local life.
@@ -82,6 +87,11 @@ Why can a restaurant, bar, shop, or hotel feel unmistakably authentic even when 
 Interactive element: An atmosphere diagnostic where users adjust environmental variables and see how those changes affect a fictional venue's intended character.
 Finish line: 15 venue case studies, a vocabulary for describing atmosphere precisely, and a reusable framework for analyzing why a place feels believable.
 
+Sign Here
+What a signature actually proves, and why we are still asked for one. Follow it through a cheque, a contract, a will, a courier's screen, a card payment, a medical consent form and a postal ballot: who looks at it in each case, what they compare it with, and what happens when it doesn't match. Then answer the central question: why signatures are still needed or expected in a digital age. Separate what the law requires from what is habit, ceremony or an institution covering itself, and cover the documents that still commonly need ink or witnesses.
+Must include: the difference between a typed name, a drawn squiggle, a click and a cryptographic digital signature; the main e-signature laws (US ESIGN Act, EU eIDAS, UK) and what they leave out; how card networks came to drop the signature; Japan's hanko seal as a comparison; how reliable handwriting comparison is, with documented error rates; and a table of common documents showing whether a signature is legally required, merely customary or obsolete, by country and marked "as of".
+Avoid: advice on imitating or disputing a signature, and anything that reads as legal advice. Postal ballot checks are touched on in No. 11 Chain of Custody, so recap briefly and link.
+
 The World's Temporary Places
 Find 20 remarkable places that physically or socially exist only for limited periods: seasonal villages, temporary islands, pop-up markets, summer beach settlements, winter mountain communities and migratory trading hubs. Investigate why they appear, how they function and what happens when the season ends.
 Avoid: festivals, temporary taverns and seasonal markets, which Extraordinary Seasonal Experiences covers. Keep to settlements and structures that physically appear and disappear.
@@ -107,6 +117,11 @@ Examine visual clues such as architecture, road markings, terrain, shadows, sign
 Use original fictionalized image descriptions and diagrams to teach a step-by-step method for narrowing possibilities without relying on image search.
 Build an interactive geolocation challenge where each clue changes the likely location and readers track their confidence.
 Show how to distinguish a strong identification from a plausible guess.
+
+Six Letters and a Barcode
+Everything on a boarding pass, and what happens each time it is scanned. Start with a full anatomy of the pass: name, booking reference, flight, date, seat, cabin and fare codes, sequence number, ticket and frequent-flyer numbers, status and screening markers such as SSSS, and what the barcode holds that the printed side doesn't. Then follow one passenger through the airport and explain, stop by stop, what is read, which system it goes to, what comes back and what staff see on the screen: check-in and bag drop, the entrance to security, the document check, the lounge, airside shops, passport control, a transfer desk, the gate and the aircraft door.
+Must include: a labelled front-and-barcode diagram using an invented passenger and airline; a stop-by-stop table of who scans, what is read, what is checked and what is kept, marked "as of"; how paper, phone and biometric boarding differ; why shops ask for the pass, including the 2015 UK row over VAT; why posting a photo of one is unwise; and differences between the US, UK, EU and at least one Asian airport. Say plainly where the public record stops.
+Avoid: detail that would help someone alter a pass, get into another person's booking or get past security. No. 5 The Airport Systems Atlas covers journey times and transfers, so link to it. Passport chips and e-gates belong to What the Scanner Reads.
 
 Heads Up
 Create an interactive HTML field guide to the world's beer pouring techniques and glassware traditions, explaining why different beers are poured into particular glasses and served using specific methods.
@@ -140,6 +155,11 @@ Explain entity resolution, relationship types, time-sensitive connections, and t
 Build an interactive network explorer where readers can inspect the evidence behind each connection and distinguish direct links from inference.
 Show how small public traces can reveal larger systems.
 
+Plate and Chassis
+What a number plate and a vehicle identification number reveal, how each is built, who can look them up and how long camera records last. Decode plates from about ten places around the world: the US, the UK, several EU countries, Japan, and other places whose plates use non-Latin scripts, chosen from China, South Korea, Thailand, Egypt, Saudi Arabia or the UAE, Israel, Greece and Ukraine. For each, explain what the characters and colours mean, whether the plate belongs to the car or the owner, and how it is made readable to foreign police and cameras.
+Must include: at least four non-Latin scripts; a self-drawn, labelled plate for every country using invented numbers; a character-by-character breakdown of a VIN, including the check digit and where the 17-character system isn't used, such as cars built for Japan's home market; how plate-reading cameras cope with different scripts and their documented error rates; a table of who can look up an owner and how long camera data is kept, marked "as of"; and a map of the countries covered.
+Avoid: real plates or VINs traceable to a private owner, and advice on defeating cameras, cloning plates or tracing a person. Plate lettering is mentioned in No. 31 The Typeface Register, so link and don't repeat.
+
 Companies With Almost Unbelievable Business Models
 Investigate businesses whose commercial logic initially sounds absurd but has proven successful, or spectacularly unsuccessful. Explore IKEA's flat-pack logistics, Ryanair's ancillary revenue, Nespresso's capsule ecosystem, Red Bull's media empire, Costco's membership economics, and unusual regional business models. Explain the economics, operational mechanics, competitive advantages, and vulnerabilities behind each.
 Avoid: Ryanair beyond the ancillary-revenue mechanics, since The World's Most Outrageous Airlines covers its brand.
@@ -165,6 +185,11 @@ Deliberate falsehoods on civilian maps: trap streets and paper towns added to ca
 Avoid: military map censorship and security blurring of satellite imagery, and anything Cold War.
 Review: yes
 
+The Back of Your Licence
+What the barcode on the back of a driving licence holds, who scans it and what they may keep. Take the North American licence as the main case, because its barcode carries the holder's details in a published standard format (AAMVA). Explain each field, how it compares with what's printed on the front, and what a bar or shop needs to know (is this person 21?) against what it receives. Then map everywhere else a licence gets scanned.
+Must include: bars, clubs and shops checking for 21 and over; then check which of these also scan licences and on what legal basis: police stops, airport security, car hire, pharmacies selling pseudoephedrine, cannabis dispensaries, casinos, banks, hotels, office visitor desks and shops handling returns. Also a labelled diagram using an invented person, a table of scanner, purpose, fields used and retention rules marked "as of", a comparison of several US states' laws on storing scanned data, how a scan differs from checking a licence is genuine, how the UK, EU and Japan differ, and whether mobile licences that can prove age without showing a birth date fix the problem.
+Avoid: anything that would help make or pass a fake ID or fool a scanner. Don't imply a named business misuses data unless a ruling or official record establishes it.
+
 The Name Wars
 Fights over who may use a food or drink name: pisco (Peru and Chile), Prošek and Prosecco, feta, Parmesan and Parmigiano Reggiano, Tokaji. Cover what each side claims, the rulings and trade deals that decided it, and what ends up on the label in different markets.
 Must include: how geographical-indication law differs between the EU and the US, with dates on every ruling
@@ -180,31 +205,6 @@ Departure Melodies
 The sound identities of railways and metros: the short melody each Japanese station plays before departure, the SNCF chime, "Mind the gap", and the announcement voices of other networks. Cover who composed or recorded them, why systems chose music over bells, and how they became loved.
 Must include: where to hear each one officially; link out to recordings and don't embed any unless they're openly licensed.
 Avoid: running within a few days of The Sound on the Line.
-
-What the Scanner Reads
-What happens in the seconds a passport sits on a reader or an e-gate: what's printed, what's on the chip, what the machine checks and what it looks up. Cover what the chip holds under ICAO Doc 9303 (a copy of the printed data, the face image, fingerprints where a country stores them) and who is allowed to read which part; how a reader gets access and confirms the chip was issued by the state it claims; what an e-gate compares and its documented error rates; what the person and document are checked against (lost-and-stolen document databases such as Interpol's, watchlists, passenger data sent ahead by airlines, the EU Entry/Exit System); and what is kept afterwards, and for how long, country by country.
-Must include: a labelled diagram of the data page and chip, a step-by-step walk through one arrival at an e-gate, and a country table of what's collected and kept, all marked "as of". Say plainly where the public record stops.
-Avoid: anything that would help forge a passport or get past the checks. The printed code is covered in No. 51 Go, No-Go, OCR-B in No. 31 The Typeface Register and passport history in No. 19 The Secret Histories of Ordinary Life, so recap briefly and link to them.
-
-Sign Here
-What a signature actually proves, and why we are still asked for one. Follow it through a cheque, a contract, a will, a courier's screen, a card payment, a medical consent form and a postal ballot: who looks at it in each case, what they compare it with, and what happens when it doesn't match. Then answer the central question: why signatures are still needed or expected in a digital age. Separate what the law requires from what is habit, ceremony or an institution covering itself, and cover the documents that still commonly need ink or witnesses.
-Must include: the difference between a typed name, a drawn squiggle, a click and a cryptographic digital signature; the main e-signature laws (US ESIGN Act, EU eIDAS, UK) and what they leave out; how card networks came to drop the signature; Japan's hanko seal as a comparison; how reliable handwriting comparison is, with documented error rates; and a table of common documents showing whether a signature is legally required, merely customary or obsolete, by country and marked "as of".
-Avoid: advice on imitating or disputing a signature, and anything that reads as legal advice. Postal ballot checks are touched on in No. 11 Chain of Custody, so recap briefly and link.
-
-Six Letters and a Barcode
-Everything on a boarding pass, and what happens each time it is scanned. Start with a full anatomy of the pass: name, booking reference, flight, date, seat, cabin and fare codes, sequence number, ticket and frequent-flyer numbers, status and screening markers such as SSSS, and what the barcode holds that the printed side doesn't. Then follow one passenger through the airport and explain, stop by stop, what is read, which system it goes to, what comes back and what staff see on the screen: check-in and bag drop, the entrance to security, the document check, the lounge, airside shops, passport control, a transfer desk, the gate and the aircraft door.
-Must include: a labelled front-and-barcode diagram using an invented passenger and airline; a stop-by-stop table of who scans, what is read, what is checked and what is kept, marked "as of"; how paper, phone and biometric boarding differ; why shops ask for the pass, including the 2015 UK row over VAT; why posting a photo of one is unwise; and differences between the US, UK, EU and at least one Asian airport. Say plainly where the public record stops.
-Avoid: detail that would help someone alter a pass, get into another person's booking or get past security. No. 5 The Airport Systems Atlas covers journey times and transfers, so link to it. Passport chips and e-gates belong to What the Scanner Reads.
-
-Plate and Chassis
-What a number plate and a vehicle identification number reveal, how each is built, who can look them up and how long camera records last. Decode plates from about ten places around the world: the US, the UK, several EU countries, Japan, and other places whose plates use non-Latin scripts, chosen from China, South Korea, Thailand, Egypt, Saudi Arabia or the UAE, Israel, Greece and Ukraine. For each, explain what the characters and colours mean, whether the plate belongs to the car or the owner, and how it is made readable to foreign police and cameras.
-Must include: at least four non-Latin scripts; a self-drawn, labelled plate for every country using invented numbers; a character-by-character breakdown of a VIN, including the check digit and where the 17-character system isn't used, such as cars built for Japan's home market; how plate-reading cameras cope with different scripts and their documented error rates; a table of who can look up an owner and how long camera data is kept, marked "as of"; and a map of the countries covered.
-Avoid: real plates or VINs traceable to a private owner, and advice on defeating cameras, cloning plates or tracing a person. Plate lettering is mentioned in No. 31 The Typeface Register, so link and don't repeat.
-
-The Back of Your Licence
-What the barcode on the back of a driving licence holds, who scans it and what they may keep. Take the North American licence as the main case, because its barcode carries the holder's details in a published standard format (AAMVA). Explain each field, how it compares with what's printed on the front, and what a bar or shop needs to know (is this person 21?) against what it receives. Then map everywhere else a licence gets scanned.
-Must include: bars, clubs and shops checking for 21 and over; then check which of these also scan licences and on what legal basis: police stops, airport security, car hire, pharmacies selling pseudoephedrine, cannabis dispensaries, casinos, banks, hotels, office visitor desks and shops handling returns. Also a labelled diagram using an invented person, a table of scanner, purpose, fields used and retention rules marked "as of", a comparison of several US states' laws on storing scanned data, how a scan differs from checking a licence is genuine, how the UK, EU and Japan differ, and whether mobile licences that can prove age without showing a birth date fix the problem.
-Avoid: anything that would help make or pass a fake ID or fool a scanner. Don't imply a named business misuses data unless a ruling or official record establishes it.
 
 ---
 
