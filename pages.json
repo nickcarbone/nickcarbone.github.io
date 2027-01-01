@@ -1,7 +1,27 @@
 {
-  "generated": "2027-01-01T12:59:08.056Z",
-  "count": 121,
+  "generated": "2027-01-01T20:56:25.115Z",
+  "count": 123,
   "pages": [
+    {
+      "slug": "rise-and-set",
+      "url": "https://nickcarbone.github.io/rise-and-set/",
+      "title": "Rise and Set",
+      "description": "Fifteen minutes to wake up, thirty to wind down.",
+      "updated": "2027-01-01T16:22:40Z",
+      "created": "2027-01-01T16:06:28Z",
+      "category": "Unsorted",
+      "tags": []
+    },
+    {
+      "slug": "former-use",
+      "url": "https://nickcarbone.github.io/former-use/",
+      "title": "Former Use",
+      "description": "15 kinds of building whose job disappeared, and what became of 40 of the greatest examples.",
+      "updated": "2026-12-31T13:37:01Z",
+      "created": "2026-12-31T13:36:25Z",
+      "category": "Unsorted",
+      "tags": []
+    },
     {
       "slug": "radio-hour",
       "url": "https://nickcarbone.github.io/radio-hour/",
@@ -551,7 +571,7 @@
       "url": "https://nickcarbone.github.io/world-in-motion/",
       "title": "The World in Motion",
       "description": "",
-      "updated": "2026-12-31T14:35:39Z",
+      "updated": "2027-01-01T14:59:37Z",
       "created": "2026-10-21T18:36:40Z",
       "category": "Live",
       "tags": [
@@ -595,7 +615,7 @@
       "url": "https://nickcarbone.github.io/evening-edition/",
       "title": "Evening Edition",
       "description": "",
-      "updated": "2027-01-01T11:50:52Z",
+      "updated": "2027-01-01T20:30:13Z",
       "created": "2026-10-20T14:56:45Z",
       "category": "Live",
       "tags": [
@@ -1003,7 +1023,7 @@
       "url": "https://nickcarbone.github.io/scoop-tracker/",
       "title": "Scoop Tracker",
       "description": "",
-      "updated": "2027-01-01T12:00:49Z",
+      "updated": "2027-01-01T19:35:40Z",
       "created": "2026-07-10T01:19:16Z",
       "category": "Live",
       "tags": [
