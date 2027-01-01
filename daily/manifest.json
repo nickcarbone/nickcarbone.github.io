@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 76,
+      "slug": "2027-01-01-two-prices-for-money",
+      "date": "2027-01-01",
+      "title": "Two Prices for Money",
+      "dek": "Where a country's official exchange rate and its street rate part company: which places had a gap of 10% or more at the end of 2026, how the gaps open and close, and what they do to prices, statistics and stories.",
+      "kind": "Explainer and register",
+      "readingMinutes": 20,
+      "design": "Cinzel, Crimson Pro, Azeret Mono; banknote paper cream, intaglio green, serial-number red; guilloché-rosette twin-note hero, gap ladder, three-part register, choropleth.",
+      "source": "queue",
+      "brief": "Two Prices for Money\nCountries with parallel exchange rates: what the gap means for travelers, prices and journalism.\nBuilds on: your hawala and M-Pesa pages.\nWarning: this is the fastest-decaying page on the list. Argentina and Egypt both changed regimes recently. Use a quantitative selection rule, and date-stamp everything.",
+      "factcheck": {
+        "claims": 390,
+        "fixed": 45
+      },
+      "corrections": []
+    },
+    {
       "no": 75,
       "slug": "2026-12-31-the-lie-detectors-evidence-problem",
       "date": "2026-12-31",

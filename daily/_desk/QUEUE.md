@@ -24,11 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-Two Prices for Money
-Countries with parallel exchange rates: what the gap means for travelers, prices and journalism.
-Builds on: your hawala and M-Pesa pages.
-Warning: this is the fastest-decaying page on the list. Argentina and Egypt both changed regimes recently. Use a quantitative selection rule, and date-stamp everything.
-
 Made to Measure
 The bespoke trades: suits (Savile Row, Naples, Hong Kong), shoes, shirts, hats.
 Finish: 20 houses, honest price tiers, waiting times, which houses run US trunk shows, and a glossary.
