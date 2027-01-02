@@ -1,6 +1,23 @@
 {
   "pieces": [
     {
+      "no": 77,
+      "slug": "2027-01-02-made-to-measure",
+      "date": "2027-01-02",
+      "title": "Made to Measure",
+      "dek": "Twenty houses that still cut suits, shoes, shirts and hats for one customer at a time: what a first commission costs, how long it takes, which ones travel to the US, and the 2008 fight over who may call a suit bespoke.",
+      "kind": "Field guide",
+      "readingMinutes": 18,
+      "design": "Instrument Serif, Newsreader, Geist Mono, Caveat; manila pattern-card grid, worsted navy, basting red, tape-measure yellow; chalked pattern-draft hero, punched order-docket entries, price ladder.",
+      "source": "queue",
+      "brief": "Made to Measure\nThe bespoke trades: suits (Savile Row, Naples, Hong Kong), shoes, shirts, hats.\nFinish: 20 houses, honest price tiers, waiting times, which houses run US trunk shows, and a glossary.\nFine print: the fight over who may legally say “bespoke.” The 2008 UK advertising ruling is worth checking.",
+      "factcheck": {
+        "claims": 290,
+        "fixed": 32
+      },
+      "corrections": []
+    },
+    {
       "no": 76,
       "slug": "2027-01-01-two-prices-for-money",
       "date": "2027-01-01",

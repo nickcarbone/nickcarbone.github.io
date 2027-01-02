@@ -24,11 +24,6 @@ Look: something like a licensing ledger
 
 # Ideas
 
-Made to Measure
-The bespoke trades: suits (Savile Row, Naples, Hong Kong), shoes, shirts, hats.
-Finish: 20 houses, honest price tiers, waiting times, which houses run US trunk shows, and a glossary.
-Fine print: the fight over who may legally say “bespoke.” The 2008 UK advertising ruling is worth checking.
-
 Sleeping at Sea 
 Overnight ferries as hotels: Stockholm–Helsinki, Genoa–Palermo, Newcastle–Amsterdam, Harwich–Hook of Holland, Japan’s long-distance routes.
 Finish: 15 routes with cabin classes, dining, and rail connections at each end.
